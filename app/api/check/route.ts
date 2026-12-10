@@ -4,7 +4,7 @@ import type { BetaContentBlockParam } from "@anthropic-ai/sdk/resources/beta/mes
 import { z } from "zod";
 import { EVIDENCE, EVIDENCE_BY_ID } from "@/lib/evidence";
 import { ModelOutput, StrictOutput, type CheckResult } from "@/lib/schema";
-import { groundClaims } from "@/lib/sanitize";
+import { groundClaims, fixTrueDisplay } from "@/lib/sanitize";
 import { offlineCheck, scoreAll, MIN_SCORE } from "@/lib/offline";
 import aliases from "@/data/offline-aliases.json";
 import { trustedRequests } from "@/lib/internal";
@@ -172,7 +172,10 @@ export async function POST(req: Request) {
         red_flag: strict.data.red_flag,
         reply: strict.data.reply,
         mode: "ai",
-        claims: groundClaims(strict.data.claims, VALID_IDS, isSupported).map(({ evidence_ids, claim, verdict, explanation }) => ({
+        claims: groundClaims(strict.data.claims, VALID_IDS, isSupported).map((g) => {
+          const first = EVIDENCE_BY_ID.get(g.evidence_ids[0] ?? "");
+          return first ? fixTrueDisplay(g, first.myth, first.fact) : g;
+        }).map(({ evidence_ids, claim, verdict, explanation }) => ({
           claim,
           verdict,
           explanation,

@@ -69,3 +69,21 @@ test("polarity: a myth rated FALSE stays FALSE", () => {
   );
   assert.equal(c.verdict, "FALSE");
 });
+
+import { mythLike, fixTrueDisplay } from "../lib/sanitize.ts";
+
+test("mythLike detects an echoed myth but not a distinct claim", () => {
+  const myth = "You can stop TB medicines once you feel better.";
+  assert.equal(mythLike("You can stop TB medicines once you feel better", myth), true);
+  assert.equal(mythLike("You should finish the full course of TB medicines even if you feel better", myth), false);
+});
+
+test("fixTrueDisplay replaces an echoed myth on a TRUE claim with the source fact", () => {
+  const c = { claim: "You can stop TB medicines once you feel better.", verdict: "TRUE" as const, explanation: "x", evidence_ids: ["a"] };
+  const out = fixTrueDisplay(c, "You can stop TB medicines once you feel better.", "Finish the full course.");
+  assert.equal(out.explanation, "Finish the full course.");
+  assert.notEqual(out.claim, c.claim);
+  const ok = { ...c, claim: "Finish the full TB course even if you feel better" };
+  assert.deepEqual(fixTrueDisplay(ok, "You can stop TB medicines once you feel better.", "f"), ok);
+  assert.deepEqual(fixTrueDisplay({ ...c, verdict: "FALSE" }, "You can stop TB medicines once you feel better.", "f"), { ...c, verdict: "FALSE" });
+});

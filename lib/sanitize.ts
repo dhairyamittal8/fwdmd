@@ -30,3 +30,22 @@ export function groundClaims(
     return { ...c, evidence_ids: ids };
   });
 }
+
+const words = (s: string) => new Set(s.toLowerCase().match(/[a-z0-9]+/g) ?? []);
+
+// True when a claim is (nearly) the entry's myth sentence, by word overlap.
+export function mythLike(claim: string, myth: string): boolean {
+  const a = words(claim);
+  const b = words(myth);
+  if (a.size === 0 || b.size === 0) return false;
+  let both = 0;
+  for (const w of a) if (b.has(w)) both++;
+  return both / (a.size + b.size - both) >= 0.6;
+}
+
+// A TRUE claim that merely echoes the entry's myth wording is confusing next to a TRUE label (the model copied the
+// myth while the forward said the opposite). Show the source's fact instead, which is what makes it TRUE.
+export function fixTrueDisplay(c: Claim, myth: string, fact: string): Claim {
+  if (c.verdict !== "TRUE" || !mythLike(c.claim, myth)) return c;
+  return { ...c, claim: "The advice in this forward matches the source.", explanation: fact };
+}
