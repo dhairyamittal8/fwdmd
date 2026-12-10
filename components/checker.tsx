@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { sharedText } from "@/lib/share";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
@@ -52,6 +53,12 @@ export default function Checker() {
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<CheckResult | null>(null);
   const [copied, setCopied] = useState(false);
+
+  // "Share to FwdMD" from another app (installed PWA on Android) arrives as /?text=...; prefill, never auto-submit.
+  useEffect(() => {
+    const shared = sharedText(window.location.search);
+    if (shared) setText(shared);
+  }, []);
 
   async function check(forward: string, img: Img | null) {
     if (!forward.trim() && !img) {
@@ -191,6 +198,12 @@ export default function Checker() {
             </div>
           )}
 
+          {result.mode === "offline" && (
+            <p className="rounded-md border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">
+              Quick mode: matched against our evidence pack without AI, so it can miss claims it doesn&apos;t recognise
+              and keeps the pack&apos;s facts in English. When unsure it says so. Not medical advice.
+            </p>
+          )}
           <p className="text-sm text-muted-foreground">Detected language: {result.detected_language}</p>
 
           {result.claims.map((c, i) => (

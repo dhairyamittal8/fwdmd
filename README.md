@@ -1,24 +1,107 @@
 # FwdMD
 
-Fact-check health WhatsApp forwards (English, Hindi, Bengali, Hinglish; text or screenshot) against a small evidence pack of WHO / ICMR / MoHFW / NCDC / PIB Fact Check sources, and get a kind reply to send back in the same language.
+**A health fact-checker for the forwards your family sends you.** Paste a WhatsApp forward, or share it straight from
+WhatsApp, in English, Hindi, Bengali or Hinglish. FwdMD checks it against WHO, ICMR, MoHFW, NCDC and PIB Fact Check
+sources and writes a kind reply you can send back in the same language and script.
+
+Built for a real problem: health misinformation travels in regional languages, inside family groups, where a stiff
+fact-check gets ignored and a correction from a stranger is worse.
 
 Not medical advice.
 
-## Run
+## What makes it different
 
-Create `.env.local` with:
+- **It cannot make up a fact.** The model may only rate a claim using entries in a curated evidence pack. Every cited
+  id is checked against the pack, and a rated claim left without a real source is demoted to "unverified"
+  (`lib/sanitize.ts`). Abstaining is the correct answer for anything the pack doesn't cover.
+- **It works with no key and no money.** A deterministic multilingual matcher (`lib/offline.ts`) runs when no AI key is
+  set or the AI is down. A cross-script phonetic key treats `पपीते`, `পেঁপে` and `papita` as one word.
+- **It meets people where they are.** Web app, installable PWA with "Share to FwdMD" on Android, a Telegram bot and a
+  WhatsApp webhook. Nothing is stored; there are per-user rate limits and a red-flag check for "stop your medicine" forwards.
+- **It reports its own weaknesses.** The evals below include the failures and what they do not show.
 
-```
-ANTHROPIC_API_KEY=...
-CLAUDE_MODEL=claude-opus-5-5   # optional, this is the default
-```
+## Ways to use it
 
-Then:
+| Where | Cost | Setup |
+|---|---|---|
+| Web app | free | `npm run dev`, or deploy to Vercel's free tier |
+| Android share sheet | free | open the deployed site in Chrome, "Install app"; then Share any message to FwdMD (needs a deployed https site; not tested on a physical device yet) |
+| Telegram bot | free | [docs/TELEGRAM.md](docs/TELEGRAM.md), about 5 minutes |
+| WhatsApp bot | free window for user-started chats, needs Meta business setup | [docs/WHATSAPP.md](docs/WHATSAPP.md) |
+
+## Run it
 
 ```bash
 npm install
+cp .env.example .env.local   # then pick one option below
 npm run dev                  # http://localhost:3000
+npm test                     # 33 tests, no network
 ```
+
+Pick how answers are produced (the app picks the first one that is configured):
+
+| Option | Set in `.env.local` | Cost | Notes |
+|---|---|---|---|
+| Claude (best quality, screenshots) | `ANTHROPIC_API_KEY` | paid API | production model; `CLAUDE_MODEL` optional |
+| Gemini free tier | `GEMINI_API_KEY` (free at aistudio.google.com/apikey) | free, rate limited | text and screenshots; on the free tier Google may use prompts to improve its products, see `/privacy` |
+| Quick mode | nothing | free | text only, answers from the pack with no AI |
+
+If the AI call fails (credit, outage, rate limit), text forwards fall back to quick mode instead of erroring.
+
+## Deploy (free)
+
+1. Push to GitHub and import the repo in Vercel (free Hobby tier). Next.js is detected automatically.
+2. Add env vars from the table above (and the Telegram or WhatsApp ones if you use them).
+3. Run `npm run build` locally once first; CI does the same on every push.
+
+The per-IP and per-sender rate limits are in-memory, so they are best effort per server instance. For heavier public
+traffic, put them in a shared store.
+
+## Free quick mode (no key, no cost)
+
+If `ANTHROPIC_API_KEY` is missing, or the AI call fails (out of credit, outage, rate limit), `/api/check` answers text forwards with
+`lib/offline.ts`: deterministic multilingual keyword retrieval over the evidence pack plus `data/offline-aliases.json`
+(extra Hindi / Bengali / Hinglish words). It only ever answers from `data/evidence.json`, never rates a claim on a single
+shared word, and abstains (UNVERIFIED) when nothing clearly matches. Screenshots still need the AI.
+
+Matching uses keywords plus a cross-script **phonetic key** (Hindi, Bengali and romanised Hinglish map to one consonant
+skeleton, so `पपीते`, `পেঁপে` and `papita` count as one concept). Measured with `node eval/run_offline.ts` (no cost,
+deterministic). "Top-1" is how often the correct evidence entry is shown first:
+
+| Forwards (n) | Pack keywords only | + `offline-aliases.json` |
+|---|---:|---:|
+| Held-out set 1 (30, written after aliases froze) | 50.0% | 83.3% [70.0, 96.7] |
+| Held-out set 2 (30, written before the phonetic key) | 46.7% | 90.0% [76.7, 100.0] |
+
+Set 1: all 5 misses were abstentions (UNVERIFIED), none a wrong rating. Set 2: 2 of 3 misses abstained and 1 showed a
+second entry first with the correct entry listed beside it. All 12 plain and 6 hard negatives
+(claims that share one word with an entry, or touch nothing) abstain. The phonetic key is a small gain (about +3 points on
+set 2, one forward, inside the noise); the aliases do most of the work. The aliases were written while looking at the
+60-forward main set, so its 98.3% is optimistic and only the held-out rows are trustworthy. Forwards are AI-written and not
+native-reviewed. Tables, misses and caveats: `eval/RESULTS_OFFLINE*.md`. This says nothing about how Claude or any other
+model scores on the same forwards; that comparison needs API credit (`eval/run_multilingual.py`).
+
+## WhatsApp
+
+`app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and
+local testing are in [docs/WHATSAPP.md](docs/WHATSAPP.md).
+
+## Telegram
+
+`app/api/telegram/route.ts` is a Telegram bot webhook (secret-token verified, private chats only, rate-limited, nothing
+stored). Setup is in [docs/TELEGRAM.md](docs/TELEGRAM.md).
+
+## AI-mode multilingual eval (stand-in model)
+
+`eval/run_multilingual_gemini.py` replays the production prompt, schema and grounding logic against Google's `gemini-3.5-flash-lite` (free tier), because the Claude run needs API credit. **This is not the production Claude model.**
+
+On 60 forwards (20 each Hindi, Bengali, Hinglish): 60/60 correct verdicts, 0 of 64 cited ids outside the evidence pack. Full report: `eval/gemini/RESULTS_MULTILINGUAL_GEMINI.md`.
+
+Read this as a sanity check, not a benchmark. The forwards were written to match pack entries, every one is covered by the pack, and gold is only FALSE or MISLEADING, so it tests matching and grounding, not abstention on uncovered claims and not TRUE claims. A ceiling score here says the pipeline works; it does not say the model is accurate on real WhatsApp traffic. The offline held-out sets above are the harder test. To run the Claude version, use `eval/run_multilingual.py` with an Anthropic key that has credit.
+
+### Abstention stress test (same stand-in model)
+
+36 AI-written forwards that are not pack myths (10 true statements, 16 dubious claims the pack does not cover, 10 near-misses sharing keywords with pack entries). Result: 35 of 36 were not flagged; none of the 26 true or uncovered forwards borrowed an unrelated entry. The one false alarm was a near-miss: "complete the full TB course, do not stop midway" (correct advice) was rated FALSE against `tb-stop-early`, so the model flipped the entry's polarity. Three correct forwards were rated TRUE, citing the myth they counter. 7 of 10 true statements came back UNVERIFIED. Report: `eval/gemini/RESULTS_STRESS_GEMINI.md`. Small n, AI-written, not a Claude result, and one failure is one sample. A "direction matters" line was then added to the prompt (correct advice that an entry's myth contradicts should be rated TRUE). Re-running this test with it, the same TB forward was still rated FALSE (35 of 36 again), so the prompt line did not fix it on this model. Open problem: a stronger fix is probably a structured field ("agrees_with_myth") or a TRUE entry for the correct advice, then re-measure.
 
 ## How it works
 
@@ -30,15 +113,13 @@ npm run dev                  # http://localhost:3000
 ## Checks
 
 ```bash
+npm run typecheck && npm run lint
+npm test                      # sanitize, offline matcher, Gemini adapter, WhatsApp, Telegram, share helpers
+node eval/run_offline.ts      # offline matcher evaluation, no key needed
 npm run build
-node --test tests/sanitize.test.ts
 ```
 
 Evidence URLs marked `"url_confidence": "check"` are listed in [docs/evidence_to_verify.md](docs/evidence_to_verify.md).
-
-## Deploy
-
-Import the repo in Vercel and set `ANTHROPIC_API_KEY` (and optionally `CLAUDE_MODEL`) in the project's environment variables.
 
 ## Live demo, video and docs
 
@@ -49,7 +130,7 @@ Import the repo in Vercel and set `ANTHROPIC_API_KEY` (and optionally `CLAUDE_MO
 ## Timeline, credits and AI assistance
 
 - **Built:** solo by Dhairya Mittal. The app code and evidence pack were created on November 14, 2026. The PUBHEALTH evaluation script was prepared in a separate session shortly before and was run on November 14. See the git history for exact dates.
-- **AI in the product:** Claude (Anthropic API) extracts claims, assigns verdicts against the evidence pack, and writes the reply. Screenshot reading uses Claude's vision.
+- **AI in the product:** Claude (Anthropic API), or Google Gemini's free tier when configured, extracts claims, assigns verdicts against the evidence pack, and writes the reply. Screenshot reading uses Claude's vision.
 - **AI coding assistance:** Claude Code was used to scaffold and write much of the code, the evaluation harness and the docs. I directed the design, specified the safety rules (evidence-only grounding, abstention, red flags), and tested and reviewed the outputs.
 - **Third-party libraries:** Next.js, React, Tailwind CSS, shadcn/ui, zod, @anthropic-ai/sdk; Python: datasets, pandas, scikit-learn, matplotlib.
 - **Data:** PUBHEALTH (Kotonya & Toni 2020, via Hugging Face `ImperialCollegeLondon/health_fact`) for evaluation only. Evidence-pack facts are paraphrased from public WHO / ICMR / MoHFW / NCDC / PIB pages, which are linked per entry.

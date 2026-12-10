@@ -5,11 +5,18 @@ import { z } from "zod";
 import { EVIDENCE, EVIDENCE_BY_ID } from "@/lib/evidence";
 import { ModelOutput, StrictOutput, type CheckResult } from "@/lib/schema";
 import { groundClaims } from "@/lib/sanitize";
+import { offlineCheck } from "@/lib/offline";
+import aliases from "@/data/offline-aliases.json";
+import { trustedRequests } from "@/lib/internal";
+import { makeLimiter } from "@/lib/whatsapp";
+import { callGemini, GeminiError } from "@/lib/gemini";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
 
 const MODEL = process.env.CLAUDE_MODEL || "claude-opus-5-5";
+// Abuse guard for the public endpoint: 30 checks per IP per hour per server instance (best effort, in-memory).
+const allowIp = makeLimiter(30, 60 * 60 * 1000);
 const VALID_IDS = new Set(EVIDENCE.map((e) => e.id));
 
 const Body = z
@@ -32,6 +39,7 @@ Produce:
 2. claims: the 1 to 4 most important checkable health claims in the forward, most important first. Write each claim in English.
    For each claim choose a verdict using ONLY the EVIDENCE entries below:
    - TRUE, FALSE or MISLEADING only when an entry directly covers the claim. Put that entry's id(s) in evidence_ids and follow its fact.
+   - Direction matters. Each entry's myth is the FALSE or MISLEADING statement. If the forward says the opposite of the myth, i.e. it gives the correct advice the entry's fact supports (for example it says to finish the whole TB course, while the entry's myth says you can stop early), rate it TRUE and cite that entry. Never rate correct advice FALSE.
    - UNVERIFIED with evidence_ids [] when no entry covers the claim. Do not rate claims from outside knowledge; abstaining is the correct answer then.
    explanation: 1-2 plain English sentences based on the entry's fact.
 3. red_flag: triggered = true if the forward urges or implies stopping, skipping or reducing prescribed medicine (insulin, BP or diabetes tablets, TB medicine, etc.), avoiding a doctor or hospital, delaying medical care, or replacing vaccines or treatment with a home remedy. reason = one short English sentence. Otherwise triggered = false and reason = "".
@@ -52,6 +60,27 @@ function fail(message: string, status: number) {
   return Response.json({ error: message }, { status });
 }
 
+// Free, key-less fallback: deterministic matching against the evidence pack (lib/offline.ts). Used when no API
+// key is set or the AI call fails (out of credit, outage, rate limit). Text only; a screenshot needs the AI.
+function offlineResponse(text: string) {
+  return Response.json(offlineCheck(text.trim(), EVIDENCE, aliases));
+}
+
+// Free AI path: Google Gemini (set GEMINI_API_KEY; optional GEMINI_MODEL). Used when no Anthropic key is set.
+async function askGemini(text: string, image: z.infer<typeof Body>["image"]) {
+  const r = await callGemini({
+    apiKey: process.env.GEMINI_API_KEY!,
+    model: process.env.GEMINI_MODEL,
+    system: SYSTEM,
+    text,
+    image,
+  });
+  if (r.blocked) {
+    throw new FriendlyError("We couldn't check this forward. Please try rephrasing or pasting just the health part.");
+  }
+  return r.json;
+}
+
 async function askClaude(client: Anthropic, content: BetaContentBlockParam[]) {
   const res = await client.beta.messages.parse({
     model: MODEL,
@@ -67,6 +96,10 @@ async function askClaude(client: Anthropic, content: BetaContentBlockParam[]) {
 }
 
 export async function POST(req: Request) {
+  if (!trustedRequests.has(req)) {
+    const ip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
+    if (!allowIp(ip)) return fail("Too many checks from your connection. Please try again in a while.", 429);
+  }
   let body: z.infer<typeof Body>;
   try {
     const parsed = Body.safeParse(await req.json());
@@ -76,8 +109,14 @@ export async function POST(req: Request) {
     return fail("Invalid request.", 400);
   }
 
-  if (!process.env.ANTHROPIC_API_KEY) return fail("The checker isn't configured yet (missing API key).", 500);
-  const client = new Anthropic();
+  const hasText = body.text.trim().length > 0;
+  const provider = process.env.ANTHROPIC_API_KEY ? "claude" : process.env.GEMINI_API_KEY ? "gemini" : null;
+  if (!provider) {
+    if (hasText && !body.image) return offlineResponse(body.text);
+    return fail("Screenshots need the AI checker, which isn't configured yet. Paste the text of the forward instead.", 503);
+  }
+  const client = provider === "claude" ? new Anthropic() : null;
+  const forwardText = `<forward>\n${body.text.trim() || "(See the screenshot above.)"}\n</forward>`;
 
   const content: BetaContentBlockParam[] = [];
   if (body.image) {
@@ -92,9 +131,9 @@ export async function POST(req: Request) {
     for (let attempt = 0; attempt < 2; attempt++) {
       let out: unknown;
       try {
-        out = await askClaude(client, content);
+        out = client ? await askClaude(client, content) : await askGemini(forwardText, body.image);
       } catch (e) {
-        if (e instanceof Anthropic.APIError || e instanceof FriendlyError) throw e;
+        if (e instanceof Anthropic.APIError || e instanceof GeminiError || e instanceof FriendlyError) throw e;
         console.error("parse failed, attempt", attempt + 1, e);
         continue; // malformed JSON from the model: retry once
       }
@@ -124,9 +163,10 @@ export async function POST(req: Request) {
     return fail("We couldn't read the checker's answer. Please try again.", 502);
   } catch (e) {
     if (e instanceof FriendlyError) return fail(e.message, e.status);
-    if (e instanceof Anthropic.RateLimitError) return fail("Too many checks right now. Please wait a minute and try again.", 429);
-    if (e instanceof Anthropic.APIError) {
-      console.error("Claude API error", e.status, e.message);
+    if (e instanceof Anthropic.APIError || e instanceof GeminiError) {
+      console.error("AI provider error", provider, e.status, e instanceof GeminiError ? "" : e.message);
+      if (hasText && !body.image) return offlineResponse(body.text); // degrade gracefully instead of failing
+      if (e.status === 429) return fail("Too many checks right now. Please wait a minute and try again.", 429);
       return fail("The checker is having trouble right now. Please try again shortly.", 502);
     }
     console.error(e);

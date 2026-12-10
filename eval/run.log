@@ -1,0 +1,50 @@
+[data] Hugging Face ImperialCollegeLondon/health_fact (loading script, trust_remote_code=True)
+[data] test split 1233 labelled claims; sample 200; running 200 {'false': 63, 'mixture': 33, 'true': 97, 'unproven': 7}
+[run] model=claude-opus-5-5 dry_run=False
+[run] 10/400 calls · 4 cached · spent this run $0.084 · total incl. cache $0.146
+[run] 20/400 calls · 6 cached · spent this run $0.198 · total incl. cache $0.298
+[run] 30/400 calls · 6 cached · spent this run $0.357 · total incl. cache $0.457
+[run] 40/400 calls · 6 cached · spent this run $0.498 · total incl. cache $0.598
+[run] 50/400 calls · 6 cached · spent this run $0.632 · total incl. cache $0.732
+[run] 60/400 calls · 6 cached · spent this run $0.803 · total incl. cache $0.902
+[run] 70/400 calls · 6 cached · spent this run $0.946 · total incl. cache $1.045
+[run] 80/400 calls · 6 cached · spent this run $1.123 · total incl. cache $1.222
+[run] 90/400 calls · 6 cached · spent this run $1.262 · total incl. cache $1.361
+[run] 100/400 calls · 6 cached · spent this run $1.425 · total incl. cache $1.524
+[run] 110/400 calls · 8 cached · spent this run $1.563 · total incl. cache $1.679
+[run] 120/400 calls · 8 cached · spent this run $1.705 · total incl. cache $1.821
+[run] 130/400 calls · 8 cached · spent this run $1.836 · total incl. cache $1.952
+[run] 140/400 calls · 8 cached · spent this run $1.962 · total incl. cache $2.078
+[run] 150/400 calls · 8 cached · spent this run $2.109 · total incl. cache $2.225
+[run] 160/400 calls · 8 cached · spent this run $2.265 · total incl. cache $2.381
+[run] 170/400 calls · 10 cached · spent this run $2.397 · total incl. cache $2.542
+[run] 180/400 calls · 10 cached · spent this run $2.556 · total incl. cache $2.701
+[run] 190/400 calls · 10 cached · spent this run $2.705 · total incl. cache $2.849
+[run] 200/400 calls · 10 cached · spent this run $2.821 · total incl. cache $2.966
+[run] 210/400 calls · 10 cached · spent this run $2.954 · total incl. cache $3.098
+[run] 220/400 calls · 10 cached · spent this run $3.121 · total incl. cache $3.266
+[run] 230/400 calls · 10 cached · spent this run $3.271 · total incl. cache $3.416
+[run] 240/400 calls · 10 cached · spent this run $3.406 · total incl. cache $3.550
+[run] 250/400 calls · 10 cached · spent this run $3.526 · total incl. cache $3.671
+[run] 260/400 calls · 10 cached · spent this run $3.646 · total incl. cache $3.790
+[run] 270/400 calls · 12 cached · spent this run $3.759 · total incl. cache $3.917
+[run] 280/400 calls · 12 cached · spent this run $3.862 · total incl. cache $4.021
+[run] 290/400 calls · 16 cached · spent this run $3.928 · total incl. cache $4.131
+[run] 300/400 calls · 16 cached · spent this run $4.022 · total incl. cache $4.225
+[run] 310/400 calls · 16 cached · spent this run $4.102 · total incl. cache $4.305
+[run] 320/400 calls · 16 cached · spent this run $4.198 · total incl. cache $4.401
+[run] 330/400 calls · 16 cached · spent this run $4.323 · total incl. cache $4.526
+[run] 340/400 calls · 16 cached · spent this run $4.440 · total incl. cache $4.643
+[run] 350/400 calls · 18 cached · spent this run $4.520 · total incl. cache $4.741
+[run] 360/400 calls · 18 cached · spent this run $4.613 · total incl. cache $4.833
+[run] 370/400 calls · 18 cached · spent this run $4.774 · total incl. cache $4.995
+[run] 380/400 calls · 20 cached · spent this run $4.907 · total incl. cache $5.160
+[run] 390/400 calls · 20 cached · spent this run $5.058 · total incl. cache $5.311
+[run] 400/400 calls · 20 cached · spent this run $5.222 · total incl. cache $5.474
+
+=== Summary ===
+DIRECT    acc 0.810  macro-F1 0.677  per-class false=0.82 mixture=0.60 true=0.92 unproven=0.36  invalid=0
+PIPELINE  acc 0.785  macro-F1 0.612  per-class false=0.79 mixture=0.51 true=0.92 unproven=0.22  invalid=0
+PIPELINE abstained on 1/200; accuracy on answered: 0.7889447236180904
+API calls: 380 new, 20 cached · cost this run $5.222 · total incl. cache $5.474
+Wrote /Users/dmittal/fwdmd/eval/results.json, /Users/dmittal/fwdmd/eval/RESULTS.md, charts in /Users/dmittal/fwdmd/eval

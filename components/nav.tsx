@@ -4,6 +4,7 @@ const LINKS = [
   { href: "/", label: "Check" },
   { href: "/how-it-works", label: "How it works" },
   { href: "/evaluation", label: "Evaluation" },
+  { href: "/privacy", label: "Privacy" },
 ];
 
 export default function Nav() {

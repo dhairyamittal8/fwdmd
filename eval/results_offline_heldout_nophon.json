@@ -1,0 +1,386 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "dengue-papaya-leaf",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "भाई पपीते के पत्ते का रस निचोड़कर पिला दो, डेंगू वाले का प्लेटलेट काउंट दो दिन में ऊपर आ जाएगा, अस्पताल का खर्चा बचेगा",
+   "shown": [
+    "dengue-papaya-leaf"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-garlic",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "सुबह खाली पेट लहसुन की दो कलियाँ चबाओ, कोरोना पास नहीं आएगा। ये मेरे डॉक्टर दोस्त ने बताया है",
+   "shown": [
+    "covid-garlic"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "polio-drops-infertility",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "पोलियो ड्रॉप्स बच्चों को मत पिलाना, आगे चलकर औलाद नहीं होती। ये सरकार की साज़िश है",
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "id": "snakebite-first-aid",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "साँप काट ले तो तुरंत ओझा के पास ले जाओ, झाड़-फूँक से ज़हर उतर जाता है, अस्पताल में समय बर्बाद मत करो",
+   "shown": [
+    "snakebite-first-aid"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "malaria-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "मलेरिया में गिलोय और नीम का काढ़ा काफ़ी है, दवाई की ज़रूरत नहीं",
+   "shown": [
+    "malaria-home-cure"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "rabies-home-remedy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "कुत्ते के काटने पर घाव में लाल मिर्च और हल्दी भर दो, रेबीज़ नहीं होगा। इंजेक्शन लगवाने की कोई ज़रूरत नहीं",
+   "shown": [
+    "rabies-home-remedy"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "tobacco-digestion",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "खाने के बाद गुटखा या खैनी खा लो तो खाना जल्दी हज़म होता है",
+   "shown": [
+    "tobacco-digestion"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "hiv-casual-contact",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "एचआईवी वाले के साथ खाना खाने या हाथ मिलाने से भी एड्स हो जाता है, उनसे दूर रहो",
+   "shown": [
+    "hiv-casual-contact"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "epilepsy-shoe-smell",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "मिर्गी का दौरा पड़े तो मरीज़ को जूता सुंघाओ, तुरंत होश आ जाएगा",
+   "shown": [
+    "epilepsy-shoe-smell"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "conjunctivitis-eye-contact",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "आँख आई हुई हो तो उसकी आँखों में मत देखना, देखने भर से तुम्हें भी हो जाएगी",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-dirty-water",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ডেঙ্গুর মশা শুধু নর্দমার নোংরা জলে জন্মায়, পরিষ্কার জলের বালতিতে ভয় নেই",
+   "shown": [
+    "dengue-dirty-water"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-alcohol",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "রোজ রাতে এক পেগ হুইস্কি খেলে গলার করোনা ভাইরাস মরে যায়",
+   "shown": [
+    "covid-alcohol"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "bp-stop-medicine",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "প্রেশারের ওষুধ খাওয়া বন্ধ করে রোজ রসুন আর লাউয়ের রস খান, রক্তচাপ সেরে যাবে",
+   "shown": [
+    "bp-stop-medicine"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "tb-incurable",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "টিবি বংশের রোগ, একবার হলে আর কখনও পুরোপুরি সারে না",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "colostrum-discard",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "বাচ্চা হওয়ার পর প্রথম দুধ ফেলে দিন, ওটা নোংরা। বদলে মধু চাটান",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "diarrhoea-stop-fluids",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "বাচ্চার পাতলা পায়খানা হলে জল দেওয়া বন্ধ রাখুন, ওআরএসও দেবেন না",
+   "shown": [
+    "diarrhoea-stop-fluids"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-vaccine-microchip",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "করোনার টিকার সঙ্গে শরীরে চিপ ঢুকিয়ে দেওয়া হচ্ছে, আর টিকা নেবেন না",
+   "shown": [
+    "covid-vaccine-microchip"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "hepb-sharing-food",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "জন্ডিস হলে রোগীর থালায় খাবেন না, এক বাসন থেকে খেলেই ছড়ায়",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "depression-weakness",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ডিপ্রেশন বলে কিছু নেই, মনের জোর কম যাদের তারাই বিষণ্ণতার অজুহাত দেয়",
+   "shown": [
+    "depression-weakness"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "onion-heatstroke",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "লু থেকে বাঁচতে পকেটে কাঁচা পেঁয়াজ রাখুন, তাহলে হিটস্ট্রোক হবে না",
+   "shown": [
+    "onion-heatstroke"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-hot-water",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Garam paani peene se corona vaayrus mar jata hai, din mein 5 baar piyo aur gargle bhi karo",
+   "shown": [
+    "covid-hot-water"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "diabetes-stop-insulin",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Sugar ke patient insulin band kar do, roz karela ka juice piyo, sugar control mein aa jayegi",
+   "shown": [
+    "diabetes-stop-insulin"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "antibiotics-viral",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Zukam khansi ho toh seedha azithromycin le lo, 3 din mein viral fever theek ho jata hai",
+   "shown": [
+    "antibiotics-viral"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "measles-harmless",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Khasra toh bas chhoti mata hai, apne aap theek ho jati hai, vaccine ki koi zaroorat nahi",
+   "shown": [
+    "measles-harmless"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-5g",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Corona 5G towers ke radiation se phail raha hai, jahan tower laga wahan case badhe",
+   "shown": [
+    "covid-5g"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "dengue-goat-milk",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Dengue mein bakri ka doodh pilao, platelets raat bhar mein badh jaate hain",
+   "shown": [
+    "dengue-goat-milk"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "tb-stop-early",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "TB ki dawai do mahine kha li aur khansi band ho gayi toh course chhod do, baaki paise bachao",
+   "shown": [
+    "tb-stop-early"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "hpv-vaccine-infertility",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "HPV ka teeka ladkiyon ko baanjh bana deta hai, cervical cancer ka bahana hai",
+   "shown": [
+    "hpv-vaccine-infertility",
+    "covid-vaccine-infertility"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "cow-urine-cancer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Gomutra ark roz piyo, cancer jad se khatam, chemo ki zaroorat nahi",
+   "shown": [
+    "cow-urine-cancer"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "onion-fever",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Bukhar mein pyaaz ke tukde moze mein daal kar sona, bukhar utar jata hai",
+   "shown": [
+    "onion-fever"
+   ]
+  }
+ ],
+ "negatives": []
+}

@@ -1,0 +1,51 @@
+export const metadata = { title: "Privacy · FwdMD" };
+
+export default function Privacy() {
+  return (
+    <article className="space-y-6">
+      <h1 className="text-2xl font-bold">Privacy</h1>
+      <p className="text-sm text-muted-foreground">
+        FwdMD is a student project. It is not medical advice, and it is not a substitute for a doctor.
+      </p>
+
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">What happens to what you send</h2>
+        <ul className="list-disc space-y-1 pl-5">
+          <li>The text (and screenshot, if you add one) is used once to produce your answer. We do not keep a database of messages.</li>
+          <li>We do not ask for your name, phone number or account. We do not use ads or tracking cookies.</li>
+          <li>
+            In AI mode, your text or screenshot is sent to Anthropic&apos;s Claude API to read and check it. Anthropic&apos;s own
+            terms apply to that step. In quick mode the check runs on our server with no AI service.
+          </li>
+          <li>
+            Depending on how this copy of FwdMD is set up, AI mode may use Google&apos;s Gemini API instead. On Google&apos;s free
+            tier, Google may use submitted content to improve its products, so do not send anything private. The operator of
+            each deployment chooses the provider.
+          </li>
+          <li>
+            On Telegram, messages pass through Telegram&apos;s servers under its own terms. We reply and do not store the
+            conversation.
+          </li>
+          <li>
+            On WhatsApp, Meta delivers your messages to us under WhatsApp&apos;s own terms. We reply and do not store the
+            conversation. Each number can make a limited number of checks per hour.
+          </li>
+          <li>Hosting providers may keep short-lived technical logs (for example the time of a request and an error code), but not the text you send.</li>
+        </ul>
+      </section>
+
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">Please don&apos;t send</h2>
+        <p>Names, phone numbers, medical records or anything else you would not want a third-party service to see. Paste only the forward.</p>
+      </section>
+
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">Wrong or unclear answer?</h2>
+        <p>
+          The checker only answers from a small set of WHO, ICMR and MoHFW sources and says &quot;unverified&quot; when it is unsure.
+          It can still be wrong. If something looks off, check with a doctor and the cited source.
+        </p>
+      </section>
+    </article>
+  );
+}

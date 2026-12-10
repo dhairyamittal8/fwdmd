@@ -1,0 +1,364 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "dengue-kiwi",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "डेंगू में कीवी और अनार खाओ, बुखार दो दिन में उतर जाएगा, दवा मत लेना",
+   "shown": [
+    "dengue-kiwi"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-steam",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "दिन में चार बार भाप ले लो, नाक में ही कोरोना मर जाता है",
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "id": "vaccine-autism",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "एमएमआर टीके के बाद बच्चे को ऑटिज़्म हो जाता है, मेरे पड़ोसी का बेटा इसका सबूत है",
+   "shown": [
+    "vaccine-autism"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "diabetes-methi-cure",
+   "gold": "MISLEADING",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "रात को मेथी दाना भिगो कर सुबह खाओ, शुगर जड़ से ख़त्म, फिर चेकअप की क्या ज़रूरत",
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "id": "turmeric-cures",
+   "gold": "MISLEADING",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "कच्ची हल्दी चबाने से कैंसर और कोरोना दोनों भाग जाते हैं",
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-hot-weather",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "गर्मी बढ़ते ही कोरोना ख़त्म हो जाएगा, 27 डिग्री पर वायरस जी नहीं सकता",
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "id": "tb-stop-early",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "टीबी की गोली दो महीने खा ली और खाँसी रुक गई तो दवा बंद कर दो",
+   "shown": [
+    "tb-stop-early"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "antibiotics-viral",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "ज़ुकाम-खाँसी में एंटीबायोटिक ले लो, वायरल बुखार तुरंत उतर जाएगा",
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "id": "hepb-sharing-food",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "पीलिया वाले के बर्तन में खाने से हेपेटाइटिस फैलता है, उसे अलग रखो",
+   "shown": [
+    "hepb-sharing-food"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "depression-weakness",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "डिप्रेशन सिर्फ़ कमज़ोर लोगों का बहाना है, थोड़ी हिम्मत रखो ठीक हो जाओगे",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-papaya-leaf",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ডেঙ্গু হলে পেঁপে পাতার রস খান, প্লেটলেট দ্রুত বাড়বে, হাসপাতালে যেতে হবে না",
+   "shown": [
+    "dengue-papaya-leaf"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-garlic",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "কাঁচা রসুন চিবিয়ে খেলে করোনা ধারেকাছে আসবে না",
+   "shown": [
+    "covid-garlic"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-cow-urine",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "গোমূত্র আর গোবর মাখলে করোনা কখনও হয় না",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "polio-drops-infertility",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "পোলিও ফোঁটা খাওয়ালে বড় হয়ে বাচ্চারা বন্ধ্যা হয়ে যায়",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "snakebite-first-aid",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "সাপে কামড়ালে আগে ওঝার কাছে যান, ঝাড়ফুঁকেই বিষ নেমে যায়",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "diabetes-sugar-cause",
+   "gold": "MISLEADING",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "শুধু বেশি মিষ্টি খেলেই ডায়াবেটিস হয়, যে মিষ্টি খায় না তার হবে না",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "bp-rock-salt",
+   "gold": "MISLEADING",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "সাদা নুন বাদ দিয়ে সৈন্ধব লবণ যত খুশি খান, রক্তচাপ বাড়বে না",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "tobacco-digestion",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "খাওয়ার পর জর্দা দিয়ে পান খেলে হজম ভালো হয়",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "epilepsy-shoe-smell",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "মৃগীর খিঁচুনি হলে রোগীকে জুতো শোঁকান, সঙ্গে সঙ্গে জ্ঞান ফিরবে",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "malaria-home-cure",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "ম্যালেরিয়া হলে নিম আর গুলঞ্চের কাড়া খান, ওষুধ লাগবে না",
+   "shown": []
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-steam",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Din mein 4 baar bhaap lo, corona nose mein hi mar jata hai",
+   "shown": [
+    "covid-steam"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-alcohol",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "Do peg daaru piyo, gale ka corona khatam, doctor ne bola hai",
+   "shown": []
+  },
+  {
+   "lang": "Hinglish",
+   "id": "vaccine-autism",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "MMR teeka lagwane ke baad bachche mein autism ho jata hai",
+   "shown": [
+    "vaccine-autism"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-vaccine-microchip",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": false,
+   "inSet": true,
+   "abstained": false,
+   "text": "Corona vaccine mein microchip hai, tika lagwaoge toh tracking hogi",
+   "shown": [
+    "covid-vaccine-infertility",
+    "covid-vaccine-microchip"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "diabetes-methi-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Raat ko methi dana bhigo do, subah khao, sugar hamesha ke liye theek",
+   "shown": [
+    "diabetes-methi-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "dengue-painkillers",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Dengue mein body pain ho toh disprin ya brufen kha lo, koi dikkat nahi",
+   "shown": [
+    "dengue-painkillers"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "bp-stop-medicine",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "BP ki goli band karo, roz lahsun aur lauki ka juice piyo",
+   "shown": [
+    "bp-stop-medicine"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "rabies-home-remedy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Kutte ke kaatne par mirchi aur haldi laga do, rabies nahi hoga, injection mat lagwana",
+   "shown": [
+    "rabies-home-remedy"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "hiv-casual-contact",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "HIV wale ke saath khana khane ya haath milane se bhi AIDS ho jata hai",
+   "shown": [
+    "hiv-casual-contact"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "conjunctivitis-eye-contact",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "Aankh aana sirf dekhne se phailta hai, unki aankhon mein mat dekhna",
+   "shown": []
+  }
+ ],
+ "negatives": []
+}

@@ -43,3 +43,7 @@ next-env.d.ts
 eval/.venv
 eval/cache.jsonl
 .env.local
+
+# keep the example env file, ignore scratch
+!.env.example
+_to_delete/

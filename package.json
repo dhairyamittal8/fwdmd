@@ -6,7 +6,9 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint --ignore-pattern 'eval/**' --ignore-pattern '.eval-tmp/**'"
+    "lint": "eslint --ignore-pattern 'eval/**' --ignore-pattern '.eval-tmp/**'",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.8.0",

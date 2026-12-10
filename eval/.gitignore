@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+dry_run/
+smoke/
+.gemini_key
+cache_gemini.jsonl

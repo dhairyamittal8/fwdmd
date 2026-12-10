@@ -30,4 +30,6 @@ export type CheckResult = {
   claims: { claim: string; verdict: (typeof VERDICTS)[number]; explanation: string; sources: Source[] }[];
   red_flag: { triggered: boolean; reason: string };
   reply: string;
+  // "offline" = answered by the deterministic keyword matcher (no AI call); absent/"ai" = Claude.
+  mode?: "ai" | "offline";
 };

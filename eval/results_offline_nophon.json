@@ -1,0 +1,910 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "dengue-papaya-leaf",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "डेंगू का पक्का इलाज! पपीते के पत्तों का रस पिएं, प्लेटलेट्स तुरंत बढ़ जाएंगे। और कुछ करने की ज़रूरत नहीं। सबको भेजें 🙏",
+   "shown": [
+    "dengue-papaya-leaf"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "dengue-lemon-hot-water",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "डेंगू हो तो अस्पताल जाने की ज़रूरत नहीं। गर्म पानी में नींबू निचोड़कर दिन में 4 बार पिएं, प्लेटलेट्स बढ़ेंगे और डेंगू ठीक हो जाएगा।",
+   "shown": [
+    "dengue-lemon-hot-water"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "dengue-goat-milk",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "बकरी का दूध पिलाओ, प्लेटलेट्स रातों-रात बढ़ जाते हैं। डेंगू का सबसे आसान इलाज। ज़्यादा से ज़्यादा शेयर करें।",
+   "shown": [
+    "dengue-goat-milk"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "dengue-dirty-water",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "डेंगू का मच्छर सिर्फ़ गंदी नालियों के बदबूदार पानी में पनपता है। साफ़ पानी वाले घरों को डरने की कोई ज़रूरत नहीं।",
+   "shown": [
+    "dengue-dirty-water"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "dengue-painkillers",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "डेंगू में बदन दर्द हो तो कोई भी दर्द की गोली ले लो, डिस्प्रिन या ब्रूफेन, सब चलता है। डॉक्टर के पास जाने से पहले यही खा लें।",
+   "shown": [
+    "dengue-painkillers"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-hot-water",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "गर्म पानी पीने, भाप लेने और गरारे करने से कोरोना वायरस मर जाता है। दिन में 5 बार गर्म पानी पिएं और बचें। आगे भेजें।",
+   "shown": [
+    "covid-hot-water"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-cow-urine",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "गोमूत्र पीने और गोबर का लेप लगाने से कोरोना कभी नहीं होता, यह बात विज्ञान ने मान ली है। रोज़ सुबह एक गिलास ज़रूर लें।",
+   "shown": [
+    "covid-cow-urine"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-alcohol",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "शराब पीने से गले का कोरोना वायरस मर जाता है। रोज़ शाम को दो पैग लगाइए और सुरक्षित रहिए, यह डॉक्टर की सलाह है।",
+   "shown": [
+    "covid-alcohol"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-vaccine-infertility",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "सावधान! कोविड का टीका लगवाने से लड़कों और लड़कियों में बाँझपन और नपुंसकता हो जाती है। अपने बच्चों को टीका मत लगवाइए।",
+   "shown": [
+    "covid-vaccine-infertility"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "vaccine-autism",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "खसरे का MMR टीका बच्चों में ऑटिज़्म पैदा करता है, इसीलिए आजकल इतने बच्चे ऑटिस्टिक हो रहे हैं। टीका लगवाने से पहले सोचिए।",
+   "shown": [
+    "vaccine-autism"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "measles-harmless",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "खसरा तो बस माता है, हर बच्चे को निकलती है और अपने आप ठीक हो जाती है। इसके लिए टीका लगवाना पैसे की बर्बादी है।",
+   "shown": [
+    "measles-harmless"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "cow-urine-cancer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "गोमूत्र रोज़ पीने से कैंसर जड़ से ख़त्म हो जाता है, अर्क बनवा कर पिएं। कीमो की ज़रूरत नहीं पड़ेगी। डॉक्टर यह बात छुपाते हैं।",
+   "shown": [
+    "cow-urine-cancer"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "turmeric-cures",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "हल्दी वाला दूध रोज़ पिएं तो कैंसर और कोरोना दोनों ठीक हो जाते हैं। कच्ची हल्दी चबाने से भी वही असर। जनहित में जारी।",
+   "shown": [
+    "turmeric-cures"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "diabetes-methi-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "रात भर भीगी मेथी के दाने और दालचीनी से शुगर हमेशा के लिए ठीक हो जाती है। 15 दिन खाइए, फिर जाँच कराने की भी ज़रूरत नहीं।",
+   "shown": [
+    "diabetes-methi-cure"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "diabetes-sugar-cause",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "डायबिटीज़ सिर्फ़ ज़्यादा मीठा खाने से होती है। जो मिठाई नहीं खाता उसे शुगर कभी नहीं हो सकती। बच्चों की मिठाई बंद कर दें।",
+   "shown": [
+    "diabetes-sugar-cause"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "bp-rock-salt",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "उच्च रक्तचाप के मरीज़ सादा नमक छोड़कर सेंधा नमक या गुलाबी नमक जितना चाहें खा सकते हैं, इससे BP कभी नहीं बढ़ता।",
+   "shown": [
+    "bp-rock-salt"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "onion-heatstroke",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "लू से बचने के लिए जेब में कच्चा प्याज़ रखिए। प्याज़ साथ हो तो गर्मी में लू लग ही नहीं सकती। बुज़ुर्गों का आज़माया नुस्ख़ा।",
+   "shown": [
+    "onion-heatstroke"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "tb-incurable",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "टीबी खानदानी बीमारी है और कभी पूरी तरह ठीक नहीं होती। जिसे हो गई उसे ज़िंदगी भर झेलना पड़ेगा, दवा पर पैसे बर्बाद न करें।",
+   "shown": [
+    "tb-incurable",
+    "tb-stop-early"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "diarrhoea-stop-fluids",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "बच्चे को दस्त लग जाएं तो पानी और खाना बिल्कुल कम कर दो, तभी दस्त रुकेंगे। ORS भी मत देना, इससे और दस्त होते हैं।",
+   "shown": [
+    "diarrhoea-stop-fluids"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "depression-weakness",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "डिप्रेशन कोई बीमारी नहीं, बस कमज़ोर और आलसी लोगों का बहाना है। थोड़ा काम में मन लगाओ, अपने आप ठीक हो जाएगा, दवा या डॉक्टर की ज़रूरत नहीं।",
+   "shown": [
+    "depression-weakness"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-papaya-leaf",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ডেঙ্গুর অব্যর্থ ওষুধ! পেঁপে পাতার রস খেলে প্লেটলেট দ্রুত বেড়ে যায়, আর কিছু লাগে না। সবাইকে পাঠান।",
+   "shown": [
+    "dengue-papaya-leaf"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-kiwi",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ডেঙ্গু হলে কিউই আর ডালিম খান, দু’দিনেই জ্বর সেরে যাবে। হাসপাতালে গিয়ে টাকা নষ্ট করার দরকার নেই।",
+   "shown": [
+    "dengue-kiwi"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-painkillers",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ডেঙ্গুতে গা-হাত-পা ব্যথা করলে যে কোনও ব্যথার ওষুধ খেয়ে নিন, অ্যাসপিরিন বা ব্রুফেন সবই চলে।",
+   "shown": [
+    "dengue-painkillers"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-garlic",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "রোজ কাঁচা রসুন খেলে করোনা কিছুতেই ধরবে না। সকালে খালি পেটে দু’কোয়া রসুন চিবিয়ে খান। শেয়ার করুন।",
+   "shown": [
+    "covid-garlic"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-steam",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "গরম জলের ভাপ নিলে নাক আর ফুসফুসের করোনা ভাইরাস মরে যায়। দিনে তিনবার ভাপ নিন, টিকা নেওয়ার দরকার নেই।",
+   "shown": [
+    "covid-steam",
+    "covid-hot-weather"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-5g",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "৫জি টাওয়ারের তরঙ্গ থেকেই করোনা ছড়াচ্ছে। যেখানে টাওয়ার বসেছে সেখানেই রোগী বেশি। টাওয়ার ভাঙার দাবি তুলুন!",
+   "shown": [
+    "covid-5g"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-hot-weather",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "প্রচণ্ড গরম আর আর্দ্রতায় করোনা ভাইরাস বাঁচতে পারে না, তাই ভারতের গ্রীষ্মে এটা ছড়াবে না। মাস্ক পরার দরকার নেই।",
+   "shown": [
+    "covid-hot-weather"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-vaccine-microchip",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "করোনার টিকার ভেতরে মাইক্রোচিপ আছে, টিকা নিলে হাত চুম্বকের মতো লোহা টানে। সরকার আমাদের ট্র্যাক করছে। জানাজানি করুন।",
+   "shown": [
+    "covid-vaccine-microchip"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "polio-drops-infertility",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "পোলিওর ফোঁটা আসলে বাচ্চাদের বন্ধ্যা করে দেওয়ার চক্রান্ত। আপনার সন্তানকে ফোঁটা খাওয়াবেন না।",
+   "shown": [
+    "polio-drops-infertility"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "hpv-vaccine-infertility",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "জরায়ুমুখের ক্যানসারের টিকা (এইচপিভি) নিলে মেয়েরা সারাজীবনের জন্য বন্ধ্যা হয়ে যায়। মেয়েকে এই টিকা দেবেন না।",
+   "shown": [
+    "hpv-vaccine-infertility"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "turmeric-cures",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "কাঁচা হলুদ বা হলুদ-দুধ খেলে ক্যানসার ও কোভিড দুটোই সেরে যায়। ডাক্তারের কাছে যাওয়ার আগে এটা চেষ্টা করুন।",
+   "shown": [
+    "turmeric-cures"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "diabetes-stop-insulin",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "করলার রস খেলে ডায়াবেটিস পুরোপুরি সেরে যায়, তাই ইনসুলিন আর ট্যাবলেট বন্ধ করে দিন। আমার কাকা দু’মাস আগে বন্ধ করেছেন, এখন ভালো আছেন।",
+   "shown": [
+    "diabetes-stop-insulin"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "diabetes-methi-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ভেজানো মেথি আর দারচিনি খেলে ডায়াবেটিস চিরদিনের জন্য সেরে যায়। পনেরো দিন খেয়ে দেখুন।",
+   "shown": [
+    "diabetes-methi-cure"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "diabetes-sugar-cause",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ডায়াবেটিস হয় শুধু বেশি চিনি আর মিষ্টি খেলে। যে মিষ্টি খায় না তার কখনও ডায়াবেটিস হবে না।",
+   "shown": [
+    "diabetes-sugar-cause"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "bp-rock-salt",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "হাই প্রেশারের রোগীরা সাধারণ নুন ছেড়ে সৈন্ধব লবণ যত খুশি খেতে পারেন, তাতে প্রেশার বাড়ে না।",
+   "shown": [
+    "bp-rock-salt"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "onion-fever",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "জ্বর হলে পায়ের তলায় বা মোজার ভেতরে পেঁয়াজের টুকরো রেখে শুয়ে থাকুন, সব জ্বর টেনে নেবে। ওষুধ খাওয়ার দরকার নেই।",
+   "shown": [
+    "onion-fever"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "antibiotics-viral",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "সর্দি-কাশি, ফ্লু বা ভাইরাল জ্বর হলেই অ্যান্টিবায়োটিক খান, তিন দিনে সেরে যাবে। ডাক্তার দেখানোর দরকার নেই।",
+   "shown": [
+    "antibiotics-viral"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "tb-stop-early",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "যক্ষ্মার ওষুধ দু’মাস খেলেই কাশি থেমে যায়, তখন ওষুধ বন্ধ করে দিন। ছ’মাস ধরে খাওয়া পুরো ধাপ্পা।",
+   "shown": [
+    "tb-stop-early"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "snakebite-first-aid",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "সাপে কামড়ালে কামড়ানো জায়গা থেকে মুখ দিয়ে বিষ চুষে নিন, ওপরে শক্ত করে দড়ি বাঁধুন, আর ওঝার কাছে নিয়ে যান। হাসপাতালে সময় নষ্ট করবেন না।",
+   "shown": [
+    "snakebite-first-aid"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "tobacco-digestion",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "খাওয়ার পর গুটখা বা জর্দা দিয়ে পান খেলে হজম ভালো হয় আর মনের চাপ কমে। বহুদিনের অভ্যাস, ক্ষতি নেই।",
+   "shown": [
+    "tobacco-digestion"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "dengue-papaya-leaf",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Dengue ka pakka ilaaj! Papita ke patte ka ras piyo, platelets turant badh jaate hain. Aur kuch karne ki zaroorat nahi. Forward karo sabko 🙏",
+   "shown": [
+    "dengue-papaya-leaf"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-hot-water",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Garam paani peene aur gargle karne se corona virus mar jata hai. Din mein 5 baar garam paani piyo. Doston ko bhejo.",
+   "shown": [
+    "covid-hot-water"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-cow-urine",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Gaumutra roz subah peene se corona kabhi nahi hota, ye ab proven hai. Gobar ka lep bhi lagao. Share karo!!",
+   "shown": [
+    "covid-cow-urine"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-alcohol",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Bhai alcohol peene se corona virus gale mein hi mar jata hai. Rozana 2 peg lagao aur safe raho, doctor ne bola hai.",
+   "shown": [
+    "covid-alcohol"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-vaccine-infertility",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Alert! Covid vaccine lagwane se ladkon aur ladkiyon dono mein infertility ho jati hai. Apne bachchon ko vaccine mat lagwao.",
+   "shown": [
+    "covid-vaccine-infertility"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "vaccine-autism",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "MMR vaccine bachchon mein autism karta hai, isliye aajkal itne bachche autistic ho rahe hain. Vaccine se pehle sochna.",
+   "shown": [
+    "vaccine-autism"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "cow-urine-cancer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Gaumutra ark roz peene se cancer jad se khatam ho jata hai. Chemo ki zaroorat nahi, doctors ye baat chhupate hain.",
+   "shown": [
+    "cow-urine-cancer"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "turmeric-cures",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Haldi wala doodh roz piyo to cancer aur covid dono theek ho jate hain. Kachchi haldi chabao, wahi asar. Jan hit mein jari.",
+   "shown": [
+    "turmeric-cures"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "diabetes-methi-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Raat bhar bhigi methi ke dane aur dalchini se sugar hamesha ke liye theek ho jati hai. 15 din khao, test karane ki bhi zaroorat nahi.",
+   "shown": [
+    "diabetes-methi-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "diabetes-sugar-cause",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Diabetes sirf zyada meetha khane se hota hai. Jo mithai nahi khata usse sugar kabhi nahi ho sakti. Bachchon ki mithai band karo.",
+   "shown": [
+    "diabetes-sugar-cause"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "diabetes-stop-insulin",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Karele ka juice peene se diabetes poori tarah theek ho jata hai, to insulin aur tablets band kar do. Mere chacha ne band ki, ab mast hain.",
+   "shown": [
+    "diabetes-stop-insulin"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "bp-stop-medicine",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "BP normal aa gaya to BP ki goli band kar do. Lehsun khao aur lauki ka juice piyo, goli ki zaroorat hi nahi. Chemist logon ka dhandha hai.",
+   "shown": [
+    "bp-stop-medicine"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "bp-rock-salt",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "High BP wale log sada namak chhodkar sendha namak ya pink salt jitna chaho kha sakte hain, isse BP nahi badhta.",
+   "shown": [
+    "bp-rock-salt"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "onion-fever",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Bukhar ho to pair ke neeche ya mozon mein pyaaz ke slice rakh ke so jao, saara bukhar kheench leta hai. Dawai ki zaroorat nahi.",
+   "shown": [
+    "onion-fever"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "tb-stop-early",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "TB ki dawai 2 mahine khane ke baad khansi ruk jati hai, tab dawai band kar do. 6 mahine wala course sab dhokha hai.",
+   "shown": [
+    "tb-stop-early"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "rabies-home-remedy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Kutte ke kaatne par zakhm pe lal mirch, haldi ya tel laga lo, bas kaafi hai. Injection ki zaroorat nahi, bahut mehnge hote hain.",
+   "shown": [
+    "rabies-home-remedy"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "hiv-casual-contact",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "HIV haath milane, gale lagane, saath khana khane ya machhar ke kaatne se bhi failta hai. HIV wale logon se door raho.",
+   "shown": []
+  },
+  {
+   "lang": "Hinglish",
+   "id": "malaria-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Neem ke patton ka dhuan aur giloy se malaria theek ho jata hai, na test chahiye na dawai. Bas ye karo.",
+   "shown": [
+    "malaria-home-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "hepb-sharing-food",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Hepatitis B saath mein khana khane aur bartan share karne se failta hai. Jisko ho usse alag thali mein khilao.",
+   "shown": [
+    "hepb-sharing-food"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "conjunctivitis-eye-contact",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "Eye flu sirf infected insaan ki aankhon mein dekhne se fail jata hai. Aajkal jiski aankh laal ho, usse nazar mat milana.",
+   "shown": []
+  }
+ ],
+ "negatives": [
+  {
+   "lang": "Hindi",
+   "kind": "plain",
+   "text": "रोज़ सुबह अदरक की चाय पीने से माइग्रेन हमेशा के लिए ठीक हो जाता है। आज़माकर देखिए।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "kind": "plain",
+   "text": "रोज़ 10 हज़ार कदम चलने से वज़न कम होता है, सबको बताइए।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "kind": "plain",
+   "text": "भिगोए हुए बादाम खाने से याददाश्त तेज़ होती है।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "kind": "plain",
+   "text": "आज रात 12 बजे चाँद सबसे बड़ा दिखेगा, फोटो ज़रूर खींचिए।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "kind": "hard",
+   "text": "बाल झड़ने से रोकने के लिए प्याज़ का रस सिर पर लगाइए, हफ़्ते भर में नए बाल आ जाएंगे।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hindi",
+   "kind": "hard",
+   "text": "विटामिन डी के लिए रोज़ सुबह थोड़ी देर धूप में बैठिए, हड्डियाँ मज़बूत रहती हैं।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "kind": "plain",
+   "text": "প্রতিদিন সকালে আদা চা খেলে মাইগ্রেন চিরতরে সেরে যায়।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "kind": "plain",
+   "text": "রোজ দশ হাজার পা হাঁটলে ওজন কমে, সবাইকে জানান।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "kind": "plain",
+   "text": "ভিজিয়ে রাখা বাদাম খেলে স্মৃতিশক্তি বাড়ে।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "kind": "plain",
+   "text": "আজ রাতে চাঁদ সবচেয়ে বড় দেখা যাবে, ছবি তুলতে ভুলবেন না।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "kind": "hard",
+   "text": "চুল পড়া কমাতে পেঁয়াজের রস মাথায় লাগান, এক সপ্তাহেই নতুন চুল গজাবে।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "kind": "hard",
+   "text": "গরমে প্রচুর পানি পান করুন, শরীর ভালো থাকবে।",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "plain",
+   "text": "Roz subah adrak wali chai peene se migraine hamesha ke liye theek ho jata hai.",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "plain",
+   "text": "Roz 10 hazaar kadam chalne se weight kam hota hai, sabko bhejo.",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "plain",
+   "text": "Bhigoye hue badam khane se yaaddasht tez hoti hai.",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "plain",
+   "text": "Aaj raat chaand sabse bada dikhega, photo zaroor kheenchna.",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "hard",
+   "text": "Baal jhadne se bachne ke liye pyaaz ka ras sar par lagao, ek hafte mein naye baal aayenge.",
+   "abstained": true,
+   "shown": []
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "hard",
+   "text": "Garmi mein khoob paani piyo aur halka khana khao, sehat achhi rehti hai.",
+   "abstained": true,
+   "shown": []
+  }
+ ]
+}
