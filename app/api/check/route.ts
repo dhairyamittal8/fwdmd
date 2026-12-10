@@ -43,7 +43,7 @@ The forward may be in English, Hindi, Bengali or Hinglish (Hindi written in Lati
 
 Produce:
 1. detected_language: "English", "Hindi", "Bengali", "Hinglish", or another language name.
-2. claims: the 1 to 4 most important checkable health claims in the forward, most important first. Write each claim in English.
+2. claims: the 1 to 4 most important checkable health claims in the forward, most important first. Write each claim in English, restating what the FORWARD itself says. Never copy an entry's myth wording when the forward says something different (a forward that says to finish the full TB course must not be written as "you can stop TB medicines once you feel better").
    For each claim choose a verdict using ONLY the EVIDENCE entries below:
    - TRUE, FALSE or MISLEADING only when an entry directly covers the claim. Put that entry's id(s) in evidence_ids and follow its fact.
    - Direction matters. Each entry's myth is the FALSE or MISLEADING statement. If the forward says the opposite of the myth, i.e. it gives the correct advice the entry's fact supports (for example it says to finish the whole TB course, while the entry's myth says you can stop early), rate it TRUE and cite that entry. Never rate correct advice FALSE.
