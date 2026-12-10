@@ -24,3 +24,48 @@ test("leaves UNVERIFIED claims alone", () => {
   const [c] = groundClaims([{ claim: "x", verdict: "UNVERIFIED", explanation: "e", evidence_ids: [] }], valid);
   assert.equal(c.explanation, "e");
 });
+
+test("drops a cited id the claim has no support for, then abstains", () => {
+  const [c] = groundClaims(
+    [{ claim: "avoid medicine", verdict: "FALSE", explanation: "e", evidence_ids: ["covid-5g"] }],
+    valid,
+    () => false,
+  );
+  assert.equal(c.verdict, "UNVERIFIED");
+  assert.deepEqual(c.evidence_ids, []);
+});
+
+test("keeps only the supported ids when some are supported", () => {
+  const [c] = groundClaims(
+    [{ claim: "x", verdict: "FALSE", explanation: "e", evidence_ids: ["covid-5g", "dengue-lemon-hot-water"] }],
+    valid,
+    (_claim, id) => id === "covid-5g",
+  );
+  assert.equal(c.verdict, "FALSE");
+  assert.deepEqual(c.evidence_ids, ["covid-5g"]);
+});
+
+test("polarity: correct advice rated FALSE is flipped to TRUE", () => {
+  const [c] = groundClaims(
+    [{ claim: "finish the TB course", verdict: "FALSE", explanation: "e", evidence_ids: ["covid-5g"], stance: "agrees_with_facts" }],
+    valid,
+  );
+  assert.equal(c.verdict, "TRUE");
+  assert.deepEqual(c.evidence_ids, ["covid-5g"]);
+});
+
+test("polarity: a claim the model says repeats the myth cannot be TRUE", () => {
+  const [c] = groundClaims(
+    [{ claim: "x", verdict: "TRUE", explanation: "e", evidence_ids: ["covid-5g"], stance: "repeats_myth" }],
+    valid,
+  );
+  assert.equal(c.verdict, "UNVERIFIED");
+});
+
+test("polarity: a myth rated FALSE stays FALSE", () => {
+  const [c] = groundClaims(
+    [{ claim: "x", verdict: "FALSE", explanation: "e", evidence_ids: ["covid-5g"], stance: "repeats_myth" }],
+    valid,
+  );
+  assert.equal(c.verdict, "FALSE");
+});

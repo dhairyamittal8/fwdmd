@@ -19,7 +19,7 @@ test("breaker: hard failures stay open 10 min, soft ones 1 min, then close", () 
 });
 
 test("breaker: reset closes it; unknown status is treated as soft", () => {
-  let t = 0;
+  const t = 0;
   const b = makeBreaker(() => t);
   b.trip("x", undefined);
   assert.equal(b.isOpen("x"), true);

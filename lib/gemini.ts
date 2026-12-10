@@ -21,8 +21,9 @@ export const GEMINI_SCHEMA = {
           verdict: { type: "string", enum: VERDICT_ENUM },
           explanation: { type: "string" },
           evidence_ids: { type: "array", items: { type: "string" } },
+          stance: { type: "string", enum: ["repeats_myth", "agrees_with_facts", "other"] },
         },
-        required: ["claim", "verdict", "explanation", "evidence_ids"],
+        required: ["claim", "verdict", "explanation", "evidence_ids", "stance"],
       },
     },
     red_flag: {

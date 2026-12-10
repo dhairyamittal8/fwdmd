@@ -5,7 +5,7 @@ import { z } from "zod";
 import { EVIDENCE, EVIDENCE_BY_ID } from "@/lib/evidence";
 import { ModelOutput, StrictOutput, type CheckResult } from "@/lib/schema";
 import { groundClaims } from "@/lib/sanitize";
-import { offlineCheck } from "@/lib/offline";
+import { offlineCheck, scoreAll, MIN_SCORE } from "@/lib/offline";
 import aliases from "@/data/offline-aliases.json";
 import { trustedRequests } from "@/lib/internal";
 import { makeLimiter } from "@/lib/whatsapp";
@@ -49,6 +49,7 @@ Produce:
    - Direction matters. Each entry's myth is the FALSE or MISLEADING statement. If the forward says the opposite of the myth, i.e. it gives the correct advice the entry's fact supports (for example it says to finish the whole TB course, while the entry's myth says you can stop early), rate it TRUE and cite that entry. Never rate correct advice FALSE.
    - UNVERIFIED with evidence_ids [] when no entry covers the claim. Do not rate claims from outside knowledge; abstaining is the correct answer then.
    explanation: 1-2 plain English sentences based on the entry's fact.
+   stance: "repeats_myth" if the claim asserts what the cited entry's myth asserts; "agrees_with_facts" if it states the correct guidance the entry's fact supports (the opposite of the myth); "other" for UNVERIFIED claims.
 3. red_flag: triggered = true if the forward urges or implies stopping, skipping or reducing prescribed medicine (insulin, BP or diabetes tablets, TB medicine, etc.), avoiding a doctor or hospital, delaying medical care, or replacing vaccines or treatment with a home remedy. reason = one short English sentence. Otherwise triggered = false and reason = "".
 4. reply: a short (2-4 sentences), warm, non-preachy message the user can send back to whoever forwarded it. Write it in the SAME language and script as the forward: Hinglish stays Hinglish in Latin script, Hindi in Devanagari, Bengali in Bengali script, English in English. Thank them for caring, give the key fact, and suggest seeing a doctor where relevant. No links, no shaming.
 
@@ -69,6 +70,13 @@ function fail(message: string, status: number) {
 
 // Free, key-less fallback: deterministic matching against the evidence pack (lib/offline.ts). Used when no API
 // key is set or the AI call fails (out of credit, outage, rate limit). Text only; a screenshot needs the AI.
+// A cited entry must share real vocabulary with the claim (the offline matcher's own bar), so a verdict can't borrow
+// an unrelated entry just because it exists. Fails safe: no support -> the claim becomes UNVERIFIED.
+function isSupported(claim: string, id: string): boolean {
+  const s = scoreAll(claim, EVIDENCE, aliases).find((x) => x.id === id);
+  return !!s && s.matched.length >= 1 && s.score >= MIN_SCORE;
+}
+
 function offlineResponse(text: string) {
   return Response.json(offlineCheck(text.trim(), EVIDENCE, aliases));
 }
@@ -164,8 +172,10 @@ export async function POST(req: Request) {
         red_flag: strict.data.red_flag,
         reply: strict.data.reply,
         mode: "ai",
-        claims: groundClaims(strict.data.claims, VALID_IDS).map(({ evidence_ids, ...c }) => ({
-          ...c,
+        claims: groundClaims(strict.data.claims, VALID_IDS, isSupported).map(({ evidence_ids, claim, verdict, explanation }) => ({
+          claim,
+          verdict,
+          explanation,
           sources: evidence_ids.map((id) => {
             const e = EVIDENCE_BY_ID.get(id)!;
             return { id, source_org: e.source_org, source_title: e.source_title, source_url: e.source_url };

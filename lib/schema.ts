@@ -7,6 +7,7 @@ const ClaimSchema = z.object({
   verdict: z.enum(VERDICTS),
   explanation: z.string(),
   evidence_ids: z.array(z.string()),
+  stance: z.enum(["repeats_myth", "agrees_with_facts", "other"]),
 });
 
 // Sent to Claude as the output format. No array bounds here: structured outputs only supports minItems 0/1.

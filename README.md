@@ -108,6 +108,8 @@ Read this as a sanity check, not a benchmark. The forwards were written to match
 - `POST /api/check` (`app/api/check/route.ts`) sends the forward (and optional screenshot) plus the whole evidence pack (`data/evidence.json`) to Claude with a zod structured-output schema.
 - The server drops any cited evidence id that isn't in the pack and downgrades a TRUE/FALSE/MISLEADING claim with no valid evidence to UNVERIFIED (`lib/sanitize.ts`).
 - One retry on a schema failure, then a friendly error.
+- **Relevance check:** a cited entry must also share real vocabulary with the claim (the offline matcher's own score bar, `isSupported` in the route). Otherwise the citation is dropped and the claim becomes UNVERIFIED. On the 69 citations in the saved Gemini eval outputs this dropped 2, both correct drops (for example a generic "drink water, rest, see a doctor" claim that had borrowed the papaya-leaf entry).
+- **Polarity guard:** each claim carries a `stance` (repeats the myth / agrees with the facts / other). Correct advice that the model rated FALSE is flipped to TRUE, and a claim it says repeats the myth can never be TRUE. This is covered by unit tests; it has not been re-run against Claude, and the Gemini TB stress case was not re-measured after this change.
 - No database, no auth, nothing stored.
 
 ## Checks
