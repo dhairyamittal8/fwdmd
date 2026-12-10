@@ -38,7 +38,7 @@ npm run dev                  # http://localhost:3000
 npm test                     # 33 tests, no network
 ```
 
-Pick how answers are produced (the app picks the first one that is configured):
+Pick how answers are produced. The app tries each configured provider in order (Claude, then Gemini), skips one that just failed for a few minutes, and finally falls back to quick mode, so a bad key or an empty balance never takes the site down:
 
 | Option | Set in `.env.local` | Cost | Notes |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Pick how answers are produced (the app picks the first one that is configured):
 | Gemini free tier | `GEMINI_API_KEY` (free at aistudio.google.com/apikey) | free, rate limited | text and screenshots; on the free tier Google may use prompts to improve its products, see `/privacy` |
 | Quick mode | nothing | free | text only, answers from the pack with no AI |
 
-If the AI call fails (credit, outage, rate limit), text forwards fall back to quick mode instead of erroring.
+If every AI call fails (credit, outage, rate limit), text forwards fall back to quick mode instead of erroring; screenshots return a clear message. Identical forwards within a few hours are answered from a small in-memory cache keyed by a hash of the text, which saves free-tier quota.
 
 ## Deploy (free)
 

@@ -10,6 +10,8 @@ import aliases from "@/data/offline-aliases.json";
 import { trustedRequests } from "@/lib/internal";
 import { makeLimiter } from "@/lib/whatsapp";
 import { callGemini, GeminiError } from "@/lib/gemini";
+import { createHash } from "node:crypto";
+import { makeBreaker, makeCache, normalizeForKey } from "@/lib/resilience";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
@@ -18,6 +20,11 @@ const MODEL = process.env.CLAUDE_MODEL || "claude-opus-5-5";
 // Abuse guard for the public endpoint: 30 checks per IP per hour per server instance (best effort, in-memory).
 const allowIp = makeLimiter(30, 60 * 60 * 1000);
 const VALID_IDS = new Set(EVIDENCE.map((e) => e.id));
+const breaker = makeBreaker();
+// Verbatim repeats of a forward are common; remember AI results (never the text itself, only a hash key) for a few hours.
+const cache = makeCache<CheckResult>();
+type Provider = "claude" | "gemini";
+const configured = (p: Provider) => (p === "claude" ? !!process.env.ANTHROPIC_API_KEY : !!process.env.GEMINI_API_KEY);
 
 const Body = z
   .object({
@@ -110,46 +117,53 @@ export async function POST(req: Request) {
   }
 
   const hasText = body.text.trim().length > 0;
-  const provider = process.env.ANTHROPIC_API_KEY ? "claude" : process.env.GEMINI_API_KEY ? "gemini" : null;
-  if (!provider) {
-    if (hasText && !body.image) return offlineResponse(body.text);
+  const withHeader = (r: Response, source: string) => {
+    r.headers.set("x-fwdmd-source", source); // claude | gemini | cache | offline: handy for debugging and monitoring
+    return r;
+  };
+
+  const cacheKey = hasText && !body.image ? createHash("sha256").update(normalizeForKey(body.text)).digest("hex") : null;
+  const hit = cacheKey ? cache.get(cacheKey) : undefined;
+  if (hit) return withHeader(Response.json(hit), "cache");
+
+  const all = (["claude", "gemini"] as const).filter(configured);
+  if (all.length === 0) {
+    if (hasText && !body.image) return withHeader(offlineResponse(body.text), "offline");
     return fail("Screenshots need the AI checker, which isn't configured yet. Paste the text of the forward instead.", 503);
   }
-  const client = provider === "claude" ? new Anthropic() : null;
-  const forwardText = `<forward>\n${body.text.trim() || "(See the screenshot above.)"}\n</forward>`;
+  // Try each configured provider in order (Claude, then free Gemini), skipping any that just failed.
+  const providers = all.filter((p) => !breaker.isOpen(p));
 
   const content: BetaContentBlockParam[] = [];
   if (body.image) {
     content.push({ type: "image", source: { type: "base64", media_type: body.image.media_type, data: body.image.data } });
   }
-  content.push({
-    type: "text",
-    text: `<forward>\n${body.text.trim() || "(See the screenshot above.)"}\n</forward>`,
-  });
+  const forwardText = `<forward>\n${body.text.trim() || "(See the screenshot above.)"}\n</forward>`;
+  content.push({ type: "text", text: forwardText });
+  const client = providers.includes("claude") ? new Anthropic() : null;
 
-  try {
+  async function runProvider(p: Provider): Promise<CheckResult | "empty"> {
     for (let attempt = 0; attempt < 2; attempt++) {
       let out: unknown;
       try {
-        out = client ? await askClaude(client, content) : await askGemini(forwardText, body.image);
+        out = p === "claude" ? await askClaude(client!, content) : await askGemini(forwardText, body.image);
       } catch (e) {
         if (e instanceof Anthropic.APIError || e instanceof GeminiError || e instanceof FriendlyError) throw e;
-        console.error("parse failed, attempt", attempt + 1, e);
+        console.error("parse failed", p, "attempt", attempt + 1, e);
         continue; // malformed JSON from the model: retry once
       }
       const loose = ModelOutput.safeParse(out);
-      if (loose.success && loose.data.claims.length === 0) {
-        return fail("We couldn't find a health claim to check in this forward.", 422);
-      }
+      if (loose.success && loose.data.claims.length === 0) return "empty";
       const strict = StrictOutput.safeParse(out);
       if (!strict.success) {
-        console.error("zod failed, attempt", attempt + 1, strict.error.issues);
+        console.error("zod failed", p, "attempt", attempt + 1, strict.error.issues);
         continue;
       }
-      const result: CheckResult = {
+      return {
         detected_language: strict.data.detected_language,
         red_flag: strict.data.red_flag,
         reply: strict.data.reply,
+        mode: "ai",
         claims: groundClaims(strict.data.claims, VALID_IDS).map(({ evidence_ids, ...c }) => ({
           ...c,
           sources: evidence_ids.map((id) => {
@@ -158,18 +172,34 @@ export async function POST(req: Request) {
           }),
         })),
       };
-      return Response.json(result);
     }
-    return fail("We couldn't read the checker's answer. Please try again.", 502);
-  } catch (e) {
-    if (e instanceof FriendlyError) return fail(e.message, e.status);
-    if (e instanceof Anthropic.APIError || e instanceof GeminiError) {
-      console.error("AI provider error", provider, e.status, e instanceof GeminiError ? "" : e.message);
-      if (hasText && !body.image) return offlineResponse(body.text); // degrade gracefully instead of failing
-      if (e.status === 429) return fail("Too many checks right now. Please wait a minute and try again.", 429);
-      return fail("The checker is having trouble right now. Please try again shortly.", 502);
-    }
-    console.error(e);
-    return fail("Something went wrong. Please try again.", 500);
+    throw new FriendlyError("We couldn't read the checker's answer. Please try again.", 502);
   }
+
+  let lastStatus: number | undefined;
+  for (const p of providers) {
+    try {
+      const r = await runProvider(p);
+      if (r === "empty") return fail("We couldn't find a health claim to check in this forward.", 422);
+      if (cacheKey) cache.set(cacheKey, r);
+      return withHeader(Response.json(r), p);
+    } catch (e) {
+      if (e instanceof FriendlyError) {
+        if (e.status === 502) continue; // unreadable answer: try the next provider
+        return fail(e.message, e.status);
+      }
+      if (e instanceof Anthropic.APIError || e instanceof GeminiError) {
+        lastStatus = e.status;
+        breaker.trip(p, e.status);
+        console.error("AI provider error", p, e.status, e instanceof GeminiError ? "" : e.message); // never the prompt
+        continue;
+      }
+      console.error(e);
+      return fail("Something went wrong. Please try again.", 500);
+    }
+  }
+  // No provider could answer: degrade to the free matcher for text; a screenshot has no fallback.
+  if (hasText && !body.image) return withHeader(offlineResponse(body.text), "offline");
+  if (lastStatus === 429) return fail("Too many checks right now. Please wait a minute and try again.", 429);
+  return fail("The checker is having trouble right now. Please paste the text of the forward instead, or try again shortly.", 502);
 }

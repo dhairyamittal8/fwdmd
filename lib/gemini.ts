@@ -86,6 +86,7 @@ type Opts = {
   image?: GeminiImage;
   fetchImpl?: typeof fetch;
   retryDelayMs?: number;
+  timeoutMs?: number;
 };
 
 /** One call, with a single short retry on 429/5xx (free tier is rate limited). The key goes in a header, never a URL. */
@@ -97,10 +98,14 @@ export async function callGemini(o: Opts): Promise<GeminiParsed> {
     headers: { "content-type": "application/json", "x-goog-api-key": o.apiKey },
     body: JSON.stringify(buildGeminiBody(o.system, o.text, o.image)),
   };
-  let res = await f(url, init);
+  // Network failures and hangs become GeminiError (status 0) so the caller can fall back instead of returning a 500.
+  const go = () => f(url, { ...init, signal: AbortSignal.timeout(o.timeoutMs ?? 25_000) }).catch(() => {
+    throw new GeminiError("Gemini network error", 0);
+  });
+  let res = await go();
   if ([429, 500, 502, 503, 504].includes(res.status)) {
     await new Promise((r) => setTimeout(r, o.retryDelayMs ?? 2000));
-    res = await f(url, init);
+    res = await go();
   }
   if (!res.ok) throw new GeminiError(`Gemini HTTP ${res.status}`, res.status); // never include the response body: it can echo the prompt
   return parseGeminiResponse(await res.json());

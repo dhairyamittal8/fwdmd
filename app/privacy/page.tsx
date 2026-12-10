@@ -12,6 +12,7 @@ export default function Privacy() {
         <h2 className="text-lg font-semibold">What happens to what you send</h2>
         <ul className="list-disc space-y-1 pl-5">
           <li>The text (and screenshot, if you add one) is used once to produce your answer. We do not keep a database of messages.</li>
+          <li>To save cost, a repeated identical forward may be answered from a short-lived in-memory cache. It is keyed by a one-way hash, holds only the answer, and is lost when the server restarts.</li>
           <li>We do not ask for your name, phone number or account. We do not use ads or tracking cookies.</li>
           <li>
             In AI mode, your text or screenshot is sent to Anthropic&apos;s Claude API to read and check it. Anthropic&apos;s own

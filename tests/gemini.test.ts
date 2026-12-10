@@ -49,3 +49,13 @@ test("a persistent failure throws GeminiError with the status and no response bo
     (e: unknown) => e instanceof GeminiError && e.status === 403 && !e.message.includes("echoed"),
   );
 });
+
+test("a network failure becomes GeminiError status 0, not a raw TypeError", async () => {
+  const f = (async () => {
+    throw new TypeError("fetch failed");
+  }) as unknown as typeof fetch;
+  await assert.rejects(
+    callGemini({ apiKey: "K", system: "s", text: "t", fetchImpl: f, retryDelayMs: 0 }),
+    (e: unknown) => e instanceof GeminiError && e.status === 0,
+  );
+});
