@@ -12,6 +12,7 @@ import { makeLimiter } from "@/lib/whatsapp";
 import { callGemini, GeminiError } from "@/lib/gemini";
 import { createHash } from "node:crypto";
 import { makeBreaker, makeCache, normalizeForKey } from "@/lib/resilience";
+import { kvGetJson, kvSetJson } from "@/lib/kv";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
@@ -133,6 +134,12 @@ export async function POST(req: Request) {
   const cacheKey = hasText && !body.image ? createHash("sha256").update(normalizeForKey(body.text)).digest("hex") : null;
   const hit = cacheKey ? cache.get(cacheKey) : undefined;
   if (hit) return withHeader(Response.json(hit), "cache");
+  // Optional shared cache (Upstash): lets every serverless instance reuse an answer. Off unless configured.
+  const shared = cacheKey ? await kvGetJson<CheckResult>(cacheKey) : undefined;
+  if (shared && cacheKey) {
+    cache.set(cacheKey, shared);
+    return withHeader(Response.json(shared), "cache");
+  }
 
   const all = (["claude", "gemini"] as const).filter(configured);
   if (all.length === 0) {
@@ -194,7 +201,10 @@ export async function POST(req: Request) {
     try {
       const r = await runProvider(p);
       if (r === "empty") return fail("We couldn't find a health claim to check in this forward.", 422);
-      if (cacheKey) cache.set(cacheKey, r);
+      if (cacheKey) {
+        cache.set(cacheKey, r);
+        await kvSetJson(cacheKey, r, 6 * 60 * 60); // awaited: serverless may freeze right after the response
+      }
       return withHeader(Response.json(r), p);
     } catch (e) {
       if (e instanceof FriendlyError) {

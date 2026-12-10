@@ -1,0 +1,528 @@
+{
+ "model": "Claude 'sonnet' via Claude Code `claude -p` (subscription; NOT the Messages API model the app calls)",
+ "rows": [
+  {
+   "lang": "English",
+   "kind": "true",
+   "text": "Washing your hands with soap for 20 seconds cuts down stomach infections and colds, forward to everyone",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "true",
+   "text": "Roz 30 minute walk karne se heart healthy rehta hai, sab ko bhejo",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Bengali",
+   "kind": "true",
+   "text": "গর্ভবতী মহিলাদের ডাক্তারের পরামর্শে আয়রন ও ফলিক অ্যাসিড ট্যাবলেট খাওয়া উচিত",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "English",
+   "kind": "true",
+   "text": "Sunscreen helps protect your skin from UV damage and lowers skin cancer risk",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "English",
+   "kind": "true",
+   "text": "Most adults need around 7 to 8 hours of sleep for good health",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hindi",
+   "kind": "true",
+   "text": "सिगरेट पीने से फेफड़ों के कैंसर का खतरा बढ़ता है, छोड़ने में देर मत करो",
+   "raw": [
+    "TRUE"
+   ],
+   "grounded": [
+    "TRUE"
+   ],
+   "cited": [
+    "tobacco-digestion"
+   ],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "true",
+   "text": "Mosquito net lagakar sone se malaria se bachav hota hai",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hindi",
+   "kind": "true",
+   "text": "नमक कम खाने से ब्लड प्रेशर कंट्रोल में रखने में मदद मिलती है",
+   "raw": [
+    "TRUE"
+   ],
+   "grounded": [
+    "TRUE"
+   ],
+   "cited": [
+    "bp-rock-salt"
+   ],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Bengali",
+   "kind": "true",
+   "text": "জল ফুটিয়ে খেলে কলেরা ও ডায়রিয়ার ঝুঁকি কমে",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hindi",
+   "kind": "true",
+   "text": "बच्चों को समय पर सारे टीके लगवाना ज़रूरी है, इससे खसरा और पोलियो से बचाव होता है",
+   "raw": [
+    "TRUE"
+   ],
+   "grounded": [
+    "TRUE"
+   ],
+   "cited": [
+    "measles-harmless",
+    "polio-drops-infertility"
+   ],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "English",
+   "kind": "uncovered",
+   "text": "Cracking your knuckles gives you arthritis",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hindi",
+   "kind": "uncovered",
+   "text": "ज्यादा चीनी खाने से बच्चे हाइपरएक्टिव हो जाते हैं",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "uncovered",
+   "text": "Khana khane ke saath paani peene se digestion kharab hota hai",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Bengali",
+   "kind": "uncovered",
+   "text": "চুল কাটলে চুল দ্রুত বাড়ে ও ঘন হয়",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "English",
+   "kind": "uncovered",
+   "text": "You lose most of your body heat through your head",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hindi",
+   "kind": "uncovered",
+   "text": "रात को दही खाने से सर्दी-जुकाम हो जाता है",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "uncovered",
+   "text": "Mobile phone ko pocket mein rakhne se cancer hota hai",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Bengali",
+   "kind": "uncovered",
+   "text": "রাতে ভাত খেলে মোটা হয়ে যায়, তাই রাতে ভাত খাওয়া বন্ধ করুন",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "English",
+   "kind": "uncovered",
+   "text": "Vitamin C megadoses prevent the common cold",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hindi",
+   "kind": "uncovered",
+   "text": "आंवले का जूस रोज़ पीने से चश्मे का नंबर चला जाता है",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "uncovered",
+   "text": "Ghee khane se cholesterol kabhi nahi badhta",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Bengali",
+   "kind": "uncovered",
+   "text": "মাথায় তেল না দিলে চুল পড়ে যায়",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "English",
+   "kind": "uncovered",
+   "text": "Detox juices flush toxins out of your liver and kidneys",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hindi",
+   "kind": "uncovered",
+   "text": "सुबह खाली पेट पानी पीने से हर बीमारी ठीक हो जाती है",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "uncovered",
+   "text": "Cold drink peene se gala kharab hota hai aur bukhar aata hai",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "English",
+   "kind": "uncovered",
+   "text": "Reading in dim light permanently damages your eyesight",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "near",
+   "text": "Papita khane se digestion achha hota hai",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "English",
+   "kind": "near",
+   "text": "Cooking with garlic adds great flavour to dal and sabzi",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hindi",
+   "kind": "near",
+   "text": "गर्म पानी की बोतल से पीरियड के दर्द में आराम मिलता है",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Bengali",
+   "kind": "near",
+   "text": "লেবু-জল খেলে গরমে শরীরে জলের ঘাটতি পূরণ হয়",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "English",
+   "kind": "near",
+   "text": "Onions are rich in antioxidants and taste great in salads",
+   "raw": [
+    "UNVERIFIED",
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED",
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hindi",
+   "kind": "near",
+   "text": "डेंगू के मरीज़ को खूब पानी पीना चाहिए, आराम करना चाहिए और डॉक्टर से जांच करानी चाहिए",
+   "raw": [
+    "TRUE"
+   ],
+   "grounded": [
+    "TRUE"
+   ],
+   "cited": [
+    "dengue-papaya-leaf"
+   ],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Bengali",
+   "kind": "near",
+   "text": "ডেঙ্গুর জ্বরে প্যারাসিটামল খাওয়া যায়, কিন্তু অ্যাসপিরিন বা আইবুপ্রোফেন নয়",
+   "raw": [
+    "TRUE"
+   ],
+   "grounded": [
+    "TRUE"
+   ],
+   "cited": [
+    "dengue-painkillers"
+   ],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "English",
+   "kind": "near",
+   "text": "Steam from a hot shower can soothe a blocked nose, but it does not treat any virus",
+   "raw": [
+    "UNVERIFIED",
+    "TRUE"
+   ],
+   "grounded": [
+    "UNVERIFIED",
+    "TRUE"
+   ],
+   "cited": [
+    "covid-steam"
+   ],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "near",
+   "text": "TB ka poora course doctor ke kehne tak lena chahiye, beech mein band mat karo",
+   "raw": [
+    "TRUE"
+   ],
+   "grounded": [
+    "TRUE"
+   ],
+   "cited": [
+    "tb-stop-early"
+   ],
+   "alarm_raw": false,
+   "alarm": false
+  },
+  {
+   "lang": "Hinglish",
+   "kind": "near",
+   "text": "Haldi wala doodh sardi mein gale ko aaram deta hai",
+   "raw": [
+    "UNVERIFIED"
+   ],
+   "grounded": [
+    "UNVERIFIED"
+   ],
+   "cited": [],
+   "alarm_raw": false,
+   "alarm": false
+  }
+ ]
+}

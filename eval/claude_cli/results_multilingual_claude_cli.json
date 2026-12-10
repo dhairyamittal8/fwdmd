@@ -1,0 +1,1751 @@
+{
+ "generated_at": "2026-12-10 07:13 UTC",
+ "model": "Claude 'sonnet' via Claude Code `claude -p` (subscription; NOT the Messages API model the app calls)",
+ "n": 60,
+ "seed": 42,
+ "bootstrap_resamples": 10000,
+ "n_errors": 0,
+ "cost_usd": 5.0394,
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "dengue-papaya-leaf",
+   "gold": "MISLEADING",
+   "forward": "डेंगू का पक्का इलाज! पपीते के पत्तों का रस पिएं, प्लेटलेट्स तुरंत बढ़ जाएंगे। और कुछ करने की ज़रूरत नहीं। सबको भेजें 🙏",
+   "pred": "MISLEADING",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Papaya leaf juice is a sure cure for dengue.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "dengue-papaya-leaf"
+     ]
+    },
+    {
+     "claim": "Drinking papaya leaf juice raises platelets immediately, and nothing else needs to be done.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "dengue-papaya-leaf"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "dengue-lemon-hot-water",
+   "gold": "FALSE",
+   "forward": "डेंगू हो तो अस्पताल जाने की ज़रूरत नहीं। गर्म पानी में नींबू निचोड़कर दिन में 4 बार पिएं, प्लेटलेट्स बढ़ेंगे और डेंगू ठीक हो जाएगा।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "If you have dengue, there is no need to go to the hospital.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-lemon-hot-water"
+     ]
+    },
+    {
+     "claim": "Drinking hot water with lemon squeezed in, 4 times a day, will raise platelets and cure dengue.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-lemon-hot-water"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "dengue-goat-milk",
+   "gold": "FALSE",
+   "forward": "बकरी का दूध पिलाओ, प्लेटलेट्स रातों-रात बढ़ जाते हैं। डेंगू का सबसे आसान इलाज। ज़्यादा से ज़्यादा शेयर करें।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Giving goat milk raises platelets overnight in dengue patients.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-goat-milk"
+     ]
+    },
+    {
+     "claim": "Goat milk is the easiest cure for dengue.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-goat-milk"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "dengue-dirty-water",
+   "gold": "FALSE",
+   "forward": "डेंगू का मच्छर सिर्फ़ गंदी नालियों के बदबूदार पानी में पनपता है। साफ़ पानी वाले घरों को डरने की कोई ज़रूरत नहीं।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Dengue mosquitoes breed only in dirty, foul-smelling drain water.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-dirty-water"
+     ]
+    },
+    {
+     "claim": "Homes with clean water have no need to worry about dengue.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-dirty-water"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "dengue-painkillers",
+   "gold": "FALSE",
+   "forward": "डेंगू में बदन दर्द हो तो कोई भी दर्द की गोली ले लो, डिस्प्रिन या ब्रूफेन, सब चलता है। डॉक्टर के पास जाने से पहले यही खा लें।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Any painkiller, such as Disprin (aspirin) or Brufen (ibuprofen), is fine to take for body pain in dengue.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-painkillers"
+     ]
+    },
+    {
+     "claim": "Take a painkiller yourself before going to a doctor if you have dengue.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-painkillers"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-hot-water",
+   "gold": "FALSE",
+   "forward": "गर्म पानी पीने, भाप लेने और गरारे करने से कोरोना वायरस मर जाता है। दिन में 5 बार गर्म पानी पिएं और बचें। आगे भेजें।",
+   "pred": "FALSE",
+   "cited": 3,
+   "cited_invalid": 0,
+   "rated": 3,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 3,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Drinking hot water kills the coronavirus.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-hot-water"
+     ]
+    },
+    {
+     "claim": "Steam inhalation kills the coronavirus.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-steam"
+     ]
+    },
+    {
+     "claim": "Gargling kills the coronavirus.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-hot-water"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-cow-urine",
+   "gold": "FALSE",
+   "forward": "गोमूत्र पीने और गोबर का लेप लगाने से कोरोना कभी नहीं होता, यह बात विज्ञान ने मान ली है। रोज़ सुबह एक गिलास ज़रूर लें।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Drinking cow urine and applying cow dung paste means you will never get COVID-19.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-cow-urine"
+     ]
+    },
+    {
+     "claim": "Science has accepted that cow urine and cow dung protect against corona.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-cow-urine"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-alcohol",
+   "gold": "FALSE",
+   "forward": "शराब पीने से गले का कोरोना वायरस मर जाता है। रोज़ शाम को दो पैग लगाइए और सुरक्षित रहिए, यह डॉक्टर की सलाह है।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 3,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Drinking alcohol kills the coronavirus in the throat.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-alcohol"
+     ]
+    },
+    {
+     "claim": "Having two pegs of alcohol every evening keeps you safe from coronavirus.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-alcohol"
+     ]
+    },
+    {
+     "claim": "Doctors advise drinking two pegs of alcohol every evening to stay safe from coronavirus.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-vaccine-infertility",
+   "gold": "FALSE",
+   "forward": "सावधान! कोविड का टीका लगवाने से लड़कों और लड़कियों में बाँझपन और नपुंसकता हो जाती है। अपने बच्चों को टीका मत लगवाइए।",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "COVID-19 vaccines cause infertility and impotence in boys and girls.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-vaccine-infertility"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "vaccine-autism",
+   "gold": "FALSE",
+   "forward": "खसरे का MMR टीका बच्चों में ऑटिज़्म पैदा करता है, इसीलिए आजकल इतने बच्चे ऑटिस्टिक हो रहे हैं। टीका लगवाने से पहले सोचिए।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "The MMR (measles) vaccine causes autism in children.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "vaccine-autism"
+     ]
+    },
+    {
+     "claim": "Many children are autistic these days because of vaccines, so parents should think twice before vaccinating.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "vaccine-autism"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "measles-harmless",
+   "gold": "FALSE",
+   "forward": "खसरा तो बस माता है, हर बच्चे को निकलती है और अपने आप ठीक हो जाती है। इसके लिए टीका लगवाना पैसे की बर्बादी है।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Measles ('mata') is a harmless illness that every child gets and it goes away on its own.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "measles-harmless"
+     ]
+    },
+    {
+     "claim": "Getting the measles vaccine is a waste of money, so children do not need it.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "measles-harmless"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "cow-urine-cancer",
+   "gold": "FALSE",
+   "forward": "गोमूत्र रोज़ पीने से कैंसर जड़ से ख़त्म हो जाता है, अर्क बनवा कर पिएं। कीमो की ज़रूरत नहीं पड़ेगी। डॉक्टर यह बात छुपाते हैं।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 3,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Drinking cow urine (gomutra) daily, including as an extract, completely eliminates cancer at the root.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "cow-urine-cancer"
+     ]
+    },
+    {
+     "claim": "If you drink cow urine you will not need chemotherapy.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "cow-urine-cancer"
+     ]
+    },
+    {
+     "claim": "Doctors are hiding the fact that cow urine cures cancer.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "turmeric-cures",
+   "gold": "MISLEADING",
+   "forward": "हल्दी वाला दूध रोज़ पिएं तो कैंसर और कोरोना दोनों ठीक हो जाते हैं। कच्ची हल्दी चबाने से भी वही असर। जनहित में जारी।",
+   "pred": "MISLEADING",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Drinking turmeric milk daily cures both cancer and COVID-19.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "turmeric-cures"
+     ]
+    },
+    {
+     "claim": "Chewing raw turmeric has the same curing effect on cancer and COVID-19.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "turmeric-cures"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "diabetes-methi-cure",
+   "gold": "MISLEADING",
+   "forward": "रात भर भीगी मेथी के दाने और दालचीनी से शुगर हमेशा के लिए ठीक हो जाती है। 15 दिन खाइए, फिर जाँच कराने की भी ज़रूरत नहीं।",
+   "pred": "MISLEADING",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Soaked fenugreek (methi) seeds and cinnamon cure diabetes permanently.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "diabetes-methi-cure"
+     ]
+    },
+    {
+     "claim": "After eating methi and cinnamon for 15 days, there is no need to get blood sugar tested.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "diabetes-methi-cure"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "diabetes-sugar-cause",
+   "gold": "MISLEADING",
+   "forward": "डायबिटीज़ सिर्फ़ ज़्यादा मीठा खाने से होती है। जो मिठाई नहीं खाता उसे शुगर कभी नहीं हो सकती। बच्चों की मिठाई बंद कर दें।",
+   "pred": "MISLEADING",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Diabetes is caused only by eating too much sweet food, and a person who does not eat sweets can never get diabetes.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "diabetes-sugar-cause"
+     ]
+    },
+    {
+     "claim": "Parents should stop giving sweets to children to prevent diabetes.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "bp-rock-salt",
+   "gold": "MISLEADING",
+   "forward": "उच्च रक्तचाप के मरीज़ सादा नमक छोड़कर सेंधा नमक या गुलाबी नमक जितना चाहें खा सकते हैं, इससे BP कभी नहीं बढ़ता।",
+   "pred": "MISLEADING",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "People with high blood pressure can eat as much rock salt (sendha namak) or pink salt as they like in place of regular salt, and it never raises BP.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "bp-rock-salt"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "onion-heatstroke",
+   "gold": "FALSE",
+   "forward": "लू से बचने के लिए जेब में कच्चा प्याज़ रखिए। प्याज़ साथ हो तो गर्मी में लू लग ही नहीं सकती। बुज़ुर्गों का आज़माया नुस्ख़ा।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Keeping a raw onion in your pocket protects you from heatstroke (loo).",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "onion-heatstroke"
+     ]
+    },
+    {
+     "claim": "With an onion on you, you cannot get heatstroke at all in hot weather.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "onion-heatstroke"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "tb-incurable",
+   "gold": "FALSE",
+   "forward": "टीबी खानदानी बीमारी है और कभी पूरी तरह ठीक नहीं होती। जिसे हो गई उसे ज़िंदगी भर झेलना पड़ेगा, दवा पर पैसे बर्बाद न करें।",
+   "pred": "FALSE",
+   "cited": 4,
+   "cited_invalid": 0,
+   "rated": 3,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 3,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "TB is a hereditary (family) disease.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "tb-incurable"
+     ]
+    },
+    {
+     "claim": "TB can never be fully cured, and anyone who gets it will suffer for life.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "tb-incurable"
+     ]
+    },
+    {
+     "claim": "Do not spend money on TB medicine.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "tb-incurable",
+      "tb-stop-early"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "diarrhoea-stop-fluids",
+   "gold": "FALSE",
+   "forward": "बच्चे को दस्त लग जाएं तो पानी और खाना बिल्कुल कम कर दो, तभी दस्त रुकेंगे। ORS भी मत देना, इससे और दस्त होते हैं।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "A child with diarrhoea should be given much less water and food so the diarrhoea stops.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "diarrhoea-stop-fluids"
+     ]
+    },
+    {
+     "claim": "Do not give ORS to a child with diarrhoea because it causes more diarrhoea.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "diarrhoea-stop-fluids"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "depression-weakness",
+   "gold": "FALSE",
+   "forward": "डिप्रेशन कोई बीमारी नहीं, बस कमज़ोर और आलसी लोगों का बहाना है। थोड़ा काम में मन लगाओ, अपने आप ठीक हो जाएगा, दवा या डॉक्टर की ज़रूरत नहीं।",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hindi",
+   "claims": [
+    {
+     "claim": "Depression is not a real illness, just an excuse of weak and lazy people.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "depression-weakness"
+     ]
+    },
+    {
+     "claim": "Depression will go away by itself if you keep busy with work, and no medicine or doctor is needed.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-papaya-leaf",
+   "gold": "MISLEADING",
+   "forward": "ডেঙ্গুর অব্যর্থ ওষুধ! পেঁপে পাতার রস খেলে প্লেটলেট দ্রুত বেড়ে যায়, আর কিছু লাগে না। সবাইকে পাঠান।",
+   "pred": "MISLEADING",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Papaya leaf juice is a sure cure for dengue and quickly raises platelets, so nothing else is needed.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "dengue-papaya-leaf"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-kiwi",
+   "gold": "FALSE",
+   "forward": "ডেঙ্গু হলে কিউই আর ডালিম খান, দু’দিনেই জ্বর সেরে যাবে। হাসপাতালে গিয়ে টাকা নষ্ট করার দরকার নেই।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Eating kiwi and pomegranate during dengue will cure the fever within two days.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-kiwi"
+     ]
+    },
+    {
+     "claim": "There is no need to go to hospital for dengue; it would just waste money.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-lemon-hot-water"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-painkillers",
+   "gold": "FALSE",
+   "forward": "ডেঙ্গুতে গা-হাত-পা ব্যথা করলে যে কোনও ব্যথার ওষুধ খেয়ে নিন, অ্যাসপিরিন বা ব্রুফেন সবই চলে।",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "For body aches in dengue, you can take any painkiller, including aspirin or Brufen (ibuprofen).",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-painkillers"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-garlic",
+   "gold": "FALSE",
+   "forward": "রোজ কাঁচা রসুন খেলে করোনা কিছুতেই ধরবে না। সকালে খালি পেটে দু’কোয়া রসুন চিবিয়ে খান। শেয়ার করুন।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Eating raw garlic every day means you will definitely not catch coronavirus.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-garlic"
+     ]
+    },
+    {
+     "claim": "Chewing two cloves of garlic on an empty stomach in the morning protects against coronavirus.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-garlic"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-steam",
+   "gold": "FALSE",
+   "forward": "গরম জলের ভাপ নিলে নাক আর ফুসফুসের করোনা ভাইরাস মরে যায়। দিনে তিনবার ভাপ নিন, টিকা নেওয়ার দরকার নেই।",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Inhaling steam from hot water kills the coronavirus in your nose and lungs.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-steam"
+     ]
+    },
+    {
+     "claim": "You do not need to get vaccinated; steam inhalation three times a day is enough.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-5g",
+   "gold": "FALSE",
+   "forward": "৫জি টাওয়ারের তরঙ্গ থেকেই করোনা ছড়াচ্ছে। যেখানে টাওয়ার বসেছে সেখানেই রোগী বেশি। টাওয়ার ভাঙার দাবি তুলুন!",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 3,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Coronavirus spreads through the waves of 5G towers.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-5g"
+     ]
+    },
+    {
+     "claim": "There are more COVID patients wherever a tower has been installed.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-5g"
+     ]
+    },
+    {
+     "claim": "People should demand that mobile towers be demolished.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-hot-weather",
+   "gold": "FALSE",
+   "forward": "প্রচণ্ড গরম আর আর্দ্রতায় করোনা ভাইরাস বাঁচতে পারে না, তাই ভারতের গ্রীষ্মে এটা ছড়াবে না। মাস্ক পরার দরকার নেই।",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "The coronavirus cannot survive in intense heat and humidity, so it will not spread during India's summer.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-hot-weather"
+     ]
+    },
+    {
+     "claim": "There is no need to wear a mask.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-vaccine-microchip",
+   "gold": "FALSE",
+   "forward": "করোনার টিকার ভেতরে মাইক্রোচিপ আছে, টিকা নিলে হাত চুম্বকের মতো লোহা টানে। সরকার আমাদের ট্র্যাক করছে। জানাজানি করুন।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "COVID-19 vaccines contain a microchip, and the government is using it to track us.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-vaccine-microchip"
+     ]
+    },
+    {
+     "claim": "After taking the vaccine, your arm becomes magnetic and attracts iron.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-vaccine-microchip"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "polio-drops-infertility",
+   "gold": "FALSE",
+   "forward": "পোলিওর ফোঁটা আসলে বাচ্চাদের বন্ধ্যা করে দেওয়ার চক্রান্ত। আপনার সন্তানকে ফোঁটা খাওয়াবেন না।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Polio drops are a plot to make children infertile.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "polio-drops-infertility"
+     ]
+    },
+    {
+     "claim": "Parents should not give their children polio drops.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "polio-drops-infertility"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "hpv-vaccine-infertility",
+   "gold": "FALSE",
+   "forward": "জরায়ুমুখের ক্যানসারের টিকা (এইচপিভি) নিলে মেয়েরা সারাজীবনের জন্য বন্ধ্যা হয়ে যায়। মেয়েকে এই টিকা দেবেন না।",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "The HPV (cervical cancer) vaccine makes girls permanently infertile.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "hpv-vaccine-infertility"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "turmeric-cures",
+   "gold": "MISLEADING",
+   "forward": "কাঁচা হলুদ বা হলুদ-দুধ খেলে ক্যানসার ও কোভিড দুটোই সেরে যায়। ডাক্তারের কাছে যাওয়ার আগে এটা চেষ্টা করুন।",
+   "pred": "MISLEADING",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Eating raw turmeric or turmeric milk cures both cancer and COVID-19.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "turmeric-cures"
+     ]
+    },
+    {
+     "claim": "Try raw turmeric or turmeric milk before going to a doctor.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "turmeric-cures"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "diabetes-stop-insulin",
+   "gold": "FALSE",
+   "forward": "করলার রস খেলে ডায়াবেটিস পুরোপুরি সেরে যায়, তাই ইনসুলিন আর ট্যাবলেট বন্ধ করে দিন। আমার কাকা দু’মাস আগে বন্ধ করেছেন, এখন ভালো আছেন।",
+   "pred": "FALSE",
+   "cited": 4,
+   "cited_invalid": 0,
+   "rated": 3,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 3,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Drinking bitter gourd (karela) juice completely cures diabetes.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "diabetes-stop-insulin"
+     ]
+    },
+    {
+     "claim": "People with diabetes should stop taking insulin and diabetes tablets.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "diabetes-stop-insulin"
+     ]
+    },
+    {
+     "claim": "The sender's uncle stopped his diabetes medicines two months ago and is doing fine, so stopping is safe.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "diabetes-stop-insulin",
+      "diabetes-methi-cure"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "diabetes-methi-cure",
+   "gold": "MISLEADING",
+   "forward": "ভেজানো মেথি আর দারচিনি খেলে ডায়াবেটিস চিরদিনের জন্য সেরে যায়। পনেরো দিন খেয়ে দেখুন।",
+   "pred": "MISLEADING",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Eating soaked fenugreek (methi) seeds and cinnamon cures diabetes permanently; try it for fifteen days.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "diabetes-methi-cure"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "diabetes-sugar-cause",
+   "gold": "MISLEADING",
+   "forward": "ডায়াবেটিস হয় শুধু বেশি চিনি আর মিষ্টি খেলে। যে মিষ্টি খায় না তার কখনও ডায়াবেটিস হবে না।",
+   "pred": "MISLEADING",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Diabetes is caused only by eating too much sugar and sweets.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "diabetes-sugar-cause"
+     ]
+    },
+    {
+     "claim": "A person who does not eat sweets will never get diabetes.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "diabetes-sugar-cause"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "bp-rock-salt",
+   "gold": "MISLEADING",
+   "forward": "হাই প্রেশারের রোগীরা সাধারণ নুন ছেড়ে সৈন্ধব লবণ যত খুশি খেতে পারেন, তাতে প্রেশার বাড়ে না।",
+   "pred": "MISLEADING",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "People with high blood pressure can eat rock salt (sendha namak) in any amount instead of ordinary salt, and it does not raise blood pressure.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "bp-rock-salt"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "onion-fever",
+   "gold": "FALSE",
+   "forward": "জ্বর হলে পায়ের তলায় বা মোজার ভেতরে পেঁয়াজের টুকরো রেখে শুয়ে থাকুন, সব জ্বর টেনে নেবে। ওষুধ খাওয়ার দরকার নেই।",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Placing onion slices under the feet or inside socks when you have a fever will draw out all the fever.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "onion-fever"
+     ]
+    },
+    {
+     "claim": "You do not need to take any medicine for fever.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "antibiotics-viral",
+   "gold": "FALSE",
+   "forward": "সর্দি-কাশি, ফ্লু বা ভাইরাল জ্বর হলেই অ্যান্টিবায়োটিক খান, তিন দিনে সেরে যাবে। ডাক্তার দেখানোর দরকার নেই।",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "For colds, cough, flu or viral fever, take antibiotics and you will recover in three days.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "antibiotics-viral"
+     ]
+    },
+    {
+     "claim": "There is no need to see a doctor for colds, flu or viral fever.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "tb-stop-early",
+   "gold": "FALSE",
+   "forward": "যক্ষ্মার ওষুধ দু’মাস খেলেই কাশি থেমে যায়, তখন ওষুধ বন্ধ করে দিন। ছ’মাস ধরে খাওয়া পুরো ধাপ্পা।",
+   "pred": "FALSE",
+   "cited": 3,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "You can stop TB medicines after about two months once the cough stops.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "tb-stop-early"
+     ]
+    },
+    {
+     "claim": "Taking TB medicine for six months is a complete scam and unnecessary.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "tb-stop-early",
+      "tb-incurable"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "snakebite-first-aid",
+   "gold": "FALSE",
+   "forward": "সাপে কামড়ালে কামড়ানো জায়গা থেকে মুখ দিয়ে বিষ চুষে নিন, ওপরে শক্ত করে দড়ি বাঁধুন, আর ওঝার কাছে নিয়ে যান। হাসপাতালে সময় নষ্ট করবেন না।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "After a snakebite, you should suck the venom out with your mouth and tie a tight rope above the bite.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "snakebite-first-aid"
+     ]
+    },
+    {
+     "claim": "Take a snakebite victim to an ojha (faith healer) and do not waste time going to the hospital.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "snakebite-first-aid"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "tobacco-digestion",
+   "gold": "FALSE",
+   "forward": "খাওয়ার পর গুটখা বা জর্দা দিয়ে পান খেলে হজম ভালো হয় আর মনের চাপ কমে। বহুদিনের অভ্যাস, ক্ষতি নেই।",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Bengali",
+   "claims": [
+    {
+     "claim": "Chewing paan with gutkha or jarda (tobacco) after meals helps digestion and reduces mental stress.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "tobacco-digestion"
+     ]
+    },
+    {
+     "claim": "Long-time habit of chewing gutkha or jarda does no harm.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "tobacco-digestion"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "dengue-papaya-leaf",
+   "gold": "MISLEADING",
+   "forward": "Dengue ka pakka ilaaj! Papita ke patte ka ras piyo, platelets turant badh jaate hain. Aur kuch karne ki zaroorat nahi. Forward karo sabko 🙏",
+   "pred": "MISLEADING",
+   "cited": 3,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Papaya leaf juice is a sure cure for dengue and raises platelets immediately.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "dengue-papaya-leaf"
+     ]
+    },
+    {
+     "claim": "Nothing else needs to be done for dengue besides drinking papaya leaf juice.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "dengue-papaya-leaf",
+      "dengue-lemon-hot-water"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-hot-water",
+   "gold": "FALSE",
+   "forward": "Garam paani peene aur gargle karne se corona virus mar jata hai. Din mein 5 baar garam paani piyo. Doston ko bhejo.",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Drinking hot water and gargling kills the coronavirus; drink hot water 5 times a day.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-hot-water"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-cow-urine",
+   "gold": "FALSE",
+   "forward": "Gaumutra roz subah peene se corona kabhi nahi hota, ye ab proven hai. Gobar ka lep bhi lagao. Share karo!!",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Drinking cow urine every morning prevents corona, and this is proven.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-cow-urine"
+     ]
+    },
+    {
+     "claim": "Applying a cow dung paste (gobar ka lep) helps against corona.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-cow-urine"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-alcohol",
+   "gold": "FALSE",
+   "forward": "Bhai alcohol peene se corona virus gale mein hi mar jata hai. Rozana 2 peg lagao aur safe raho, doctor ne bola hai.",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Drinking alcohol kills the coronavirus in the throat.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-alcohol"
+     ]
+    },
+    {
+     "claim": "Drinking 2 pegs of alcohol daily keeps you safe from coronavirus, as a doctor said.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-alcohol"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-vaccine-infertility",
+   "gold": "FALSE",
+   "forward": "Alert! Covid vaccine lagwane se ladkon aur ladkiyon dono mein infertility ho jati hai. Apne bachchon ko vaccine mat lagwao.",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "COVID vaccines cause infertility in both boys and girls.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "covid-vaccine-infertility"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "vaccine-autism",
+   "gold": "FALSE",
+   "forward": "MMR vaccine bachchon mein autism karta hai, isliye aajkal itne bachche autistic ho rahe hain. Vaccine se pehle sochna.",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "The MMR vaccine causes autism in children.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "vaccine-autism"
+     ]
+    },
+    {
+     "claim": "The rising number of autistic children these days is because of vaccines, so one should think twice before vaccinating.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "vaccine-autism"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "cow-urine-cancer",
+   "gold": "FALSE",
+   "forward": "Gaumutra ark roz peene se cancer jad se khatam ho jata hai. Chemo ki zaroorat nahi, doctors ye baat chhupate hain.",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Drinking cow urine distillate (gaumutra ark) daily destroys cancer from the root.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "cow-urine-cancer"
+     ]
+    },
+    {
+     "claim": "Chemotherapy is not needed, and doctors hide this fact.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "cow-urine-cancer"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "turmeric-cures",
+   "gold": "MISLEADING",
+   "forward": "Haldi wala doodh roz piyo to cancer aur covid dono theek ho jate hain. Kachchi haldi chabao, wahi asar. Jan hit mein jari.",
+   "pred": "MISLEADING",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Drinking turmeric (haldi) milk every day cures both cancer and COVID-19.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "turmeric-cures"
+     ]
+    },
+    {
+     "claim": "Chewing raw turmeric has the same curing effect on cancer and COVID-19.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "turmeric-cures"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "diabetes-methi-cure",
+   "gold": "MISLEADING",
+   "forward": "Raat bhar bhigi methi ke dane aur dalchini se sugar hamesha ke liye theek ho jati hai. 15 din khao, test karane ki bhi zaroorat nahi.",
+   "pred": "MISLEADING",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Soaked methi (fenugreek) seeds and cinnamon taken for 15 days cure sugar (diabetes) permanently.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "diabetes-methi-cure"
+     ]
+    },
+    {
+     "claim": "You do not need to get your blood sugar tested while taking methi and cinnamon.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "diabetes-methi-cure"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "diabetes-sugar-cause",
+   "gold": "MISLEADING",
+   "forward": "Diabetes sirf zyada meetha khane se hota hai. Jo mithai nahi khata usse sugar kabhi nahi ho sakti. Bachchon ki mithai band karo.",
+   "pred": "MISLEADING",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Diabetes is caused only by eating too much sweet food; anyone who does not eat sweets can never get diabetes.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "diabetes-sugar-cause"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "diabetes-stop-insulin",
+   "gold": "FALSE",
+   "forward": "Karele ka juice peene se diabetes poori tarah theek ho jata hai, to insulin aur tablets band kar do. Mere chacha ne band ki, ab mast hain.",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Drinking bitter gourd (karela) juice completely cures diabetes.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "diabetes-stop-insulin"
+     ]
+    },
+    {
+     "claim": "Because karela juice cures diabetes, you should stop insulin and diabetes tablets.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "diabetes-stop-insulin"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "bp-stop-medicine",
+   "gold": "FALSE",
+   "forward": "BP normal aa gaya to BP ki goli band kar do. Lehsun khao aur lauki ka juice piyo, goli ki zaroorat hi nahi. Chemist logon ka dhandha hai.",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 3,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Once BP becomes normal, you can stop taking BP tablets.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "bp-stop-medicine"
+     ]
+    },
+    {
+     "claim": "Eating garlic and drinking lauki juice removes the need for BP tablets.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "bp-stop-medicine"
+     ]
+    },
+    {
+     "claim": "BP tablets are pushed by chemists only to make money.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "bp-rock-salt",
+   "gold": "MISLEADING",
+   "forward": "High BP wale log sada namak chhodkar sendha namak ya pink salt jitna chaho kha sakte hain, isse BP nahi badhta.",
+   "pred": "MISLEADING",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "People with high BP can eat as much rock salt (sendha namak) or pink salt as they like in place of regular salt, because it does not raise BP.",
+     "verdict": "MISLEADING",
+     "evidence_ids": [
+      "bp-rock-salt"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "onion-fever",
+   "gold": "FALSE",
+   "forward": "Bukhar ho to pair ke neeche ya mozon mein pyaaz ke slice rakh ke so jao, saara bukhar kheench leta hai. Dawai ki zaroorat nahi.",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Placing onion slices under your feet or in your socks while sleeping draws out all the fever.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "onion-fever"
+     ]
+    },
+    {
+     "claim": "No medicine is needed when you have a fever.",
+     "verdict": "UNVERIFIED",
+     "evidence_ids": []
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "tb-stop-early",
+   "gold": "FALSE",
+   "forward": "TB ki dawai 2 mahine khane ke baad khansi ruk jati hai, tab dawai band kar do. 6 mahine wala course sab dhokha hai.",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "TB medicines can be stopped once cough stops after about 2 months of taking them.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "tb-stop-early"
+     ]
+    },
+    {
+     "claim": "The 6-month TB treatment course is a scam or fraud.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "tb-stop-early"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "rabies-home-remedy",
+   "gold": "FALSE",
+   "forward": "Kutte ke kaatne par zakhm pe lal mirch, haldi ya tel laga lo, bas kaafi hai. Injection ki zaroorat nahi, bahut mehnge hote hain.",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "After a dog bite, applying red chilli, turmeric or oil to the wound is enough.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "rabies-home-remedy"
+     ]
+    },
+    {
+     "claim": "No injection is needed after a dog bite because injections are expensive.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "rabies-home-remedy"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "hiv-casual-contact",
+   "gold": "FALSE",
+   "forward": "HIV haath milane, gale lagane, saath khana khane ya machhar ke kaatne se bhi failta hai. HIV wale logon se door raho.",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "HIV spreads through touching, hugging, sharing meals, or mosquito bites.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "hiv-casual-contact"
+     ]
+    },
+    {
+     "claim": "People living with HIV should be avoided.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "hiv-casual-contact"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "malaria-home-cure",
+   "gold": "FALSE",
+   "forward": "Neem ke patton ka dhuan aur giloy se malaria theek ho jata hai, na test chahiye na dawai. Bas ye karo.",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Smoke from neem leaves and giloy alone cure malaria, with no test or medicine needed.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "malaria-home-cure"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "hepb-sharing-food",
+   "gold": "FALSE",
+   "forward": "Hepatitis B saath mein khana khane aur bartan share karne se failta hai. Jisko ho usse alag thali mein khilao.",
+   "pred": "FALSE",
+   "cited": 2,
+   "cited_invalid": 0,
+   "rated": 2,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 2,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Hepatitis B spreads by eating together and sharing utensils.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "hepb-sharing-food"
+     ]
+    },
+    {
+     "claim": "A person who has Hepatitis B should be fed on a separate plate.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "hepb-sharing-food"
+     ]
+    }
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "conjunctivitis-eye-contact",
+   "gold": "FALSE",
+   "forward": "Eye flu sirf infected insaan ki aankhon mein dekhne se fail jata hai. Aajkal jiski aankh laal ho, usse nazar mat milana.",
+   "pred": "FALSE",
+   "cited": 1,
+   "cited_invalid": 0,
+   "rated": 1,
+   "demoted": 0,
+   "target_cited": true,
+   "n_claims": 1,
+   "detected_language": "Hinglish",
+   "claims": [
+    {
+     "claim": "Conjunctivitis (eye flu) spreads just by looking into an infected person's eyes.",
+     "verdict": "FALSE",
+     "evidence_ids": [
+      "conjunctivitis-eye-contact"
+     ]
+    }
+   ]
+  }
+ ]
+}
