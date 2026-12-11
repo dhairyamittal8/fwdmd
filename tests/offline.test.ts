@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { offlineCheck, detectLanguage, redFlagFor, type OfflineEvidence } from "../lib/offline.ts";
+import { offlineCheck, scoreAll, detectLanguage, redFlagFor, type OfflineEvidence } from "../lib/offline.ts";
 
 const read = (p: string) => JSON.parse(readFileSync(new URL(p, import.meta.url), "utf8"));
 const evidence: OfflineEvidence[] = read("../data/evidence.json");
@@ -106,6 +106,15 @@ test("a plural and its Hindi singular count as one word: kiwi forward is not out
   // Regression: "platelets" used to match both the English keyword and the Devanagari alias "प्लेटलेट", giving
   // three unrelated dengue entries a doubled vote that beat the distinctive word "kiwi".
   assert.deepEqual(ids("dengue mein kiwi khao, platelets badh jayenge, dawa mat lena").slice(0, 1), ["dengue-kiwi"]);
+});
+
+test("two spellings one letter apart count as one word: 'antibiotic' gives one vote, not two", () => {
+  // Regression: "antibiotic" (skeleton ntbtk) also matched the Devanagari keyword एंटीबायोटिक (ntbytk) through the
+  // one-slip rule, so one word scored twice and "coconut oil acts as an antibiotic and prevents dengue" (real claims
+  // set 6) was answered with the antibiotics entry.
+  const s = scoreAll("Coconut oil acts as an antibiotic and prevents dengue", evidence, aliases).find((x) => x.id === "antibiotics-viral")!;
+  assert.equal(s.matched.length, 1);
+  assert.equal(check("Coconut oil acts as an antibiotic and prevents dengue").claims[0].verdict, "UNVERIFIED");
 });
 
 test("an entry is only used when the forward names what its myth is about", () => {
