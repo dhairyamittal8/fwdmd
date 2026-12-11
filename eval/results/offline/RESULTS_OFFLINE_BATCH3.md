@@ -1,6 +1,6 @@
 [HELD-OUT set "batch3"] # Offline (no-AI) checker evaluation, v2: pack keywords + data/offline-aliases.json
 
-`lib/offline.ts`: deterministic multilingual keyword retrieval over the 108-entry evidence pack. No model, no network, no cost. Evaluated on 27 forwards (held-out: written after the aliases were frozen, in colloquial wording). Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 12:30 UTC.
+`lib/offline.ts`: deterministic multilingual keyword retrieval over the 111-entry evidence pack. No model, no network, no cost. Evaluated on 27 forwards (held-out: written after the aliases were frozen, in colloquial wording). Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 12:47 UTC.
 
 ## Matching the right entry (27 forwards)
 

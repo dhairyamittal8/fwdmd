@@ -106,5 +106,8 @@
 {"lang":"Bengali","id":"eyes-tv-dim-light","text":"কম আলোয় পড়লে চোখ চিরকালের মতো নষ্ট হয়ে যায়, বাচ্চাকে কখনো পড়তে দেবেন না"},
 {"lang":"Hinglish","id":"knuckle-cracking-arthritis","text":"Ungli chatkane wale bacchon ko budhape mein gathiya pakka hota hai, aaj hi rok do"},
 {"lang":"Hindi","id":"cough-syrup-babies","text":"छोटे बच्चे की खांसी में दुकान से कोई भी कफ सिरप ले आइए, डॉक्टर की कोई जरूरत नहीं"},
-{"lang":"Bengali","id":"glasses-weaken-eyes","text":"ছোট থেকে চশমা ধরালে চোখ চশমার উপর নির্ভর হয়ে পড়ে, তাই খুলে রাখুন"}
+{"lang":"Bengali","id":"glasses-weaken-eyes","text":"ছোট থেকে চশমা ধরালে চোখ চশমার উপর নির্ভর হয়ে পড়ে, তাই খুলে রাখুন"},
+{"lang":"Hinglish","id":"dengue-home-repellent","text":"Bas ghutno ke neeche nariyal tel laga lo, dengue wala machhar upar nahi udta, kabhi nahi katega."},
+{"lang":"Hindi","id":"covid-home-cure","text":"रोज़ सोंठ और काली मिर्च का काढ़ा पीजिए, कोरोना वायरस शरीर में टिक ही नहीं पाएगा।"},
+{"lang":"Bengali","id":"cold-cough-instant-cure","text":"রাতে এক চামচ হলুদ আর আদা খেয়ে শুয়ে পড়ুন, সকালের মধ্যে সর্দি-কাশি পুরো গায়েব।"}
 ]

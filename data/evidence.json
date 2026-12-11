@@ -1294,5 +1294,41 @@
     "source_title": "AAO: Eye health myths",
     "source_url": "https://www.aao.org/eye-health/tips-prevention/five-vision-myths",
     "url_confidence": "high"
+  },
+  {
+    "id": "dengue-home-repellent",
+    "myth": "A home trick (coconut oil on the legs, a lemon with cloves, camphor, neem or tulsi) keeps dengue mosquitoes away and prevents dengue.",
+    "keywords": ["dengue", "mosquito", "mosquitoes", "machhar", "coconut oil", "nariyal tel", "clove", "cloves", "laung", "lemon", "nimbu", "camphor", "kapoor", "neem", "tulsi", "knee", "knees", "ghutne", "repel", "away", "door", "bhagao", "डेंगू", "मच्छर", "नारियल तेल", "नारियल का तेल", "लौंग", "नींबू", "कपूर", "नीम", "तुलसी", "घुटने", "दूर", "भगाएं", "भगाने", "ডেঙ্গু", "মশা", "নারকেল তেল", "লবঙ্গ", "লেবু", "কর্পূর", "নিম", "তুলসী", "হাঁটু", "দূরে", "তাড়াতে"],
+    "anchors": ["dengue", "mosquito", "mosquitoes", "machhar", "machchhar", "macchar", "repel", "repels", "repellent", "डेंगू", "मच्छर", "मच्छरों", "মশা", "ডেঙ্গু"],
+    "verdict": "MISLEADING",
+    "fact": "WHO says the mosquitoes that spread dengue bite during the day. It recommends clothes that cover as much of the body as possible, mosquito nets (ideally treated with repellent) when sleeping in the day, window screens, repellents containing DEET, Picaridin or IR3535, and coils or vaporizers. Home tricks like these are not on that list. Cover, empty and clean water storage containers every week so the mosquitoes can't breed.",
+    "source_org": "WHO",
+    "source_title": "WHO: Dengue and severe dengue",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+    "url_confidence": "high"
+  },
+  {
+    "id": "covid-home-cure",
+    "myth": "A home remedy (black pepper, dry ginger, honey, a kadha, chiku or another food or herb) cures or prevents COVID-19.",
+    "keywords": ["covid", "corona", "coronavirus", "black pepper", "kali mirch", "pepper", "ginger", "adrak", "sonth", "dry ginger", "honey", "shahad", "kadha", "chiku", "home remedy", "gharelu", "cure", "cures", "ilaj", "prevent", "bachav", "कोरोना", "कोविड", "काली मिर्च", "मिर्च", "अदरक", "सोंठ", "शहद", "काढ़ा", "चीकू", "घरेलू", "इलाज", "ठीक", "बचाव", "করোনা", "কোভিড", "গোলমরিচ", "আদা", "শুকনো আদা", "মধু", "পাঁচন", "সবেদা", "ঘরোয়া", "চিকিৎসা", "সেরে"],
+    "anchors": ["covid", "covid-19", "corona", "coronavirus", "omicron", "कोरोना", "कोविड", "ओमिक्रॉन", "করোনা", "কোভিড", "ওমিক্রন"],
+    "verdict": "FALSE",
+    "fact": "WHO says hot peppers in your food cannot prevent or cure COVID-19, and vitamin and mineral supplements cannot cure it either. If you have symptoms, call your doctor or a COVID-19 helpline for advice, and stay home while you are unwell.",
+    "source_org": "WHO",
+    "source_title": "WHO: Coronavirus disease (COVID-19) advice for the public: Mythbusters",
+    "source_url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019/advice-for-public/myth-busters",
+    "url_confidence": "high"
+  },
+  {
+    "id": "cold-cough-instant-cure",
+    "myth": "A home remedy or drink (ginger, turmeric, a shot of rum or brandy, or a kadha) cures a cold and cough overnight or in one go.",
+    "keywords": ["cold", "cough", "zukam", "jukam", "khansi", "ginger", "adrak", "turmeric", "haldi", "rum", "brandy", "kadha", "overnight", "instantly", "one dose", "raat bhar", "ek din", "turant", "सर्दी", "जुकाम", "ज़ुकाम", "खांसी", "खाँसी", "अदरक", "हल्दी", "रम", "ब्रांडी", "काढ़ा", "रात भर", "एक रात", "तुरंत", "एक बार", "সর্দি", "কাশি", "আদা", "হলুদ", "রাম", "ব্র্যান্ডি", "পাঁচন", "এক রাতে", "সঙ্গে সঙ্গে", "একবারেই"],
+    "anchors": ["cold", "colds", "cough", "zukam", "jukam", "khansi", "khaansi", "sardi", "सर्दी", "जुकाम", "ज़ुकाम", "खांसी", "खाँसी", "सर्दी-जुकाम", "সর্দি", "কাশি", "সর্দি-কাশি"],
+    "verdict": "MISLEADING",
+    "fact": "The NHS says you should begin to feel better from a cold in about 1 to 2 weeks. Rest, drink plenty of fluids, and a hot lemon and honey drink, salt-water gargles or steam can ease the symptoms. Antibiotics don't help colds, and honey should not be given to babies under 1. See a doctor if a high temperature lasts more than 3 days, symptoms don't improve after 10 days, a cough lasts more than 3 weeks, or there is breathlessness or chest pain.",
+    "source_org": "NHS",
+    "source_title": "NHS: Common cold",
+    "source_url": "https://www.nhs.uk/conditions/common-cold/",
+    "url_confidence": "high"
   }
 ]

@@ -1512,6 +1512,48 @@
     "myth": "Chashma pehenne se aankhen aur kamzor hoti hain aur number badhta jaata hai, isliye na pehenna hi behtar hai.",
     "fact": "American Academy of Ophthalmology kehti hai ki chashma pehenne se aapki nazar kharaab nahi hoti. Aankh ke doctor ka diya chashma pehnein."
    }
+  },
+  "dengue-home-repellent": {
+   "Hindi": {
+    "myth": "नारियल तेल पैरों पर लगाने, लौंग लगे नींबू, कपूर, नीम या तुलसी जैसे घरेलू नुस्खों से डेंगू के मच्छर दूर रहते हैं और डेंगू नहीं होता।",
+    "fact": "WHO के मुताबिक डेंगू फैलाने वाले मच्छर दिन में काटते हैं। वह सलाह देता है: शरीर को ज़्यादा से ज़्यादा ढकने वाले कपड़े, दिन में सोते समय मच्छरदानी (हो सके तो रिपेलेंट लगी), खिड़कियों पर जाली, DEET, Picaridin या IR3535 वाले रिपेलेंट, और कॉइल या वेपोराइज़र। ऐसे घरेलू नुस्खे इस सूची में नहीं हैं। पानी जमा करने वाले बर्तनों को हर हफ़्ते ढकें, खाली करें और साफ़ करें ताकि मच्छर पनप न सकें।"
+   },
+   "Bengali": {
+    "myth": "পায়ে নারকেল তেল, লবঙ্গ গাঁথা লেবু, কর্পূর, নিম বা তুলসীর মতো ঘরোয়া টোটকায় ডেঙ্গুর মশা দূরে থাকে আর ডেঙ্গু হয় না।",
+    "fact": "WHO বলছে ডেঙ্গু ছড়ানো মশা দিনের বেলায় কামড়ায়। তাদের পরামর্শ: শরীর যতটা সম্ভব ঢাকা পোশাক, দিনে ঘুমোলে মশারি (সম্ভব হলে রিপেলেন্ট মাখানো), জানলায় জাল, DEET, Picaridin বা IR3535 আছে এমন রিপেলেন্ট, আর কয়েল বা ভেপোরাইজার। এই ধরনের ঘরোয়া টোটকা সেই তালিকায় নেই। জল জমিয়ে রাখার পাত্র প্রতি সপ্তাহে ঢেকে রাখুন, খালি করুন ও পরিষ্কার করুন, যাতে মশা জন্মাতে না পারে।"
+   },
+   "Hinglish": {
+    "myth": "Pairon par nariyal tel, laung wala nimbu, kapoor, neem ya tulsi jaise gharelu nuskhe dengue ke machhar door rakhte hain aur dengue nahi hota.",
+    "fact": "WHO kehta hai dengue failane wale machhar din mein kaatte hain. Uski salah: aise kapde jo sharir ko zyada se zyada dhakein, din mein sote waqt machhardani (ho sake toh repellent lagi), khidkiyon par jaali, DEET, Picaridin ya IR3535 wale repellent, aur coil ya vaporizer. Aise gharelu nuskhe is list mein nahi hain. Paani jama karne wale bartan har hafte dhakein, khaali karein aur saaf karein taaki machhar na panpein."
+   }
+  },
+  "covid-home-cure": {
+   "Hindi": {
+    "myth": "काली मिर्च, सोंठ, शहद, काढ़ा, चीकू या कोई और घरेलू चीज़ COVID-19 को ठीक कर देती है या उससे बचाती है।",
+    "fact": "WHO कहता है कि खाने में तीखी मिर्च COVID-19 से न बचाती है न उसे ठीक करती है, और विटामिन या मिनरल सप्लीमेंट भी उसे ठीक नहीं करते। लक्षण हों तो अपने डॉक्टर या COVID-19 हेल्पलाइन से सलाह लें, और बीमार रहने तक घर पर रहें।"
+   },
+   "Bengali": {
+    "myth": "গোলমরিচ, শুকনো আদা, মধু, পাঁচন, সবেদা বা অন্য কোনো ঘরোয়া জিনিস COVID-19 সারিয়ে দেয় বা তা থেকে বাঁচায়।",
+    "fact": "WHO বলছে খাবারে ঝাল লঙ্কা COVID-19 থেকে বাঁচায় না, সারায়ও না, আর ভিটামিন বা মিনারেল সাপ্লিমেন্টও তা সারায় না। উপসর্গ থাকলে আপনার ডাক্তার বা COVID-19 হেল্পলাইনে ফোন করে পরামর্শ নিন, আর অসুস্থ থাকা পর্যন্ত বাড়িতে থাকুন।"
+   },
+   "Hinglish": {
+    "myth": "Kali mirch, sonth, shahad, kadha, chiku ya koi aur gharelu cheez COVID-19 ko theek kar deti hai ya usse bachati hai.",
+    "fact": "WHO kehta hai ki khane mein teekhi mirch COVID-19 se na bachati hai na use theek karti hai, aur vitamin ya mineral supplement bhi use theek nahi karte. Lakshan hon toh apne doctor ya COVID-19 helpline se salah lein, aur beemar rehne tak ghar par rahein."
+   }
+  },
+  "cold-cough-instant-cure": {
+   "Hindi": {
+    "myth": "अदरक, हल्दी, एक पेग रम या ब्रांडी, या कोई काढ़ा सर्दी-खांसी को रात भर में या एक ही बार में ठीक कर देता है।",
+    "fact": "NHS के मुताबिक सर्दी-जुकाम में लगभग 1 से 2 हफ़्ते में आराम आने लगता है। आराम करें, खूब पानी और तरल लें, और गरम नींबू-शहद का पेय, नमक के पानी के गरारे या भाप लक्षणों में राहत दे सकते हैं। एंटीबायोटिक सर्दी में काम नहीं करते, और 1 साल से छोटे बच्चे को शहद न दें। डॉक्टर को दिखाएँ अगर तेज़ बुखार 3 दिन से ज़्यादा रहे, 10 दिन बाद भी लक्षण न सुधरें, खांसी 3 हफ़्ते से ज़्यादा चले, या सांस फूले या सीने में दर्द हो।"
+   },
+   "Bengali": {
+    "myth": "আদা, হলুদ, এক পেগ রাম বা ব্র্যান্ডি, বা কোনো পাঁচন সর্দি-কাশি এক রাতে বা একবারেই সারিয়ে দেয়।",
+    "fact": "NHS বলছে সর্দি হলে মোটামুটি 1 থেকে 2 সপ্তাহে ভালো লাগতে শুরু করে। বিশ্রাম নিন, প্রচুর জল ও তরল খান, আর গরম লেবু-মধুর পানীয়, নুন জলে গার্গল বা ভাপ উপসর্গে আরাম দিতে পারে। অ্যান্টিবায়োটিক সর্দিতে কাজ করে না, আর 1 বছরের কম বয়সী শিশুকে মধু দেবেন না। ডাক্তার দেখান যদি বেশি জ্বর 3 দিনের বেশি থাকে, 10 দিন পরেও উপসর্গ না কমে, কাশি 3 সপ্তাহের বেশি চলে, বা শ্বাসকষ্ট বা বুকে ব্যথা হয়।"
+   },
+   "Hinglish": {
+    "myth": "Adrak, haldi, ek peg rum ya brandy, ya koi kadha sardi-khansi ko raat bhar mein ya ek hi baar mein theek kar deta hai.",
+    "fact": "NHS ke mutabik sardi-zukam mein lagbhag 1 se 2 hafte mein aaram aane lagta hai. Aaram karein, khoob paani aur liquid lein, aur garam nimbu-shahad ka drink, namak ke paani ke garare ya bhaap lakshanon mein rahat de sakte hain. Antibiotic sardi mein kaam nahi karte, aur 1 saal se chhote bachche ko shahad na dein. Doctor ko dikhayein agar tez bukhar 3 din se zyada rahe, 10 din baad bhi lakshan na sudhrein, khansi 3 hafte se zyada chale, ya saans phoole ya seene mein dard ho."
+   }
   }
  }
 }

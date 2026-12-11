@@ -1,0 +1,47 @@
+[
+ {
+  "lang": "Hindi",
+  "id": "dengue-home-repellent",
+  "text": "एक नींबू में चार-पाँच लौंग गाड़कर कमरे में रख दीजिए, डेंगू का एक भी मच्छर पास नहीं आएगा।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "dengue-home-repellent",
+  "text": "বাচ্চার হাঁটুর নিচে নারকেল তেল মাখিয়ে দিন, ডেঙ্গুর মশা আর কামড়াবে না।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "dengue-home-repellent",
+  "text": "Kamre mein kapoor jala do aur tulsi ka paudha rakho, dengue ke machhar door bhag jaate hain."
+ },
+ {
+  "lang": "Hindi",
+  "id": "covid-home-cure",
+  "text": "कोरोना से बचना है तो चीकू खाइए, इसमें ऐसा तत्व है जो वायरस को खत्म कर देता है।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "covid-home-cure",
+  "text": "গোলমরিচ গুঁড়ো মধুর সঙ্গে খেলে করোনা ভাইরাস সেরে যায়, ডাক্তার দেখানোর দরকার নেই।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "covid-home-cure",
+  "text": "Omicron ka gharelu ilaj: adrak, shahad aur kali mirch ka kadha, do din mein corona khatam."
+ },
+ {
+  "lang": "Hindi",
+  "id": "cold-cough-instant-cure",
+  "text": "सर्दी-जुकाम हो तो सोने से पहले गरम पानी में एक पेग ब्रांडी लीजिए, सुबह तक सब ठीक।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "cold-cough-instant-cure",
+  "text": "এক চামচ আদার রস আর হলুদ একবারেই খেলে কাশি সঙ্গে সঙ্গে থেমে যায়।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "cold-cough-instant-cure",
+  "text": "Khansi aur zukam ka turant ilaj, haldi wala kadha ek baar piyo aur chutki mein aaram."
+ }
+]

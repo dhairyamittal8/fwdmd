@@ -114,7 +114,15 @@ test("two spellings one letter apart count as one word: 'antibiotic' gives one v
   // set 6) was answered with the antibiotics entry.
   const s = scoreAll("Coconut oil acts as an antibiotic and prevents dengue", evidence, aliases).find((x) => x.id === "antibiotics-viral")!;
   assert.equal(s.matched.length, 1);
-  assert.equal(check("Coconut oil acts as an antibiotic and prevents dengue").claims[0].verdict, "UNVERIFIED");
+  // Since batch 4 the dengue home-repellent entry answers this claim; it must never be the antibiotics entry.
+  assert.notDeepEqual(ids("Coconut oil acts as an antibiotic and prevents dengue").slice(0, 1), ["antibiotics-viral"]);
+  assert.deepEqual(ids("Coconut oil acts as an antibiotic and prevents dengue").slice(0, 1), ["dengue-home-repellent"]);
+});
+
+test("a coconut-oil cancer claim does not pull in the dengue repellent entry", () => {
+  // Real claim (set 5): coconut oil is a dengue-repellent keyword, but the entry needs the forward to mention dengue or
+  // mosquitoes before it can be used.
+  assert.ok(!ids("हर दिन गर्म नींबू पानी, ऑर्गेनिक नारियल तेल पीने और चीनी बंद करने से कैंसर ठीक हो जाता है").includes("dengue-home-repellent"));
 });
 
 test("an entry is only used when the forward names what its myth is about", () => {

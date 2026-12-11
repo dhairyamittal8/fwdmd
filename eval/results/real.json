@@ -4,52 +4,52 @@
     {
       "set": "Set 1 (used while tuning)",
       "covered": {
-        "right entry": 16,
+        "right entry": 19,
         "held back": 10,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 8,
+        "held back": 5,
         "wrong entry": 0
       }
     },
     {
       "set": "Set 2 (used to pick new entries)",
       "covered": {
-        "right entry": 12,
-        "held back": 4,
-        "wrong entry": 0
-      },
-      "uncovered": {
-        "right entry": 0,
-        "held back": 6,
-        "wrong entry": 0
-      }
-    },
-    {
-      "set": "Set 3 (collected after the last change)",
-      "covered": {
-        "right entry": 7,
-        "held back": 2,
-        "wrong entry": 2
-      },
-      "uncovered": {
-        "right entry": 0,
-        "held back": 12,
-        "wrong entry": 0
-      }
-    },
-    {
-      "set": "Set 4 (Hindi, showed the gap fixed next)",
-      "covered": {
-        "right entry": 2,
+        "right entry": 13,
         "held back": 4,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
         "held back": 5,
+        "wrong entry": 0
+      }
+    },
+    {
+      "set": "Set 3 (collected after the last change)",
+      "covered": {
+        "right entry": 9,
+        "held back": 2,
+        "wrong entry": 2
+      },
+      "uncovered": {
+        "right entry": 0,
+        "held back": 10,
+        "wrong entry": 0
+      }
+    },
+    {
+      "set": "Set 4 (Hindi, showed the gap fixed next)",
+      "covered": {
+        "right entry": 5,
+        "held back": 3,
+        "wrong entry": 0
+      },
+      "uncovered": {
+        "right entry": 0,
+        "held back": 3,
         "wrong entry": 0
       }
     },
@@ -69,14 +69,14 @@
     {
       "set": "Set 6 (clean test after the everyday words)",
       "covered": {
-        "right entry": 9,
+        "right entry": 12,
         "held back": 6,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 19,
-        "wrong entry": 1
+        "held back": 17,
+        "wrong entry": 0
       }
     }
   ]

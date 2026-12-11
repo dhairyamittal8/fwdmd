@@ -167,5 +167,8 @@
 {"lang":"Bengali","id":"eyes-tv-dim-light","text":"অনেকক্ষণ স্ক্রিন দেখলে মাঝে মাঝে বিরতি নিন, চোখ ক্লান্ত কম হবে"},
 {"lang":"Hinglish","id":"knuckle-cracking-arthritis","text":"Ungliyan chatkane se gathiya hone ka khatra shayad nahi badhta, jodon mein dard ho toh doctor ko dikhao"},
 {"lang":"Hindi","id":"cough-syrup-babies","text":"दो साल से छोटे बच्चे को खांसी का सिरप डॉक्टर की सलाह के बिना मत दीजिए"},
-{"lang":"Bengali","id":"glasses-weaken-eyes","text":"চোখের ডাক্তার যে চশমা দিয়েছেন সেটা নিয়মিত পরুন, এতে চোখ খারাপ হয় না"}
+{"lang":"Bengali","id":"glasses-weaken-eyes","text":"চোখের ডাক্তার যে চশমা দিয়েছেন সেটা নিয়মিত পরুন, এতে চোখ খারাপ হয় না"},
+{"lang":"Bengali","id":"dengue-home-repellent","text":"দিনের বেলায় ডেঙ্গুর মশা কামড়ায়, তাই ফুলহাতা জামা পরুন আর DEET দেওয়া রিপেলেন্ট লাগান।"},
+{"lang":"Hinglish","id":"covid-home-cure","text":"Corona ke lakshan hon toh helpline pe call karo aur theek hone tak ghar pe raho, mirch-masale se kuch nahi hoga."},
+{"lang":"Hindi","id":"cold-cough-instant-cure","text":"जुकाम में आराम करें और खूब पानी पिएँ, यह एक-दो हफ़्ते में अपने आप ठीक होता है; एंटीबायोटिक की ज़रूरत नहीं।"}
 ]
