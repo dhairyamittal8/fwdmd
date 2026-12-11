@@ -67,7 +67,7 @@ flowchart LR
 npm install
 cp .env.example .env.local   # then pick one option below
 npm run dev                  # http://localhost:3000
-npm test                     # 75 tests, no network
+npm test                     # 76 tests, no network
 ```
 
 Pick how answers are produced. The app tries each configured provider in order (Claude, then Gemini), skips one that just failed for a few minutes, and finally falls back to quick mode, so a bad key or an empty balance never takes the site down:
@@ -131,9 +131,10 @@ correct, just less direct). Details: [`eval/polarity/`](eval/polarity/).
 Each evidence entry also lists what its myth is about (dengue, diabetes, hookah, and so on), and quick mode only uses an
 entry when the forward names one of those. On a clean set of 23 real viral claims taken from published fact-checks after
 the last change to the pack, quick mode answered 2 with a fact that didn't fit, answered 6 of the 8 the pack covers
-correctly, and held back on 14 of the 15 it doesn't cover. On a clean Hindi set of 11 claims it answered none wrongly,
-but it also held back on all 5 that the pack covers: in Hindi, the newer entries are found through a single topic word,
-which is below the Hindi safety cutoff. AI mode answers those. The two earlier sets were used to tune the pack, so their
+correctly, and held back on 14 of the 15 it doesn't cover. A fresh Hindi set of 11 claims showed a gap: no wrong
+answers, but all 5 claims the pack covers were held back, because Hindi lacked the generic words English matches on
+(cure, juice, tea). Adding Hindi and Bengali versions of those words lifted that to 2 of 5, still with no wrong answers,
+and left every other result unchanged. AI mode answers the rest. The two earlier sets were used to tune the pack, so their
 scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp

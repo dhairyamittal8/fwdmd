@@ -41,10 +41,10 @@
       }
     },
     {
-      "set": "Set 4 (Hindi, collected after the last change)",
+      "set": "Set 4 (Hindi, showed the gap fixed next)",
       "covered": {
-        "right entry": 0,
-        "held back": 5,
+        "right entry": 2,
+        "held back": 3,
         "wrong entry": 0
       },
       "uncovered": {
