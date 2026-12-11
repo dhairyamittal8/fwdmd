@@ -159,3 +159,24 @@ test("an anchor with a number in it needs the number (\"70 बीमारिय
   const cureAll = scoreAll("इस तेल से 70 बीमारियाँ ठीक होती हैं", evidence, aliases);
   assert.equal(cureAll[0].id, "cure-all-remedy");
 });
+
+test("keyword parity: an entry that names a concept in one language has it in all of them", () => {
+  const { concepts } = read("../data/keyword-parity.json") as { concepts: { en: string[]; hi: string[]; bn: string[] }[] };
+  for (const e of evidence) {
+    const have = new Set([...e.keywords, ...(aliases[e.id] ?? [])].map((w) => w.toLowerCase()));
+    for (const c of concepts) {
+      const forms = [...c.en, ...c.hi, ...c.bn];
+      if (forms.some((f) => have.has(f.toLowerCase()))) {
+        for (const f of forms) assert.ok(have.has(f.toLowerCase()), `${e.id} lacks "${f}" (run scripts/keyword_parity.py)`);
+      }
+    }
+  }
+});
+
+test("keyword parity: an English ingredient name reaches an entry written with its Hindi name", () => {
+  assert.deepEqual(ids("Fenugreek water every morning cures cholesterol"), ["cholesterol-quick-cure"]);
+});
+
+test("keyword parity leaves generic symptoms out: a cold-and-cough claim does not cite the antibiotics entry", () => {
+  assert.ok(!ids("Cold and cough home remedies cure the symptoms in one use").includes("antibiotics-viral"));
+});

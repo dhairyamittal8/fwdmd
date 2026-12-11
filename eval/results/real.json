@@ -4,8 +4,8 @@
     {
       "set": "Set 1 (used while tuning)",
       "covered": {
-        "right entry": 19,
-        "held back": 12,
+        "right entry": 20,
+        "held back": 11,
         "wrong entry": 0
       },
       "uncovered": {
@@ -93,10 +93,10 @@
       }
     },
     {
-      "set": "Set 8 (clean test after batch 6)",
+      "set": "Set 8 (clean test after batch 6, then used to check keyword parity)",
       "covered": {
-        "right entry": 8,
-        "held back": 9,
+        "right entry": 10,
+        "held back": 7,
         "wrong entry": 0
       },
       "uncovered": {
