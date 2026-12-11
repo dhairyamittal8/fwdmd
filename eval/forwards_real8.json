@@ -163,7 +163,10 @@
  {
   "lang": "Hindi",
   "text": "आम के साथ कोल्ड ड्रिंक पीने से मृत्यु हो जाती है",
-  "ok": [],
+  "ok": [
+   "mango-cold-drink-death"
+  ],
+  "covered_since": "batch 8",
   "source_url": "https://www.thip.media/hi/hindi-health-fact-check/fact-check-can-drinking-cold-drink-after-eating-mango-lead-to-death/38946/"
  },
  {
