@@ -198,6 +198,10 @@ coconut oil against dengue). Across the seven sets it now answers 90 claims with
 wrong answers and still none for an uncovered claim. Adding the batch also exposed a matching bug: an anchor with a number
 in it ("70 बीमारियाँ") lost the number in its sound-alike form and matched any बीमारियों, so a thyroid claim also cited
 the cure-all entry. Such anchors now need the number.
+An eighth set of 24 real claims (20 English, 4 Hindi), collected after batch 6, checked against the first seven by source
+and by claim, and labelled before the run, was the next clean test. Quick mode answered 8 of its 17 covered claims with the
+right fact, held back the other 9 and held back all 7 uncovered claims: no wrong answers. Most of the 9 were held back
+because the claim shares only one word with its entry (a green juice that "lets you stop BP medicine" matches only "BP").
 Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp
