@@ -2114,6 +2114,90 @@
     "myth": "Paani ki tanki ya matke mein jamun ki lakdi daalne se paani saaf aur peene laayak ho jaata hai.",
     "fact": "Paani mein jamun ki lakdi daalne se woh saaf ya peene laayak nahi hota, aur gande paani ke liye sirf gharelu nuskhe par bharosa karna sehat ke liye khatarnak ho sakta hai. Ubaalna, sahi water filter, chlorine ya UV technology se paani safe hota hai (THIP Media, 29 November 2026)."
    }
+  },
+  "celery-juice-gums": {
+   "Hindi": {
+    "myth": "सेलेरी का जूस पीने से खिसके हुए मसूड़े वापस ठीक हो जाते हैं और मसूड़े फिर से बढ़ जाते हैं।",
+    "fact": "खिसके हुए मसूड़े सेलेरी के जूस या किसी भी खानपान से वापस नहीं बढ़ते, और कोई अध्ययन नहीं दिखाता कि सेलेरी का जूस मसूड़ों को दोबारा उगाता है, दांतों के डॉक्टरों ने Medical Dialogues (15 अप्रैल 2025) को बताया। डेंटिस्ट मसूड़ों का खिसकना आगे बढ़ने से रोक सकते हैं, और गम ग्राफ्टिंग जैसा इलाज ही इसे ठीक करने का साबित तरीका है।"
+   },
+   "Bengali": {
+    "myth": "সেলারির রস খেলে সরে যাওয়া মাড়ি আবার ঠিক হয়ে যায় আর মাড়ি নতুন করে গজায়।",
+    "fact": "সরে যাওয়া মাড়ি সেলারির রস বা কোনো খাবারে আবার গজায় না, আর কোনো গবেষণা দেখায় না যে সেলারির রস মাড়ি নতুন করে গজায়, দাঁতের ডাক্তাররা Medical Dialogues-কে (15 এপ্রিল 2025) জানিয়েছেন। ডেন্টিস্ট মাড়ি আরও সরে যাওয়া আটকাতে পারেন, আর গাম গ্রাফটিংয়ের মতো চিকিৎসাই এটা সারানোর প্রমাণিত উপায়।"
+   },
+   "Hinglish": {
+    "myth": "Celery ka juice peene se khiske hue masude wapas theek ho jaate hain aur masude phir se badh jaate hain.",
+    "fact": "Khiske hue masude celery juice ya kisi bhi diet se wapas nahi badhte, aur koi study nahi dikhati ki celery juice masudon ko dobara ugaata hai, dentists ne Medical Dialogues (15 April 2025) ko bataya. Dentist masudon ka khisakna aage badhne se rok sakte hain, aur gum grafting jaisa ilaaj hi ise theek karne ka proven tareeka hai."
+   }
+  },
+  "flavoured-oxygen-bar": {
+   "Hindi": {
+    "myth": "ऑक्सीजन बार में खुशबूदार (फ्लेवर्ड) ऑक्सीजन लेने से शरीर से प्रदूषण निकल जाता है, एनर्जी मिलती है और डिप्रेशन व दर्द में आराम मिलता है।",
+    "fact": "स्वस्थ व्यक्ति के खून में पहले से लगभग पूरी ऑक्सीजन होती है, इसलिए ऑक्सीजन बार से कोई साबित फ़ायदा नहीं होता, और ऑक्सीजन फेफड़ों से प्रदूषण के कण धो नहीं सकती, एक फेफड़ा रोग विशेषज्ञ ने NewsMeter (29 अगस्त 2026) को बताया। ताज़गी खुशबू और आराम से महसूस होती है। खुशबूदार भाप सांस की नली में जलन कर सकती है, खासकर अस्थमा या एलर्जी में, और फेफड़े या दिल की बीमारी वाले लोग ऑक्सीजन सिर्फ़ डॉक्टर की सलाह पर लें।"
+   },
+   "Bengali": {
+    "myth": "অক্সিজেন বারে সুগন্ধী (ফ্লেভারড) অক্সিজেন নিলে শরীর থেকে দূষণ বেরিয়ে যায়, শক্তি বাড়ে আর ডিপ্রেশন ও ব্যথা কমে।",
+    "fact": "সুস্থ মানুষের রক্তে আগে থেকেই প্রায় পুরো অক্সিজেন থাকে, তাই অক্সিজেন বারে কোনো প্রমাণিত উপকার হয় না, আর অক্সিজেন ফুসফুস থেকে দূষণের কণা ধুয়ে বের করতে পারে না, এক ফুসফুস রোগ বিশেষজ্ঞ NewsMeter-কে (29 আগস্ট 2026) জানিয়েছেন। তাজা ভাবটা আসে গন্ধ আর বিশ্রাম থেকে। সুগন্ধী বাষ্প শ্বাসনালীতে জ্বালা করতে পারে, বিশেষ করে হাঁপানি বা অ্যালার্জিতে, আর ফুসফুস বা হৃদরোগ থাকলে অক্সিজেন শুধু ডাক্তারের পরামর্শে নিন।"
+   },
+   "Hinglish": {
+    "myth": "Oxygen bar mein flavoured oxygen lene se body se pollution nikal jaata hai, energy milti hai aur depression aur dard mein aaram milta hai.",
+    "fact": "Healthy insaan ke khoon mein pehle se lagbhag poori oxygen hoti hai, isliye oxygen bar se koi proven fayda nahi hota, aur oxygen lungs se pollution ke kan dho nahi sakti, ek pulmonologist ne NewsMeter (29 August 2026) ko bataya. Taazgi khushboo aur break se mehsoos hoti hai. Khushboodar bhaap saans ki nali mein jalan kar sakti hai, khaaskar asthma ya allergy mein, aur lungs ya dil ki bimari wale log oxygen sirf doctor ki salah par lein."
+   }
+  },
+  "eye-wash-cup": {
+   "Hindi": {
+    "myth": "रोज़ आई वॉश कप से आंखें धोने से धूल और प्रदूषण निकल जाता है और आंखें स्वस्थ रहती हैं।",
+    "fact": "आंसू और पलकें झपकाना पहले से आंखों की छोटी धूल साफ कर देते हैं, और रोज़ आई वॉश कप के फ़ायदे का कोई सबूत नहीं है, एक नेत्र विशेषज्ञ ने NewsMeter (6 अगस्त 2026) को बताया। नल का पानी आंसुओं जैसा नहीं होता और उसमें कीटाणु हो सकते हैं जो संक्रमण करते हैं, खासकर कॉन्टैक्ट लेंस पहनने वालों में। कोई केमिकल आंख में जाए तो साफ पानी से धोना ज़रूरी है, और कुछ आंख में फंसा रह जाए तो डॉक्टर को दिखाएं।"
+   },
+   "Bengali": {
+    "myth": "রোজ আই ওয়াশ কাপ দিয়ে চোখ ধুলে ধুলো আর দূষণ বেরিয়ে যায় আর চোখ ভালো থাকে।",
+    "fact": "চোখের জল আর পলক ফেলা আগে থেকেই চোখের ছোট ধুলো পরিষ্কার করে, আর রোজ আই ওয়াশ কাপের উপকারের কোনো প্রমাণ নেই, এক চক্ষু বিশেষজ্ঞ NewsMeter-কে (6 আগস্ট 2026) জানিয়েছেন। কলের জল চোখের জলের মতো নয় আর তাতে জীবাণু থাকতে পারে যা সংক্রমণ ঘটায়, বিশেষ করে কন্ট্যাক্ট লেন্স পরলে। চোখে কোনো রাসায়নিক পড়লে পরিষ্কার জলে ধোয়া জরুরি, আর চোখে কিছু আটকে থাকলে ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Roz eye wash cup se aankhen dhone se dhool aur pollution nikal jaata hai aur aankhen healthy rehti hain.",
+    "fact": "Aansu aur palak jhapakna pehle se aankhon ki chhoti dhool saaf kar dete hain, aur roz eye wash cup ke fayde ka koi saboot nahi hai, ek eye specialist ne NewsMeter (6 August 2026) ko bataya. Nal ka paani aansuon jaisa nahi hota aur usmein germs ho sakte hain jo infection karte hain, khaaskar contact lens pehenne walon mein. Koi chemical aankh mein jaaye to saaf paani se dhona zaroori hai, aur kuch aankh mein phansa reh jaaye to doctor ko dikhayein."
+   }
+  },
+  "amla-hormonal-imbalance": {
+   "Hindi": {
+    "myth": "रोज़ आंवला खाने या आंवले का जूस पीने से हार्मोनल असंतुलन ठीक हो जाता है और पीरियड्स नियमित हो जाते हैं।",
+    "fact": "इसका कोई वैज्ञानिक सबूत नहीं है कि आंवला हार्मोनल असंतुलन ठीक करता है, स्त्री रोग विशेषज्ञों ने Medical Dialogues (23 नवंबर 2026) को बताया। हार्मोन की गड़बड़ी आमतौर पर PCOS, थायरॉइड या मेनोपॉज़ जैसी वजहों से होती है और डॉक्टर के इलाज से संभाली जाती है, किसी खाने से ठीक नहीं होती। आंवला पौष्टिक है, लेकिन सिर्फ़ उस पर भरोसा करने से सही इलाज में देर हो सकती है।"
+   },
+   "Bengali": {
+    "myth": "নিয়মিত আমলকি খেলে বা আমলকির রস খেলে হরমোনের ভারসাম্যহীনতা সেরে যায় আর পিরিয়ড নিয়মিত হয়।",
+    "fact": "আমলকি হরমোনের ভারসাম্যহীনতা সারায়, এর কোনো বৈজ্ঞানিক প্রমাণ নেই, স্ত্রীরোগ বিশেষজ্ঞরা Medical Dialogues-কে (23 নভেম্বর 2026) জানিয়েছেন। হরমোনের সমস্যা সাধারণত PCOS, থাইরয়েড বা মেনোপজের মতো কারণে হয় আর ডাক্তারের চিকিৎসায় নিয়ন্ত্রণে রাখা হয়, কোনো খাবারে সারে না। আমলকি পুষ্টিকর, কিন্তু শুধু তার ওপর ভরসা করলে ঠিক চিকিৎসায় দেরি হতে পারে।"
+   },
+   "Hinglish": {
+    "myth": "Roz amla khaane ya amla juice peene se hormonal imbalance theek ho jaata hai aur periods regular ho jaate hain.",
+    "fact": "Iska koi scientific saboot nahi hai ki amla hormonal imbalance theek karta hai, gynaecologists ne Medical Dialogues (23 November 2026) ko bataya. Hormone ki gadbadi aam taur par PCOS, thyroid ya menopause jaisi wajahon se hoti hai aur doctor ke ilaaj se sambhali jaati hai, kisi khaane se theek nahi hoti. Amla nutritious hai, lekin sirf us par bharosa karne se sahi ilaaj mein der ho sakti hai."
+   }
+  },
+  "fda-cancer-treatment-hoax": {
+   "Hindi": {
+    "myth": "अमेरिका के FDA ने माना है कि कैंसर का इलाज खुद कैंसर पैदा करता है।",
+    "fact": "FDA ने कभी नहीं कहा कि कैंसर का इलाज आम तौर पर कैंसर पैदा करता है। 28 नवंबर 2023 का उसका नोटिस सिर्फ़ एक तरह के इलाज, ब्लड कैंसर की CAR-T सेल थेरेपी, के बारे में था, जब कुछ मरीज़ों में नए T-सेल कैंसर की रिपोर्ट आई, और उसने इस थेरेपी पर रोक नहीं लगाई (NewsMeter, 15 दिसंबर 2023)। इस पोस्ट की वजह से कैंसर का इलाज न रोकें; किसी जोखिम के बारे में अपने कैंसर डॉक्टर से पूछें।"
+   },
+   "Bengali": {
+    "myth": "আমেরিকার FDA স্বীকার করেছে যে ক্যান্সারের চিকিৎসাই ক্যান্সার তৈরি করে।",
+    "fact": "FDA কখনো বলেনি যে ক্যান্সারের চিকিৎসা সাধারণভাবে ক্যান্সার তৈরি করে। 28 নভেম্বর 2023-এর তাদের নোটিস ছিল শুধু এক ধরনের চিকিৎসা, ব্লাড ক্যান্সারের CAR-T সেল থেরাপি, নিয়ে, যখন কিছু রোগীর মধ্যে নতুন T-সেল ক্যান্সারের খবর আসে, আর তারা এই থেরাপি বন্ধ করেনি (NewsMeter, 15 ডিসেম্বর 2023)। এই পোস্টের জন্য ক্যান্সারের চিকিৎসা বন্ধ করবেন না; কোনো ঝুঁকি নিয়ে আপনার ক্যান্সার ডাক্তারকে জিজ্ঞেস করুন।"
+   },
+   "Hinglish": {
+    "myth": "America ke FDA ne maana hai ki cancer ka ilaaj khud cancer paida karta hai.",
+    "fact": "FDA ne kabhi nahi kaha ki cancer ka ilaaj aam taur par cancer paida karta hai. 28 November 2023 ka uska notice sirf ek tarah ke ilaaj, blood cancer ki CAR-T cell therapy, ke baare mein tha, jab kuch mareezon mein naye T-cell cancer ki report aayi, aur usne is therapy par rok nahi lagayi (NewsMeter, 15 December 2023). Is post ki wajah se cancer ka ilaaj na rokein; kisi risk ke baare mein apne cancer doctor se poochein."
+   }
+  },
+  "nutmeg-dark-spots": {
+   "Hindi": {
+    "myth": "चेहरे पर जायफल का लेप लगाने से काले धब्बे हमेशा के लिए मिट जाते हैं और त्वचा जवान दिखती है।",
+    "fact": "जायफल काले धब्बों का साबित या डॉक्टरी तौर पर माना गया इलाज नहीं है; इसके एक तत्व पर अध्ययन अभी शुरुआती हैं और यह नहीं दिखाते कि घर का लेप काम करता है, THIP Media (26 नवंबर 2023) के अनुसार। यह त्वचा को लाल और परेशान कर सकता है, इसलिए पहले थोड़ी जगह पर आज़माएं, और ज़्यादा मात्रा में कभी न खाएं। रोज़ सनस्क्रीन और त्वचा रोग विशेषज्ञ का इलाज ही धब्बे हल्के करने के साबित तरीके हैं।"
+   },
+   "Bengali": {
+    "myth": "মুখে জায়ফলের প্রলেপ লাগালে কালো দাগ চিরকালের জন্য মুছে যায় আর ত্বক কম বয়সী দেখায়।",
+    "fact": "জায়ফল কালো দাগের প্রমাণিত বা চিকিৎসাগতভাবে স্বীকৃত চিকিৎসা নয়; এর একটি উপাদান নিয়ে গবেষণা এখনও প্রাথমিক আর দেখায় না যে ঘরে তৈরি প্রলেপ কাজ করে, THIP Media (26 নভেম্বর 2023) অনুযায়ী। এটা ত্বক লাল করে জ্বালা দিতে পারে, তাই আগে অল্প জায়গায় পরীক্ষা করুন, আর কখনো বেশি পরিমাণে খাবেন না। রোজ সানস্ক্রিন আর চর্মরোগ বিশেষজ্ঞের চিকিৎসাই দাগ হালকা করার প্রমাণিত উপায়।"
+   },
+   "Hinglish": {
+    "myth": "Chehre par jaiphal ka lep lagaane se kaale dhabbe hamesha ke liye mit jaate hain aur skin jawaan dikhti hai.",
+    "fact": "Jaiphal kaale dhabbon ka proven ya doctori taur par maana gaya ilaaj nahi hai; iske ek tatva par studies abhi shuruaati hain aur yeh nahi dikhati ki ghar ka lep kaam karta hai, THIP Media (26 November 2023) ke anusaar. Yeh skin ko laal aur irritate kar sakta hai, isliye pehle thodi jagah par try karein, aur zyada matra mein kabhi na khaayein. Roz sunscreen aur dermatologist ka ilaaj hi dhabbe halke karne ke proven tareeke hain."
+   }
   }
  }
 }
