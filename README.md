@@ -180,6 +180,13 @@ of them. Those raise the certified cutoffs a little, so 2 Hindi claims it used t
 papaya seeds for the liver) are now held back. Across the six real sets it now answers 80 claims with the right fact, up
 from 75, and still answers no uncovered claim. Adding batch-5 rows to the direction checker's training data made every
 measure worse (cross-validation picked a different penalty), so the checker was left as it was.
+A seventh set of 21 real claims (Hindi and English), collected after batch 5 and labelled before the run, was the next
+clean test. Quick mode answered 5 of its 10 covered claims with the right fact and 1 with an entry outside its label (a
+steam claim that also cited the hot-water entry), held back 10 of its 11 uncovered claims and answered 1, a WHO
+milk-adulteration cancer claim, with two cancer entries that don't fit. That came from one word, cancer, matching both its
+English and Hindi spelling keys and passing the two-word rule on its own. A word now counts once for that rule: the claim
+is held back, and no uncovered claim in the seven sets gets an answer. One earlier claim answered only through that double
+count (onion tea for diabetes, set 1) is now held back too, so the seven sets give 84 right answers.
 Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp
