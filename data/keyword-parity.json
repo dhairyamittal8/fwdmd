@@ -1,0 +1,548 @@
+{
+ "_note": "Cross-language keyword parity. When an entry's keywords or aliases name one of these concepts in any language, scripts/keyword_parity.py gives it every form listed (English and Hinglish, Hindi, Bengali). Generic symptom words such as cough are left out on purpose: adding them pulled a cold-and-cough claim onto the antibiotics entry. Hindi and Bengali forms are not native-reviewed.",
+ "concepts": [
+  {
+   "en": [
+    "onion",
+    "pyaaz",
+    "pyaz"
+   ],
+   "hi": [
+    "प्याज",
+    "प्याज़"
+   ],
+   "bn": [
+    "পেঁয়াজ"
+   ]
+  },
+  {
+   "en": [
+    "garlic",
+    "lehsun",
+    "lahsun"
+   ],
+   "hi": [
+    "लहसुन"
+   ],
+   "bn": [
+    "রসুন"
+   ]
+  },
+  {
+   "en": [
+    "ginger",
+    "adrak"
+   ],
+   "hi": [
+    "अदरक"
+   ],
+   "bn": [
+    "আদা"
+   ]
+  },
+  {
+   "en": [
+    "lemon",
+    "nimbu"
+   ],
+   "hi": [
+    "नींबू"
+   ],
+   "bn": [
+    "লেবু"
+   ]
+  },
+  {
+   "en": [
+    "honey",
+    "shahad"
+   ],
+   "hi": [
+    "शहद"
+   ],
+   "bn": [
+    "মধু"
+   ]
+  },
+  {
+   "en": [
+    "turmeric",
+    "haldi"
+   ],
+   "hi": [
+    "हल्दी"
+   ],
+   "bn": [
+    "হলুদ"
+   ]
+  },
+  {
+   "en": [
+    "tomato",
+    "tamatar"
+   ],
+   "hi": [
+    "टमाटर"
+   ],
+   "bn": [
+    "টমেটো"
+   ]
+  },
+  {
+   "en": [
+    "neem"
+   ],
+   "hi": [
+    "नीम"
+   ],
+   "bn": [
+    "নিম"
+   ]
+  },
+  {
+   "en": [
+    "tulsi",
+    "basil"
+   ],
+   "hi": [
+    "तुलसी"
+   ],
+   "bn": [
+    "তুলসী"
+   ]
+  },
+  {
+   "en": [
+    "methi",
+    "fenugreek"
+   ],
+   "hi": [
+    "मेथी"
+   ],
+   "bn": [
+    "মেথি"
+   ]
+  },
+  {
+   "en": [
+    "ajwain"
+   ],
+   "hi": [
+    "अजवाइन"
+   ],
+   "bn": [
+    "জোয়ান"
+   ]
+  },
+  {
+   "en": [
+    "cinnamon",
+    "dalchini"
+   ],
+   "hi": [
+    "दालचीनी"
+   ],
+   "bn": [
+    "দারচিনি"
+   ]
+  },
+  {
+   "en": [
+    "clove",
+    "cloves",
+    "laung"
+   ],
+   "hi": [
+    "लौंग"
+   ],
+   "bn": [
+    "লবঙ্গ"
+   ]
+  },
+  {
+   "en": [
+    "coriander",
+    "dhaniya"
+   ],
+   "hi": [
+    "धनिया"
+   ],
+   "bn": [
+    "ধনে"
+   ]
+  },
+  {
+   "en": [
+    "jaggery",
+    "gud"
+   ],
+   "hi": [
+    "गुड़"
+   ],
+   "bn": [
+    "গুড়"
+   ]
+  },
+  {
+   "en": [
+    "ghee"
+   ],
+   "hi": [
+    "घी"
+   ],
+   "bn": [
+    "ঘি"
+   ]
+  },
+  {
+   "en": [
+    "papaya",
+    "papita"
+   ],
+   "hi": [
+    "पपीता"
+   ],
+   "bn": [
+    "পেঁপে"
+   ]
+  },
+  {
+   "en": [
+    "pomegranate",
+    "anar",
+    "anaar"
+   ],
+   "hi": [
+    "अनार"
+   ],
+   "bn": [
+    "ডালিম",
+    "বেদানা"
+   ]
+  },
+  {
+   "en": [
+    "beetroot",
+    "chukandar"
+   ],
+   "hi": [
+    "चुकंदर"
+   ],
+   "bn": [
+    "বিট"
+   ]
+  },
+  {
+   "en": [
+    "coconut oil",
+    "nariyal tel"
+   ],
+   "hi": [
+    "नारियल तेल"
+   ],
+   "bn": [
+    "নারকেল তেল"
+   ]
+  },
+  {
+   "en": [
+    "kidney"
+   ],
+   "hi": [
+    "किडनी",
+    "गुर्दे"
+   ],
+   "bn": [
+    "কিডনি"
+   ]
+  },
+  {
+   "en": [
+    "liver"
+   ],
+   "hi": [
+    "लिवर",
+    "जिगर"
+   ],
+   "bn": [
+    "লিভার"
+   ]
+  },
+  {
+   "en": [
+    "stone",
+    "stones",
+    "pathri"
+   ],
+   "hi": [
+    "पथरी"
+   ],
+   "bn": [
+    "পাথর"
+   ]
+  },
+  {
+   "en": [
+    "fever",
+    "bukhar"
+   ],
+   "hi": [
+    "बुखार"
+   ],
+   "bn": [
+    "জ্বর"
+   ]
+  },
+  {
+   "en": [
+    "cancer"
+   ],
+   "hi": [
+    "कैंसर"
+   ],
+   "bn": [
+    "ক্যান্সার"
+   ]
+  },
+  {
+   "en": [
+    "diabetes",
+    "madhumeh"
+   ],
+   "hi": [
+    "डायबिटीज",
+    "मधुमेह"
+   ],
+   "bn": [
+    "ডায়াবেটিস"
+   ]
+  },
+  {
+   "en": [
+    "thyroid"
+   ],
+   "hi": [
+    "थायरॉइड",
+    "थायराइड"
+   ],
+   "bn": [
+    "থাইরয়েড"
+   ]
+  },
+  {
+   "en": [
+    "cholesterol"
+   ],
+   "hi": [
+    "कोलेस्ट्रॉल"
+   ],
+   "bn": [
+    "কোলেস্টেরল"
+   ]
+  },
+  {
+   "en": [
+    "juice"
+   ],
+   "hi": [
+    "जूस"
+   ],
+   "bn": [
+    "জুস"
+   ]
+  },
+  {
+   "en": [
+    "saunf",
+    "fennel"
+   ],
+   "hi": [
+    "सौंफ"
+   ],
+   "bn": [
+    "মৌরি"
+   ]
+  },
+  {
+   "en": [
+    "giloy"
+   ],
+   "hi": [
+    "गिलोय"
+   ],
+   "bn": [
+    "গুলঞ্চ"
+   ]
+  },
+  {
+   "en": [
+    "kalonji",
+    "black seed"
+   ],
+   "hi": [
+    "कलौंजी"
+   ],
+   "bn": [
+    "কালোজিরা"
+   ]
+  },
+  {
+   "en": [
+    "amla",
+    "gooseberry"
+   ],
+   "hi": [
+    "आंवला",
+    "आंवले"
+   ],
+   "bn": [
+    "আমলকী"
+   ]
+  },
+  {
+   "en": [
+    "karela",
+    "bitter gourd"
+   ],
+   "hi": [
+    "करेला"
+   ],
+   "bn": [
+    "করলা"
+   ]
+  },
+  {
+   "en": [
+    "lauki",
+    "bottle gourd"
+   ],
+   "hi": [
+    "लौकी"
+   ],
+   "bn": [
+    "লাউ"
+   ]
+  },
+  {
+   "en": [
+    "radish",
+    "mooli"
+   ],
+   "hi": [
+    "मूली"
+   ],
+   "bn": [
+    "মুলো"
+   ]
+  },
+  {
+   "en": [
+    "alum",
+    "phitkari"
+   ],
+   "hi": [
+    "फिटकरी"
+   ],
+   "bn": [
+    "ফটকিরি"
+   ]
+  },
+  {
+   "en": [
+    "camphor",
+    "kapoor"
+   ],
+   "hi": [
+    "कपूर"
+   ],
+   "bn": [
+    "কর্পূর"
+   ]
+  },
+  {
+   "en": [
+    "black pepper",
+    "kali mirch"
+   ],
+   "hi": [
+    "काली मिर्च"
+   ],
+   "bn": [
+    "গোলমরিচ"
+   ]
+  },
+  {
+   "en": [
+    "cumin",
+    "jeera"
+   ],
+   "hi": [
+    "जीरा"
+   ],
+   "bn": [
+    "জিরা"
+   ]
+  },
+  {
+   "en": [
+    "hing",
+    "asafoetida"
+   ],
+   "hi": [
+    "हींग"
+   ],
+   "bn": [
+    "হিং"
+   ]
+  },
+  {
+   "en": [
+    "cardamom",
+    "elaichi"
+   ],
+   "hi": [
+    "इलायची"
+   ],
+   "bn": [
+    "এলাচ"
+   ]
+  },
+  {
+   "en": [
+    "mint",
+    "pudina"
+   ],
+   "hi": [
+    "पुदीना"
+   ],
+   "bn": [
+    "পুদিনা"
+   ]
+  },
+  {
+   "en": [
+    "aloe vera"
+   ],
+   "hi": [
+    "एलोवेरा"
+   ],
+   "bn": [
+    "অ্যালোভেরা"
+   ]
+  },
+  {
+   "en": [
+    "cow urine",
+    "gaumutra",
+    "gomutra"
+   ],
+   "hi": [
+    "गोमूत्र",
+    "गौमूत्र"
+   ],
+   "bn": [
+    "গোমূত্র"
+   ]
+  }
+ ]
+}

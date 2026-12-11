@@ -202,7 +202,7 @@ An eighth set of 24 real claims (20 English, 4 Hindi), collected after batch 6, 
 and by claim, and labelled before the run, was the next clean test. Quick mode answered 8 of its 17 covered claims with the
 right fact, held back the other 9 and held back all 7 uncovered claims: no wrong answers. Most of the 9 were held back
 because the claim shares only one word with its entry (a green juice that "lets you stop BP medicine" matches only "BP").
-Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
+Some of those one-word misses came from an entry naming an ingredient in only one language (धनिया but not coriander). Keyword parity (`data/keyword-parity.json`, applied by `scripts/keyword_parity.py`) now gives every entry the English, Hinglish, Hindi and Bengali name of each of 45 ingredients, organs and illnesses it already names in one of them: 138 words across 41 entries. It answers 3 more real claims with the right fact (2 in set 8, 1 in set 1), 101 across the eight sets, with no new wrong answers. Generic symptoms such as cough are left out: adding cough sent a cold-and-cough claim to the antibiotics entry. Set 8 helped pick this change, so it is no longer a clean test. The Hindi and Bengali words are not native-reviewed. Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp
 
