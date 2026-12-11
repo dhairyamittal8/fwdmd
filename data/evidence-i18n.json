@@ -2254,6 +2254,76 @@
     "myth": "Ek survey mein pata chala hai ki Maharashtra ke Hingoli mein 14 hazaar mahilaon ko cancer hai.",
     "fact": "Hingoli mein Maharashtra ki Sanjeevani yojana ki jaanch mein kareeb 14,500 mahilaon mein cancer jaise lakshan mile the, pakka cancer nahi; rajya ke health minister ne bataya ki 12 maamlon mein cancer pakka hua (1 breast, 8 muh, 3 uterus), The Quint (15 July 2025) ne bataya. Aise lakshanon ki aksar doosri wajahein hoti hain, lekin jise yeh hon use doctor se jaanch karaani chahiye."
    }
+  },
+  "mouthwash-bad-breath": {
+   "Hindi": {
+    "myth": "बेकिंग सोडा, नमक, नींबू और गुनगुने पानी से बना घरेलू माउथवॉश एक दिन में मुंह की बदबू खत्म कर देता है।",
+    "fact": "बेकिंग सोडा, नमक, नींबू और गुनगुने पानी का घरेलू कुल्ला मुंह की बदबू को बस कुछ देर के लिए छिपा सकता है; इससे वजह दूर नहीं होती, और नींबू का एसिड दांतों की ऊपरी परत (इनेमल) को घिस सकता है, THIP Media (22 जनवरी 2026) के अनुसार। बार-बार होने वाली बदबू के लिए दांतों के डॉक्टर से जांच करवाएं। ब्रश करना, दांतों के बीच सफाई, जीभ साफ करना, मसूड़ों की बीमारी का इलाज और क्लोरहेक्सिडिन, CPC या ज़िंक वाले माउथवॉश ही सबूतों से समर्थित हैं।"
+   },
+   "Bengali": {
+    "myth": "বেকিং সোডা, নুন, লেবু আর গরম জলে তৈরি ঘরোয়া মাউথওয়াশ এক দিনে মুখের দুর্গন্ধ দূর করে দেয়।",
+    "fact": "বেকিং সোডা, নুন, লেবু আর গরম জলের ঘরোয়া কুলকুচি মুখের দুর্গন্ধ শুধু কিছুক্ষণের জন্য ঢেকে রাখতে পারে; এতে কারণ দূর হয় না, আর লেবুর অ্যাসিড দাঁতের এনামেল ক্ষয় করতে পারে, THIP Media (২২ জানুয়ারি ২০২৬) অনুযায়ী। বারবার দুর্গন্ধ হলে দাঁতের ডাক্তার দেখান। ব্রাশ করা, দাঁতের ফাঁক পরিষ্কার, জিভ পরিষ্কার, মাড়ির রোগের চিকিৎসা আর ক্লোরহেক্সিডিন, CPC বা জিঙ্ক দেওয়া মাউথওয়াশই প্রমাণে সমর্থিত।"
+   },
+   "Hinglish": {
+    "myth": "Baking soda, namak, nimbu aur gungune paani se bana gharelu mouthwash ek din mein munh ki badbu khatam kar deta hai.",
+    "fact": "Baking soda, namak, nimbu aur gungune paani ka gharelu kulla munh ki badbu ko bas kuch der ke liye chhupa sakta hai; isse wajah door nahi hoti, aur nimbu ka acid daanton ka enamel ghis sakta hai, THIP Media (22 January 2026) ke mutabik. Baar-baar hone wali badbu ke liye dentist se jaanch karwayein. Brush karna, daanton ke beech safai, jeebh saaf karna, masoodon ki bimari ka ilaaj aur chlorhexidine, CPC ya zinc wale mouthwash hi sabooton se samarthit hain."
+   }
+  },
+  "neem-guava-ash-fungal": {
+   "Hindi": {
+    "myth": "नीम और अमरूद के पत्ते जलाकर उनकी राख में फिटकरी, एलोवेरा, नारियल तेल या हल्दी मिलाकर लगाने से उंगलियों के बीच का फंगल इंफेक्शन एक रात में ठीक हो जाता है।",
+    "fact": "नीम और अमरूद के पत्ते जलाने से उनके वे तत्व नष्ट हो जाते हैं जो फंगस पर असर कर सकते थे, और इसका कोई सबूत नहीं कि राख फंगल इंफेक्शन ठीक करती है, एक रात में तो बिल्कुल नहीं, THIP Media (अगस्त 2024, अगस्त 2025 में अपडेट) के अनुसार। क्लोट्रिमाज़ोल, माइकोनाज़ोल, टर्बिनाफ़ीन या कीटोकोनाज़ोल जैसी एंटीफंगल क्रीम करीब 4 से 6 हफ्ते लगाने से इलाज होता है; गंभीर इंफेक्शन में गोलियां भी लग सकती हैं, इसलिए डॉक्टर को दिखाएं।"
+   },
+   "Bengali": {
+    "myth": "নিম আর পেয়ারা পাতা পুড়িয়ে তার ছাইয়ে ফিটকিরি, অ্যালোভেরা, নারকেল তেল বা হলুদ মিশিয়ে লাগালে আঙুলের ফাঁকের ছত্রাক সংক্রমণ এক রাতে সেরে যায়।",
+    "fact": "নিম আর পেয়ারা পাতা পোড়ালে যে উপাদান ছত্রাকের বিরুদ্ধে কাজ করতে পারত সেগুলো নষ্ট হয়ে যায়, আর ছাই ছত্রাক সংক্রমণ সারায় এমন কোনো প্রমাণ নেই, এক রাতে তো নয়ই, THIP Media (আগস্ট ২০২৪, আগস্ট ২০২৫-এ হালনাগাদ) অনুযায়ী। ক্লোট্রিমাজোল, মাইকোনাজোল, টারবিনাফিন বা কিটোকোনাজোলের মতো অ্যান্টিফাঙ্গাল ক্রিম প্রায় ৪ থেকে ৬ সপ্তাহ লাগালে চিকিৎসা হয়; সংক্রমণ গুরুতর হলে বড়িও লাগতে পারে, তাই ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Neem aur amrood ke patte jalakar unki raakh mein phitkari, aloe vera, nariyal tel ya haldi milakar lagane se ungliyon ke beech ka fungal infection ek raat mein theek ho jaata hai.",
+    "fact": "Neem aur amrood ke patte jalane se unke woh tatva nasht ho jaate hain jo fungus par asar kar sakte the, aur iska koi saboot nahi ki raakh fungal infection theek karti hai, ek raat mein to bilkul nahi, THIP Media (August 2024, August 2025 mein update) ke mutabik. Clotrimazole, miconazole, terbinafine ya ketoconazole jaisi antifungal cream kareeb 4 se 6 hafte lagane se ilaaj hota hai; gambhir infection mein goliyan bhi lag sakti hain, isliye doctor ko dikhayein."
+   }
+  },
+  "diabdex-diabetes-cure-hoax": {
+   "Hindi": {
+    "myth": "भारतीय वैज्ञानिक डॉ. पी. राममनोहर ने हर्बल डायबडेक्स नाम की दवा बनाई है जो डायबिटीज को हमेशा के लिए ठीक कर देती है।",
+    "fact": "यह वीडियो डीपफेक है: अमृता सेंटर फॉर एडवांस्ड रिसर्च इन आयुर्वेद के डॉ. पी. राममनोहर ने THIP Media (27 दिसंबर 2025) को बताया कि यह पूरी तरह फर्जी है। डायबिटीज का कोई इलाज नहीं है जिससे यह जड़ से खत्म हो। टाइप 1 में जीवन भर इंसुलिन चाहिए, और टाइप 2 रेमिशन में जा सकती है, यानी बिना दवा के कम से कम 3 महीने HbA1c 6.5% से नीचे, जो मुख्य रूप से लगातार वजन घटाने से होता है, जैसा DiRECT ट्रायल में दिखा।"
+   },
+   "Bengali": {
+    "myth": "ভারতীয় বিজ্ঞানী ডা. পি. রামমনোহর হার্বাল ডায়াবডেক্স নামে একটি ওষুধ বানিয়েছেন যা ডায়াবেটিস চিরতরে সারিয়ে দেয়।",
+    "fact": "ভিডিওটি ডিপফেক: অমৃতা সেন্টার ফর অ্যাডভান্সড রিসার্চ ইন আয়ুর্বেদের ডা. পি. রামমনোহর THIP Media-কে (২৭ ডিসেম্বর ২০২৫) জানিয়েছেন এটি সম্পূর্ণ ভুয়ো। ডায়াবেটিস চিরতরে সারানোর কোনো চিকিৎসা নেই। টাইপ ১-এ সারাজীবন ইনসুলিন লাগে, আর টাইপ ২ রেমিশনে যেতে পারে, অর্থাৎ ওষুধ ছাড়া অন্তত ৩ মাস HbA1c ৬.৫%-এর নিচে, যা মূলত টানা ওজন কমানোর মাধ্যমে হয়, যেমন DiRECT ট্রায়ালে দেখা গেছে।"
+   },
+   "Hinglish": {
+    "myth": "Indian scientist Dr P. Rammanohar ne Herbal Diabdex naam ki dawa banayi hai jo diabetes ko hamesha ke liye theek kar deti hai.",
+    "fact": "Yeh video deepfake hai: Amrita Centre for Advanced Research in Ayurveda ke Dr P. Rammanohar ne THIP Media (27 December 2025) ko bataya ki yeh poori tarah fake hai. Diabetes ka koi ilaaj nahi jo ise jad se khatam kare. Type 1 mein zindagi bhar insulin chahiye, aur type 2 remission mein ja sakti hai, yaani bina dawa ke kam se kam 3 mahine HbA1c 6.5% se neeche, jo mainly lagataar wajan ghatane se hota hai, jaisa DiRECT trial mein dikha."
+   }
+  },
+  "ghee-garlic-cancer-weight": {
+   "Hindi": {
+    "myth": "खाली पेट देसी घी और लहसुन खाने से वजन घटता है और कैंसर से बचाव होता है।",
+    "fact": "कोई भी एक खाना, लहसुन या घी भी नहीं, कैंसर को रोक नहीं सकता, एक कैंसर विशेषज्ञ ने THIP Media (24 फरवरी 2025, अगस्त 2025 में अपडेट) को बताया; लहसुन और कम कैंसर खतरे को जोड़ने वाले अध्ययन लंबे समय की खान-पान की आदतों पर हैं, सुबह की एक खुराक पर नहीं। एक बड़े चम्मच घी में करीब 112 कैलोरी होती है, और एक पोषण विशेषज्ञ ने THIP Media को बताया कि घी और लहसुन वजन घटाने का शॉर्टकट नहीं हैं।"
+   },
+   "Bengali": {
+    "myth": "খালি পেটে দেশি ঘি আর রসুন খেলে ওজন কমে আর ক্যান্সার থেকে বাঁচা যায়।",
+    "fact": "কোনো একটি খাবার, রসুন বা ঘিও নয়, ক্যান্সার আটকাতে পারে না, একজন ক্যান্সার বিশেষজ্ঞ THIP Media-কে (২৪ ফেব্রুয়ারি ২০২৫, আগস্ট ২০২৫-এ হালনাগাদ) জানিয়েছেন; রসুনের সঙ্গে কম ক্যান্সার ঝুঁকির যোগ দেখানো গবেষণাগুলো দীর্ঘদিনের খাদ্যাভ্যাস নিয়ে, সকালের এক ডোজ নিয়ে নয়। এক টেবিল চামচ ঘিতে প্রায় ১১২ ক্যালোরি থাকে, আর একজন পুষ্টিবিদ THIP Media-কে জানিয়েছেন ঘি আর রসুন ওজন কমানোর শর্টকাট নয়।"
+   },
+   "Hinglish": {
+    "myth": "Khali pet desi ghee aur lahsun khaane se wajan ghatta hai aur cancer se bachav hota hai.",
+    "fact": "Koi bhi ek khaana, lahsun ya ghee bhi nahi, cancer ko rok nahi sakta, ek cancer specialist ne THIP Media (24 February 2025, August 2025 mein update) ko bataya; lahsun aur kam cancer risk ko jodne wali studies lambe samay ki khaan-paan ki aadaton par hain, subah ki ek khuraak par nahi. Ek tablespoon ghee mein kareeb 112 calorie hoti hai, aur ek nutritionist ne THIP Media ko bataya ki ghee aur lahsun wajan ghatane ka shortcut nahi hain."
+   }
+  },
+  "onion-honey-immunity": {
+   "Hindi": {
+    "myth": "प्याज के साथ शहद खाने से इम्युनिटी 200% बढ़ जाती है, और अदरक के साथ शहद फेफड़ों का बलगम साफ कर देता है।",
+    "fact": "इसका कोई सबूत नहीं कि प्याज और शहद इम्युनिटी 200% बढ़ाते हैं, और प्याज के फ्रुक्टन कुछ लोगों में पेट फुला सकते हैं, एक डॉक्टर ने NewsMeter (27 सितंबर 2024) को बताया। अदरक और शहद गले को आराम दे सकते हैं, पर फेफड़ों का बलगम साफ नहीं करते, और फल-सब्ज़ी की कोई एक जोड़ी पुरानी बीमारियों से नहीं बचाती।"
+   },
+   "Bengali": {
+    "myth": "পেঁয়াজের সঙ্গে মধু খেলে রোগ প্রতিরোধ ক্ষমতা ২০০% বেড়ে যায়, আর আদার সঙ্গে মধু ফুসফুসের কফ পরিষ্কার করে।",
+    "fact": "পেঁয়াজ আর মধু রোগ প্রতিরোধ ক্ষমতা ২০০% বাড়ায় এমন কোনো প্রমাণ নেই, আর পেঁয়াজের ফ্রুক্টান কিছু মানুষের পেট ফাঁপাতে পারে, একজন ডাক্তার NewsMeter-কে (২৭ সেপ্টেম্বর ২০২৪) জানিয়েছেন। আদা আর মধু গলায় আরাম দিতে পারে, কিন্তু ফুসফুসের কফ পরিষ্কার করে না, আর কোনো একটি ফল-সবজির জোড়া দীর্ঘস্থায়ী রোগ আটকায় না।"
+   },
+   "Hinglish": {
+    "myth": "Pyaz ke saath shahad khaane se immunity 200% badh jaati hai, aur adrak ke saath shahad phephdon ka balgam saaf kar deta hai.",
+    "fact": "Iska koi saboot nahi ki pyaz aur shahad immunity 200% badhate hain, aur pyaz ke fructans kuch logon mein pet phula sakte hain, ek doctor ne NewsMeter (27 September 2024) ko bataya. Adrak aur shahad gale ko aaram de sakte hain, par phephdon ka balgam saaf nahi karte, aur phal-sabzi ki koi ek jodi purani bimariyon se nahi bachati."
+   }
   }
  }
 }
