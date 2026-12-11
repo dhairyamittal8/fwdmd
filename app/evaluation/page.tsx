@@ -1,5 +1,6 @@
 import Image from "next/image";
 import results from "@/eval/results.json";
+import real from "@/eval/results/real.json";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const metadata = { title: "Evaluation · FwdMD" };
@@ -196,6 +197,42 @@ export default function Evaluation() {
                   <td className="py-2 text-right">{pct(p.accuracy)}%</td>
                 </tr>
               ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="space-y-2">
+        <h2 className="text-lg font-semibold">Real viral claims (free quick mode)</h2>
+        <p className="text-sm text-muted-foreground">
+          {real.total} health claims that really circulated in India, taken from published fact-checks (Hindi and English). Most
+          are outside FwdMD&apos;s evidence pack, so the key number is how often quick mode answers with a fact that doesn&apos;t
+          fit. Holding back is the right outcome there; AI mode answers those. Set 2 was collected after the last change to the
+          matcher, so it is the clean test.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm">
+            <thead>
+              <tr className="border-b text-left">
+                <th className="py-2 pr-3">Set</th>
+                <th className="py-2 pr-3">Covered: answered right</th>
+                <th className="py-2 pr-3">Not covered: held back</th>
+                <th className="py-2 pr-3">Answered with a wrong fact</th>
+              </tr>
+            </thead>
+            <tbody>
+              {real.sets.map((r) => {
+                const cov = r.covered["right entry"] + r.covered["held back"] + r.covered["wrong entry"];
+                const unc = r.uncovered["right entry"] + r.uncovered["held back"] + r.uncovered["wrong entry"];
+                return (
+                  <tr key={r.set} className="border-b">
+                    <td className="py-2 pr-3">{r.set}</td>
+                    <td className="py-2 pr-3 tabular-nums">{r.covered["right entry"]} of {cov}</td>
+                    <td className="py-2 pr-3 tabular-nums">{r.uncovered["held back"]} of {unc}</td>
+                    <td className="py-2 pr-3 tabular-nums">{r.covered["wrong entry"] + r.uncovered["wrong entry"]} of {cov + unc}</td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         </div>

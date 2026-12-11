@@ -33,3 +33,7 @@ jobs:
           node --test tests/radar.test.ts
         env:
           LANG: C.UTF-8
+      - name: Real-claims results shown on /evaluation must match a fresh run
+        run: |
+          node eval/run_real.ts > /dev/null
+          git diff --exit-code eval/results/real.json eval/results/RESULTS_REAL.md

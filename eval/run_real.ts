@@ -25,6 +25,7 @@ const SETS: [string, Row[]][] = [
 
 type Outcome = "right entry" | "held back" | "wrong entry";
 const summary: string[] = [];
+const json: { set: string; covered: Record<Outcome, number>; uncovered: Record<Outcome, number> }[] = [];
 const detail: string[] = [];
 let total = 0;
 for (const [name, rows] of SETS) {
@@ -37,6 +38,7 @@ for (const [name, rows] of SETS) {
     tally[r.ok.length ? "covered" : "uncovered"][o]++;
     detail.push(`| ${name.split(" (")[0]} | ${r.lang} | ${r.text.replace(/\|/g, "/")} | ${r.ok.join(", ") || "none"} | ${o}${cited.length ? ` (${cited.join(", ")})` : ""} |`);
   }
+  json.push({ set: name, ...tally });
   const n = (k: "covered" | "uncovered") => Object.values(tally[k]).reduce((a, b) => a + b, 0);
   summary.push(
     `| ${name} | yes | ${n("covered")} | ${tally.covered["right entry"]} | ${tally.covered["held back"]} | ${tally.covered["wrong entry"]} |`,
@@ -62,5 +64,6 @@ const L = [
   ...detail,
 ];
 writeFileSync(join(HERE, "results", "RESULTS_REAL.md"), L.join("\n") + "\n");
+writeFileSync(join(HERE, "results", "real.json"), JSON.stringify({ total, sets: json }, null, 2) + "\n");
 console.log(summary.join("\n"));
 console.log(detail.filter((d) => d.includes("wrong entry")).join("\n"));

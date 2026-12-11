@@ -1,0 +1,31 @@
+{
+  "total": 56,
+  "sets": [
+    {
+      "set": "Set 1 (used while tuning)",
+      "covered": {
+        "right entry": 6,
+        "held back": 7,
+        "wrong entry": 0
+      },
+      "uncovered": {
+        "right entry": 0,
+        "held back": 20,
+        "wrong entry": 1
+      }
+    },
+    {
+      "set": "Set 2 (collected after tuning)",
+      "covered": {
+        "right entry": 5,
+        "held back": 0,
+        "wrong entry": 0
+      },
+      "uncovered": {
+        "right entry": 0,
+        "held back": 16,
+        "wrong entry": 1
+      }
+    }
+  ]
+}

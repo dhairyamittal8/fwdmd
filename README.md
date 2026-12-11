@@ -67,7 +67,7 @@ flowchart LR
 npm install
 cp .env.example .env.local   # then pick one option below
 npm run dev                  # http://localhost:3000
-npm test                     # 50 tests, no network
+npm test                     # 75 tests, no network
 ```
 
 Pick how answers are produced. The app tries each configured provider in order (Claude, then Gemini), skips one that just failed for a few minutes, and finally falls back to quick mode, so a bad key or an empty balance never takes the site down:
@@ -79,6 +79,14 @@ Pick how answers are produced. The app tries each configured provider in order (
 | Quick mode | nothing | free | text only, answers from the pack with no AI |
 
 If every AI call fails (credit, outage, rate limit), text forwards fall back to quick mode instead of erroring; screenshots return a clear message. Identical forwards within a few hours are answered from a small in-memory cache keyed by a hash of the text, which saves free-tier quota.
+
+## Optional free features
+
+| Feature | Turn it on with | Free tier |
+|---|---|---|
+| Myth radar (`/radar`) and a shared answer cache | `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` (or Vercel's Upstash integration, which sets `KV_REST_API_*`) | Upstash free database |
+| Voice notes on the Telegram and WhatsApp bots | `GEMINI_API_KEY` | Google AI Studio free key |
+| Speak a forward, read the reply aloud (web) | nothing: uses the browser's own speech features | free |
 
 ## Deploy (free)
 
