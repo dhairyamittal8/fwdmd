@@ -11,6 +11,7 @@ import { wordByDirection, type PolarityModel } from "../../lib/polarity.ts";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const read = (p: string) => JSON.parse(readFileSync(join(HERE, "..", p), "utf8"));
+const I18N = read("../data/evidence-i18n.json");
 const evidence: OfflineEvidence[] = read("../data/evidence.json");
 const aliases = read("../data/offline-aliases.json");
 const th: Thresholds = read("../data/certified-thresholds.json");
@@ -61,7 +62,7 @@ for (const s of sets) {
   let soft = 0;
   for (const it of s.items) {
     const t = it.text.trim();
-    const out = wordByDirection(certify(offlineCheck(t, evidence, aliases), t, "offline", th, evidence, aliases, model), t, model, evidence);
+    const out = wordByDirection(certify(offlineCheck(t, evidence, aliases), t, "offline", th, evidence, aliases, model, I18N), t, model, evidence);
     if (!out.claims.some((c) => c.verdict === "FALSE" || c.verdict === "MISLEADING")) continue;
     rated++;
     if (out.direction?.softened) soft++;

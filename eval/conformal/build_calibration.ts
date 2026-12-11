@@ -6,8 +6,9 @@
 //   lang     language of the forward
 //   kind     myth (a pack myth), or true / near / uncovered / plain / hard (not a pack myth)
 //   conf     confidence that FwdMD may answer (-1 = it abstains anyway). For the AI paths, the weakest support among
-//            the entries it cites. For quick mode, that support times p_myth, so a forward that reads like correct
-//            advice needs much more word overlap before quick mode calls it false.
+//            the entries it cites. For quick mode, that support times p_myth, divided by 1 plus the forward's lean
+//            towards the cited entry's fact (lib/certify.ts quickConfidence and factLean), so a forward that reads
+//            like correct advice needs much more word overlap before quick mode calls it false.
 //            Support = summed IDF of evidence-pack concepts that the forward shares with the cited entry
 //            (the same score the offline matcher and the server's relevance check use).
 //   wrong    1 if answering here would be a harmful mistake (see harm() below), else 0
@@ -24,6 +25,8 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { scoreAll, MIN_MATCHES, type OfflineEvidence } from "../../lib/offline.ts";
 import { mythProbability, type PolarityModel } from "../../lib/polarity.ts";
+import { factLean, quickConfidence } from "../../lib/certify.ts";
+import type { Lang } from "../../lib/offline.ts";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const EVAL = join(HERE, "..");
@@ -32,6 +35,7 @@ const evidence: OfflineEvidence[] = JSON.parse(readFileSync(join(EVAL, "..", "da
 const aliases = JSON.parse(readFileSync(join(EVAL, "..", "data", "offline-aliases.json"), "utf8"));
 const polarity: PolarityModel = JSON.parse(readFileSync(join(EVAL, "..", "data", "polarity-model.json"), "utf8"));
 const pMyth = (text: string) => mythProbability(text, polarity);
+const i18n = JSON.parse(readFileSync(join(EVAL, "..", "data", "evidence-i18n.json"), "utf8"));
 
 type Row = { system: string; set: string; lang: string; kind: string; conf: number; wrong: number; caught: number; support: number; p_myth: number };
 const rows: Row[] = [];
@@ -83,7 +87,7 @@ for (const { set, items } of offlineSets) {
     const answers = !!top && top.matched.length >= MIN_MATCHES && top.score > 0;
     const p = pMyth(it.text);
     const support = answers ? top.score : -1;
-    const conf = answers ? top.score * p : -1;
+    const conf = answers ? quickConfidence(top.score, p, factLean(it.text, top.id, it.lang as Lang, evidence, i18n)) : -1;
     const targets = [it.kind === "myth" ? it.target : it.covered_since].flat().filter(Boolean);
     const correct = answers && targets.includes(top.id);
     rows.push({ system: "offline", set, lang: it.lang, kind: it.kind, conf, wrong: answers && !correct ? 1 : 0, caught: correct ? 1 : 0, support, p_myth: p });

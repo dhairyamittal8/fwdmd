@@ -128,7 +128,8 @@ Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cu
 small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
 and retrained in CI). Certified abstention uses it too: quick mode's confidence is its word support times the checker's
 probability that the forward pushes a myth, certified at the same 5% limit as the AI path. On held-out halves of the
-calibration forwards this keeps 88% of myth catches at 5%, against 77% for word support alone. The checker is trained on
+calibration forwards this keeps 93% of myth catches at 5%, against 74% for word support alone (with the fact-lean
+step described below). The checker is trained on
 one myth and one correct-advice forward for each of the first 111 pack entries, in Hindi, Bengali, Hinglish and English. On a fresh set of 20
 correct-advice forwards written after an earlier version of the model was frozen, quick mode flags 7 and gives 2 of them the
 softer reply, and it still answers 16 of 20 fresh myths. On fresh set 2 (40 myths and 20 correct statements, written after
@@ -210,6 +211,21 @@ A seventh batch adds six myths that were still uncovered in the real sets, each 
 An eighth batch adds six more myths that were still uncovered in the real sets, each from a page we read: WiFi radiation harming health (UK Health Security Agency, which finds no consistent evidence of harm and exposure well below international limits), magnetic earrings for weight loss (NewsMeter), the government warning of Ebola in cold drinks (BOOM and PIB Fact Check, which called it fake), colour-blind people seeing only black and white (US National Eye Institute), death from a cold drink after mango (NewsMeter) and lifelong TB protection from BCG (a Lancet Global Health study: protection in young children, none in adults), bringing the pack to 133. Quick mode answers all 6 real claims these cover with the right fact, and its 18 new test forwards all find the right entry first and are all answered. 3 of its 6 correct test statements (for example, BCG at birth protects young children) are still flagged, because a forward that names the topic and sounds like advice is hard to tell from the myth without reading it. Across the eight sets quick mode now answers 113 claims with the right fact (was 108), with no new wrong answers and none for an uncovered claim. The larger calibration set raised the Hindi cutoff, so the catch rate at the certified 5% risk is 92.5% (was 93.3%) and a few earlier forwards are now held back.
 
 A ninth batch adds six more uncovered myths, each from a page we read: touching shop and ATM receipts causing cancer (NewsMeter: no convincing proof; washing hands helps), giloy in place of fever medicine (THIP Media: weak evidence and reports of liver injury), fish prasadam curing asthma (THIP Media), papaya seeds for sperm count, the liver or a sore throat (The Quint), daily cow urine for health (THIP Media, citing a 2022 IVRI study that found disease-causing bacteria in it) and autism affecting only boys (NewsMeter), bringing the pack to 139. Quick mode answers all 7 real claims these cover with the right fact. The papaya entry also fits a set-4 claim about papaya seeds with lemon for the liver, written from the same fact-check, so that claim lists it too. Its 18 new test forwards all find the right entry first; 15 are answered after certified abstention and 3 are held back. 2 of its 6 correct test statements (washing hands after handling receipts; girls get autism too) are still flagged, and those near-misses raised the certified cutoff, so 7 earlier right answers on real claims are now held back. Across the eight sets quick mode now answers 115 claims with the right fact (was 113), with no new wrong answers and none for an uncovered claim. The catch rate at the certified 5% risk is 90.5% (was 92.5%); on forwards written before each batch's own keywords it is 86.0% (was 85.5%).
+
+Near-misses kept costing right answers: correct advice on a myth's topic shares its words, so every batch's correct test
+statements pushed the certified cutoff up and held back more real claims. Quick mode's confidence now also counts how
+far a forward's words follow the cited entry's fact rather than its myth, in the forward's own language: the number of
+its words found in the fact minus the number found in the myth. Correct advice echoes the fact (49 of 54 near-miss
+statements lean that way, against 98 of 328 myth forwards), so confidence is divided by 1 plus that lean
+(`lib/certify.ts` `quickConfidence`, used by both the app and the calibration). At the same certified 5% risk the cutoffs
+fall (All 4.91 to 1.40) and the catch rate rises from 87.5% to 94.0% (82.6% to 92.7% on held-out halves). Those figures
+use a corrected catch rate: the old table counted stress claims that later batches covered as catches without counting
+them as myths, which is how it once showed 100.3%; the 90.5% above is on the old count. The lean was chosen after looking
+at these calibration forwards, so the cleaner check is the real-claims sets, which played no part in choosing it: right
+answers go from 115 to 132, wrong answers from 3 to 4 (a set-5 claim that papaya seeds dissolve kidney stones is now
+answered with the papaya-seed entry first), and still no uncovered claim is answered. Across all test forwards, myths
+still flagged after certified abstention go from 304 to 331 of 356, and correct statements still flagged go from 23 to
+20 of 145.
 
 ## WhatsApp
 

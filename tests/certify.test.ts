@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { offlineCheck, type OfflineEvidence } from "../lib/offline.ts";
-import { certify, cutoffFor, answerConfidence, type Thresholds } from "../lib/certify.ts";
+import { certify, cutoffFor, answerConfidence, factLean, quickConfidence, type Thresholds } from "../lib/certify.ts";
 import type { PolarityModel } from "../lib/polarity.ts";
 import type { CheckResult } from "../lib/schema.ts";
 
@@ -83,4 +83,19 @@ test("quick mode weights its confidence by how much the forward reads like a myt
   // The AI paths are never weighted.
   const ai = certify(offlineCheck(myth, evidence, aliases), myth, "claude", { ...th, claude: { "0.05": { All: 0 } } }, evidence, aliases, polarity).certified;
   assert.equal(ai.myth_probability, undefined);
+});
+
+test("fact lean: a forward that echoes the entry's fact leans towards it; one that repeats the myth does not", () => {
+  const i18n = read("../data/evidence-i18n.json");
+  const e = evidence.find((x) => x.id === "dengue-goat-milk")!;
+  assert.ok(factLean(e.fact, e.id, "English", evidence, i18n) > 0);
+  assert.ok(factLean(e.myth, e.id, "English", evidence, i18n) < 0);
+  const hi = i18n.entries[e.id].Hindi;
+  assert.ok(factLean(hi.fact, e.id, "Hindi", evidence, i18n) > 0);
+  assert.ok(factLean(hi.myth, e.id, "Hindi", evidence, i18n) < 0);
+  assert.equal(factLean("anything", "no-such-entry", "English", evidence, i18n), 0);
+  // Leaning towards the myth never raises confidence above support x p; leaning towards the fact lowers it.
+  assert.equal(quickConfidence(10, 0.5, -3), 5);
+  assert.equal(quickConfidence(10, 0.5, 4), 1);
+  assert.equal(quickConfidence(-1, 0.5, 4), -1);
 });

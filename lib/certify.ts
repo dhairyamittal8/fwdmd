@@ -4,7 +4,8 @@
 // Pure functions, relative imports only, so `node --test` can import it.
 import { scoreAll, detectLanguage, unverifiedReply, type Aliases, type Lang, type OfflineEvidence } from "./offline.ts";
 import type { CheckResult } from "./schema";
-import { mythProbability, type PolarityModel } from "./polarity.ts";
+import { mythProbability, normalise, type PolarityModel } from "./polarity.ts";
+import type { EvidenceI18n } from "./localize.ts";
 
 export type System = "offline" | "claude" | "gemini";
 type Cutoff = number | "never" | null;
@@ -42,6 +43,36 @@ export function answerConfidence(text: string, citedPerRatedClaim: string[][], e
   return Math.min(...rated.map((ids) => Math.max(...ids.map((id) => support.get(id) ?? 0))));
 }
 
+const words = (s: string) => new Set(normalise(s).trim().split(" ").filter((w) => w.length > 1));
+
+/**
+ * How much more the forward's words follow the cited entry's fact than its myth, in the forward's language: the number
+ * of the forward's words found in the fact, minus the number found in the myth. A forward that repeats a myth echoes
+ * the myth; correct advice on the same topic (a near-miss) echoes the fact. Measured on the calibration forwards, 49 of
+ * 54 near-misses lean towards the fact, against 98 of 328 myth forwards.
+ */
+export function factLean(text: string, id: string, lang: Lang, evidence: OfflineEvidence[], i18n?: EvidenceI18n): number {
+  const e = evidence.find((x) => x.id === id);
+  if (!e) return 0;
+  const t = (lang !== "English" && i18n?.entries[id]?.[lang]) || e;
+  const f = words(text);
+  const shared = (s: string) => {
+    let n = 0;
+    for (const w of words(s)) if (f.has(w)) n++;
+    return n;
+  };
+  return shared(t.fact) - shared(t.myth);
+}
+
+/**
+ * Quick mode's confidence: word support, times the direction checker's probability that the forward pushes a myth,
+ * divided by 1 plus how far the forward leans towards the entry's fact. eval/conformal/build_calibration.ts uses this
+ * same function, so the certified cutoffs are calibrated on exactly what the app computes.
+ */
+export function quickConfidence(support: number, pMyth: number, lean: number): number {
+  return support < 0 ? support : (support * pMyth) / (1 + Math.max(0, lean));
+}
+
 export type Certification = {
   abstained: boolean;
   alpha: number;
@@ -49,6 +80,7 @@ export type Certification = {
   scope: CutoffChoice["scope"];
   confidence: number;
   myth_probability?: number; // quick mode only: the direction checker's reading, which weights the confidence
+  fact_lean?: number; // quick mode only: how far the forward's words follow the entry's fact rather than its myth
 };
 
 /** Apply the certified cutoff to a result. Red flags are always kept: an abstention never hides a "don't stop your medicine" warning. */
@@ -60,15 +92,19 @@ export function certify(
   evidence: OfflineEvidence[],
   aliases: Aliases = {},
   polarity?: PolarityModel,
+  i18n?: EvidenceI18n,
 ): CheckResult & { certified: Certification } {
   const lang: Lang = (LANGS as string[]).includes(result.detected_language) ? (result.detected_language as Lang) : detectLanguage(text);
   const { cutoff, scope } = cutoffFor(th, system, lang);
   const rated = result.claims.filter((c) => c.verdict !== "UNVERIFIED");
   const support = answerConfidence(text, rated.map((c) => c.sources.map((s) => s.id)), evidence, aliases);
-  // Quick mode: weight the word support by how much the forward reads like it pushes a myth (the calibration used the same).
+  // Quick mode: weight the word support by how much the forward reads like it pushes a myth, and by how far its words
+  // follow the entry's fact rather than its myth (the calibration used the same).
   const p = system === "offline" && polarity ? mythProbability(text, polarity) : undefined;
-  const confidence = p === undefined || support < 0 ? support : support * p;
-  const info = { alpha: Number(PRODUCTION_ALPHA[system]), cutoff: Number.isFinite(cutoff) ? cutoff : null, scope, confidence, ...(p === undefined ? {} : { myth_probability: p }) };
+  const top = rated[0]?.sources[0]?.id;
+  const lean = p !== undefined && top ? factLean(text, top, lang, evidence, i18n) : 0;
+  const confidence = p === undefined ? support : quickConfidence(support, p, lean);
+  const info = { alpha: Number(PRODUCTION_ALPHA[system]), cutoff: Number.isFinite(cutoff) ? cutoff : null, scope, confidence, ...(p === undefined ? {} : { myth_probability: p, fact_lean: lean }) };
   if (rated.length === 0 || confidence >= cutoff) return { ...result, certified: { abstained: false, ...info } };
   return {
     ...result,

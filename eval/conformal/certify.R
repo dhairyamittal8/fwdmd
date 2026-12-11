@@ -62,8 +62,9 @@ lamfmt <- function(l) ifelse(is.na(l), "too few forwards", ifelse(is.infinite(l)
 CURRENT <- c(offline = 2.2, claude = 0, gemini = 0, offline_support = 2.2)
 NAMES <- c(offline = "Quick mode (no AI)", claude = "Claude (via Claude Code)", gemini = "Gemini free tier",
            offline_support = "Quick mode, word support alone (for comparison, not used by the app)")
-# Quick mode's confidence is its word support times the direction checker's myth probability (p_myth). The support-only
-# version is certified too, only to show what the direction checker adds.
+# Quick mode's confidence is its word support times the direction checker's myth probability (p_myth), divided by
+# 1 plus how far the forward's words lean towards the cited entry's fact (lib/certify.ts quickConfidence). The
+# support-only version is certified too, only to show what the two direction signals add.
 d_sys <- function(s) {
   if (s == "offline_support") { x <- d[d$system == "offline", ]; x$conf <- x$support; return(x) }
   d[d$system == s, ]
@@ -156,7 +157,8 @@ apply_rule <- function(train, test, a) {
   pooled <- crc_lambda(train, a)
   cut <- sapply(test$lang, function(l) if (!is.null(per_lang[l]) && !is.na(per_lang[l])) per_lang[[l]] else if (is.na(pooled)) Inf else pooled)
   ans <- test$conf >= cut & test$conf >= 0
-  c(harm = mean(test$wrong * ans), catch = sum(test$caught * ans) / max(1, sum(test$kind == "myth")))
+  m <- test$kind == "myth" # same as catch_at: a catch counts only on pack-myth forwards, so the rate stays within 100%
+  c(harm = mean(test$wrong * ans), catch = sum(test$caught * ans * m) / max(1, sum(m)))
 }
 md <- c(md, "## Quick mode: word support alone, or weighted by the direction checker", "",
         "| alpha | Confidence | Harmful % (same forwards) | Catch % (same forwards) | Held-out halves: mean harmful % (90th pct) | Held-out halves: mean catch % |",
@@ -169,8 +171,8 @@ for (a in ALPHAS) {
     ans <- x$conf >= cut & x$conf >= 0
     r <- replicate(HALF_SPLITS, { idx <- sample.int(nrow(x), floor(nrow(x) / 2)); apply_rule(x[idx, ], x[-idx, ], a) })
     md <- c(md, sprintf("| %.2f | %s | %s | %s | %s (%s) | %s |", a,
-                        if (s == "offline") "support x myth probability (used)" else "support alone",
-                        fmt(mean(x$wrong * ans)), fmt(sum(x$caught * ans) / sum(x$kind == "myth")),
+                        if (s == "offline") "support x myth probability / (1 + lean to fact) (used)" else "support alone",
+                        fmt(mean(x$wrong * ans)), fmt(sum(x$caught * ans * (x$kind == "myth")) / sum(x$kind == "myth")),
                         fmt(mean(r["harm", ])), fmt(unname(quantile(r["harm", ], 0.9))), fmt(mean(r["catch", ]))))
   }
 }
@@ -186,8 +188,12 @@ md <- c(md,
   sprintf("  %d labelled forwards, or no pack-myth forwards (English here), gets no cutoff of its own; the app uses the pooled", MIN_N),
   "  \"All\" cutoff there, which only holds on average across languages.",
   "- In production every path uses alpha = 5% (`lib/certify.ts`). Quick mode's confidence is its word support times",
-  "  the direction checker's (`lib/polarity.ts`) probability that the forward pushes a myth. On word support alone, alpha =",
-  "  5% would have cost most of quick mode's catches, because correct advice shares words with the myth it corrects.",
+  "  the direction checker's (`lib/polarity.ts`) probability that the forward pushes a myth, divided by 1 plus the",
+  "  forward's lean towards the cited entry's fact (its words found in the fact minus its words found in the myth, in",
+  "  the forward's language). On word support alone, alpha = 5% would have cost most of quick mode's catches, because",
+  "  correct advice shares words with the myth it corrects. The fact-lean term was chosen after looking at these",
+  "  calibration rows, so its gain here is optimistic; the real-claims sets (eval/results/RESULTS_REAL.md), which played",
+  "  no part in choosing it, are the cleaner check.",
   "- \"never answer\" means no cutoff below the highest confidence keeps the bound, so the honest choice in that cell is to abstain.",
   "- Confidence here is lexical support. It cannot tell a myth from its correction when both use the same words (the",
   "  dengue paracetamol and TB course near-misses). The direction checker is trained on separate forwards",
