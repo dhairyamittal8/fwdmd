@@ -8,18 +8,18 @@ Matching, certified abstention and the direction checker run exactly as in the a
 |---|---|---:|---:|---:|---:|
 | Set 1 (used while tuning) | yes | 29 | 19 | 10 | 0 |
 | Set 1 (used while tuning) | no | 5 | n/a | 5 | 0 |
-| Set 2 (used to pick new entries) | yes | 17 | 13 | 4 | 0 |
+| Set 2 (used to pick new entries) | yes | 17 | 12 | 5 | 0 |
 | Set 2 (used to pick new entries) | no | 5 | n/a | 5 | 0 |
-| Set 3 (collected after the last change) | yes | 13 | 9 | 2 | 2 |
-| Set 3 (collected after the last change) | no | 10 | n/a | 10 | 0 |
-| Set 4 (Hindi, showed the gap fixed next) | yes | 8 | 5 | 3 | 0 |
+| Set 3 (collected after the last change) | yes | 14 | 10 | 2 | 2 |
+| Set 3 (collected after the last change) | no | 9 | n/a | 9 | 0 |
+| Set 4 (Hindi, showed the gap fixed next) | yes | 8 | 4 | 4 | 0 |
 | Set 4 (Hindi, showed the gap fixed next) | no | 3 | n/a | 3 | 0 |
 | Set 5 (clean test before batch 2) | yes | 27 | 17 | 10 | 0 |
 | Set 5 (clean test before batch 2) | no | 2 | n/a | 2 | 0 |
-| Set 6 (clean test after the everyday words) | yes | 18 | 12 | 6 | 0 |
-| Set 6 (clean test after the everyday words) | no | 17 | n/a | 17 | 0 |
+| Set 6 (clean test after the everyday words) | yes | 24 | 18 | 6 | 0 |
+| Set 6 (clean test after the everyday words) | no | 11 | n/a | 11 | 0 |
 
-On real traffic most claims are outside the 111-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 117-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
@@ -73,13 +73,13 @@ On real traffic most claims are outside the 111-fact pack, so the number that ma
 | Set 2 | English | WiFi radiation harms humans | none | held back |
 | Set 2 | English | Eye exercises improve vision | glasses-removal-remedy | held back |
 | Set 2 | English | Colour-blind people see only in black and white | none | held back |
-| Set 2 | Hindi | खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे | covid-home-cure | right entry (covid-home-cure) |
+| Set 2 | Hindi | खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे | covid-home-cure | held back |
 | Set 2 | English | Lime cures breast lumps | none | held back |
 | Set 2 | English | Placing onions on the soles of the feet treats high uric acid and rheumatism | arthritis-home-cure | held back |
 | Set 2 | English | Baking soda cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 2 | English | Neem leaves, turmeric, apple vinegar, lemon vinegar and intermittent fasting can cure cancer | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 2 | English | Homemade tea cures hypothyroidism within days | thyroid-home-cure | right entry (thyroid-home-cure) |
-| Set 3 | English | Purple toothpaste instantly whitens yellow teeth | none | held back |
+| Set 3 | English | Purple toothpaste instantly whitens yellow teeth | charcoal-toothpaste-whitening | right entry (charcoal-toothpaste-whitening) |
 | Set 3 | English | Himalayan pink salt is healthier than regular salt and lowers blood pressure | bp-rock-salt | right entry (bp-rock-salt) |
 | Set 3 | English | Touching supermarket bills, electricity bills and ATM receipts causes cancer | none | held back |
 | Set 3 | English | Long-term cetirizine use causes dementia and stops you dreaming | none | held back |
@@ -103,7 +103,7 @@ On real traffic most claims are outside the 111-fact pack, so the number that ma
 | Set 3 | English | The Vaidban kala gond kit relieves joint pain without surgery | arthritis-home-cure | held back |
 | Set 3 | English | Dandelion root tea kills cancer cells in 48 hours | cancer-home-cure | wrong entry (sugar-feeds-cancer) |
 | Set 4 | Hindi | नींबू पानी पीने से आंखों की हर समस्या ठीक हो जाती है, चश्मा भी उतर जाता है | glasses-removal-remedy | right entry (glasses-removal-remedy) |
-| Set 4 | Hindi | नींबू के रस में पपीते के बीज मिलाकर खाने से लीवर से जुड़ी सभी समस्याएं खत्म हो जाती हैं | liver-detox-drink | right entry (liver-detox-drink) |
+| Set 4 | Hindi | नींबू के रस में पपीते के बीज मिलाकर खाने से लीवर से जुड़ी सभी समस्याएं खत्म हो जाती हैं | liver-detox-drink | held back |
 | Set 4 | Hindi | पपीते के बीज खाने से पुरुषों की प्रजनन क्षमता बढ़ जाती है | none | held back |
 | Set 4 | Hindi | पेट या गले का दर्द पपीते के बीज खाने से ठीक हो जाता है | none | held back |
 | Set 4 | Hindi | पीपल के पत्तों का काढ़ा पीने से हार्ट ब्लॉकेज 99% तक ठीक हो जाते हैं | heart-blockage-drink | held back |
@@ -146,7 +146,7 @@ On real traffic most claims are outside the 111-fact pack, so the number that ma
 | Set 6 | English | Amla cures hormonal imbalances | none | held back |
 | Set 6 | English | A drink made with garlic, lemon, turmeric and black pepper cleanses the kidneys naturally in two weeks | none | held back |
 | Set 6 | English | Fenugreek eliminates diabetes in 6 weeks | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
-| Set 6 | English | A paste of garlic and salt cures toothache | none | held back |
+| Set 6 | English | A paste of garlic and salt cures toothache | toothache-home-cure | right entry (toothache-home-cure) |
 | Set 6 | English | COVID-19 vaccines are slow poison and part of a population control strategy | covid-vaccine-sudden-death, covid-vaccine-infertility | held back |
 | Set 6 | English | A shot of rum cures a cold and cough overnight | cold-cough-instant-cure | right entry (cold-cough-instant-cure) |
 | Set 6 | English | An onion and jaggery mix increases your height | none | held back |
@@ -154,11 +154,11 @@ On real traffic most claims are outside the 111-fact pack, so the number that ma
 | Set 6 | English | Tea made from fennel, cumin and lemon helps you drop 10 kg of body weight | weight-loss-fast-drink | held back |
 | Set 6 | English | A turmeric concoction detoxes the liver | liver-detox-drink | right entry (liver-detox-drink) |
 | Set 6 | English | Magnetic earrings help with weight loss | none | held back |
-| Set 6 | English | Drinking alcohol in cold weather keeps you warm | none | held back |
+| Set 6 | English | Drinking alcohol in cold weather keeps you warm | alcohol-keeps-warm | right entry (alcohol-keeps-warm) |
 | Set 6 | English | A holy basil (tulsi) decoction treats brain tumours | cancer-home-cure | held back |
-| Set 6 | English | Autism can be cured or outgrown | none | held back |
+| Set 6 | English | Autism can be cured or outgrown | autism-cure | right entry (autism-cure) |
 | Set 6 | English | Only boys are affected by autism | none | held back |
-| Set 6 | English | Thalassemia is contagious | none | held back |
+| Set 6 | English | Thalassemia is contagious | thalassemia-contagious | right entry (thalassemia-contagious) |
 | Set 6 | English | Iron supplements can treat all types of anaemia, including thalassemia | none | held back |
 | Set 6 | English | Mistletoe cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 6 | English | Rinsing your hair with black tea makes hair grow | hair-regrowth-remedy | held back |
@@ -166,10 +166,10 @@ On real traffic most claims are outside the 111-fact pack, so the number that ma
 | Set 6 | English | Cracking your knuckles leads to early arthritis | knuckle-cracking-arthritis | right entry (knuckle-cracking-arthritis) |
 | Set 6 | English | Placing a lemon spiked with cloves in a room keeps dengue mosquitoes away | dengue-home-repellent | right entry (dengue-home-repellent) |
 | Set 6 | English | Coconut oil acts as an antibiotic and prevents dengue | dengue-home-repellent | right entry (dengue-home-repellent) |
-| Set 6 | English | Charcoal toothpaste is good for your teeth | none | held back |
+| Set 6 | English | Charcoal toothpaste is good for your teeth | charcoal-toothpaste-whitening | right entry (charcoal-toothpaste-whitening) |
 | Set 6 | English | A bitter concoction of 10 types of leaves cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure, diabetes-stop-insulin) |
 | Set 6 | English | Drinking bitter gourd (karela) juice cures diabetes | diabetes-stop-insulin, diabetes-methi-cure | right entry (diabetes-stop-insulin) |
-| Set 6 | English | The aluminium in deodorants causes Alzheimer's disease | none | held back |
+| Set 6 | English | The aluminium in deodorants causes Alzheimer's disease | aluminium-dementia | right entry (aluminium-dementia) |
 | Set 6 | English | Deodorants cause breast cancer | antiperspirant-cancer | right entry (antiperspirant-cancer) |
 | Set 6 | Hindi | आयुर्वेदिक इलाज से बवासीर, फिस्टुला और फिशर बिना सर्जरी के 100% तक ठीक हो जाते हैं | piles-home-cure | held back |
 | Set 6 | Hindi | घरेलू इलाज से बवासीर 15 दिन में ठीक हो जाती है | piles-home-cure | held back |

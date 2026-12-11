@@ -2,19 +2,19 @@
   "generated_by": "eval/conformal/certify.R",
   "method": "conformal risk control, harmful-answer loss, per language",
   "offline": {
-    "0.05": { "All": 3.4445, "Hindi": 4.7614, "Bengali": 3.7357, "Hinglish": 0.2637, "English": null },
-    "0.10": { "All": 0.5266, "Hindi": 2.1914, "Bengali": 1.7812, "Hinglish": 0.0000, "English": null }
+    "0.05": { "All": 3.6652, "Hindi": 5.0405, "Bengali": 4.4095, "Hinglish": 3.4110, "English": null },
+    "0.10": { "All": 1.2768, "Hindi": 2.9714, "Bengali": 2.0492, "Hinglish": 0.0000, "English": null }
   },
   "offline_support": {
-    "0.05": { "All": 9.9563, "Hindi": 12.5192, "Bengali": 10.7274, "Hinglish": 8.7259, "English": null },
-    "0.10": { "All": 7.4732, "Hindi": 9.9563, "Bengali": 9.4191, "Hinglish": 0.0000, "English": null }
+    "0.05": { "All": 10.8853, "Hindi": 12.4948, "Bengali": 10.8853, "Hinglish": 9.5243, "English": null },
+    "0.10": { "All": 8.8312, "Hindi": 10.1669, "Bengali": 9.5243, "Hinglish": 0.0000, "English": null }
   },
   "claude": {
     "0.05": { "All": 0.0000, "Hindi": 0.0000, "Bengali": 0.0000, "Hinglish": 0.0000, "English": null },
     "0.10": { "All": 0.0000, "Hindi": 0.0000, "Bengali": 0.0000, "Hinglish": 0.0000, "English": null }
   },
   "gemini": {
-    "0.05": { "All": 0.0000, "Hindi": 0.0000, "Bengali": 0.0000, "Hinglish": 9.4191, "English": null },
+    "0.05": { "All": 0.0000, "Hindi": 0.0000, "Bengali": 0.0000, "Hinglish": 9.4990, "English": null },
     "0.10": { "All": 0.0000, "Hindi": 0.0000, "Bengali": 0.0000, "Hinglish": 0.0000, "English": null }
   }
 }
