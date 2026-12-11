@@ -132,7 +132,7 @@ if (wrongNeg.length) {
 L.push("");
 L.push("## Caveats");
 L.push("");
-L.push("- The 60 forwards were written to match one entry each, using that entry's own topic words, so top-1 accuracy here is an upper bound for real WhatsApp forwards, which are messier. The pack's keywords were not tuned on these forwards.");
+L.push(`- The ${forwards.length} forwards were written to match one entry each, using that entry's own topic words, so top-1 accuracy here is an upper bound for real WhatsApp forwards, which are messier. The pack's keywords were not tuned on these forwards.`);
 L.push("- Gold verdict is the entry's verdict; the pack holds only FALSE and MISLEADING entries, so TRUE is never tested.");
 L.push("- Forwards and negatives were authored by an AI assistant and have not been reviewed by a native speaker.");
 L.push("- The offline mode does not translate: replies use a short template in the forward's language plus the evidence pack's English fact.");

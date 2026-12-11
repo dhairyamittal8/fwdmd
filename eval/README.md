@@ -6,7 +6,9 @@ Every number FwdMD reports comes from a script in this folder. This page says wh
 
 | Question | Result | Where | How much to trust it |
 |---|---|---|---|
-| Does the no-AI quick mode find the right fact on forwards it never saw? | 83.3% and 90.0% top-1 on two held-out sets of 30 | [results/offline/RESULTS_OFFLINE_HELDOUT.md](results/offline/RESULTS_OFFLINE_HELDOUT.md), [results/offline/RESULTS_OFFLINE_HELDOUT2.md](results/offline/RESULTS_OFFLINE_HELDOUT2.md) | The most honest offline numbers. Small n, AI-written forwards. |
+| Does the no-AI quick mode find the right fact on forwards it never saw? | 83.3% and 93.3% top-1 on two held-out sets of 30 | [results/offline/RESULTS_OFFLINE_HELDOUT.md](results/offline/RESULTS_OFFLINE_HELDOUT.md), [results/offline/RESULTS_OFFLINE_HELDOUT2.md](results/offline/RESULTS_OFFLINE_HELDOUT2.md) | The most honest offline numbers. Small n, AI-written forwards. |
+| Does quick mode find the 19 myths added in December 2026? | 98.2% top-1 on 57 new forwards (19 each in Hindi, Bengali, Hinglish) | [results/offline/RESULTS_OFFLINE_EXPANSION.md](results/offline/RESULTS_OFFLINE_EXPANSION.md) | An upper bound: the same author wrote the keywords and then the forwards. |
+| Does quick mode wrongly flag correct advice on those topics? | 11 of 19 correct statements flagged; 8 of 19 after certified abstention | `node eval/run_near.ts` | The known weak spot: word overlap can't tell a myth from its correction. The AI path does not have this problem. |
 | Does the AI path pick the right verdict in Hindi, Bengali and Hinglish? | 60/60 (Claude via Claude Code, and Gemini free tier) | [claude_cli/RESULTS_MULTILINGUAL_CLAUDE_CLI.md](claude_cli/RESULTS_MULTILINGUAL_CLAUDE_CLI.md), [gemini/RESULTS_MULTILINGUAL_GEMINI.md](gemini/RESULTS_MULTILINGUAL_GEMINI.md) | A pipeline sanity check: every forward matches a pack entry. |
 | Does it stay quiet on claims the pack doesn't cover? | 0/36 false alarms (Claude), 1/36 (Gemini) | [claude_cli/stress.json](claude_cli/stress.json), [gemini/RESULTS_STRESS_GEMINI.md](gemini/RESULTS_STRESS_GEMINI.md) | The abstention test. 36 forwards is small. |
 | How does the model do on a public health fact-check benchmark? | 81.0% accuracy, 67.7 macro-F1 on 200 PUBHEALTH claims | [RESULTS.md](RESULTS.md), intervals in [RESULTS_INTERVALS.md](RESULTS_INTERVALS.md) | English only, not WhatsApp forwards. |
@@ -17,7 +19,7 @@ Every number FwdMD reports comes from a script in this folder. This page says wh
 eval/
   README.md                  this page
   RESULTS.md, RESULTS_INTERVALS.md, results.json   PUBHEALTH benchmark (the /evaluation page reads results.json)
-  forwards_*.json            test forwards: multilingual (60), heldout (30), heldout2 (30), stress (36)
+  forwards_*.json            test forwards: multilingual (60), heldout (30), heldout2 (30), expansion (57), expansion_near (19), stress (36)
   results/offline/           quick-mode results on the main and held-out sets
   results/offline/ablations/ the same runs without aliases (v1) or without the phonetic key (nophon)
   claude_cli/                Claude runs through Claude Code (no API credit)

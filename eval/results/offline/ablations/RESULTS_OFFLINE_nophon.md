@@ -1,6 +1,6 @@
 [no phonetic matching] # Offline (no-AI) checker evaluation, v2: pack keywords + data/offline-aliases.json
 
-`lib/offline.ts`: deterministic multilingual keyword retrieval over the 42-entry evidence pack. No model, no network, no cost. Evaluated on 60 forwards (the same 60 as the AI replay) plus 18 authored negatives. Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-10 02:24 UTC.
+`lib/offline.ts`: deterministic multilingual keyword retrieval over the 61-entry evidence pack. No model, no network, no cost. Evaluated on 60 forwards (the same 60 as the AI replay) plus 18 authored negatives. Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 09:32 UTC.
 
 ## Matching the right entry (60 forwards)
 

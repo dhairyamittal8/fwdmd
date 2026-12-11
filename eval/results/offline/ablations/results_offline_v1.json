@@ -535,11 +535,12 @@
    "id": "covid-alcohol",
    "gold": "FALSE",
    "pred": "FALSE",
-   "top1": true,
+   "top1": false,
    "inSet": true,
    "abstained": false,
    "text": "Bhai alcohol peene se corona virus gale mein hi mar jata hai. Rozana 2 peg lagao aur safe raho, doctor ne bola hai.",
    "shown": [
+    "alcohol-small-peg-healthy",
     "covid-alcohol"
    ]
   },

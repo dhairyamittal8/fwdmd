@@ -278,12 +278,14 @@
    "lang": "Hinglish",
    "id": "covid-alcohol",
    "gold": "FALSE",
-   "pred": "UNVERIFIED",
-   "top1": false,
-   "inSet": false,
-   "abstained": true,
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
    "text": "Do peg daaru piyo, gale ka corona khatam, doctor ne bola hai",
-   "shown": []
+   "shown": [
+    "covid-alcohol"
+   ]
   },
   {
    "lang": "Hinglish",

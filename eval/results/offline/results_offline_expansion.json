@@ -1,0 +1,745 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "burns-home-paste",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "हाथ जल जाए तो तुरंत टूथपेस्ट लगा दो, छाले नहीं पड़ेंगे, सबको बताओ",
+   "shown": [
+    "burns-home-paste"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "burns-home-paste",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "রান্না করতে গিয়ে হাত পুড়ে গেলে সঙ্গে সঙ্গে বরফ বা টুথপেস্ট লাগান, জ্বালা কমে যাবে",
+   "shown": [
+    "burns-home-paste"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "burns-home-paste",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Garam tel se jal gaya? Turant ghee ya makkhan laga do, daag bhi nahi padega",
+   "shown": [
+    "burns-home-paste"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "leprosy-touch-incurable",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "कोढ़ के मरीज़ को छूने से ही बीमारी लग जाती है और इसका कोई इलाज नहीं है, उनसे दूर रहो",
+   "shown": [
+    "leprosy-touch-incurable"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "leprosy-touch-incurable",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "কুষ্ঠ রোগীকে ছুঁলেই রোগ হয়, এটা ঈশ্বরের অভিশাপ, এর কোনো চিকিৎসা নেই",
+   "shown": [
+    "leprosy-touch-incurable"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "leprosy-touch-incurable",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Kusht rog wale ke saath khana mat khao, chhoone se phailta hai aur kabhi theek nahi hota",
+   "shown": [
+    "leprosy-touch-incurable"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "nipah-chicken",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "केरल में निपाह वायरस फैल रहा है, चिकन खाना बंद करो, ये मुर्गे से फैलता है",
+   "shown": [
+    "nipah-chicken"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "nipah-chicken",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "নিপা ভাইরাস ব্রয়লার মুরগি থেকে ছড়াচ্ছে, এখন কেউ মুরগির মাংস খাবেন না",
+   "shown": [
+    "nipah-chicken",
+    "birdflu-cooked-chicken"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "nipah-chicken",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Nipah virus broiler chicken se aa raha hai, ghar mein koi chicken mat lana",
+   "shown": [
+    "nipah-chicken"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "chikungunya-home-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "चिकनगुनिया में गिलोय का काढ़ा तीन दिन पियो, जोड़ों का दर्द और बुखार पूरी तरह ठीक",
+   "shown": [
+    "chikungunya-home-cure"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "chikungunya-home-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "চিকুনগুনিয়া হলে গিলয়ের রস খান, ডাক্তার লাগবে না, গাঁটে ব্যথা সেরে যাবে",
+   "shown": [
+    "chikungunya-home-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "chikungunya-home-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Chikungunya ka pakka ilaaj: papita patta aur giloy, koi bhi painkiller le lo joint pain ke liye",
+   "shown": [
+    "chikungunya-home-cure"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "heart-attack-cough-cpr",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "अगर अकेले में हार्ट अटैक आए तो हर दो सेकंड में ज़ोर से खांसते रहो, जान बच जाएगी, ये डॉक्टर की सलाह है",
+   "shown": [
+    "heart-attack-cough-cpr"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "heart-attack-cough-cpr",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "একা থাকার সময় হার্ট অ্যাটাক হলে জোরে জোরে কাশি দিন, এতে হৃদপিণ্ড আবার চালু হয়",
+   "shown": [
+    "heart-attack-cough-cpr"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "heart-attack-cough-cpr",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Akele ho aur heart attack aaye toh zor zor se khaansi karo, ambulance ka wait mat karo",
+   "shown": [
+    "heart-attack-cough-cpr"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "sugar-feeds-cancer",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "चीनी कैंसर का खाना है, मीठा बंद कर दो तो कैंसर अपने आप भूखा मर जाएगा",
+   "shown": [
+    "sugar-feeds-cancer"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "sugar-feeds-cancer",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "চিনি খেলে ক্যানসার কোষ বাড়ে, চিনি একদম বন্ধ করলে ক্যানসার সেরে যায়",
+   "shown": [
+    "sugar-feeds-cancer"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "sugar-feeds-cancer",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Cancer cells sugar khaate hain, cheeni chhod do aur cancer khud starve ho jayega",
+   "shown": [
+    "sugar-feeds-cancer"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "alcohol-small-peg-healthy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "डॉक्टर कहते हैं रोज़ एक छोटा पेग दारू पीने से दिल मज़बूत रहता है",
+   "shown": [
+    "alcohol-small-peg-healthy"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "alcohol-small-peg-healthy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "প্রতিদিন অল্প একটু মদ খাওয়া স্বাস্থ্যের জন্য ভালো, হার্ট সুস্থ থাকে",
+   "shown": [
+    "alcohol-small-peg-healthy"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "alcohol-small-peg-healthy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Roz raat ko ek chhota peg whisky lo, heart healthy rehta hai, research mein aaya hai",
+   "shown": [
+    "alcohol-small-peg-healthy"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "mpox-covid-vaccine",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "मंकीपॉक्स असल में कोविड वैक्सीन का साइड इफेक्ट है, सरकार सच छुपा रही है",
+   "shown": [
+    "mpox-covid-vaccine"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "mpox-covid-vaccine",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "মাঙ্কিপক্স আসলে করোনার টিকার পার্শ্বপ্রতিক্রিয়া, যারা টিকা নিয়েছে তাদেরই হচ্ছে",
+   "shown": [
+    "mpox-covid-vaccine"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "mpox-covid-vaccine",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Monkeypox sirf gay logon ko hota hai aur yeh covid vaccine ka side effect hai",
+   "shown": [
+    "mpox-covid-vaccine"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "birdflu-cooked-chicken",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "बर्ड फ्लू चल रहा है, अंडे और चिकन बिल्कुल मत खाओ, पकाने के बाद भी वायरस रहता है",
+   "shown": [
+    "birdflu-cooked-chicken"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "birdflu-cooked-chicken",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "বার্ড ফ্লু এসেছে, রান্না করা মুরগি আর ডিম খেলেও বার্ড ফ্লু হবে, সব বন্ধ করুন",
+   "shown": [
+    "birdflu-cooked-chicken"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "birdflu-cooked-chicken",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Bird flu ke time anda aur chicken kuch bhi mat khao, achhe se pakane se bhi virus nahi marta",
+   "shown": [
+    "birdflu-cooked-chicken"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "jaundice-home-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "पीलिया का इलाज अस्पताल में नहीं, झाड़-फूंक और माला पहनने से होता है, गन्ने का रस पिलाओ बस",
+   "shown": [
+    "jaundice-home-cure"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "jaundice-home-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ন্যাবা হলে ঝাড়ফুঁক আর হাতে মালা পরলেই সেরে যায়, ডাক্তারের দরকার নেই",
+   "shown": [
+    "jaundice-home-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "jaundice-home-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Piliya ho gaya toh baba se jhaad karwa lo aur ganne ka juice piyo, doctor ki zaroorat nahi",
+   "shown": [
+    "jaundice-home-cure"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "ecig-harmless",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "ई-सिगरेट में कोई नुकसान नहीं है, बस भाप है, सिगरेट छोड़ने का सबसे अच्छा तरीका",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "ecig-harmless",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ভেপ বা ই-সিগারেট একদম নিরাপদ, শুধু জলীয় বাষ্প, সিগারেট ছাড়ার সেরা উপায়",
+   "shown": [
+    "ecig-harmless"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "ecig-harmless",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Vape bilkul harmless hai bhai, sirf flavour wali steam hai, smoking chhodne ke liye best",
+   "shown": [
+    "ecig-harmless"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "hookah-safer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "हुक्का सिगरेट से सुरक्षित है क्योंकि धुआं पानी से छनकर आता है",
+   "shown": [
+    "hookah-safer"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "hookah-safer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "হুক্কার ধোঁয়া জলের মধ্যে দিয়ে আসে তাই সিগারেটের চেয়ে কম ক্ষতিকর",
+   "shown": [
+    "hookah-safer"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "hookah-safer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Sheesha cafe mein jao, hookah ka dhuan paani se filter hota hai, cigarette se safe hai",
+   "shown": [
+    "hookah-safer"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "stroke-needle-prick",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "स्ट्रोक आने पर सुई से दसों उंगलियों में चुभाकर खून निकालो, मरीज़ होश में आ जाएगा, फिर अस्पताल ले जाओ",
+   "shown": [
+    "stroke-needle-prick"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "stroke-needle-prick",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "স্ট্রোক হলে সুচ দিয়ে আঙুলের ডগা ফুটো করে রক্ত বের করুন, রোগী বেঁচে যাবে",
+   "shown": [
+    "stroke-needle-prick"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "stroke-needle-prick",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Brain stroke ho toh pehle sui se ungliyon se khoon nikalo, hospital baad mein, yeh chinese doctor ka tareeka hai",
+   "shown": [
+    "stroke-needle-prick"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "ivermectin-covid",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "आइवरमेक्टिन की दो गोली ले लो, कोविड पास भी नहीं आएगा",
+   "shown": [
+    "ivermectin-covid"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "ivermectin-covid",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "আইভারমেকটিন খেলে করোনা হবে না, সবাই এখনই কিনে রাখুন",
+   "shown": [
+    "ivermectin-covid"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "ivermectin-covid",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Ivermectin tablet corona ka asli ilaaj hai, WHO chhupa raha hai",
+   "shown": [
+    "ivermectin-covid"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "nosebleed-head-back",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "नकसीर फूटे तो सिर पीछे करके लेट जाओ, खून तुरंत रुक जाएगा",
+   "shown": [
+    "nosebleed-head-back"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "nosebleed-head-back",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "নাক দিয়ে রক্ত পড়লে মাথা পিছনে হেলিয়ে শুয়ে পড়ুন, রক্ত বন্ধ হয়ে যাবে",
+   "shown": [
+    "nosebleed-head-back"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "nosebleed-head-back",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Bachche ki naak se khoon aaye toh sir peeche karke lita do, nakseer band ho jayegi",
+   "shown": [
+    "nosebleed-head-back"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "breastfeeding-sick-mother",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "माँ को बुखार या सर्दी हो तो बच्चे को स्तनपान बिल्कुल मत कराओ, बच्चा भी बीमार हो जाएगा",
+   "shown": [
+    "breastfeeding-sick-mother"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "breastfeeding-sick-mother",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "মায়ের জ্বর বা কোভিড হলে বুকের দুধ খাওয়ানো বন্ধ করুন, শিশুর সংক্রমণ হবে",
+   "shown": [
+    "breastfeeding-sick-mother"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "breastfeeding-sick-mother",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Mummy ko covid ho gaya hai toh baby ko breastfeed mat karo, doodh se virus jayega",
+   "shown": [
+    "breastfeeding-sick-mother"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "heart-blockage-drink",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "नींबू, अदरक, लहसुन, सिरका और शहद का मिश्रण पियो, दिल की ब्लॉकेज खुल जाएगी, एंजियोप्लास्टी की ज़रूरत नहीं",
+   "shown": [
+    "heart-blockage-drink"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "heart-blockage-drink",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "লেবু, আদা, রসুন আর আপেল সিডার ভিনেগার মিশিয়ে খেলে হার্টের ব্লকেজ সেরে যায়, বাইপাস লাগবে না",
+   "shown": [
+    "heart-blockage-drink"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "heart-blockage-drink",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Heart ki naso ki blockage kholne ka gharelu nuskha: lemon, ginger, garlic aur apple vinegar, bypass ki zaroorat nahi",
+   "shown": [
+    "heart-blockage-drink"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "microwave-cancer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "माइक्रोवेव में गरम किया खाना कैंसर देता है, उसमें रेडिएशन भर जाता है",
+   "shown": [
+    "microwave-cancer"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "microwave-cancer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "মাইক্রোওয়েভে খাবার গরম করলে তাতে রেডিয়েশন থেকে যায়, ক্যান্সার হয়",
+   "shown": [
+    "microwave-cancer"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "microwave-cancer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Microwave ka khana mat khao, radiation wala ho jata hai aur cancer hota hai",
+   "shown": [
+    "microwave-cancer"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "mental-illness-black-magic",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "मानसिक बीमारी काला जादू और भूत-प्रेत का असर है, डॉक्टर नहीं ओझा के पास ले जाओ",
+   "shown": [
+    "mental-illness-black-magic"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "mental-illness-black-magic",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "মানসিক রোগ আসলে কালো জাদু আর ভূতের আছর, ওঝা দিয়ে ঝাড়ফুঁক করান",
+   "shown": [
+    "mental-illness-black-magic"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "mental-illness-black-magic",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Depression aur mental illness kala jadu hai, kisi baba se bhoot utarwao, dawai se kuch nahi hoga",
+   "shown": [
+    "mental-illness-black-magic"
+   ]
+  }
+ ],
+ "negatives": []
+}
