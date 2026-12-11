@@ -19,7 +19,7 @@ export type OfflineEvidence = {
 };
 
 export type Lang = "English" | "Hindi" | "Bengali" | "Hinglish";
-type Verdict = "TRUE" | "FALSE" | "MISLEADING" | "UNVERIFIED";
+export type Verdict = "TRUE" | "FALSE" | "MISLEADING" | "UNVERIFIED";
 
 export const MIN_SCORE = 2.2; // summed IDF of matched keywords needed to rate a claim
 // Skeletons shorter than this collide with ordinary words (Bengali "করুন" = corona = krn), so they never match alone.
@@ -273,25 +273,61 @@ export function unverifiedReply(lang: Lang): string {
   return replyFor(lang, "UNVERIFIED", null);
 }
 
+/** The myth and fact an entry's reply uses, in the forward's language when we have them (data/evidence-i18n.json). */
+export type EntryText = { myth: string; fact: string };
+
+const OPEN: Record<Lang, string> = {
+  English: "Thanks for sharing, I know you care.",
+  Hinglish: "Share karne ke liye shukriya, aapki fikar samajh aati hai.",
+  Hindi: "साझा करने के लिए शुक्रिया, आपकी परवाह समझ आती है।",
+  Bengali: "শেয়ার করার জন্য ধন্যবাদ, আপনার যত্ন বুঝতে পারি।",
+};
+
+const TAIL: Record<Lang, string> = {
+  English: "If someone is unwell, please see a doctor.",
+  Hinglish: "Agar koi bimaar hai toh doctor ko zaroor dikhayein.",
+  Hindi: "यदि कोई बीमार है तो कृपया डॉक्टर को दिखाएँ।",
+  Bengali: "কেউ অসুস্থ হলে অনুগ্রহ করে ডাক্তার দেখান।",
+};
+
 /**
  * Reply that is true whichever way the forward leans: it names the myth the forward touches on and gives the fact,
  * without calling the forward itself false. Used when the direction checker (lib/polarity.ts) thinks the forward
  * already gives correct advice.
  */
-export function aboutMythReply(lang: Lang, e: OfflineEvidence): string {
+export function aboutMythReply(lang: Lang, e: OfflineEvidence, t: EntryText = e): string {
   const head = {
     English: `Thanks for sharing. This message touches on a common health myth. Per ${e.source_org}:`,
     Hinglish: `Share karne ke liye shukriya. Yeh message ek aam health myth se juda hai. ${e.source_org} ke mutabik:`,
     Hindi: `साझा करने के लिए शुक्रिया। यह संदेश एक आम स्वास्थ्य भ्रम से जुड़ा है। ${e.source_org} के अनुसार:`,
     Bengali: `শেয়ার করার জন্য ধন্যবাদ। এই বার্তাটি একটি প্রচলিত স্বাস্থ্য-ভ্রান্তির সঙ্গে জড়িত। ${e.source_org}-এর মতে:`,
   }[lang];
-  const tail = {
-    English: "If someone is unwell, please see a doctor.",
-    Hinglish: "Agar koi bimaar hai toh doctor ko zaroor dikhayein.",
-    Hindi: "यदि कोई बीमार है तो कृपया डॉक्टर को दिखाएँ।",
-    Bengali: "কেউ অসুস্থ হলে অনুগ্রহ করে ডাক্তার দেখান।",
+  return `${head}\n\n${t.fact}\n\n${TAIL[lang]}`;
+}
+
+/**
+ * The usual reply when a forward repeats a myth, built as a "truth sandwich" (Debunking Handbook 2020): a warm
+ * opener, the fact first, the myth named once with a clear label and the source's verdict, then what to do.
+ * Leading with the fact means the fact, not the myth, is what sticks, and the preview line people see first is true.
+ */
+export function mythReply(lang: Lang, verdict: Verdict, e: OfflineEvidence, t: EntryText = e): string {
+  const w = WORD[lang][verdict as "FALSE" | "MISLEADING" | "TRUE"];
+  if (verdict === "TRUE") {
+    const head = {
+      English: `Thanks for sharing. Per ${e.source_org}, this message is ${w}.`,
+      Hinglish: `Share karne ke liye shukriya. ${e.source_org} ke mutabik yeh message ${w} hai.`,
+      Hindi: `साझा करने के लिए शुक्रिया। ${e.source_org} के अनुसार यह संदेश ${w} है।`,
+      Bengali: `শেয়ার করার জন্য ধন্যবাদ। ${e.source_org}-এর মতে এই বার্তাটি ${w}।`,
+    }[lang];
+    return `${head}\n\n${t.fact}\n\n${TAIL[lang]}`;
+  }
+  const myth = {
+    English: `Myth: "${t.myth}" Per ${e.source_org}, this is ${w}.`,
+    Hinglish: `Myth: "${t.myth}" ${e.source_org} ke mutabik yeh ${w} hai.`,
+    Hindi: `भ्रम: "${t.myth}" ${e.source_org} के अनुसार यह ${w} है।`,
+    Bengali: `ভ্রান্ত ধারণা: "${t.myth}" ${e.source_org}-এর মতে এটি ${w}।`,
   }[lang];
-  return `${head}\n\n${e.fact}\n\n${tail}`;
+  return `${OPEN[lang]} ${t.fact}\n\n${myth}\n\n${TAIL[lang]}`;
 }
 
 function replyFor(lang: Lang, verdict: Verdict, e: OfflineEvidence | null): string {
@@ -303,21 +339,8 @@ function replyFor(lang: Lang, verdict: Verdict, e: OfflineEvidence | null): stri
       Bengali: "এটি শেয়ার করার জন্য ধন্যবাদ। বিশ্বস্ত স্বাস্থ্য সূত্র থেকে আমি এটি নিশ্চিত করতে পারিনি, তাই কিছু করার আগে অনুগ্রহ করে ডাক্তারের পরামর্শ নিন।",
     }[lang];
   }
-  const w = WORD[lang][verdict as "FALSE" | "MISLEADING" | "TRUE"];
-  const head = {
-    English: `Thanks for sharing, I know you care. Per ${e.source_org}, this message is ${w}.`,
-    Hinglish: `Share karne ke liye shukriya, aapki fikar samajh aati hai. ${e.source_org} ke mutabik yeh message ${w} hai.`,
-    Hindi: `साझा करने के लिए शुक्रिया, आपकी परवाह समझ आती है। ${e.source_org} के अनुसार यह संदेश ${w} है।`,
-    Bengali: `শেয়ার করার জন্য ধন্যবাদ, আপনার যত্ন বুঝতে পারি। ${e.source_org}-এর মতে এই বার্তাটি ${w}।`,
-  }[lang];
-  const tail = {
-    English: "If someone is unwell, please see a doctor.",
-    Hinglish: "Agar koi bimaar hai toh doctor ko zaroor dikhayein.",
-    Hindi: "यदि कोई बीमार है तो कृपया डॉक्टर को दिखाएँ।",
-    Bengali: "কেউ অসুস্থ হলে অনুগ্রহ করে ডাক্তার দেখান।",
-  }[lang];
-  // The evidence pack's facts are written in English; the offline mode does not translate them.
-  return `${head}\n\n${e.fact}\n\n${tail}`;
+  // offlineCheck itself stays in English; lib/localize.ts swaps in the forward's language where we have it.
+  return mythReply(lang, verdict, e);
 }
 
 // ---------------------------------------------------------------------------------------------- main

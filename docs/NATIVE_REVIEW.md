@@ -8,4 +8,10 @@ ask them to mark each row Y/N and fix anything unnatural, wrong, or that a real 
 When it comes back, apply the fixes to `eval/run_multilingual.py` (forwards) and `lib/offline.ts` (templates), re-run
 `npm test` and `eval/run_offline.ts`, and record the review here (reviewer first name or initials, date, number of changes).
 
+Since December 2026 quick mode also shows a Hindi and a Bengali version of every evidence entry's myth and fact
+(`data/evidence-i18n.json`, 99 entries each). These are the most-read Hindi and Bengali text in the app, because they
+become the reply people send back to their family groups, so they are the first thing to review. A reviewer only needs
+to check that each fact says the same as the English one beside it in `data/evidence.json` and reads naturally. Numbers
+are already checked by `tests/localize.test.ts`.
+
 Reviews so far: none.
