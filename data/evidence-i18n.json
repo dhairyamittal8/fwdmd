@@ -1694,6 +1694,90 @@
     "myth": "Sunscreen se skin cancer hota hai ya vitamin D nahi banta, isliye ise na lagana hi behtar hai.",
     "fact": "Cancer Research UK kehta hai ki abhi tak koi saboot nahi hai ki sunscreen ki cheezon se cancer hota hai, aur dhoop se twacha ko hone wala nuksaan melanoma skin cancer ki sabse badi wajah hai. Kam se kam SPF 30 wali sunscreen chhaanv aur dhake kapdon ke saath sabse achha kaam karti hai. Vitamin D ke liye dhoop sekne ya jalne ka khatra uthane ki zaroorat nahi, yeh khane ya supplement se bhi mil sakta hai."
    }
+  },
+  "samosa-warning-label": {
+   "Hindi": {
+    "myth": "स्वास्थ्य मंत्रालय ने समोसा, जलेबी और लड्डू पर सिगरेट जैसी चेतावनी लगाने का आदेश दिया है।",
+    "fact": "केंद्रीय स्वास्थ्य मंत्रालय ने समोसा, जलेबी और लड्डू पर चेतावनी लेबल लगाने के निर्देश की खबरों को भ्रामक, गलत और निराधार बताया है (PIB, 15 जुलाई 2025)। उसकी सलाह दफ़्तरों से कहती है कि खाने में छिपे फैट और ज़्यादा चीनी के बारे में बोर्ड लगाएँ, ताकि मोटापे से बचाव हो। ठेले या दुकानों पर बिकने वाले खाने पर कोई चेतावनी लेबल नहीं लगाया जा रहा।"
+   },
+   "Bengali": {
+    "myth": "স্বাস্থ্য মন্ত্রক শিঙাড়া, জিলিপি আর লাড্ডুর গায়ে সিগারেটের মতো সতর্কবার্তা লাগানোর নির্দেশ দিয়েছে।",
+    "fact": "কেন্দ্রীয় স্বাস্থ্য মন্ত্রক শিঙাড়া, জিলিপি আর লাড্ডুতে সতর্কবার্তা লেবেল লাগানোর নির্দেশের খবরকে বিভ্রান্তিকর, ভুল ও ভিত্তিহীন বলেছে (PIB, ১৫ জুলাই ২০২৫)। তাদের পরামর্শে অফিসগুলোকে খাবারে লুকোনো ফ্যাট আর বাড়তি চিনি নিয়ে বোর্ড লাগাতে বলা হয়েছে, স্থূলতা ঠেকাতে। বিক্রেতাদের বিক্রি করা খাবারে কোনো সতর্কবার্তা লেবেল লাগানো হচ্ছে না।"
+   },
+   "Hinglish": {
+    "myth": "Health Ministry ne samosa, jalebi aur laddoo par cigarette jaisi warning lagane ka order diya hai.",
+    "fact": "Union Health Ministry ne samosa, jalebi aur laddoo par warning label ke order wali khabron ko misleading, galat aur baseless bataya hai (PIB, 15 July 2025). Uski advisory offices se kehti hai ki khane mein chhupe fat aur zyada cheeni ke baare mein board lagayein, taaki motapa kam ho. Thele ya dukaan par bikne wale khane par koi warning label nahi lag raha."
+   }
+  },
+  "paracetamol-virus-hoax": {
+   "Hindi": {
+    "myth": "डॉक्टर चेतावनी दे रहे हैं कि नई सफेद, चमकदार P-500 पैरासिटामोल गोली में जानलेवा माचुपो वायरस है।",
+    "fact": "यह मैसेज 2017 से घूम रहा है और झूठा है। सिंगापुर की हेल्थ साइंसेज़ अथॉरिटी ने इसे गलत बताया, और युगांडा की नेशनल ड्रग अथॉरिटी ने कहा कि माचुपो वायरस गोली बनने की प्रक्रिया में ज़िंदा नहीं रह सकता। माचुपो संक्रमण सिर्फ़ दक्षिण अमेरिका में देखा गया है, और यह मुख्य रूप से संक्रमित चूहों की लार, पेशाब और मल से फैलता है।"
+   },
+   "Bengali": {
+    "myth": "ডাক্তাররা সতর্ক করছেন, নতুন সাদা, চকচকে P-500 প্যারাসিটামল বড়িতে মারাত্মক মাচুপো ভাইরাস আছে।",
+    "fact": "এই মেসেজ ২০১৭ সাল থেকে ঘুরছে এবং এটা মিথ্যা। সিঙ্গাপুরের হেলথ সায়েন্সেস অথরিটি একে ভুল বলেছে, আর উগান্ডার ন্যাশনাল ড্রাগ অথরিটি বলেছে মাচুপো ভাইরাস বড়ি তৈরির প্রক্রিয়ায় বাঁচতে পারে না। মাচুপো সংক্রমণ শুধু দক্ষিণ আমেরিকায় দেখা গেছে, আর এটা মূলত সংক্রমিত ইঁদুরের লালা, প্রস্রাব ও মল থেকে ছড়ায়।"
+   },
+   "Hinglish": {
+    "myth": "Doctors warning de rahe hain ki nayi safed, chamakdar P-500 paracetamol goli mein jaanleva Machupo virus hai.",
+    "fact": "Yeh message 2017 se ghoom raha hai aur jhootha hai. Singapore ki Health Sciences Authority ne ise galat bataya, aur Uganda ki National Drug Authority ne kaha ki Machupo virus goli banne ke process mein zinda nahi reh sakta. Machupo infection sirf South America mein dekha gaya hai, aur yeh mainly infected chuhon ki laar, peshab aur mal se failta hai."
+   }
+  },
+  "lemon-skin-remedy": {
+   "Hindi": {
+    "myth": "चेहरे पर नींबू का रस, अकेले या कॉफी, शहद या बेसन के साथ, रगड़ने से त्वचा गोरी, चमकदार और दाग-रहित हो जाती है।",
+    "fact": "नींबू, मौसंबी जैसे खट्टे फलों का रस त्वचा पर लगा हो और फिर धूप पड़े तो जलने जैसी प्रतिक्रिया हो सकती है, जिसे फाइटोफोटोडर्मेटाइटिस कहते हैं: लाली, छाले, खुजली और गहरे रंग के धब्बे, जो आमतौर पर 2 से 3 दिन बाद सबसे ज़्यादा होते हैं। खट्टे फल का रस त्वचा से जल्दी धो लें, उसके बाद देर तक धूप में न रहें, और सनस्क्रीन लगाएँ या त्वचा ढकें।"
+   },
+   "Bengali": {
+    "myth": "মুখে লেবুর রস, একা বা কফি, মধু বা বেসনের সঙ্গে, ঘষলে ত্বক ফর্সা, উজ্জ্বল আর দাগহীন হয়ে যায়।",
+    "fact": "লেবু, মুসাম্বির মতো টক ফলের রস ত্বকে লেগে থাকার পর রোদ লাগলে পোড়ার মতো প্রতিক্রিয়া হতে পারে, যাকে ফাইটোফোটোডার্মাটাইটিস বলে: লালচে ভাব, ফোসকা, চুলকানি আর কালচে দাগ, যা সাধারণত ২ থেকে ৩ দিন পরে সবচেয়ে বেশি হয়। টক ফলের রস ত্বক থেকে তাড়াতাড়ি ধুয়ে ফেলুন, তারপর বেশিক্ষণ রোদে থাকবেন না, আর সানস্ক্রিন লাগান বা ত্বক ঢেকে রাখুন।"
+   },
+   "Hinglish": {
+    "myth": "Chehre par nimbu ka ras, akele ya coffee, shahad ya besan ke saath, ragadne se skin gori, glowing aur daag-free ho jaati hai.",
+    "fact": "Nimbu, mausambi jaise khatte phalon ka ras skin par laga ho aur phir dhoop pade to jalne jaisa reaction ho sakta hai, jise phytophotodermatitis kehte hain: laali, chhale, khujli aur gehre rang ke dhabbe, jo aam taur par 2 se 3 din baad sabse zyada hote hain. Khatte phal ka ras skin se jaldi dho lein, uske baad der tak dhoop mein na rahein, aur sunscreen lagayein ya skin dhak lein."
+   }
+  },
+  "grey-hair-reversal": {
+   "Hindi": {
+    "myth": "प्याज का रस, करी पत्ता, आंवला या कोई घरेलू नुस्खा सफेद बालों को हमेशा के लिए फिर से काला कर देता है।",
+    "fact": "बाल तब सफेद होते हैं जब बालों की जड़ें मेलानिन नाम का रंग बनाना बंद कर देती हैं। अमेरिकन एकेडमी ऑफ़ डर्मेटोलॉजी कहती है कि सफेद बालों में रंग वापस लाने का कोई असरदार इलाज नहीं है, और यह जानने के लिए और शोध चाहिए कि सफेद होना पलटा जा सकता है या नहीं। अच्छा खाना सफेदी को कुछ देर टाल सकता है, और डॉक्टर विटामिन की कमी जाँच सकते हैं। सफेद बाल उखाड़ने से बाल पतले हो सकते हैं, और वे फिर सफेद ही उगते हैं।"
+   },
+   "Bengali": {
+    "myth": "পেঁয়াজের রস, কারি পাতা, আমলকী বা কোনো ঘরোয়া মিশ্রণ পাকা চুলকে চিরকালের মতো আবার কালো করে দেয়।",
+    "fact": "চুল পাকে যখন চুলের গোড়া মেলানিন নামের রং তৈরি করা বন্ধ করে দেয়। আমেরিকান অ্যাকাডেমি অফ ডার্মাটোলজি বলে, পাকা চুলে রং ফেরানোর কোনো কার্যকর চিকিৎসা নেই, আর চুল পাকা উল্টানো যায় কি না তা জানতে আরও গবেষণা দরকার। স্বাস্থ্যকর খাবার চুল পাকা কিছুটা দেরি করাতে পারে, আর ডাক্তার ভিটামিনের ঘাটতি পরীক্ষা করতে পারেন। পাকা চুল তুললে চুল পাতলা হতে পারে, আর সেগুলো আবার পাকা হয়েই গজায়।"
+   },
+   "Hinglish": {
+    "myth": "Pyaz ka ras, curry patta, amla ya koi gharelu nuskha safed baalon ko hamesha ke liye phir se kaala kar deta hai.",
+    "fact": "Baal tab safed hote hain jab baalon ki jadein melanin naam ka rang banana band kar deti hain. American Academy of Dermatology kehti hai ki safed baalon mein rang wapas laane ka koi asardar ilaaj nahi hai, aur yeh jaanne ke liye aur research chahiye ki safedi palti ja sakti hai ya nahi. Achha khana safedi ko thoda taal sakta hai, aur doctor vitamin ki kami check kar sakte hain. Safed baal ukhaadne se baal patle ho sakte hain, aur woh phir safed hi ugte hain."
+   }
+  },
+  "height-increase-remedy": {
+   "Hindi": {
+    "myth": "कोई घरेलू नुस्खा, टॉनिक, गोली या लटकने वाली कसरत लंबाई बढ़ा देती है, किशोर उम्र के बाद भी।",
+    "fact": "बड़े होने पर कद इस पर निर्भर करता है कि माता-पिता से कौन-से जीन मिले, और बढ़ने के सालों में सेहत और पोषण कैसा रहा। हड्डियाँ ग्रोथ प्लेट से बढ़ती हैं, जो किशोरावस्था के अंत में जुड़ जाती हैं; उसके बाद कद नहीं बढ़ता, और कोई दवा उसे नहीं बढ़ा सकती। बड़ों का कद बढ़ाने के लिए पैर लंबे करने की सर्जरी आमतौर पर नहीं की जाती, क्योंकि उसमें हड्डी टूटने और संक्रमण का ख़तरा होता है।"
+   },
+   "Bengali": {
+    "myth": "কোনো ঘরোয়া মিশ্রণ, টনিক, বড়ি বা ঝোলার ব্যায়াম উচ্চতা বাড়িয়ে দেয়, কিশোর বয়সের পরেও।",
+    "fact": "বড় হলে উচ্চতা কত হবে তা নির্ভর করে বাবা-মায়ের কাছ থেকে পাওয়া জিন আর বেড়ে ওঠার বছরগুলোতে স্বাস্থ্য ও পুষ্টির ওপর। হাড় বাড়ে গ্রোথ প্লেট থেকে, যা বয়ঃসন্ধির শেষে জুড়ে যায়; তারপর উচ্চতা আর বাড়ে না, আর কোনো ওষুধ তা বাড়াতে পারে না। বড়দের লম্বা করার জন্য পা লম্বা করার অস্ত্রোপচার সাধারণত করা হয় না, কারণ তাতে হাড় ভাঙা ও সংক্রমণের ঝুঁকি থাকে।"
+   },
+   "Hinglish": {
+    "myth": "Koi gharelu nuskha, tonic, goli ya latakne wali exercise height badha deti hai, teenage ke baad bhi.",
+    "fact": "Bade hone par height is par depend karti hai ki maa-baap se kaun se genes mile, aur badhne ke saalon mein sehat aur poshan kaisa raha. Haddiyan growth plates se badhti hain, jo puberty ke end mein jud jaati hain; uske baad height nahi badhti, aur koi dawai use nahi badha sakti. Badon ki height badhane ke liye pair lambe karne ki surgery aam taur par nahi ki jaati, kyunki usmein haddi tootne aur infection ka khatra hota hai."
+   }
+  },
+  "impotence-home-cure": {
+   "Hindi": {
+    "myth": "इलायची, शिलाजीत या कोई घरेलू नुस्खा मर्दाना कमज़ोरी (नपुंसकता) को हमेशा के लिए ठीक कर देता है।",
+    "fact": "कभी-कभार इरेक्शन की दिक्कत आम है और ज़्यादातर तनाव, थकान या शराब से होती है। अगर यह बार-बार हो तो डॉक्टर को दिखाएँ: यह किसी ऐसी बीमारी का संकेत हो सकता है जिसका इलाज होता है, जैसे हाई ब्लड प्रेशर, हाई कोलेस्ट्रॉल, डायबिटीज, डिप्रेशन या हार्मोन की गड़बड़ी। जाँची-परखी दवाएँ और दूसरे इलाज आमतौर पर मदद करते हैं। ऑनलाइन बिकने वाली कई दवाएँ नकली होती हैं।"
+   },
+   "Bengali": {
+    "myth": "এলাচ, শিলাজিৎ বা কোনো ঘরোয়া টোটকা পুরুষত্বহীনতা (যৌন দুর্বলতা) চিরতরে সারিয়ে দেয়।",
+    "fact": "মাঝে মাঝে ইরেকশনের সমস্যা সাধারণ ব্যাপার, আর বেশিরভাগ সময় এটা হয় মানসিক চাপ, ক্লান্তি বা মদ থেকে। বারবার হলে ডাক্তার দেখান: এটা এমন কোনো রোগের লক্ষণ হতে পারে যার চিকিৎসা আছে, যেমন উচ্চ রক্তচাপ, উচ্চ কোলেস্টেরল, ডায়াবেটিস, ডিপ্রেশন বা হরমোনের সমস্যা। পরীক্ষিত ওষুধ ও অন্য চিকিৎসা সাধারণত কাজ করে। অনলাইনে বিক্রি হওয়া অনেক ওষুধ নকল।"
+   },
+   "Hinglish": {
+    "myth": "Elaichi, shilajit ya koi gharelu nuskha mardana kamzori (napunsakta) ko hamesha ke liye theek kar deta hai.",
+    "fact": "Kabhi-kabhar erection ki dikkat aam hai aur zyadatar stress, thakaan ya sharab se hoti hai. Agar baar-baar ho to doctor ko dikhayein: yeh kisi aisi bimari ka sign ho sakta hai jiska ilaaj hota hai, jaise high BP, high cholesterol, diabetes, depression ya hormone ki gadbad. Proven dawaiyan aur doosre ilaaj aam taur par madad karte hain. Online bikne wali kai dawaiyan nakli hoti hain."
+   }
   }
  }
 }
