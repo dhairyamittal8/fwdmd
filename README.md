@@ -19,7 +19,7 @@ Not medical advice.
 |---|---|
 | **Languages** | English, Hindi, Bengali, Hinglish, answered in the same language and script |
 | **Channels** | Web app, Android share menu (PWA), Telegram bot, WhatsApp webhook |
-| **Grounding** | 42 health facts from WHO, ICMR, MoHFW, NCDC and PIB Fact Check; anything else is "unverified" |
+| **Grounding** | 61 health facts from WHO, MoHFW, NCDC, UNICEF, NHS, the American Heart Association and cancer charities; anything else is "unverified" |
 | **Accuracy** | 60/60 verdicts on Hindi, Bengali and Hinglish forwards; 0/36 false alarms on claims outside the pack; 83 to 90% on held-out forwards with no AI at all ([details and caveats](eval/README.md)) |
 | **Cost to run** | Free: Vercel Hobby, Gemini free tier, or no AI key at all |
 | **Stack** | Next.js 15, React 19, TypeScript, Tailwind, zod; Python for evaluation |
@@ -30,7 +30,7 @@ Not medical advice.
 flowchart LR
   A[Forward from web, share menu, Telegram or WhatsApp] --> B["/api/check"]
   B --> C{AI available?}
-  C -- yes --> D[Claude, then Gemini free tier<br/>forward + 42-fact evidence pack<br/>structured JSON]
+  C -- yes --> D[Claude, then Gemini free tier<br/>forward + 61-fact evidence pack<br/>structured JSON]
   C -- no --> E[Offline matcher<br/>keywords + cross-script phonetic key]
   D --> F[Server checks<br/>source must be in the pack<br/>source must match the claim<br/>verdict direction guard]
   E --> F

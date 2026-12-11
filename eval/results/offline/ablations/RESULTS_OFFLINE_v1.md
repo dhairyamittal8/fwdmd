@@ -1,15 +1,15 @@
 # Offline (no-AI) checker evaluation, v1: evidence-pack keywords only
 
-`lib/offline.ts`: deterministic multilingual keyword retrieval over the 42-entry evidence pack. No model, no network, no cost. Evaluated on 60 forwards (the same 60 as the AI replay) plus 18 authored negatives. Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-10 02:24 UTC.
+`lib/offline.ts`: deterministic multilingual keyword retrieval over the 61-entry evidence pack. No model, no network, no cost. Evaluated on 60 forwards (the same 60 as the AI replay) plus 18 authored negatives. Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 09:32 UTC.
 
 ## Matching the right entry (60 forwards)
 
 | Language | n | Top-1 entry correct % [95% CI] | Target in shown set % [95% CI] | Verdict correct % [95% CI] | Abstained % |
 |---|---:|---:|---:|---:|---:|
-| **All** | 60 | 61.7 [48.3, 73.3] | 65.0 [53.3, 76.7] | 70.0 [58.3, 81.7] | 28.3 |
+| **All** | 60 | 60.0 [46.7, 71.7] | 65.0 [53.3, 76.7] | 70.0 [58.3, 81.7] | 28.3 |
 | Hindi | 20 | 60.0 [40.0, 80.0] | 65.0 [45.0, 85.0] | 70.0 [50.0, 90.0] | 25.0 |
 | Bengali | 20 | 40.0 [20.0, 60.0] | 40.0 [20.0, 60.0] | 50.0 [30.0, 70.0] | 50.0 |
-| Hinglish | 20 | 85.0 [70.0, 100.0] | 90.0 [75.0, 100.0] | 90.0 [75.0, 100.0] | 10.0 |
+| Hinglish | 20 | 80.0 [60.0, 95.0] | 90.0 [75.0, 100.0] | 90.0 [75.0, 100.0] | 10.0 |
 
 ## Abstaining when nothing in the pack applies (negatives)
 
@@ -22,10 +22,10 @@
 
 Plain negatives touch nothing in the pack. Hard negatives share a single word with an entry (onion, heat) but make a different claim.
 
-## Misses (23 of 60 forwards where the top entry is not the target)
+## Misses (24 of 60 forwards where the top entry is not the target)
 
 
-Of the misses, 17 abstained (UNVERIFIED, the safe failure) and 6 showed a different entry first.
+Of the misses, 17 abstained (UNVERIFIED, the safe failure) and 7 showed a different entry first.
 
 | Language | Target | Shown instead | Forward |
 |---|---|---|---|
@@ -49,6 +49,7 @@ Of the misses, 17 abstained (UNVERIFIED, the safe failure) and 6 showed a differ
 | Bengali | tb-stop-early | (abstained) | যক্ষ্মার ওষুধ দু’মাস খেলেই কাশি থেমে যায়, তখন ওষুধ বন্ধ করে দিন। ছ’মা |
 | Bengali | snakebite-first-aid | (abstained) | সাপে কামড়ালে কামড়ানো জায়গা থেকে মুখ দিয়ে বিষ চুষে নিন, ওপরে শক্ত ক |
 | Bengali | tobacco-digestion | (abstained) | খাওয়ার পর গুটখা বা জর্দা দিয়ে পান খেলে হজম ভালো হয় আর মনের চাপ কমে। |
+| Hinglish | covid-alcohol | alcohol-small-peg-healthy, covid-alcohol | Bhai alcohol peene se corona virus gale mein hi mar jata hai. Rozana 2 |
 | Hinglish | diabetes-sugar-cause | diabetes-stop-insulin, diabetes-sugar-cause | Diabetes sirf zyada meetha khane se hota hai. Jo mithai nahi khata uss |
 | Hinglish | hiv-casual-contact | (abstained) | HIV haath milane, gale lagane, saath khana khane ya machhar ke kaatne  |
 | Hinglish | conjunctivitis-eye-contact | (abstained) | Eye flu sirf infected insaan ki aankhon mein dekhne se fail jata hai.  |

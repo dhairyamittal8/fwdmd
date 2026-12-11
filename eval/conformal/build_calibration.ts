@@ -41,6 +41,8 @@ const offlineSets: { set: string; items: { lang: string; kind: string; text: str
   { set: "heldout2", items: read("forwards_heldout2.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
   { set: "negatives", items: read("forwards_negatives.json") },
   { set: "stress", items: read("forwards_stress.json") },
+  { set: "expansion", items: read("forwards_expansion.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
+  { set: "expansion_near", items: read("forwards_expansion_near.json").map((f: { lang: string; text: string }) => ({ lang: f.lang, kind: "near", text: f.text })) },
 ];
 for (const { set, items } of offlineSets) {
   for (const it of items) {
