@@ -1,0 +1,12 @@
+[
+  {"series": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "alert": false, "threshold": 3.000000},
+  {"series": [3, 3, 3, 3, 3, 3, 3, 3, 3, 12], "alert": true, "threshold": 8.196152},
+  {"series": [3, 3, 3, 3, 3, 3, 3, 3, 3, 9], "alert": false, "threshold": 8.196152},
+  {"series": [2, 3, 4, 3, 2, 3, 4, 50, 60, 30], "alert": true, "threshold": 8.196152},
+  {"series": [20, 20, 20, 20, 20, 20, 20, 20, 20, 34], "alert": true, "threshold": 33.416408},
+  {"series": [20, 20, 20, 20, 20, 20, 20, 20, 20, 35], "alert": true, "threshold": 33.416408},
+  {"series": [10, 30, 10, 30, 10, 30, 10, 30, 10, 60], "alert": true, "threshold": 50.642778},
+  {"series": [5, 6, 7, 8, 9, 10, 11, 0, 0, 40], "alert": true, "threshold": 16.485281},
+  {"series": [1, 1, 1, 1, 1, 1, 1, 1, 1, 10], "alert": true, "threshold": 4.000000},
+  {"series": [50, 50, 50, 50, 50, 50, 50, 50, 50, 75], "alert": true, "threshold": 71.213203}
+]

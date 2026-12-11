@@ -17,6 +17,7 @@ import { callGemini, GeminiError } from "@/lib/gemini";
 import { createHash } from "node:crypto";
 import { makeBreaker, makeCache, normalizeForKey } from "@/lib/resilience";
 import { kvGetJson, kvSetJson } from "@/lib/kv";
+import { recordRadar } from "@/lib/radar";
 
 export const runtime = "nodejs";
 export const maxDuration = 60;
@@ -84,10 +85,16 @@ function isSupported(claim: string, id: string): boolean {
 
 const THRESHOLDS = CERTIFIED as unknown as Thresholds;
 
+/** Answer with a result, adding it to the private myth radar first (a no-op unless the optional store is set). */
+async function answer(r: CheckResult) {
+  await recordRadar(r); // awaited: serverless may freeze right after the response
+  return Response.json(r);
+}
+
 function offlineResponse(text: string) {
   const t = text.trim();
   const certified = certify(offlineCheck(t, EVIDENCE, aliases), t, "offline", THRESHOLDS, EVIDENCE, aliases);
-  return Response.json(wordByDirection(certified, t, POLARITY as PolarityModel, EVIDENCE));
+  return answer(wordByDirection(certified, t, POLARITY as PolarityModel, EVIDENCE));
 }
 
 // Free AI path: Google Gemini (set GEMINI_API_KEY; optional GEMINI_MODEL). Used when no Anthropic key is set.
@@ -141,17 +148,17 @@ export async function POST(req: Request) {
 
   const cacheKey = hasText && !body.image ? createHash("sha256").update(normalizeForKey(body.text)).digest("hex") : null;
   const hit = cacheKey ? cache.get(cacheKey) : undefined;
-  if (hit) return withHeader(Response.json(hit), "cache");
+  if (hit) return withHeader(await answer(hit), "cache");
   // Optional shared cache (Upstash): lets every serverless instance reuse an answer. Off unless configured.
   const shared = cacheKey ? await kvGetJson<CheckResult>(cacheKey) : undefined;
   if (shared && cacheKey) {
     cache.set(cacheKey, shared);
-    return withHeader(Response.json(shared), "cache");
+    return withHeader(await answer(shared), "cache");
   }
 
   const all = (["claude", "gemini"] as const).filter(configured);
   if (all.length === 0) {
-    if (hasText && !body.image) return withHeader(offlineResponse(body.text), "offline");
+    if (hasText && !body.image) return withHeader(await offlineResponse(body.text), "offline");
     return fail("Screenshots need the AI checker, which isn't configured yet. Paste the text of the forward instead.", 503);
   }
   // Try each configured provider in order (Claude, then free Gemini), skipping any that just failed.
@@ -215,7 +222,7 @@ export async function POST(req: Request) {
         cache.set(cacheKey, r);
         await kvSetJson(cacheKey, r, 6 * 60 * 60); // awaited: serverless may freeze right after the response
       }
-      return withHeader(Response.json(r), p);
+      return withHeader(await answer(r), p);
     } catch (e) {
       if (e instanceof FriendlyError) {
         if (e.status === 502) continue; // unreadable answer: try the next provider
@@ -232,7 +239,7 @@ export async function POST(req: Request) {
     }
   }
   // No provider could answer: degrade to the free matcher for text; a screenshot has no fallback.
-  if (hasText && !body.image) return withHeader(offlineResponse(body.text), "offline");
+  if (hasText && !body.image) return withHeader(await offlineResponse(body.text), "offline");
   if (lastStatus === 429) return fail("Too many checks right now. Please wait a minute and try again.", 429);
   return fail("The checker is having trouble right now. Please paste the text of the forward instead, or try again shortly.", 502);
 }

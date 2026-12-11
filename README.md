@@ -47,6 +47,9 @@ flowchart LR
   set or the AI is down. A cross-script phonetic key treats `पपीते`, `পেঁপে` and `papita` as one word.
 - **It meets people where they are.** Web app, installable PWA with "Share to FwdMD" on Android, a Telegram bot and a
   WhatsApp webhook. Nothing is stored; there are per-user rate limits and a red-flag check for "stop your medicine" forwards.
+- **It shows which myths are spreading, without watching anyone.** The optional [myth radar](/radar) counts rated myths
+  per language per day (no text, hash, phone or IP), adds differential-privacy noise (epsilon 1) and flags sudden rises.
+  An R simulation measures its false alarms and detection speed (`eval/radar/RESULTS_RADAR.md`).
 - **It reports its own weaknesses.** The evals below include the failures and what they do not show.
 
 ## Ways to use it

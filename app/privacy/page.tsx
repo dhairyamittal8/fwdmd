@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export const metadata = { title: "Privacy · FwdMD" };
 
 export default function Privacy() {
@@ -13,6 +15,11 @@ export default function Privacy() {
         <ul className="list-disc space-y-1 pl-5">
           <li>The text (and screenshot, if you add one) is used once to produce your answer. We do not keep a database of messages.</li>
           <li>To save cost, a repeated identical forward may be answered from a short-lived in-memory cache. It is keyed by a one-way hash, holds only the answer, and is lost when the server restarts. If the operator enables an optional shared cache (Upstash Redis), the same hashed key and answer are kept there for up to 6 hours instead.</li>
+          <li>
+            If the shared store is enabled, each answer that rates a claim false or misleading also adds one to a counter for
+            that myth, language and day, for the public <Link className="underline" href="/radar">myth radar</Link>. The counter holds no
+            text, hash, phone number or IP address, is deleted after 60 days, and is only ever shown with random noise added.
+          </li>
           <li>We do not ask for your name, phone number or account. We do not use ads or tracking cookies.</li>
           <li>
             In AI mode, your text or screenshot is sent to Anthropic&apos;s Claude API to read and check it. Anthropic&apos;s own

@@ -44,3 +44,7 @@ python eval/run_multilingual_cli.py --smoke # AI path on Claude through the clau
 - All test forwards were written by an AI assistant to match pack entries. None are real WhatsApp forwards yet, and native-speaker review is still open ([../docs/NATIVE_REVIEW.md](../docs/NATIVE_REVIEW.md)).
 - The pack holds only FALSE and MISLEADING entries, so TRUE verdicts are barely tested.
 - Sample sizes are small. Intervals are shown wherever there is room for them.
+
+## Myth radar
+
+`Rscript eval/radar/simulate_radar.R` measures how often the radar's "rising" alert fires by chance and how fast it catches a real jump, with the same noise the live page adds. Results: `radar/RESULTS_RADAR.md`. It also writes `radar/parity.json`, which `tests/radar.test.ts` uses to check the TypeScript detector gives the same verdicts as R.
