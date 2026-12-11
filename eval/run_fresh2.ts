@@ -12,6 +12,7 @@ import { wordByDirection, type PolarityModel } from "../lib/polarity.ts";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const read = (p: string) => JSON.parse(readFileSync(join(HERE, p), "utf8"));
+const I18N = read("../data/evidence-i18n.json");
 const evidence: OfflineEvidence[] = read("../data/evidence.json");
 const aliases = read("../data/offline-aliases.json");
 const th: Thresholds = read("../data/certified-thresholds.json");
@@ -20,7 +21,7 @@ const myths: { lang: string; id: string; text: string }[] = read("forwards_fresh
 const near: { lang: string; text: string }[] = read("forwards_fresh2_near.json");
 const LANGS = ["Hindi", "Bengali", "Hinglish", "English"];
 
-const run = (text: string) => wordByDirection(certify(offlineCheck(text, evidence, aliases), text, "offline", th, evidence, aliases, model), text, model, evidence);
+const run = (text: string) => wordByDirection(certify(offlineCheck(text, evidence, aliases), text, "offline", th, evidence, aliases, model, I18N), text, model, evidence);
 const rated = (out: ReturnType<typeof run>) => out.claims.filter((c) => c.verdict === "FALSE" || c.verdict === "MISLEADING");
 
 const L = [
