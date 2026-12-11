@@ -307,6 +307,22 @@ of such words for each of 12 short keywords, and the keyword does not match them
 আমলকি (amla) still matches. This changed no measured result (every batch, the real-claims sets, the fresh sets and the
 certified cutoffs are the same); it only stops these everyday words from adding a stray keyword to a forward.
 
+A fourteenth batch adds four more, each from a page we read: a homemade mouthwash of baking soda, salt, lemon and warm
+water ending bad breath in a day (THIP Media: it only covers the smell for a while, and lemon's acid can wear down
+enamel), ash of burnt neem and guava leaves curing a fungal infection between the fingers overnight (THIP Media: burning
+destroys the plant compounds; antifungal creams for 4 to 6 weeks treat it), a deepfake video saying an Indian scientist
+made "Herbal Diabdex" that cures diabetes (THIP Media: the scientist says the video is fake, and type 2 diabetes can go
+into remission but has no cure), and onion with honey raising immunity by 200% (NewsMeter: no evidence, and onion can
+cause bloating), bringing the pack to 165. 11 of its 12 new test forwards find the right entry first and are answered;
+the miss is a Hindi onion-honey forward ("प्याज़ के रस में शहद"), which is held back rather than answered wrongly. Before
+certified abstention the matcher links 4 of its 5 correct test statements to an entry (for example "see a dentist if bad
+breath keeps coming back" to the mouthwash entry); after it, none of the 5 is flagged. A fifth entry, desi ghee and
+garlic on an empty stomach preventing cancer (THIP Media), was tried and dropped: anchored on garlic, it took a held-out
+Hindi and a Bengali garlic-and-COVID forward and a real claim about carrots, onions, garlic and cancer; anchored on
+ghee, it took a real claim about ghee, turmeric and pepper for PCOD. Its 3 test forwards were removed with it. With the
+four kept, every older test set, the real-claims sets (154 right, 4 wrong, 0 uncovered answered) and fresh set 2 are
+unchanged; the catch rate at the certified 5% risk is 93.5% (unchanged), 92.8% on held-out halves (was 92.7%).
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and

@@ -1959,24 +1959,12 @@
     "id": "diabdex-diabetes-cure-hoax",
     "myth": "An Indian scientist, Dr P. Rammanohar, invented a medicine called Herbal Diabdex that cures diabetes for good.",
     "keywords": ["diabdex", "herbal", "rammanohar", "ram manohar", "scientist", "vaigyanik", "invented", "khoj", "cure", "ilaaj", "diabetes", "sugar", "madhumeh", "2025", "ayurveda", "amrita", "medicine", "dawa", "डायबडेक्स", "हर्बल", "वैज्ञानिक", "खोज", "इलाज", "डायबिटीज", "शुगर", "मधुमेह", "आयुर्वेद", "दवा", "রামমনোহর", "ডায়াবডেক্স", "হার্বাল", "বিজ্ঞানী", "আবিষ্কার", "ডায়াবেটিস", "সুগার", "আয়ুর্বেদ", "ওষুধ"],
-    "anchors": ["diabdex", "diab dex", "herbal diabdex", "rammanohar", "ram manohar", "डायबडेक्स", "डायाबडेक्स", "डायबडैक्स", "रामनोहर", "राममनोहर", "राम मनोहर", "ডায়াবডেক্স", "ডায়াবেডেক্স", "রামমনোহর", "রাম মনোহর"],
+    "anchors": ["diabdex", "diab dex", "herbal diabdex", "rammanohar", "ram manohar", "डायबडेक्स", "डायाबडेक्स", "डायबडैक्स", "राममनोहर", "राम मनोहर", "ডায়াবডেক্স", "ডায়াবেডেক্স", "রামমনোহর", "রাম মনোহর"],
     "verdict": "FALSE",
     "fact": "The video is a deepfake: Dr P. Rammanohar of the Amrita Centre for Advanced Research in Ayurveda told THIP Media (27 December 2025) that it is completely fake. Diabetes has no cure. Type 1 needs insulin for life, and type 2 can go into remission, meaning an HbA1c below 6.5% for at least 3 months without medicines, mainly through sustained weight loss, as shown in the DiRECT trial.",
     "source_org": "THIP Media",
     "source_title": "THIP Media fact check: Did an Indian scientist invent a cure for diabetes in 2025?",
     "source_url": "https://www.thip.media/health-news-fact-check/fact-check-did-an-indian-scientist-invent-a-cure-for-diabetes-in-2025/134965/",
-    "url_confidence": "high"
-  },
-  {
-    "id": "ghee-garlic-cancer-weight",
-    "myth": "Eating desi ghee and garlic on an empty stomach reduces weight and prevents cancer.",
-    "keywords": ["ghee", "desi ghee", "garlic", "lahsun", "lehsun", "lasun", "empty stomach", "khali pet", "subah", "morning", "weight", "wajan", "vajan", "motapa", "fat", "cancer", "prevent", "bachav", "घी", "देसी घी", "लहसुन", "खाली पेट", "सुबह", "वजन", "वज़न", "मोटापा", "चर्बी", "कैंसर", "बचाव", "ঘি", "রসুন", "খালি পেটে", "সকালে", "ওজন", "মেদ", "ক্যান্সার", "ক্যানসার"],
-    "anchors": ["garlic", "lahsun", "lehsun", "lasun", "lahsan", "लहसुन", "লসুন", "রসুন"],
-    "verdict": "FALSE",
-    "fact": "No single food, including garlic or ghee, can prevent cancer, an oncologist told THIP Media (24 February 2025, updated August 2025); studies linking garlic to lower cancer risk look at long-term eating habits, not a morning dose. Ghee has about 112 calories in a tablespoon, and a nutritionist told THIP Media that ghee and garlic are not weight-loss shortcuts.",
-    "source_org": "THIP Media",
-    "source_title": "THIP Media fact check: Can desi ghee and garlic on an empty stomach stop cancer?",
-    "source_url": "https://www.thip.media/health-news-fact-check/can-desi-ghee-and-garlic-on-an-empty-stomach-stop-cancer/104742/",
     "url_confidence": "high"
   },
   {

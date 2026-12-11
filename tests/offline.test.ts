@@ -212,6 +212,12 @@ test("batch 13: the methi skin entry needs methi and skin words, and the IBS ent
   assert.ok(!ids("Vijaysar ke glass ka paani peene se sugar control hota hai").includes("vijaysar-glass-ibs"));
 });
 
+test("batch 14: garlic claims about toothache or COVID keep their own entries, and onion alone does not cite the onion-honey entry", () => {
+  assert.equal(check("दांत दर्द में लहसुन और नमक का पेस्ट लगाएं").claims[0].sources[0]?.id, "toothache-home-cure");
+  assert.equal(check("लहसुन खाने से कोरोना नहीं होता").claims[0].sources[0]?.id, "covid-garlic");
+  assert.ok(!ids("Bukhar mein pyaz ke tukde mozon mein rakho, shahad wali chai piyo").includes("onion-honey-immunity"));
+});
+
 test("batch 8 entries need their topic word: Hindi aam in 'aam aadmi' or a TB claim without BCG does not cite them", () => {
   assert.ok(!ids("आम आदमी को ठंडा पानी नहीं पीना चाहिए").includes("mango-cold-drink-death"));
   assert.ok(!ids("TB only affects the lungs").includes("bcg-lifelong-protection"));

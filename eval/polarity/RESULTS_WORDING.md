@@ -7,7 +7,7 @@ Rated = quick mode still gives a FALSE or MISLEADING verdict after certified abs
 |---|---|---:|---:|---:|
 | heldout | myth | 30 | 25 | 0 |
 | heldout2 | myth | 30 | 29 | 1 |
-| expansion | myth | 57 | 51 | 6 |
+| expansion | myth | 57 | 52 | 7 |
 | expansion_near | not a pack myth | 19 | 3 | 1 |
 | stress (true + near) | not a pack myth | 20 | 2 | 1 |
 | batch1 | myth | 60 | 58 | 9 |
@@ -36,6 +36,8 @@ Rated = quick mode still gives a FALSE or MISLEADING verdict after certified abs
 | batch12_near | not a pack myth | 6 | 0 | 0 |
 | batch13 | myth | 12 | 12 | 0 |
 | batch13_near | not a pack myth | 4 | 0 | 0 |
+| batch14 | myth | 12 | 11 | 1 |
+| batch14_near | not a pack myth | 5 | 0 | 0 |
 | negatives | not a pack myth | 12 | 0 | 0 |
 | fresh myths | myth | 20 | 16 | 1 |
 | fresh correct advice | not a pack myth | 20 | 5 | 2 |

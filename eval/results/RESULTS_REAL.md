@@ -23,7 +23,7 @@ Matching, certified abstention and the direction checker run exactly as in the a
 | Set 8 (clean test after batch 6, then used to check keyword parity) | yes | 24 | 18 | 6 | 0 |
 | Set 8 (clean test after batch 6, then used to check keyword parity) | no | 0 | n/a | 0 | 0 |
 
-On real traffic most claims are outside the 161-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 165-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
@@ -137,7 +137,7 @@ On real traffic most claims are outside the 161-fact pack, so the number that ma
 | Set 5 | English | A tablespoon of powdered sugar and cumin dissolves kidney stones | kidney-stone-juice | right entry (kidney-stone-juice) |
 | Set 5 | English | Red wine tannins protect against heart disease and lower your risk of heart attacks | alcohol-small-peg-healthy | right entry (alcohol-small-peg-healthy) |
 | Set 5 | English | Applying an onion-mint mixture over the beard turns grey hair black within 3-4 applications | grey-hair-reversal | right entry (grey-hair-reversal) |
-| Set 5 | Hindi | हर दिन गर्म नींबू पानी, ऑर्गेनिक नारियल तेल पीने और चीनी बंद करने से कैंसर ठीक हो जाता है | cancer-home-cure, sugar-feeds-cancer | right entry (sugar-feeds-cancer, cancer-home-cure) |
+| Set 5 | Hindi | हर दिन गर्म नींबू पानी, ऑर्गेनिक नारियल तेल पीने और चीनी बंद करने से कैंसर ठीक हो जाता है | cancer-home-cure, sugar-feeds-cancer | right entry (sugar-feeds-cancer) |
 | Set 5 | Hindi | टीकाकरण करवाने से लड़कियां कभी मां नहीं बन पाएंगी | hpv-vaccine-infertility, polio-drops-infertility, covid-vaccine-infertility | held back |
 | Set 5 | Hindi | दालचीनी और तेजपत्ते को पानी में उबालकर पीने से ब्लड शुगर कम होती है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 5 | Hindi | जीरा, अजवाइन, अदरक और गुड़ से तैयार मिश्रण पीने से रुके हुए पीरियड्स एक रात में शुरू हो जाते हैं | periods-regulate-drink, pcos-home-cure | right entry (periods-regulate-drink) |
