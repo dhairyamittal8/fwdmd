@@ -5,6 +5,7 @@ import { sharedText } from "@/lib/share";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
+import { ReadAloud, SpeakButton } from "@/components/voice";
 import { Badge } from "@/components/ui/badge";
 import type { CheckResult } from "@/lib/schema";
 
@@ -162,6 +163,7 @@ export default function Checker() {
             {image ? "Change screenshot" : "Add screenshot"}
             <input type="file" accept="image/jpeg,image/png,image/webp,image/gif" className="sr-only" onChange={onFile} />
           </label>
+          <SpeakButton onText={setText} disabled={loading} />
           {image && (
             <span className="text-sm text-muted-foreground">
               {image.name}{" "}
@@ -254,6 +256,7 @@ export default function Checker() {
                 <Button variant="outline" size="sm" onClick={copyReply}>
                   {copied ? "Copied!" : "Copy"}
                 </Button>
+                <ReadAloud text={result.reply} />
                 <a
                   href={`https://wa.me/?text=${encodeURIComponent(result.reply)}`}
                   target="_blank"
