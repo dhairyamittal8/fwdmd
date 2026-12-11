@@ -1,0 +1,237 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "celery-juice-gums",
+   "gold": "FALSE",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "रोज़ सुबह सेलेरी का जूस पीजिए, खिसके हुए मसूड़े 30 दिन में वापस आ जाएंगे, डेंटिस्ट के पास जाने की ज़रूरत नहीं।",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "celery-juice-gums",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "সেলারির রস খেলে মাড়ি সরে যাওয়া বন্ধ হয়ে নতুন মাড়ি গজায়, সবাইকে জানান।",
+   "shown": [
+    "celery-juice-gums"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "celery-juice-gums",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Celery juice roz piyo, receding gums khud wapas badh jaate hain, dentist ka kharcha bachao.",
+   "shown": [
+    "celery-juice-gums"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "flavoured-oxygen-bar",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ऑक्सीजन बार में 15 मिनट फ्लेवर्ड ऑक्सीजन लो, शरीर का सारा प्रदूषण निकल जाएगा और डिप्रेशन भी भागेगा।",
+   "shown": [
+    "flavoured-oxygen-bar"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "flavoured-oxygen-bar",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "দিল্লির দূষণ থেকে বাঁচতে অক্সিজেন বারে গিয়ে ফ্লেভারড অক্সিজেন নিন, ফুসফুস পরিষ্কার হয়ে যাবে।",
+   "shown": [
+    "flavoured-oxygen-bar"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "flavoured-oxygen-bar",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Flavoured oxygen lene se body ka pollution detox ho jaata hai, oxygen bar jaao aur energy paao.",
+   "shown": [
+    "flavoured-oxygen-bar"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "eye-wash-cup",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "बाइक चलाने वाले रोज़ आई वॉश कप से आंखें धोएं, सारी धूल और प्रदूषण निकल जाएगा और आंखें हमेशा स्वस्थ रहेंगी।",
+   "shown": [
+    "eye-wash-cup"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "eye-wash-cup",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "রোজ আই ওয়াশ কাপে জল নিয়ে চোখ ধুলে চোখের সব ধুলো আর দূষণ বেরিয়ে যায়, সবার ব্যবহার করা উচিত।",
+   "shown": [
+    "eye-wash-cup"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "eye-wash-cup",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Eye wash cup se daily aankhen dho, dust aur pollution sab nikal jaayega, har ghar mein hona chahiye.",
+   "shown": [
+    "eye-wash-cup"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "amla-hormonal-imbalance",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "महिलाएं रोज़ आंवले का जूस पिएं, हार्मोनल असंतुलन जड़ से खत्म और पीरियड्स बिल्कुल नियमित।",
+   "shown": [
+    "amla-hormonal-imbalance"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "amla-hormonal-imbalance",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "রোজ একটা আমলকি খেলেই হরমোনের ভারসাম্যহীনতা সেরে যায়, ওষুধের দরকার নেই।",
+   "shown": [
+    "amla-hormonal-imbalance"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "amla-hormonal-imbalance",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Amla juice daily piyo, hormonal imbalance cure ho jaata hai aur periods normal ho jaate hain.",
+   "shown": [
+    "amla-hormonal-imbalance"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "fda-cancer-treatment-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "बड़ी खबर: अमेरिकी एफडीए ने खुद माना कि कैंसर का इलाज ही कैंसर पैदा करता है, कीमोथेरेपी से बचें।",
+   "shown": [
+    "fda-cancer-treatment-hoax"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "fda-cancer-treatment-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "আমেরিকার এফডিএ স্বীকার করেছে ক্যান্সারের চিকিৎসাই ক্যান্সার তৈরি করে, শেয়ার করুন।",
+   "shown": [
+    "fda-cancer-treatment-hoax"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "fda-cancer-treatment-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "FDA ne admit kiya hai ki cancer treatment se hi cancer hota hai, chemo mat karwao.",
+   "shown": [
+    "fda-cancer-treatment-hoax"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "nutmeg-dark-spots",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "जायफल को पानी के साथ घिसकर दिन में दो बार चेहरे पर लगाइए, सारे काले धब्बे गायब और चेहरा जवान।",
+   "shown": [
+    "nutmeg-dark-spots"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "nutmeg-dark-spots",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "জায়ফল বেটে মুখে লাগালে কালো দাগ একেবারে মুছে যায়, পার্লারে যেতে হবে না।",
+   "shown": [
+    "nutmeg-dark-spots"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "nutmeg-dark-spots",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Jaiphal ka lep lagao, dark spots permanently gayab aur skin 10 saal jawaan dikhegi.",
+   "shown": [
+    "nutmeg-dark-spots"
+   ]
+  }
+ ],
+ "negatives": []
+}

@@ -161,7 +161,8 @@
  {
   "lang": "English",
   "text": "Nutmeg cures dark spots and makes your skin look younger",
-  "ok": [],
+  "ok": ["nutmeg-dark-spots"],
+  "covered_since": "batch 12",
   "source_url": "https://www.thip.media/health-news-fact-check/fact-check-can-nutmeg-jaiphal-cure-dark-spots/54359/"
  },
  {

@@ -260,6 +260,20 @@ real-claims results. Across the eight sets quick mode now answers 143 claims wit
 answers (unchanged) and none for an uncovered claim. The catch rate at the certified 5% risk is 93.5% (was 93.8%); on
 held-out halves 91.7% (was 91.4%).
 
+A twelfth batch adds six more, each from a page we read: celery juice reversing receding gums (Medical Dialogues: gums
+do not grow back through diet; grafting is the proven repair), flavoured oxygen at oxygen bars removing pollution from
+the body (NewsMeter: a healthy person's blood is already nearly full of oxygen, and oxygen cannot wash particles out of
+the lungs), daily eye wash cups flushing out dust and pollution (NewsMeter: tears and blinking already do this, and tap
+water can carry infection), amla curing hormonal imbalance (Medical Dialogues), the FDA admitting that cancer treatment
+causes cancer (NewsMeter: its notice was about one blood-cancer therapy, CAR-T, and did not restrict it) and a nutmeg
+paste curing dark spots (THIP Media), bringing the pack to 157. Quick mode answers all 6 real claims these cover with
+the right fact. 17 of its 18 new test forwards find the right entry first and are answered; the miss is a Hindi celery
+forward that says "खिसके हुए मसूड़े" where the frozen anchor reads "मसूड़े खिसक", so it stays unverified. None of its 6
+correct test statements is flagged. Following the black pepper lesson, the amla entry needs a hormone word and the
+nutmeg entry needs a nutmeg word, because amla and dark spots both appear in other remedies. Across the eight sets quick
+mode now answers 149 claims with the right fact (was 143), with 4 wrong answers (unchanged) and none for an uncovered
+claim. The catch rate at the certified 5% risk is 93.1% (was 93.5%); on held-out halves 92.2% (was 91.7%).
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and
