@@ -208,8 +208,8 @@ export default function Evaluation() {
           {real.total} health claims that really circulated in India, taken from published fact-checks (Hindi and English). Most
           are outside FwdMD&apos;s evidence pack, so the key number is how often quick mode answers with a fact that doesn&apos;t
           fit. Holding back is the right outcome there; AI mode answers those. Sets 1 and 2 were used to tune the pack, so they
-          score higher than a new forward would. Set 3 (English only) was collected after the last change, so it is the clean
-          test.
+          score higher than a new forward would. Sets 3 (English) and 4 (Hindi) were collected after the last change, so they
+          are the clean tests.
         </p>
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
