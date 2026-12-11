@@ -43,7 +43,7 @@ for (const s of sets) {
   let soft = 0;
   for (const it of s.items) {
     const t = it.text.trim();
-    const out = wordByDirection(certify(offlineCheck(t, evidence, aliases), t, "offline", th, evidence, aliases), t, model, evidence);
+    const out = wordByDirection(certify(offlineCheck(t, evidence, aliases), t, "offline", th, evidence, aliases, model), t, model, evidence);
     if (!out.claims.some((c) => c.verdict === "FALSE" || c.verdict === "MISLEADING")) continue;
     rated++;
     if (out.direction?.softened) soft++;

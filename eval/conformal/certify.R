@@ -58,8 +58,17 @@ fmt <- function(v, d = 1) ifelse(is.na(v), "n/a", formatC(100 * v, format = "f",
 lamfmt <- function(l) ifelse(is.na(l), "too few forwards", ifelse(is.infinite(l), "never answer", formatC(l, format = "f", digits = 2)))
 
 # The rule each system uses today, for comparison: quick mode needs support >= 2.2; AI answers whenever it cites.
-CURRENT <- c(offline = 2.2, claude = 0, gemini = 0)
-NAMES <- c(offline = "Quick mode (no AI)", claude = "Claude (via Claude Code)", gemini = "Gemini free tier")
+CURRENT <- c(offline = 2.2, claude = 0, gemini = 0, offline_myth = 2.2, offline_advice = 2.2)
+NAMES <- c(offline = "Quick mode (no AI)", claude = "Claude (via Claude Code)", gemini = "Gemini free tier",
+           offline_myth = "Quick mode, forwards the direction checker reads as pushing a myth",
+           offline_advice = "Quick mode, forwards the direction checker reads as giving advice")
+# Quick mode is also calibrated separately for each reading of the direction checker (myth_like column). Conformal risk
+# control holds within each group, so it holds overall; the app uses the group's cutoff (lib/certify.ts).
+d_sys <- function(s) {
+  if (s == "offline_myth") return(d[d$system == "offline" & d$myth_like == 1, ])
+  if (s == "offline_advice") return(d[d$system == "offline" & d$myth_like == 0, ])
+  d[d$system == s, ]
+}
 
 thresholds <- list()
 md <- c(
@@ -83,8 +92,8 @@ md <- c(
 png(file.path(here, "risk_coverage.png"), width = 1500, height = 520, res = 150)
 par(mfrow = c(1, 3), mar = c(4.2, 4.2, 2.5, 1))
 
-for (s in c("offline", "claude", "gemini")) {
-  x <- d[d$system == s, ]
+for (s in c("offline", "offline_myth", "offline_advice", "claude", "gemini")) {
+  x <- d_sys(s)
   md <- c(md, sprintf("## %s", NAMES[[s]]), "",
           sprintf("%d calibration forwards (%d pack myths, %d not). Sets: %s.", nrow(x), sum(x$kind == "myth"),
                   sum(x$kind != "myth"), paste(unique(x$set), collapse = ", ")), "")
@@ -109,6 +118,7 @@ for (s in c("offline", "claude", "gemini")) {
   }
   md <- c(md, "")
 
+  if (!(s %in% c("offline", "claude", "gemini"))) next
   # Risk-coverage curve over all languages
   grid <- sort(unique(c(0, x$conf[x$conf >= 0], max(x$conf) + 1)))
   rk <- sapply(grid, function(l) risk_at(x, l))
@@ -124,6 +134,27 @@ for (s in c("offline", "claude", "gemini")) {
 }
 invisible(dev.off())
 
+# Quick mode as the app runs it: each forward uses its direction group's cutoff for its language (pooled "All" of the
+# group when the language has none), against the single pooled-group rule.
+lookup <- function(s, a, lang) {
+  v <- thresholds[[s]][[sprintf("%.2f", a)]][[lang]]
+  if (is.null(v) || is.na(v)) v <- thresholds[[s]][[sprintf("%.2f", a)]][["All"]]
+  if (is.null(v) || is.na(v)) Inf else v
+}
+xo <- d[d$system == "offline", ]
+md <- c(md, "## Quick mode, both direction groups together (as the app applies them)", "",
+        "| alpha | Rule | Harmful % | Catch % |", "|---:|---|---:|---:|")
+for (a in ALPHAS) {
+  cut_one <- mapply(function(l) lookup("offline", a, l), xo$lang)
+  cut_two <- mapply(function(l, m) lookup(if (m == 1) "offline_myth" else "offline_advice", a, l), xo$lang, xo$myth_like)
+  for (r in list(list("one cutoff per language", cut_one), list("cutoff per language and direction", cut_two))) {
+    ans <- xo$conf >= r[[2]]
+    md <- c(md, sprintf("| %.2f | %s | %s | %s |", a, r[[1]], fmt(mean(xo$wrong * ans)),
+                        fmt(sum(xo$caught * ans) / sum(xo$kind == "myth"))))
+  }
+}
+md <- c(md, "", "This is measured on the same forwards the cutoffs were picked on, so it shows the trade-off, not a held-out result; the per-group tables above carry the held-out check.", "")
+
 md <- c(md,
   "## How to read this",
   "",
@@ -133,12 +164,15 @@ md <- c(md,
   "- With n forwards, the smallest alpha that can be certified at all is about 1/(n + 1). A language with fewer than",
   sprintf("  %d labelled forwards, or no pack-myth forwards (English here), gets no cutoff of its own; the app uses the pooled", MIN_N),
   "  \"All\" cutoff there, which only holds on average across languages.",
-  "- In production the AI paths use alpha = 5% and quick mode uses alpha = 10% (`lib/certify.ts`). At 5%, quick mode would",
-  "  have to stop answering in Bengali entirely, because one Bengali near-miss scores higher than most real catches.",
+  "- In production every path uses alpha = 5% (`lib/certify.ts`). Quick mode first asks the direction checker",
+  "  (`lib/polarity.ts`) whether the forward reads like a myth or like correct advice, then applies that group's cutoff",
+  "  (`offline_myth` or `offline_advice`). With one cutoff per language, alpha = 5% would have stopped quick mode answering",
+  "  in Bengali, because one Bengali near-miss scores higher than most real catches; split by direction it does not.",
   "- \"never answer\" means no cutoff below the highest confidence keeps the bound, so the honest choice in that cell is to abstain.",
   "- Confidence here is lexical support. It cannot tell a myth from its correction when both use the same words (the",
-  "  dengue paracetamol and TB course near-misses), which is why the quick mode needs a high cutoff. A model that reads",
-  "  direction, then certified the same way, is the planned fix.",
+  "  dengue paracetamol and TB course near-misses). The direction checker is trained on separate forwards",
+  "  (`eval/polarity/`), so splitting by it before calibrating keeps the guarantee for each group; it was written by",
+  "  the same AI as these forwards, which is the remaining caveat.",
   "",
   "![Risk against catch rate](risk_coverage.png)",
   "",

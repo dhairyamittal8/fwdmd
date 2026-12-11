@@ -34,7 +34,7 @@ export type CheckResult = {
   // "offline" = answered by the deterministic keyword matcher (no AI call); absent/"ai" = Claude.
   mode?: "ai" | "offline";
   // Certified abstention (lib/certify.ts): whether the answer cleared the calibrated cutoff for its language.
-  certified?: { abstained: boolean; alpha: number; cutoff: number | null; scope: "language" | "pooled" | "none"; confidence: number };
+  certified?: { abstained: boolean; alpha: number; cutoff: number | null; scope: "language" | "pooled" | "none"; confidence: number; direction?: "myth" | "advice" };
   // Direction checker (lib/polarity.ts), quick mode only. softened = the forward read like correct advice, so the
   // reply names the myth and gives the fact instead of calling the message false.
   direction?: { myth_probability: number; softened: boolean };

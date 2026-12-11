@@ -30,7 +30,7 @@ Not medical advice.
 flowchart LR
   A[Forward from web, share menu, Telegram or WhatsApp] --> B["/api/check"]
   B --> C{AI available?}
-  C -- yes --> D[Claude, then Gemini free tier<br/>forward + 61-fact evidence pack<br/>structured JSON]
+  C -- yes --> D[Claude, then Gemini free tier<br/>forward + evidence pack<br/>structured JSON]
   C -- no --> E[Offline matcher<br/>keywords + cross-script phonetic key]
   D --> F[Server checks<br/>source must be in the pack<br/>source must match the claim<br/>verdict direction guard]
   E --> F
@@ -123,10 +123,12 @@ model scores on the same forwards; that comparison needs API credit (`eval/run_m
 
 Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cure dengue", so quick mode also runs a
 small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
-and retrained in CI). When a matched forward reads like correct advice, the claims stay the same but the reply names the
-myth and gives the fact instead of saying "this message is false". On a fresh set written after the model was frozen,
-8 of the 14 correct-advice forwards quick mode flagged got the softer reply, and 1 of 14 myths did (its reply is still
-correct, just less direct). Details: [`eval/polarity/`](eval/polarity/).
+and retrained in CI). Certified abstention uses it too: quick mode has one cutoff for forwards that read like a myth and
+a stricter one for forwards that read like correct advice, both at the same 5% limit as the AI path. On a fresh set of
+20 correct-advice forwards written after the model was frozen, quick mode now flags 6 (14 with one cutoff per language at
+10%), while it still answers 15 of 20 fresh myths. When a flagged forward reads like correct advice, the reply names the
+myth and gives the fact instead of saying "this message is false". Details: [`eval/polarity/`](eval/polarity/) and
+[`eval/conformal/`](eval/conformal/).
 
 Each evidence entry also lists what its myth is about (dengue, diabetes, hookah, and so on), and quick mode only uses an
 entry when the forward names one of those. On a clean set of 23 real viral claims taken from published fact-checks after

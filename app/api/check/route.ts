@@ -93,7 +93,7 @@ async function answer(r: CheckResult) {
 
 function offlineResponse(text: string) {
   const t = text.trim();
-  const certified = certify(offlineCheck(t, EVIDENCE, aliases), t, "offline", THRESHOLDS, EVIDENCE, aliases);
+  const certified = certify(offlineCheck(t, EVIDENCE, aliases), t, "offline", THRESHOLDS, EVIDENCE, aliases, POLARITY as PolarityModel);
   return answer(wordByDirection(certified, t, POLARITY as PolarityModel, EVIDENCE));
 }
 

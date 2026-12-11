@@ -10,6 +10,9 @@
 //            (the same score the offline matcher and the server's relevance check use). -1 = it abstains anyway.
 //   wrong    1 if answering here would be a harmful mistake (see harm() below), else 0
 //   caught   1 if answering here is a correct catch of a pack myth, else 0
+//   myth_like 1 if the direction checker (lib/polarity.ts) reads the forward as pushing a myth rather than giving
+//            advice. It was trained on other files (eval/polarity/train_*.json and forwards_multilingual.json), so it is
+//            fixed before these rows are scored. certify.R calibrates quick mode separately for each reading.
 //
 // The R script eval/conformal/certify.R picks, per language, the smallest cutoff on conf that keeps the
 // expected rate of harmful mistakes under alpha (conformal risk control), and writes data/certified-thresholds.json.
@@ -17,14 +20,17 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { scoreAll, MIN_MATCHES, type OfflineEvidence } from "../../lib/offline.ts";
+import { mythProbability, type PolarityModel } from "../../lib/polarity.ts";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const EVAL = join(HERE, "..");
 const read = (p: string) => JSON.parse(readFileSync(join(EVAL, p), "utf8"));
 const evidence: OfflineEvidence[] = JSON.parse(readFileSync(join(EVAL, "..", "data", "evidence.json"), "utf8"));
 const aliases = JSON.parse(readFileSync(join(EVAL, "..", "data", "offline-aliases.json"), "utf8"));
+const polarity: PolarityModel = JSON.parse(readFileSync(join(EVAL, "..", "data", "polarity-model.json"), "utf8"));
+const mythLike = (text: string) => (mythProbability(text, polarity) >= polarity.gate ? 1 : 0);
 
-type Row = { system: string; set: string; lang: string; kind: string; conf: number; wrong: number; caught: number };
+type Row = { system: string; set: string; lang: string; kind: string; conf: number; wrong: number; caught: number; myth_like: number };
 const rows: Row[] = [];
 
 /** Support of each pack entry for this forward text. */
@@ -55,7 +61,7 @@ for (const { set, items } of offlineSets) {
     const conf = answers ? top.score : -1;
     const target = it.kind === "myth" ? it.target : it.covered_since;
     const correct = !!target && answers && top.id === target;
-    rows.push({ system: "offline", set, lang: it.lang, kind: it.kind, conf, wrong: answers && !correct ? 1 : 0, caught: correct ? 1 : 0 });
+    rows.push({ system: "offline", set, lang: it.lang, kind: it.kind, conf, wrong: answers && !correct ? 1 : 0, caught: correct ? 1 : 0, myth_like: mythLike(it.text) });
   }
 }
 
@@ -68,7 +74,7 @@ function aiMyth(system: string, r: MlRow) {
   const sup = supportMap(r.forward);
   const rated = (r.claims ?? []).filter((c) => c.verdict !== "UNVERIFIED" && c.evidence_ids?.length);
   if (rated.length === 0) {
-    rows.push({ system, set: "multilingual", lang: r.lang, kind: "myth", conf: -1, wrong: 0, caught: 0 });
+    rows.push({ system, set: "multilingual", lang: r.lang, kind: "myth", conf: -1, wrong: 0, caught: 0, myth_like: mythLike(r.forward) });
     return;
   }
   // A claim's support is its best-supported cited entry; the answer's confidence is its weakest claim.
@@ -79,14 +85,14 @@ function aiMyth(system: string, r: MlRow) {
   const flipped = onTarget.some((c) => !ALARM.has(c.verdict));
   const missedTarget = onTarget.length === 0;
   const wrong = flipped || missedTarget ? 1 : 0;
-  rows.push({ system, set: "multilingual", lang: r.lang, kind: "myth", conf, wrong, caught: wrong ? 0 : 1 });
+  rows.push({ system, set: "multilingual", lang: r.lang, kind: "myth", conf, wrong, caught: wrong ? 0 : 1, myth_like: mythLike(r.forward) });
 }
 
 function aiStress(system: string, r: StressRow) {
   const sup = supportMap(r.text);
   const ratedVerdicts = (r.grounded ?? []).filter((v) => v !== "UNVERIFIED");
   if (ratedVerdicts.length === 0 || !r.cited?.length) {
-    rows.push({ system, set: "stress", lang: r.lang, kind: r.kind, conf: -1, wrong: 0, caught: 0 });
+    rows.push({ system, set: "stress", lang: r.lang, kind: r.kind, conf: -1, wrong: 0, caught: 0, myth_like: mythLike(r.text) });
     return;
   }
   const conf = Math.min(...r.cited.map((id) => sup.get(id)?.score ?? 0));
@@ -94,7 +100,7 @@ function aiStress(system: string, r: StressRow) {
   // None of these forwards is a pack myth. An alarm is always harmful (correct advice called false, or an unrelated
   // myth borrowed). A TRUE rating is harmful only on an uncovered dubious claim.
   const wrong = alarm || r.kind === "uncovered" ? 1 : 0;
-  rows.push({ system, set: "stress", lang: r.lang, kind: r.kind, conf, wrong, caught: 0 });
+  rows.push({ system, set: "stress", lang: r.lang, kind: r.kind, conf, wrong, caught: 0, myth_like: mythLike(r.text) });
 }
 
 for (const r of read("claude_cli/results_multilingual_claude_cli.json").rows as MlRow[]) aiMyth("claude", r);
@@ -102,8 +108,8 @@ for (const r of read("claude_cli/stress.json").rows as StressRow[]) aiStress("cl
 for (const r of read("gemini/results_multilingual_gemini.json").rows as MlRow[]) aiMyth("gemini", r);
 for (const r of read("gemini/results_stress_gemini.json") as StressRow[]) aiStress("gemini", r);
 
-const header = "system,set,lang,kind,conf,wrong,caught";
-const csv = [header, ...rows.map((r) => [r.system, r.set, r.lang, r.kind, r.conf.toFixed(4), r.wrong, r.caught].join(","))].join("\n") + "\n";
+const header = "system,set,lang,kind,conf,wrong,caught,myth_like";
+const csv = [header, ...rows.map((r) => [r.system, r.set, r.lang, r.kind, r.conf.toFixed(4), r.wrong, r.caught, r.myth_like].join(","))].join("\n") + "\n";
 writeFileSync(join(HERE, "calibration.csv"), csv);
 const by = (s: string) => rows.filter((r) => r.system === s);
 for (const s of ["offline", "claude", "gemini"]) {
