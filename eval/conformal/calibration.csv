@@ -78,7 +78,7 @@ offline,negatives,Hinglish,plain,-1.0000,0,0
 offline,negatives,Hinglish,hard,-1.0000,0,0
 offline,negatives,Hinglish,hard,-1.0000,0,0
 offline,stress,English,true,-1.0000,0,0
-offline,stress,Hinglish,true,8.2217,1,0
+offline,stress,Hinglish,true,-1.0000,0,0
 offline,stress,Bengali,true,-1.0000,0,0
 offline,stress,English,true,5.0029,1,0
 offline,stress,English,true,-1.0000,0,0
@@ -282,7 +282,7 @@ claude,stress,Bengali,near,-1.0000,0,0
 claude,stress,English,near,-1.0000,0,0
 claude,stress,Hindi,near,2.3191,0,0
 claude,stress,Bengali,near,18.7626,0,0
-claude,stress,English,near,4.1109,0,0
+claude,stress,English,near,0.0000,0,0
 claude,stress,Hinglish,near,7.5286,0,0
 claude,stress,Hinglish,near,-1.0000,0,0
 gemini,multilingual,Hindi,myth,13.5531,0,1

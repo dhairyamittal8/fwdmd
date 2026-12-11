@@ -93,3 +93,11 @@ test("a plural and its Hindi singular count as one word: kiwi forward is not out
   // three unrelated dengue entries a doubled vote that beat the distinctive word "kiwi".
   assert.deepEqual(ids("dengue mein kiwi khao, platelets badh jayenge, dawa mat lena").slice(0, 1), ["dengue-kiwi"]);
 });
+
+test("an entry is only used when the forward names what its myth is about", () => {
+  // Real claim from a published fact-check: shares cinnamon and ginger with the diabetes entry, but is about thyroid.
+  const thyroid = check("Ginger, cinnamon and honey cure hypothyroidism");
+  assert.equal(thyroid.claims[0].verdict, "UNVERIFIED");
+  const diabetes = check("Cinnamon and methi water cures diabetes, stop your tablets");
+  assert.equal(diabetes.claims[0].sources[0]?.id, "diabetes-methi-cure");
+});

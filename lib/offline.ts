@@ -8,6 +8,9 @@ export type OfflineEvidence = {
   id: string;
   myth: string;
   keywords: string[];
+  // What the myth is about (the disease, product or situation). An entry is only eligible when the forward names one
+  // of these, so a forward about thyroid that mentions cinnamon is not answered with the diabetes-cinnamon fact.
+  anchors?: string[];
   verdict: string;
   fact: string;
   source_org: string;
@@ -226,13 +229,18 @@ export function scoreAll(text: string, evidence: OfflineEvidence[], aliases: Ali
       c.direct.push(m);
       byKey.set(key, c);
     }
-    return { id: e.id, concepts: [...byKey.values()] };
+    const anchors = (e.anchors ?? [])
+      .map((raw) => ({ m: matcherFor(raw), phon: usePhonetic ? phoneticMatcher(normalize(raw).trim()) : null }))
+      .filter((a) => a.m);
+    return { id: e.id, concepts: [...byKey.values()], anchors };
   });
   const df = new Map<string, number>();
   for (const p of prepared) for (const c of p.concepts) df.set(c.key, (df.get(c.key) ?? 0) + 1);
   const n = evidence.length;
   return prepared
     .map((p) => {
+      const anchored = p.anchors.length === 0 || p.anchors.some((a) => a.m!.test(t) || (a.phon?.test(qTokens) ?? false));
+      if (!anchored) return { id: p.id, score: 0, matched: [] as string[] };
       const matched = p.concepts.filter((c) => c.direct.some((m) => m.test(t)) || (c.phon?.test(qTokens) ?? false));
       const score = matched.reduce((sum, c) => sum + Math.log(n / (df.get(c.key) ?? 1)), 0);
       return { id: p.id, score, matched: matched.map((c) => c.key) };
