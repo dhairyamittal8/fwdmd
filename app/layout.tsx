@@ -18,7 +18,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "FwdMD",
-  description: "Check health WhatsApp forwards against WHO, ICMR, MoHFW and PIB sources.",
+  description: "Check health WhatsApp forwards against trusted sources such as WHO, the NHS, India's health ministry and published fact-checks.",
   manifest: "/manifest.webmanifest",
   icons: { icon: "/icon-192.png", apple: "/icon-192.png" },
 };

@@ -62,7 +62,7 @@ export const UI: Record<UiLang, Strings> = {
     biggerText: "Bigger text",
     title: "Got a health forward?",
     intro:
-      "Paste it (English, Hindi, Bengali or Hinglish) or add a screenshot. We check it against WHO, ICMR, MoHFW and PIB sources and write a kind reply you can send back.",
+      "Paste it (English, Hindi, Bengali or Hinglish) or add a screenshot. We check it against trusted health sources, such as WHO and India's health ministry, and write a kind reply you can send back.",
     examples: "Try an example:",
     forwardLabel: "WhatsApp forward",
     placeholder: "Paste the WhatsApp forward here…",
@@ -111,7 +111,7 @@ export const UI: Record<UiLang, Strings> = {
     biggerText: "बड़े अक्षर",
     title: "सेहत से जुड़ा कोई मैसेज आया है?",
     intro:
-      "उसे यहाँ पेस्ट करें (हिंदी, अंग्रेज़ी, बांग्ला या हिंग्लिश में) या उसका स्क्रीनशॉट जोड़ें। हम उसे WHO, ICMR, MoHFW और PIB के स्रोतों से मिलाते हैं और एक नरम जवाब लिखते हैं जिसे आप वापस भेज सकते हैं।",
+      "उसे यहाँ पेस्ट करें (हिंदी, अंग्रेज़ी, बांग्ला या हिंग्लिश में) या उसका स्क्रीनशॉट जोड़ें। हम उसे भरोसेमंद स्वास्थ्य स्रोतों, जैसे WHO और भारत के स्वास्थ्य मंत्रालय, से मिलाते हैं और एक नरम जवाब लिखते हैं जिसे आप वापस भेज सकते हैं।",
     examples: "एक उदाहरण आज़माएँ:",
     forwardLabel: "व्हाट्सऐप मैसेज",
     placeholder: "व्हाट्सऐप मैसेज यहाँ पेस्ट करें…",
@@ -160,7 +160,7 @@ export const UI: Record<UiLang, Strings> = {
     biggerText: "বড় লেখা",
     title: "স্বাস্থ্য নিয়ে কোনো মেসেজ এসেছে?",
     intro:
-      "এখানে পেস্ট করুন (বাংলা, হিন্দি, ইংরেজি বা হিংলিশে) বা স্ক্রিনশট যোগ করুন। আমরা সেটা WHO, ICMR, MoHFW আর PIB-এর তথ্যের সঙ্গে মিলিয়ে দেখি আর একটা নরম উত্তর লিখে দিই, যা আপনি পাঠাতে পারেন।",
+      "এখানে পেস্ট করুন (বাংলা, হিন্দি, ইংরেজি বা হিংলিশে) বা স্ক্রিনশট যোগ করুন। আমরা সেটা বিশ্বস্ত স্বাস্থ্য-উৎস, যেমন WHO আর ভারতের স্বাস্থ্য মন্ত্রকের তথ্যের সঙ্গে মিলিয়ে দেখি আর একটা নরম উত্তর লিখে দিই, যা আপনি পাঠাতে পারেন।",
     examples: "একটা উদাহরণ দেখুন:",
     forwardLabel: "হোয়াটসঅ্যাপ মেসেজ",
     placeholder: "হোয়াটসঅ্যাপ মেসেজটা এখানে পেস্ট করুন…",

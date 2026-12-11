@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { HOW, howText } from "../lib/how-strings.ts";
 import { UI } from "../lib/ui-strings.ts";
+import { SITE } from "../lib/site-strings.ts";
 
 const evidence: unknown[] = JSON.parse(readFileSync(new URL("../data/evidence.json", import.meta.url), "utf8"));
 const flat = (o: unknown): string[] =>
@@ -41,8 +42,10 @@ test("the page states the real number of myths and uses the check page's own 'un
   }
 });
 
-test("the page names no source the evidence pack doesn't use", () => {
+test("no page names a source the evidence pack doesn't use", () => {
   const orgs = (evidence as { source_org: string }[]).map((e) => e.source_org).join(" ");
   assert.ok(!orgs.includes("ICMR"));
-  for (const lang of ["en", "hi", "bn"] as const) assert.ok(!flat(HOW[lang]).join(" ").includes("ICMR"), lang);
+  for (const lang of ["en", "hi", "bn"] as const) {
+    for (const s of [...flat(HOW[lang]), ...flat(UI[lang]), ...flat(SITE[lang])]) assert.ok(!s.includes("ICMR"), `${lang}: ${s.slice(0, 50)}`);
+  }
 });
