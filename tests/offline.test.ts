@@ -85,6 +85,14 @@ test("batch 1 entries (December 2026) match their myths", () => {
   assert.equal(ids("Doctor biopsy bole toh mat karwana, sui lagne se cancer poore sharir mein phail jata hai")[0], "biopsy-spreads-cancer");
 });
 
+test("batch 2 entries (December 2026) match their myths and leave look-alikes alone", () => {
+  assert.equal(ids("Dengue ke mareez ko chhune se dengue phailta hai, door raho")[0], "dengue-person-to-person");
+  assert.equal(ids("पैरासिटामोल के बाद कोल्ड ड्रिंक पी तो मौत पक्की")[0], "paracetamol-cold-drink");
+  assert.equal(ids("কৃমির ওষুধ লাগে না, লবঙ্গের জল খেলেই পেটের কৃমি মরে যায়")[0], "worms-home-remedy");
+  // touching receipts is a different (uncovered) cancer claim, not "cancer is contagious"
+  assert.ok(!ids("Touching supermarket bills and ATM receipts causes cancer").includes("cancer-contagious"));
+});
+
 test("short skeletons never match alone (Bengali 'করুন' must not read as corona)", () => {
   assert.deepEqual(ids("গরমে প্রচুর পানি পান করুন, শরীর ভালো থাকবে।"), []);
 });

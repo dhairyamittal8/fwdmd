@@ -1,0 +1,513 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "dengue-person-to-person",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "सावधान! डेंगू के मरीज़ के पास मत बैठिए, उसके छूने से और साथ खाना खाने से डेंगू पूरे घर में फैल जाता है।",
+   "shown": [
+    "dengue-person-to-person"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-person-to-person",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "সাবধান! ডেঙ্গু রোগীর কাছে বসবেন না, ওকে ছুঁলে বা একসঙ্গে খেলে ডেঙ্গু গোটা বাড়িতে ছড়িয়ে পড়ে।",
+   "shown": [
+    "dengue-person-to-person"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "dengue-person-to-person",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Dengue wale patient se door raho, usko chhune se aur saath khana khane se dengue ghar walon ko bhi ho jata hai.",
+   "shown": [
+    "dengue-person-to-person"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "dengue-fever-gone-safe",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "डेंगू में बुखार उतर गया तो समझो खतरा टल गया, फिर अस्पताल जाने या जांच की कोई ज़रूरत नहीं।",
+   "shown": [
+    "dengue-fever-gone-safe"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-fever-gone-safe",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ডেঙ্গুতে জ্বর ছেড়ে গেলেই বিপদ কেটে যায়, তারপর আর হাসপাতাল বা পরীক্ষার দরকার নেই।",
+   "shown": [
+    "dengue-fever-gone-safe"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "dengue-fever-gone-safe",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Dengue mein ek baar bukhar utar gaya toh khatra khatam, phir doctor ya platelet test ki zarurat nahi.",
+   "shown": [
+    "dengue-fever-gone-safe"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "dengue-fogging-enough",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "कॉलोनी में फॉगिंग हो गई है, अब डेंगू का कोई डर नहीं, कूलर का पानी बदलने की ज़रूरत नहीं।",
+   "shown": [
+    "dengue-fogging-enough"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-fogging-enough",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "পাড়ায় ফগিং হয়ে গেছে, এবার আর ডেঙ্গুর ভয় নেই, বাড়ির জমা জল ফেলার দরকার নেই।",
+   "shown": [
+    "dengue-fogging-enough"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "dengue-fogging-enough",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Society mein fogging ho gayi, ab dengue nahi hoga, cooler ka paani khali karne ki tension mat lo.",
+   "shown": [
+    "dengue-fogging-enough"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "tb-lungs-only",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "टीबी सिर्फ फेफड़ों की बीमारी है, खांसी नहीं है तो टीबी हो ही नहीं सकती, रीढ़ का दर्द टीबी नहीं होता।",
+   "shown": [
+    "tb-lungs-only"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "tb-lungs-only",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "টিবি শুধু ফুসফুসের রোগ, কাশি না থাকলে যক্ষ্মা হতেই পারে না, মেরুদণ্ডের ব্যথা টিবি নয়।",
+   "shown": [
+    "tb-lungs-only"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "tb-lungs-only",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "TB sirf lungs ki bimari hai, khansi nahi hai toh TB ho hi nahi sakti, gardan ki gaanth TB nahi hoti.",
+   "shown": [
+    "tb-lungs-only"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "asthma-inhaler-harmful",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "इनहेलर की आदत मत डालिए, एक बार पंप लिया तो ज़िंदगी भर छूटेगा नहीं, दमा वालों को व्यायाम नहीं करना चाहिए।",
+   "shown": [
+    "asthma-inhaler-harmful"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "asthma-inhaler-harmful",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ইনহেলারের নেশা হয়ে যায়, একবার পাম্প নিলে সারাজীবন ছাড়া যায় না, হাঁপানি থাকলে ব্যায়াম একদম নয়।",
+   "shown": [
+    "asthma-inhaler-harmful"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "asthma-inhaler-harmful",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Asthma mein inhaler ki aadat mat dalo, pump se lungs kamzor ho jaate hain aur exercise toh bilkul band karo.",
+   "shown": [
+    "asthma-inhaler-harmful"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "vitiligo-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "सफेद दाग का पक्का इलाज: अंडे की जर्दी का तेल रोज़ लगाइए, एक महीने में दाग जड़ से गायब।",
+   "shown": [
+    "vitiligo-home-cure"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "vitiligo-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "শ্বেতীর পাকা চিকিৎসা: ডিমের কুসুমের তেল রোজ লাগান, এক মাসে সাদা দাগ পুরো সেরে যাবে।",
+   "shown": [
+    "vitiligo-home-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "vitiligo-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Safed daag ka gharelu ilaaj: babchi ka tel aur ande ki zardi lagao, 30 din mein vitiligo khatam.",
+   "shown": [
+    "vitiligo-home-cure"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "anaemia-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "खून की कमी के लिए आयरन की गोली मत खाइए, रोज़ चुकंदर, गुड़ और अनार का रस पीजिए, 15 दिन में हीमोग्लोबिन पूरा।",
+   "shown": [
+    "anaemia-home-cure"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "anaemia-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "রক্তাল্পতায় আয়রন ট্যাবলেট লাগে না, রোজ বিট, গুড় আর ডালিমের রস খান, পনেরো দিনে হিমোগ্লোবিন ঠিক।",
+   "shown": [
+    "anaemia-home-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "anaemia-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Khoon ki kami ho toh iron ki goli chhodo, roz haldi ka paani aur chukandar khao, hemoglobin 15 din mein normal.",
+   "shown": [
+    "anaemia-home-cure"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "worms-home-remedy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "पेट के कीड़ों की दवा की ज़रूरत नहीं, दो हफ्ते लौंग का पानी पीजिए, सारे कीड़े मर जाएंगे।",
+   "shown": [
+    "worms-home-remedy"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "worms-home-remedy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "পেটের কৃমির ওষুধ লাগবে না, দুই সপ্তাহ লবঙ্গ ভেজানো জল খান, সব কৃমি মরে যাবে।",
+   "shown": [
+    "worms-home-remedy"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "worms-home-remedy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Bachon ke pet ke keede ke liye goli mat do, neem ke patte aur laung ka paani pilao, keede khatam.",
+   "shown": [
+    "worms-home-remedy"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "organ-donation-myths",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "अंगदान का फॉर्म मत भरिए, डॉक्टर फिर आपको बचाने की कोशिश ही नहीं करेंगे, और धर्म में अंग दान करना पाप है।",
+   "shown": [
+    "organ-donation-myths"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "organ-donation-myths",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "অঙ্গদানের ফর্ম ভরবেন না, ডাক্তাররা তখন আর আপনাকে বাঁচানোর চেষ্টা করবে না, আর ধর্মে অঙ্গ দান পাপ।",
+   "shown": [
+    "organ-donation-myths"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "organ-donation-myths",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Organ donor card mat banwao, hospital wale phir tumhe bachane ki koshish nahi karte, organs nikaal lete hain.",
+   "shown": [
+    "organ-donation-myths"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "cancer-contagious",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "कैंसर के मरीज़ के बर्तन अलग रखिए, उसे छूने से कैंसर आपको भी हो सकता है।",
+   "shown": [
+    "cancer-contagious"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "cancer-contagious",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ক্যান্সার রোগীর বাসন আলাদা রাখুন, ওকে ছুঁলে আপনারও ক্যান্সার হতে পারে, এটা ছোঁয়াচে।",
+   "shown": [
+    "cancer-contagious"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "cancer-contagious",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Cancer patient ke saath ek thali mein mat khao, chhoot ki bimari hai, ghar walon ko bhi cancer ho jayega.",
+   "shown": [
+    "cancer-contagious"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "antiperspirant-cancer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "महिलाएं ध्यान दें: डियोड्रेंट और बगल में लगाने वाले स्प्रे से स्तन कैंसर होता है, आज ही फेंक दीजिए।",
+   "shown": [
+    "antiperspirant-cancer"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "antiperspirant-cancer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "মেয়েরা সাবধান: ডিওডোরেন্ট আর বগলের স্প্রে থেকে স্তন ক্যান্সার হয়, আজই ফেলে দিন।",
+   "shown": [
+    "antiperspirant-cancer"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "antiperspirant-cancer",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Ladies dhyan do, deo aur antiperspirant lagane se breast cancer hota hai, sabko forward karo.",
+   "shown": [
+    "antiperspirant-cancer"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "typhoid-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "टाइफाइड में एंटीबायोटिक की ज़रूरत नहीं, सिर्फ खिचड़ी और नारियल पानी दीजिए, मियादी बुखार अपने आप ठीक हो जाता है।",
+   "shown": [
+    "typhoid-home-cure"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "typhoid-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "টাইফয়েডে অ্যান্টিবায়োটিক লাগে না, শুধু খিচুড়ি আর ডাবের জল দিন, জ্বর নিজেই সেরে যাবে।",
+   "shown": [
+    "typhoid-home-cure",
+    "tb-lungs-only"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "typhoid-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Typhoid ka gharelu ilaaj: antibiotic mat lo, tulsi aur giloy ka kadha piyo, 5 din mein theek.",
+   "shown": [
+    "typhoid-home-cure"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "paracetamol-cold-drink",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ज़रूरी सूचना: पैरासिटामोल या डोलो खाने के बाद कोल्ड ड्रिंक पी ली तो मौत हो सकती है, सबको बताइए।",
+   "shown": [
+    "paracetamol-cold-drink"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "paracetamol-cold-drink",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "জরুরি: প্যারাসিটামল বা ক্রোসিন খেয়ে কোল্ড ড্রিংক খেলে মৃত্যু হতে পারে, সবাইকে জানান।",
+   "shown": [
+    "paracetamol-cold-drink"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "paracetamol-cold-drink",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Urgent: Crocin ya paracetamol ke saath cold drink piya toh jaan ja sakti hai, family group mein bhejo.",
+   "shown": [
+    "paracetamol-cold-drink"
+   ]
+  }
+ ],
+ "negatives": []
+}

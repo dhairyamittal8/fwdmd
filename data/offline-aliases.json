@@ -782,5 +782,121 @@
   "दो लोगों",
   "दो के लिए",
   "দুজনের"
+ ],
+ "dengue-person-to-person": [
+  "संक्रामक",
+  "साथ बैठने",
+  "खाना",
+  "फैल",
+  "ছড়িয়ে",
+  "একসাথে",
+  "খাবার",
+  "faelta",
+  "phailta",
+  "chhune"
+ ],
+ "dengue-fever-gone-safe": [
+  "बुखार उतर",
+  "ठीक",
+  "ज्वर",
+  "জ্বর ছেড়ে",
+  "সেরে",
+  "utar",
+  "khatra"
+ ],
+ "dengue-fogging-enough": [
+  "मच्छर",
+  "पानी",
+  "মশা",
+  "জল",
+  "machhar",
+  "machine"
+ ],
+ "tb-lungs-only": [
+  "फेफड़े",
+  "केवल",
+  "দিমাগ",
+  "কেবল",
+  "phephde",
+  "sirf"
+ ],
+ "asthma-inhaler-harmful": [
+  "लत",
+  "फेफड़े",
+  "कसरत",
+  "নেশা",
+  "ফুসফুস",
+  "lat",
+  "kasrat"
+ ],
+ "vitiligo-home-cure": [
+  "इलाज",
+  "ठीक",
+  "जर्दी",
+  "সেরে",
+  "কুসুম",
+  "ilaaj",
+  "theek"
+ ],
+ "anaemia-home-cure": [
+  "खून",
+  "आयरन",
+  "रस",
+  "রক্ত",
+  "আয়রন",
+  "রস",
+  "khoon",
+  "iron ki goli"
+ ],
+ "worms-home-remedy": [
+  "पेट",
+  "पानी",
+  "পেট",
+  "জল",
+  "pet",
+  "paani"
+ ],
+ "organ-donation-myths": [
+  "बचाने",
+  "पाप",
+  "বাঁচাতে",
+  "পাপ",
+  "bachane",
+  "dharm"
+ ],
+ "cancer-contagious": [
+  "फैलता",
+  "साथ रहने",
+  "मरीज़",
+  "ছড়ায়",
+  "একসাথে",
+  "mareez",
+  "sath rehne"
+ ],
+ "antiperspirant-cancer": [
+  "स्तन",
+  "बगल",
+  "স্তন",
+  "বগল",
+  "bagal",
+  "breast"
+ ],
+ "typhoid-home-cure": [
+  "ठीक",
+  "घरेलू",
+  "নিরাময়",
+  "সেরে",
+  "ঘরোয়া",
+  "theek",
+  "gharelu",
+  "ilaaj"
+ ],
+ "paracetamol-cold-drink": [
+  "कोल्डड्रिंक",
+  "जान",
+  "ঠান্ডা পানীয়",
+  "প্রাণ",
+  "maut",
+  "jaan"
  ]
 }
