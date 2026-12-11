@@ -1730,8 +1730,8 @@
   {
     "id": "black-pepper-cholera",
     "myth": "Black pepper can treat cholera and syphilis.",
-    "keywords": ["black pepper", "kali mirch", "gol mirch", "pepper", "cholera", "haiza", "syphilis", "cure", "treat", "ilaj", "काली मिर्च", "गोल मिर्च", "हैजा", "हैज़ा", "कॉलरा", "सिफलिस", "सिफ़लिस", "उपदंश", "इलाज", "গোলমরিচ", "গোল মরিচ", "কলেরা", "সিফিলিস", "উপদংশ", "চিকিৎসা", "সারে"],
-    "anchors": ["black pepper", "kali mirch", "gol mirch", "काली मिर्च", "गोल मिर्च", "গোলমরিচ", "গোল মরিচ"],
+    "keywords": ["black pepper", "kali mirch", "gol mirch", "pepper", "cholera", "haiza", "syphilis", "काली मिर्च", "गोल मिर्च", "हैजा", "हैज़ा", "कॉलरा", "सिफलिस", "सिफ़लिस", "उपदंश", "গোলমরিচ", "গোল মরিচ", "কলেরা", "সিফিলিস", "উপদংশ"],
+    "anchors": ["cholera", "haiza", "syphilis", "हैजा", "हैज़ा", "कॉलरा", "सिफलिस", "सिफ़लिस", "उपदंश", "কলেরা", "সিফিলিস", "উপদংশ"],
     "verdict": "FALSE",
     "fact": "There is no credible scientific evidence that black pepper treats cholera or syphilis, doctors told Medical Dialogues (27 October 2024). Cholera needs fast rehydration and antibiotics, and syphilis needs a course of antibiotics prescribed by a doctor.",
     "source_org": "Medical Dialogues",

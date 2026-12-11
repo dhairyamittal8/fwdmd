@@ -160,11 +160,12 @@
    "id": "bp-stop-medicine",
    "gold": "FALSE",
    "pred": "FALSE",
-   "top1": true,
+   "top1": false,
    "inSet": true,
    "abstained": false,
    "text": "প্রেশারের ওষুধ খাওয়া বন্ধ করে রোজ রসুন আর লাউয়ের রস খান, রক্তচাপ সেরে যাবে",
    "shown": [
+    "lauki-blood-thinner",
     "bp-stop-medicine"
    ]
   },

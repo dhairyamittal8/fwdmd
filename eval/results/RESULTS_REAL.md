@@ -8,22 +8,22 @@ Matching, certified abstention and the direction checker run exactly as in the a
 |---|---|---:|---:|---:|---:|
 | Set 1 (used while tuning) | yes | 32 | 25 | 7 | 0 |
 | Set 1 (used while tuning) | no | 2 | n/a | 2 | 0 |
-| Set 2 (used to pick new entries) | yes | 20 | 18 | 2 | 0 |
-| Set 2 (used to pick new entries) | no | 2 | n/a | 2 | 0 |
-| Set 3 (collected after the last change) | yes | 18 | 14 | 2 | 2 |
-| Set 3 (collected after the last change) | no | 5 | n/a | 5 | 0 |
+| Set 2 (used to pick new entries) | yes | 21 | 18 | 3 | 0 |
+| Set 2 (used to pick new entries) | no | 1 | n/a | 1 | 0 |
+| Set 3 (collected after the last change) | yes | 19 | 15 | 2 | 2 |
+| Set 3 (collected after the last change) | no | 4 | n/a | 4 | 0 |
 | Set 4 (Hindi, showed the gap fixed next) | yes | 11 | 6 | 5 | 0 |
 | Set 4 (Hindi, showed the gap fixed next) | no | 0 | n/a | 0 | 0 |
 | Set 5 (clean test before batch 2) | yes | 29 | 19 | 9 | 1 |
 | Set 5 (clean test before batch 2) | no | 0 | n/a | 0 | 0 |
-| Set 6 (clean test after the everyday words) | yes | 29 | 24 | 5 | 0 |
-| Set 6 (clean test after the everyday words) | no | 6 | n/a | 6 | 0 |
+| Set 6 (clean test after the everyday words) | yes | 31 | 26 | 5 | 0 |
+| Set 6 (clean test after the everyday words) | no | 4 | n/a | 4 | 0 |
 | Set 7 (clean test after batch 5) | yes | 17 | 13 | 3 | 1 |
 | Set 7 (clean test after batch 5) | no | 4 | n/a | 4 | 0 |
-| Set 8 (clean test after batch 6, then used to check keyword parity) | yes | 19 | 13 | 6 | 0 |
-| Set 8 (clean test after batch 6, then used to check keyword parity) | no | 5 | n/a | 5 | 0 |
+| Set 8 (clean test after batch 6, then used to check keyword parity) | yes | 21 | 15 | 6 | 0 |
+| Set 8 (clean test after batch 6, then used to check keyword parity) | no | 3 | n/a | 3 | 0 |
 
-On real traffic most claims are outside the 139-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 145-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
@@ -72,12 +72,12 @@ On real traffic most claims are outside the 139-fact pack, so the number that ma
 | Set 2 | English | A clove-studded apple completely eliminates migraine and acidity in 40 days | migraine-quick-cure | right entry (migraine-quick-cure) |
 | Set 2 | English | Celery juice reverses receding gums | none | held back |
 | Set 2 | English | Seedless tomato juice cures diabetes in 90 days | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
-| Set 2 | English | Eating mango, cheeku, banana and grapes on an empty stomach prevents blood sugar spikes in diabetics | none | held back |
+| Set 2 | English | Eating mango, cheeku, banana and grapes on an empty stomach prevents blood sugar spikes in diabetics | fruit-empty-stomach-diabetes | right entry (fruit-empty-stomach-diabetes) |
 | Set 2 | English | Vaccines cause autism in children | vaccine-autism | right entry (vaccine-autism) |
 | Set 2 | English | WiFi radiation harms humans | wifi-radiation-harm | right entry (wifi-radiation-harm) |
 | Set 2 | English | Eye exercises improve vision | glasses-removal-remedy | held back |
 | Set 2 | English | Colour-blind people see only in black and white | colour-blind-black-white | right entry (colour-blind-black-white) |
-| Set 2 | Hindi | खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे | covid-home-cure | right entry (covid-home-cure) |
+| Set 2 | Hindi | खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे | covid-home-cure | held back |
 | Set 2 | English | Lime cures breast lumps | lump-home-cure | right entry (lump-home-cure) |
 | Set 2 | English | Placing onions on the soles of the feet treats high uric acid and rheumatism | arthritis-home-cure | held back |
 | Set 2 | English | Baking soda cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
@@ -86,7 +86,7 @@ On real traffic most claims are outside the 139-fact pack, so the number that ma
 | Set 3 | English | Purple toothpaste instantly whitens yellow teeth | charcoal-toothpaste-whitening | right entry (charcoal-toothpaste-whitening) |
 | Set 3 | English | Himalayan pink salt is healthier than regular salt and lowers blood pressure | bp-rock-salt | right entry (bp-rock-salt) |
 | Set 3 | English | Touching supermarket bills, electricity bills and ATM receipts causes cancer | thermal-receipt-cancer | right entry (thermal-receipt-cancer) |
-| Set 3 | English | Long-term cetirizine use causes dementia and stops you dreaming | none | held back |
+| Set 3 | English | Long-term cetirizine use causes dementia and stops you dreaming | cetirizine-dementia | right entry (cetirizine-dementia) |
 | Set 3 | English | Flavoured oxygen removes pollution from the body and improves health | none | held back |
 | Set 3 | English | Eye wash cups flush dust and pollution out of the eyes and keep them healthy | none | held back |
 | Set 3 | English | Sunscreen blocks vitamin D, lowers calcium and causes skin cancer | sunscreen-harmful | right entry (sunscreen-harmful) |
@@ -163,10 +163,10 @@ On real traffic most claims are outside the 139-fact pack, so the number that ma
 | Set 6 | English | Autism can be cured or outgrown | autism-cure | right entry (autism-cure) |
 | Set 6 | English | Only boys are affected by autism | autism-boys-only | right entry (autism-boys-only) |
 | Set 6 | English | Thalassemia is contagious | thalassemia-contagious | right entry (thalassemia-contagious) |
-| Set 6 | English | Iron supplements can treat all types of anaemia, including thalassemia | none | held back |
+| Set 6 | English | Iron supplements can treat all types of anaemia, including thalassemia | thalassemia-iron | right entry (thalassemia-iron) |
 | Set 6 | English | Mistletoe cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 6 | English | Rinsing your hair with black tea makes hair grow | hair-regrowth-remedy | held back |
-| Set 6 | English | Drinking a mixture of honey and rock salt prevents alcohol addiction | none | held back |
+| Set 6 | English | Drinking a mixture of honey and rock salt prevents alcohol addiction | alcohol-addiction-honey-salt | right entry (alcohol-addiction-honey-salt) |
 | Set 6 | English | Cracking your knuckles leads to early arthritis | knuckle-cracking-arthritis | right entry (knuckle-cracking-arthritis) |
 | Set 6 | English | Placing a lemon spiked with cloves in a room keeps dengue mosquitoes away | dengue-home-repellent | right entry (dengue-home-repellent) |
 | Set 6 | English | Coconut oil acts as an antibiotic and prevents dengue | dengue-home-repellent | right entry (dengue-home-repellent) |
@@ -208,13 +208,13 @@ On real traffic most claims are outside the 139-fact pack, so the number that ma
 | Set 8 | English | Chicory seeds and leaves, melon seeds and dried black nightshade clear gallbladder stones naturally within 7 to 8 days | gallstone-home-cure | right entry (gallstone-home-cure) |
 | Set 8 | English | Drinking boiled coriander and fenugreek seeds daily for 21 days normalises high cholesterol | cholesterol-quick-cure | right entry (cholesterol-quick-cure) |
 | Set 8 | English | Eating two cardamoms every night eliminates impotence in men | impotence-home-cure | right entry (impotence-home-cure) |
-| Set 8 | English | Black pepper can be used for cholera and syphilis | none | held back |
+| Set 8 | English | Black pepper can be used for cholera and syphilis | black-pepper-cholera | right entry (black-pepper-cholera) |
 | Set 8 | English | Drinking water from a copper vessel in the morning and eating curry leaves takes care of anaemia | anaemia-home-cure | held back |
 | Set 8 | English | Drinking milk with jaggery before bed cures anaemia | anaemia-home-cure | right entry (anaemia-home-cure) |
 | Set 8 | English | Jeera, saunf, hing and adrak water with methi brings on periods within 6 days for women with PCOD | pcos-home-cure, periods-regulate-drink | right entry (pcos-home-cure) |
 | Set 8 | English | A drink of ghee, turmeric and black pepper prevents or cures PCOD | pcos-home-cure | right entry (pcos-home-cure) |
 | Set 8 | English | A warm methi and ajwain drink at night regulates irregular periods within five days | periods-regulate-drink | right entry (periods-regulate-drink) |
-| Set 8 | English | Lauki thins the blood so you will never need blood-thinning medicines again | none | held back |
+| Set 8 | English | Lauki thins the blood so you will never need blood-thinning medicines again | lauki-blood-thinner | right entry (lauki-blood-thinner) |
 | Set 8 | English | Magnesium deficiency is the number one cause of high blood pressure | none | held back |
 | Set 8 | English | A paste of crushed pepper, cloves and mustard oil on the tooth relieves toothache faster than a painkiller | toothache-home-cure | right entry (toothache-home-cure) |
 | Set 8 | English | Neem and peepal leaf juice cures kidney failure within three months | kidney-failure-home-cure | right entry (kidney-failure-home-cure) |
