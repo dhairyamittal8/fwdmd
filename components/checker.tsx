@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { sharedText } from "@/lib/share";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -8,6 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { ReadAloud, SpeakButton } from "@/components/voice";
 import { Badge } from "@/components/ui/badge";
 import type { CheckResult } from "@/lib/schema";
+import { UI, langAttr, languageName, verdictLabel, type UiLang } from "@/lib/ui-strings";
 
 const EXAMPLES = [
   {
@@ -47,13 +48,20 @@ function readImage(file: File): Promise<Img> {
   });
 }
 
-export default function Checker() {
+export default function Checker({ ui = "en" }: { ui?: UiLang }) {
+  const t = UI[ui];
   const [text, setText] = useState("");
   const [image, setImage] = useState<Img | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<CheckResult | null>(null);
   const [copied, setCopied] = useState(false);
+  const resultsRef = useRef<HTMLHeadingElement>(null);
+
+  // When a result arrives, move focus to its heading so screen-reader and keyboard users land on it.
+  useEffect(() => {
+    if (result) resultsRef.current?.focus();
+  }, [result]);
 
   // "Share to FwdMD" from another app (installed PWA on Android) arrives as /?text=...; prefill, never auto-submit.
   useEffect(() => {
@@ -63,7 +71,7 @@ export default function Checker() {
 
   async function check(forward: string, img: Img | null) {
     if (!forward.trim() && !img) {
-      setError("Paste a forward or add a screenshot first.");
+      setError(t.errEmpty);
       return;
     }
     setLoading(true);
@@ -81,12 +89,12 @@ export default function Checker() {
       });
       const data = await res.json().catch(() => null);
       if (!res.ok || !data || data.error) {
-        setError(data?.error ?? "Something went wrong. Please try again.");
+        setError(data?.error ?? t.errGeneric);
       } else {
         setResult(data as CheckResult);
       }
     } catch {
-      setError("Couldn't reach the checker. Check your connection and try again.");
+      setError(t.errNetwork);
     } finally {
       setLoading(false);
     }
@@ -96,11 +104,11 @@ export default function Checker() {
     const file = e.target.files?.[0];
     if (!file) return;
     if (!["image/jpeg", "image/png", "image/webp", "image/gif"].includes(file.type)) {
-      setError("Please upload a JPG, PNG, WEBP or GIF screenshot.");
+      setError(t.errType);
       return;
     }
     if (file.size > MAX_IMAGE_BYTES) {
-      setError("That screenshot is too big (max 3.5 MB). Try cropping it.");
+      setError(t.errSize);
       return;
     }
     setError(null);
@@ -113,14 +121,14 @@ export default function Checker() {
       await navigator.clipboard.writeText(result.reply);
       setCopied(true);
     } catch {
-      setError("Couldn't copy. Please select the reply and copy it by hand.");
+      setError(t.errCopy);
     }
   }
 
   return (
     <div className="space-y-4">
       <div className="space-y-2">
-        <p className="text-sm font-medium">Try an example:</p>
+        <p className="text-sm font-medium">{t.examples}</p>
         <div className="flex flex-wrap gap-2">
           {EXAMPLES.map((ex) => (
             <Button
@@ -148,39 +156,44 @@ export default function Checker() {
         }}
       >
         <label htmlFor="forward" className="sr-only">
-          WhatsApp forward
+          {t.forwardLabel}
         </label>
         <Textarea
           id="forward"
           value={text}
           onChange={(e) => setText(e.target.value)}
-          placeholder="Paste the WhatsApp forward here…"
+          placeholder={t.placeholder}
           rows={6}
           maxLength={6000}
         />
         <div className="flex flex-wrap items-center gap-3">
-          <label className={buttonVariants({ variant: "outline", size: "sm" }) + " cursor-pointer"}>
-            {image ? "Change screenshot" : "Add screenshot"}
+          <label
+            className={
+              buttonVariants({ variant: "outline", size: "sm" }) +
+              " cursor-pointer focus-within:ring-[3px] focus-within:ring-ring/50 focus-within:border-ring"
+            }
+          >
+            {image ? t.changeShot : t.addShot}
             <input type="file" accept="image/jpeg,image/png,image/webp,image/gif" className="sr-only" onChange={onFile} />
           </label>
-          <SpeakButton onText={setText} disabled={loading} />
+          <SpeakButton onText={setText} disabled={loading} ui={ui} />
           {image && (
             <span className="text-sm text-muted-foreground">
               {image.name}{" "}
-              <button type="button" className="underline" onClick={() => setImage(null)}>
-                remove
+              <button type="button" className="underline" aria-label={t.removeShot} onClick={() => setImage(null)}>
+                ✕
               </button>
             </span>
           )}
           <Button type="submit" disabled={loading} className="ml-auto">
-            {loading ? "Checking…" : "Check forward"}
+            {loading ? t.checking : t.check}
           </Button>
         </div>
       </form>
 
       {loading && (
         <p role="status" className="animate-pulse text-sm text-muted-foreground">
-          Reading the forward and checking each claim against our sources…
+          {t.loading}
         </p>
       )}
 
@@ -191,41 +204,49 @@ export default function Checker() {
       )}
 
       {result && (
-        <div className="space-y-4">
+        <section className="space-y-4" aria-labelledby="results-heading">
+          <h2 id="results-heading" ref={resultsRef} tabIndex={-1} className="text-lg font-semibold outline-none">
+            {t.results(result.claims.length)}
+          </h2>
           {result.red_flag.triggered && (
             <div role="alert" className="rounded-md bg-red-600 p-4 text-white">
-              <p className="font-bold">⚠️ Warning: this forward could put someone in danger</p>
-              <p className="text-sm">{result.red_flag.reason}</p>
-              <p className="mt-1 text-sm">Don&apos;t stop medicine or delay care without talking to a doctor.</p>
+              <p className="font-bold">⚠️ {t.redTitle}</p>
+              <p className="text-sm" lang={langAttr(result.red_flag.reason)}>
+                {result.red_flag.reason}
+              </p>
+              <p className="mt-1 text-sm">{t.redAdvice}</p>
             </div>
           )}
 
           {result.mode === "offline" && (
             <p className="rounded-md border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">
-              Quick mode: matched against our evidence pack without AI, so it can miss claims it doesn&apos;t recognise
-              and keeps the pack&apos;s facts in English. When unsure it says so. Not medical advice.
+              {t.quickNote}
             </p>
           )}
-          <p className="text-sm text-muted-foreground">Detected language: {result.detected_language}</p>
+          <p className="text-sm text-muted-foreground">
+            {t.detected} {languageName(result.detected_language, ui)}
+          </p>
           {result.certified && (
             <p className="text-xs text-muted-foreground">
               {result.certified.abstained
-                ? "Held back: the evidence for this forward is below FwdMD's tested safety bar for this language, so it is not rated."
-                : `Safety bar: FwdMD only rates forwards when tested evidence keeps expected harmful answers at or below ${Math.round(
-                    result.certified.alpha * 100,
-                  )}%.`}{" "}
-              <a className="underline" href="/how-it-works#certified">How this works</a>
+                ? t.heldBack
+                : t.safetyBar(Math.round(result.certified.alpha * 100))}{" "}
+              <a className="underline" href="/how-it-works#certified">
+                {t.howWorks}
+              </a>
             </p>
           )}
 
           {result.claims.map((c, i) => (
             <Card key={i}>
               <CardHeader className="gap-2">
-                <Badge className={VERDICT_STYLE[c.verdict]}>{c.verdict}</Badge>
-                <CardTitle className="text-base leading-snug">{c.claim}</CardTitle>
+                <Badge className={VERDICT_STYLE[c.verdict]}>{verdictLabel(c.verdict, ui)}</Badge>
+                <CardTitle className="text-base leading-snug" lang={langAttr(c.claim, result.detected_language)}>
+                  {c.claim}
+                </CardTitle>
               </CardHeader>
               <CardContent className="space-y-2 text-sm">
-                <p>{c.explanation}</p>
+                <p lang={langAttr(c.explanation, result.detected_language)}>{c.explanation}</p>
                 {c.sources.length > 0 && (
                   <ul className="space-y-1">
                     {c.sources.map((s) => (
@@ -237,6 +258,7 @@ export default function Checker() {
                           className="text-primary underline underline-offset-2"
                         >
                           {s.source_org}: {s.source_title}
+                          <span className="sr-only"> {t.newTab}</span>
                         </a>
                       </li>
                     ))}
@@ -248,27 +270,33 @@ export default function Checker() {
 
           <Card className="border-primary">
             <CardHeader>
-              <CardTitle className="text-base">Reply you can send back</CardTitle>
+              <CardTitle className="text-base">{t.replyTitle}</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
-              <p className="whitespace-pre-wrap rounded-md bg-[#dcf8c6] p-3 text-sm text-black">{result.reply}</p>
+              <p
+                className="whitespace-pre-wrap rounded-md bg-[#dcf8c6] p-3 text-sm text-black"
+                lang={langAttr(result.reply, result.detected_language)}
+              >
+                {result.reply}
+              </p>
               <div className="flex flex-wrap gap-2">
                 <Button variant="outline" size="sm" onClick={copyReply}>
-                  {copied ? "Copied!" : "Copy"}
+                  <span aria-live="polite">{copied ? t.copied : t.copy}</span>
                 </Button>
-                <ReadAloud text={result.reply} />
+                <ReadAloud text={result.reply} ui={ui} />
                 <a
                   href={`https://wa.me/?text=${encodeURIComponent(result.reply)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={buttonVariants({ size: "sm" })}
                 >
-                  Share on WhatsApp
+                  {t.share}
+                  <span className="sr-only"> {t.newTab}</span>
                 </a>
               </div>
             </CardContent>
           </Card>
-        </div>
+        </section>
       )}
     </div>
   );

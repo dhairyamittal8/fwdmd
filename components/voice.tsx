@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { SPEAK_LANGS, langForText, pickVoice, speakable, type SpeechLang } from "@/lib/speech";
+import { UI, type UiLang } from "@/lib/ui-strings";
 
 type Recognition = {
   lang: string;
@@ -22,14 +23,18 @@ function recognitionCtor(): (new () => Recognition) | null {
 }
 
 /** "Speak instead" for people who find typing hard: the browser turns speech into text in the box. */
-export function SpeakButton({ onText, disabled }: { onText: (t: string) => void; disabled?: boolean }) {
+export function SpeakButton({ onText, disabled, ui = "en" }: { onText: (t: string) => void; disabled?: boolean; ui?: UiLang }) {
+  const t = UI[ui];
   const [supported, setSupported] = useState(false);
-  const [lang, setLang] = useState<SpeechLang>("hi-IN");
+  const [lang, setLang] = useState<SpeechLang>(ui === "bn" ? "bn-IN" : "hi-IN");
   const [listening, setListening] = useState(false);
   const [note, setNote] = useState<string | null>(null);
   const rec = useRef<Recognition | null>(null);
 
   useEffect(() => setSupported(recognitionCtor() !== null), []);
+  useEffect(() => {
+    if (ui !== "en") setLang(ui === "bn" ? "bn-IN" : "hi-IN");
+  }, [ui]);
   if (!supported) return null;
 
   function toggle() {
@@ -41,7 +46,7 @@ export function SpeakButton({ onText, disabled }: { onText: (t: string) => void;
     r.interimResults = true;
     r.continuous = true;
     r.onresult = (e) => onText(Array.from(e.results).map((x) => x[0].transcript).join(" "));
-    r.onerror = (e) => setNote(e.error === "not-allowed" ? "Allow the microphone to speak your forward." : "Couldn't hear that. Please try again or type.");
+    r.onerror = (e) => setNote(e.error === "not-allowed" ? t.micDenied : t.micFail);
     r.onend = () => setListening(false);
     rec.current = r;
     setNote(null);
@@ -52,7 +57,7 @@ export function SpeakButton({ onText, disabled }: { onText: (t: string) => void;
   return (
     <span className="flex items-center gap-2">
       <label className="sr-only" htmlFor="speak-lang">
-        Language you will speak
+        {t.speakLang}
       </label>
       <select
         id="speak-lang"
@@ -68,15 +73,20 @@ export function SpeakButton({ onText, disabled }: { onText: (t: string) => void;
         ))}
       </select>
       <Button type="button" variant={listening ? "destructive" : "outline"} size="sm" onClick={toggle} disabled={disabled} aria-pressed={listening}>
-        {listening ? "Stop" : "Speak instead"}
+        {listening ? t.stop : t.speak}
       </Button>
-      {note && <span className="text-sm text-muted-foreground">{note}</span>}
+      {note && (
+        <span role="status" className="text-sm text-muted-foreground">
+          {note}
+        </span>
+      )}
     </span>
   );
 }
 
 /** Reads the reply aloud in its own language, for people who can't easily read it. */
-export function ReadAloud({ text }: { text: string }) {
+export function ReadAloud({ text, ui = "en" }: { text: string; ui?: UiLang }) {
+  const t = UI[ui];
   const [supported, setSupported] = useState(false);
   const [speaking, setSpeaking] = useState(false);
   const [missing, setMissing] = useState(false);
@@ -111,9 +121,9 @@ export function ReadAloud({ text }: { text: string }) {
   return (
     <>
       <Button variant="outline" size="sm" onClick={toggle} aria-pressed={speaking}>
-        {speaking ? "Stop reading" : "Read aloud"}
+        {speaking ? t.stopReading : t.readAloud}
       </Button>
-      {missing && <span className="self-center text-xs text-muted-foreground">Your phone may not have a voice for this language.</span>}
+      {missing && <span className="self-center text-xs text-muted-foreground">{t.noVoice}</span>}
     </>
   );
 }

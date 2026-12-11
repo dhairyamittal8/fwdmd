@@ -14,4 +14,8 @@ become the reply people send back to their family groups, so they are the first 
 to check that each fact says the same as the English one beside it in `data/evidence.json` and reads naturally. Numbers
 are already checked by `tests/localize.test.ts`.
 
+The check page's own words (buttons, warnings, the held-back note and verdict labels such as गलत and বিভ্রান্তিকর) are in
+`lib/ui-strings.ts`, in Hindi and Bengali. They are short; check that each says the same as the English beside it and
+uses words an older relative would know. `tests/ui-strings.test.ts` checks that none is missing.
+
 Reviews so far: none.
