@@ -69,7 +69,7 @@ export const SITE: Record<UiLang, Site> = {
       dontTitle: "Please don't send",
       dont: "Names, phone numbers, medical records or anything else you would not want a third-party service to see. Paste only the forward.",
       wrongTitle: "Wrong or unclear answer?",
-      wrong: `The checker only answers from a small set of WHO, ICMR and MoHFW sources and says ${q("unverified")} when it is unsure. It can still be wrong. If something looks off, check with a doctor and the cited source.`,
+      wrong: `The checker only answers from a fixed set of public-health and fact-check sources (such as WHO, the NHS and India's health ministry) and says ${q("unverified")} when it is unsure. It can still be wrong. If something looks off, check with a doctor and the cited source.`,
     },
   },
   hi: {
@@ -108,7 +108,7 @@ export const SITE: Record<UiLang, Site> = {
       dontTitle: "कृपया ये न भेजें",
       dont: "नाम, फ़ोन नंबर, मेडिकल रिकॉर्ड, या ऐसा कुछ भी जो आप किसी बाहरी सेवा को नहीं दिखाना चाहेंगे। सिर्फ़ फ़ॉरवर्ड पेस्ट करें।",
       wrongTitle: "जवाब गलत लगा या साफ़ नहीं है?",
-      wrong: `जाँच सिर्फ़ WHO, ICMR और MoHFW के कुछ चुने हुए स्रोतों से जवाब देती है, और पक्का न होने पर ${q(UI.hi.verdict.UNVERIFIED)} कहती है। फिर भी यह गलत हो सकती है। कुछ ठीक न लगे तो डॉक्टर से और बताए गए स्रोत से पक्का कर लें।`,
+      wrong: `जाँच सिर्फ़ जन-स्वास्थ्य और फ़ैक्ट-चेक के कुछ तय स्रोतों (जैसे WHO, NHS और भारत का स्वास्थ्य मंत्रालय) से जवाब देती है, और पक्का न होने पर ${q(UI.hi.verdict.UNVERIFIED)} कहती है। फिर भी यह गलत हो सकती है। कुछ ठीक न लगे तो डॉक्टर से और बताए गए स्रोत से पक्का कर लें।`,
     },
   },
   bn: {
@@ -147,7 +147,7 @@ export const SITE: Record<UiLang, Site> = {
       dontTitle: "দয়া করে এগুলো পাঠাবেন না",
       dont: "নাম, ফোন নম্বর, মেডিকেল রেকর্ড, বা এমন কিছু যা আপনি বাইরের কোনো পরিষেবাকে দেখাতে চান না। শুধু ফরওয়ার্ডটি পেস্ট করুন।",
       wrongTitle: "উত্তর ভুল বা অস্পষ্ট?",
-      wrong: `যাচাইকারী শুধু WHO, ICMR আর MoHFW-এর অল্প কিছু উৎস থেকে উত্তর দেয়, আর নিশ্চিত না হলে ${q(UI.bn.verdict.UNVERIFIED)} বলে। তবু ভুল হতে পারে। কিছু ঠিক না লাগলে ডাক্তার আর উল্লেখ করা উৎস দেখে নিন।`,
+      wrong: `যাচাইকারী শুধু জনস্বাস্থ্য আর ফ্যাক্ট-চেকের কিছু নির্দিষ্ট উৎস (যেমন WHO, NHS আর ভারতের স্বাস্থ্য মন্ত্রক) থেকে উত্তর দেয়, আর নিশ্চিত না হলে ${q(UI.bn.verdict.UNVERIFIED)} বলে। তবু ভুল হতে পারে। কিছু ঠিক না লাগলে ডাক্তার আর উল্লেখ করা উৎস দেখে নিন।`,
     },
   },
 };

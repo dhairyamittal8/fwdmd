@@ -1,8 +1,8 @@
 # FwdMD
 
 **A health fact-checker for the forwards your family sends you.** Paste a WhatsApp forward, or share it straight from
-WhatsApp, in English, Hindi, Bengali or Hinglish. FwdMD checks it against WHO, ICMR, MoHFW, NCDC and PIB Fact Check
-sources and writes a kind reply you can send back in the same language and script.
+WhatsApp, in English, Hindi, Bengali or Hinglish. FwdMD checks it against trusted public-health sources (WHO, the NHS, India's health
+ministry) and published fact-checks, and writes a kind reply you can send back in the same language and script.
 
 Built for a real problem: health misinformation travels in regional languages, inside family groups, where a stiff
 fact-check gets ignored and a correction from a stranger is worse.
@@ -273,5 +273,5 @@ Evidence URLs marked `"url_confidence": "check"` are listed in [docs/evidence_to
 - **AI in the product:** Claude (Anthropic API), or Google Gemini's free tier when configured, extracts claims, assigns verdicts against the evidence pack, and writes the reply. Screenshot reading uses Claude's vision.
 - **AI coding assistance:** Claude Code was used to scaffold and write much of the code, the evaluation harness and the docs. I directed the design, specified the safety rules (evidence-only grounding, abstention, red flags), and tested and reviewed the outputs.
 - **Third-party libraries:** Next.js, React, Tailwind CSS, shadcn/ui, zod, @anthropic-ai/sdk; Python: datasets, pandas, scikit-learn, matplotlib.
-- **Data:** PUBHEALTH (Kotonya & Toni 2020, via Hugging Face `ImperialCollegeLondon/health_fact`) for evaluation only. Evidence-pack facts are paraphrased from public WHO / ICMR / MoHFW / NCDC / PIB pages, which are linked per entry.
+- **Data:** PUBHEALTH (Kotonya & Toni 2020, via Hugging Face `ImperialCollegeLondon/health_fact`) for evaluation only. Evidence-pack facts are paraphrased from public pages (WHO, the NHS, MoHFW, NCDC, PIB and published fact-checks), which are linked per entry.
 - **Demo video narration** is an AI text-to-speech voice (Piper).

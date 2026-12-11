@@ -61,7 +61,7 @@ export function formatReply(r: CheckResult): string {
 }
 
 export const WELCOME =
-  "Hi! I'm FwdMD. Forward or paste a health message here (English, Hindi, Bengali or Hinglish) and I'll check it against WHO / ICMR / MoHFW sources. I don't store your messages. Not medical advice.";
+  "Hi! I'm FwdMD. Forward or paste a health message here (English, Hindi, Bengali or Hinglish) and I'll check it against trusted health sources such as WHO and India's health ministry. I don't store your messages. Not medical advice.";
 export const UNSUPPORTED =
   "I can only read text for now. Please paste the words of the forward as a text message.";
 export const BUSY = "You're sending a lot of messages. Please try again in a little while.";
