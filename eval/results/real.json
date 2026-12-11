@@ -17,8 +17,8 @@
     {
       "set": "Set 2 (used to pick new entries)",
       "covered": {
-        "right entry": 11,
-        "held back": 0,
+        "right entry": 9,
+        "held back": 2,
         "wrong entry": 0
       },
       "uncovered": {
@@ -43,8 +43,8 @@
     {
       "set": "Set 4 (Hindi, showed the gap fixed next)",
       "covered": {
-        "right entry": 2,
-        "held back": 3,
+        "right entry": 1,
+        "held back": 4,
         "wrong entry": 0
       },
       "uncovered": {

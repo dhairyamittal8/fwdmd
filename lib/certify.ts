@@ -1,5 +1,4 @@
-// Certified abstention: answer only when the evidence support clears a cutoff that was calibrated per language (and, for
-// quick mode, per reading of the direction checker) with
+// Certified abstention: answer only when the evidence support clears a cutoff that was calibrated per language with
 // conformal risk control (eval/conformal/certify.R). Under the calibration assumptions, the expected share of forwards
 // that get a harmful answer stays at or below alpha. Below the cutoff FwdMD says it can't confirm the forward.
 // Pure functions, relative imports only, so `node --test` can import it.
@@ -9,13 +8,11 @@ import { mythProbability, type PolarityModel } from "./polarity.ts";
 
 export type System = "offline" | "claude" | "gemini";
 type Cutoff = number | "never" | null;
-/** offline_myth / offline_advice: quick mode calibrated separately for each reading of the direction checker. */
-export type Table = System | "offline_myth" | "offline_advice";
-export type Thresholds = Partial<Record<Table, Record<string, Record<string, Cutoff>>>> & Record<System, Record<string, Record<string, Cutoff>>>;
+export type Thresholds = Record<string, Record<string, Record<string, Cutoff>>> & Record<System, Record<string, Record<string, Cutoff>>>;
 
 /**
- * alpha used in production per system: 5% everywhere. Quick mode reaches 5% because its cutoff also depends on whether
- * the direction checker reads the forward as pushing a myth or giving advice (eval/conformal/RESULTS_CERTIFIED.md).
+ * alpha used in production per system: 5% everywhere. Quick mode reaches 5% because its confidence is weighted by the
+ * direction checker, so correct advice that shares words with a myth needs far more support (eval/conformal/RESULTS_CERTIFIED.md).
  */
 export const PRODUCTION_ALPHA: Record<System, string> = { offline: "0.05", claude: "0.05", gemini: "0.05" };
 
@@ -24,7 +21,7 @@ const LANGS: Lang[] = ["English", "Hindi", "Bengali", "Hinglish"];
 export type CutoffChoice = { cutoff: number; scope: "language" | "pooled" | "none" };
 
 /** The language's own certified cutoff; if that language could not be certified, the pooled one; else never answer. */
-export function cutoffFor(th: Thresholds, system: Table, lang: string, alpha = PRODUCTION_ALPHA[system === "offline_myth" || system === "offline_advice" ? "offline" : system]): CutoffChoice {
+export function cutoffFor(th: Thresholds, system: System, lang: string, alpha = PRODUCTION_ALPHA[system]): CutoffChoice {
   const table = th[system]?.[alpha] ?? {};
   const own = table[lang];
   if (typeof own === "number") return { cutoff: own, scope: "language" };
@@ -51,14 +48,8 @@ export type Certification = {
   cutoff: number | null; // null = never answers in this language
   scope: CutoffChoice["scope"];
   confidence: number;
-  direction?: "myth" | "advice"; // quick mode only: which direction group's cutoff was used
+  myth_probability?: number; // quick mode only: the direction checker's reading, which weights the confidence
 };
-
-/** Quick mode's cutoff table for this forward: by the direction checker's reading when the thresholds have one. */
-export function tableFor(system: System, th: Thresholds, text: string, polarity?: PolarityModel): { table: Table; direction?: "myth" | "advice" } {
-  if (system !== "offline" || !polarity || !th.offline_myth || !th.offline_advice) return { table: system };
-  return mythProbability(text, polarity) >= polarity.gate ? { table: "offline_myth", direction: "myth" } : { table: "offline_advice", direction: "advice" };
-}
 
 /** Apply the certified cutoff to a result. Red flags are always kept: an abstention never hides a "don't stop your medicine" warning. */
 export function certify(
@@ -71,11 +62,13 @@ export function certify(
   polarity?: PolarityModel,
 ): CheckResult & { certified: Certification } {
   const lang: Lang = (LANGS as string[]).includes(result.detected_language) ? (result.detected_language as Lang) : detectLanguage(text);
-  const { table, direction } = tableFor(system, th, text, polarity);
-  const { cutoff, scope } = cutoffFor(th, table, lang, PRODUCTION_ALPHA[system]);
+  const { cutoff, scope } = cutoffFor(th, system, lang);
   const rated = result.claims.filter((c) => c.verdict !== "UNVERIFIED");
-  const confidence = answerConfidence(text, rated.map((c) => c.sources.map((s) => s.id)), evidence, aliases);
-  const info = { alpha: Number(PRODUCTION_ALPHA[system]), cutoff: Number.isFinite(cutoff) ? cutoff : null, scope, confidence, ...(direction ? { direction } : {}) };
+  const support = answerConfidence(text, rated.map((c) => c.sources.map((s) => s.id)), evidence, aliases);
+  // Quick mode: weight the word support by how much the forward reads like it pushes a myth (the calibration used the same).
+  const p = system === "offline" && polarity ? mythProbability(text, polarity) : undefined;
+  const confidence = p === undefined || support < 0 ? support : support * p;
+  const info = { alpha: Number(PRODUCTION_ALPHA[system]), cutoff: Number.isFinite(cutoff) ? cutoff : null, scope, confidence, ...(p === undefined ? {} : { myth_probability: p }) };
   if (rated.length === 0 || confidence >= cutoff) return { ...result, certified: { abstained: false, ...info } };
   return {
     ...result,

@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { offlineCheck, type OfflineEvidence } from "../lib/offline.ts";
-import { certify, cutoffFor, answerConfidence, tableFor, type Thresholds } from "../lib/certify.ts";
+import { certify, cutoffFor, answerConfidence, type Thresholds } from "../lib/certify.ts";
 import type { PolarityModel } from "../lib/polarity.ts";
 import type { CheckResult } from "../lib/schema.ts";
 
@@ -70,21 +70,17 @@ test("shipped thresholds cover every system with a production alpha", () => {
   }
 });
 
-test("quick mode uses the cutoff of the direction the forward reads as", () => {
+test("quick mode weights its confidence by how much the forward reads like a myth", () => {
   const myth = "Dengue mein papita ke patte ka ras piyo, platelets badh jaate hain, hospital ki zarurat nahi";
   const advice = "Dengue mein sirf paracetamol lo, aspirin ya brufen mat lo, aur doctor ko dikhao";
-  assert.equal(tableFor("offline", shipped, myth, polarity).direction, "myth");
-  assert.equal(tableFor("offline", shipped, advice, polarity).direction, "advice");
-  // Without the model, or for the AI paths, the single table is used.
-  assert.deepEqual(tableFor("offline", shipped, myth), { table: "offline" });
-  assert.deepEqual(tableFor("claude", shipped, myth, polarity), { table: "claude" });
-  const two: Thresholds = { ...th, offline_myth: { "0.05": { Hinglish: 0 } }, offline_advice: { "0.05": { Hinglish: 1000 } } };
-  const raw = offlineCheck(myth, evidence, aliases);
-  const out = certify(raw, myth, "offline", two, evidence, aliases, polarity);
-  assert.equal(out.certified.direction, "myth");
-  assert.equal(out.certified.abstained, false);
-});
-
-test("shipped thresholds have both quick-mode direction tables at the production alpha", () => {
-  for (const t of ["offline_myth", "offline_advice"] as const) assert.notEqual(cutoffFor(shipped, t, "Hindi", "0.05").scope, "none", t);
+  const open: Thresholds = { ...th, offline: { "0.05": { All: 0 } } };
+  const m = certify(offlineCheck(myth, evidence, aliases), myth, "offline", open, evidence, aliases, polarity).certified;
+  const plain = certify(offlineCheck(myth, evidence, aliases), myth, "offline", open, evidence, aliases).certified;
+  assert.ok(m.myth_probability !== undefined && m.myth_probability > 0 && m.myth_probability < 1);
+  assert.ok(Math.abs(m.confidence - plain.confidence * m.myth_probability) < 1e-9);
+  const a = certify(offlineCheck(advice, evidence, aliases), advice, "offline", open, evidence, aliases, polarity).certified;
+  if (a.confidence > 0) assert.ok(a.myth_probability! < m.myth_probability!, "advice reads less like a myth");
+  // The AI paths are never weighted.
+  const ai = certify(offlineCheck(myth, evidence, aliases), myth, "claude", { ...th, claude: { "0.05": { All: 0 } } }, evidence, aliases, polarity).certified;
+  assert.equal(ai.myth_probability, undefined);
 });

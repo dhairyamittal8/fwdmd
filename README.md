@@ -123,10 +123,11 @@ model scores on the same forwards; that comparison needs API credit (`eval/run_m
 
 Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cure dengue", so quick mode also runs a
 small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
-and retrained in CI). Certified abstention uses it too: quick mode has one cutoff for forwards that read like a myth and
-a stricter one for forwards that read like correct advice, both at the same 5% limit as the AI path. On a fresh set of
-20 correct-advice forwards written after the model was frozen, quick mode now flags 6 (14 with one cutoff per language at
-10%), while it still answers 15 of 20 fresh myths. When a flagged forward reads like correct advice, the reply names the
+and retrained in CI). Certified abstention uses it too: quick mode's confidence is its word support times the checker's
+probability that the forward pushes a myth, certified at the same 5% limit as the AI path. On held-out halves of the
+calibration forwards this keeps 72% of myth catches at 5%, against 44% for word support alone. On a fresh set of 20
+correct-advice forwards written after the model was frozen, quick mode flags 6 (14 with word support alone at 10%), and
+it still answers 14 of 20 fresh myths. When a flagged forward reads like correct advice, the reply names the
 myth and gives the fact instead of saying "this message is false". Details: [`eval/polarity/`](eval/polarity/) and
 [`eval/conformal/`](eval/conformal/).
 
