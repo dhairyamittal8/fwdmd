@@ -25,7 +25,10 @@ and the numbers (6 hours, 60 days) match.
 
 How it works is in `lib/how-strings.ts`. It explains the two modes, the safety design and certified abstention, so check
 that the Hindi and Bengali promise no more than the English (for example that nothing is stored, or that the 5% limit
-is a guarantee on any forward). `tests/how-strings.test.ts` checks the shape, the script and the numbers. Myth radar and
-Evaluation are still English only; they say so in the chosen language at the top.
+is a guarantee on any forward). `tests/how-strings.test.ts` checks the shape, the script and the numbers.
+
+The myth radar page is in `lib/radar-strings.ts`; its myths come from the same translations as the replies. Its privacy
+lines matter most, so check that they promise exactly what the English does. Evaluation is still English only; it says
+so in the chosen language at the top.
 
 Reviews so far: none.
