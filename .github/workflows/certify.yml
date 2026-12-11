@@ -26,3 +26,10 @@ jobs:
         run: Rscript eval/conformal/certify.R
       - name: Shipped cutoffs must match a fresh run
         run: git diff --exit-code data/certified-thresholds.json eval/conformal/calibration.csv
+      - name: Myth radar detector must match the R simulation
+        run: |
+          Rscript eval/radar/simulate_radar.R > /dev/null
+          git diff --exit-code eval/radar/parity.json eval/radar/RESULTS_RADAR.md
+          node --test tests/radar.test.ts
+        env:
+          LANG: C.UTF-8

@@ -13,7 +13,8 @@ export function kvConfig(env: Env = process.env): { url: string; token: string }
   return url && token ? { url: url.replace(/\/$/, ""), token } : null;
 }
 
-async function cmd(args: (string | number)[], env: Env, f: Fetch): Promise<unknown> {
+/** Run one Redis command. Returns undefined when the store is off or the call fails. */
+export async function kvCommand(args: (string | number)[], env: Env, f: Fetch): Promise<unknown> {
   const cfg = kvConfig(env);
   if (!cfg) return undefined;
   try {
@@ -31,7 +32,7 @@ async function cmd(args: (string | number)[], env: Env, f: Fetch): Promise<unkno
 }
 
 export async function kvGetJson<T>(key: string, env: Env = process.env, f: Fetch = fetch): Promise<T | undefined> {
-  const r = await cmd(["GET", PREFIX + key], env, f);
+  const r = await kvCommand(["GET", PREFIX + key], env, f);
   if (typeof r !== "string") return undefined;
   try {
     return JSON.parse(r) as T;
@@ -41,5 +42,5 @@ export async function kvGetJson<T>(key: string, env: Env = process.env, f: Fetch
 }
 
 export async function kvSetJson(key: string, value: unknown, ttlSec: number, env: Env = process.env, f: Fetch = fetch): Promise<void> {
-  await cmd(["SET", PREFIX + key, JSON.stringify(value), "EX", ttlSec], env, f);
+  await kvCommand(["SET", PREFIX + key, JSON.stringify(value), "EX", ttlSec], env, f);
 }
