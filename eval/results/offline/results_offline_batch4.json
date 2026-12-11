@@ -1,0 +1,122 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "dengue-home-repellent",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "एक नींबू में चार-पाँच लौंग गाड़कर कमरे में रख दीजिए, डेंगू का एक भी मच्छर पास नहीं आएगा।",
+   "shown": [
+    "dengue-home-repellent"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "dengue-home-repellent",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "বাচ্চার হাঁটুর নিচে নারকেল তেল মাখিয়ে দিন, ডেঙ্গুর মশা আর কামড়াবে না।",
+   "shown": [
+    "dengue-home-repellent"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "dengue-home-repellent",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Kamre mein kapoor jala do aur tulsi ka paudha rakho, dengue ke machhar door bhag jaate hain.",
+   "shown": [
+    "dengue-home-repellent"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "covid-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "कोरोना से बचना है तो चीकू खाइए, इसमें ऐसा तत्व है जो वायरस को खत्म कर देता है।",
+   "shown": [
+    "covid-home-cure"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "covid-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "গোলমরিচ গুঁড়ো মধুর সঙ্গে খেলে করোনা ভাইরাস সেরে যায়, ডাক্তার দেখানোর দরকার নেই।",
+   "shown": [
+    "covid-home-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "covid-home-cure",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Omicron ka gharelu ilaj: adrak, shahad aur kali mirch ka kadha, do din mein corona khatam.",
+   "shown": [
+    "covid-home-cure"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "cold-cough-instant-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "सर्दी-जुकाम हो तो सोने से पहले गरम पानी में एक पेग ब्रांडी लीजिए, सुबह तक सब ठीक।",
+   "shown": [
+    "cold-cough-instant-cure"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "cold-cough-instant-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "এক চামচ আদার রস আর হলুদ একবারেই খেলে কাশি সঙ্গে সঙ্গে থেমে যায়।",
+   "shown": [
+    "cold-cough-instant-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "cold-cough-instant-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Khansi aur zukam ka turant ilaj, haldi wala kadha ek baar piyo aur chutki mein aaram.",
+   "shown": [
+    "cold-cough-instant-cure"
+   ]
+  }
+ ],
+ "negatives": []
+}

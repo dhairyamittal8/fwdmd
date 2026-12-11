@@ -15,7 +15,7 @@
   {"lang": "English", "text": "WiFi radiation harms humans", "ok": [], "source_url": "https://newsmeter.in/fact-check/does-wifi-radiation-affect-humans-here-are-some-myths-and-facts-751728"},
   {"lang": "English", "text": "Eye exercises improve vision", "ok": ["glasses-removal-remedy"], "source_url": "https://newsmeter.in/factcheck-telugu/does-eye-exercise-improve-vision-learn-the-truth-about-eye-health-in-this-video-754787"},
   {"lang": "English", "text": "Colour-blind people see only in black and white", "ok": [], "source_url": "https://newsmeter.in/fact-check-health/curing-myths-do-colour-blind-people-see-only-in-black-and-white-754906"},
-  {"lang": "Hindi", "text": "खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे", "ok": [], "source_url": "https://www.thip.media/hi/hindi-health-fact-check/kali-mirch-covid-cure-fact-check/21503/"},
+  {"lang": "Hindi", "text": "खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे", "ok": ["covid-home-cure"], "covered_since": "batch 4", "source_url": "https://www.thip.media/hi/hindi-health-fact-check/kali-mirch-covid-cure-fact-check/21503/"},
   {"lang": "English", "text": "Lime cures breast lumps", "ok": [], "source_url": "https://www.thedailyjagran.com/india/fact-check-lime-cannot-cure-breast-lumps-know-what-experts-are-saying-10242615"},
   {"lang": "English", "text": "Placing onions on the soles of the feet treats high uric acid and rheumatism", "ok": ["arthritis-home-cure"], "source_url": "https://verafiles.org/topic/onion?amp=1"},
   {"lang": "English", "text": "Baking soda cures cancer", "ok": ["cancer-home-cure"], "source_url": "https://newschecker.in/mr/fact-check-mr/cancer-cure-baking-soda-edible-soda"},

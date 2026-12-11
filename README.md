@@ -127,9 +127,9 @@ Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cu
 small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
 and retrained in CI). Certified abstention uses it too: quick mode's confidence is its word support times the checker's
 probability that the forward pushes a myth, certified at the same 5% limit as the AI path. On held-out halves of the
-calibration forwards this keeps 91% of myth catches at 5%, against 78% for word support alone. The checker is trained on
+calibration forwards this keeps 92% of myth catches at 5%, against 80% for word support alone. The checker is trained on
 one myth and one correct-advice forward for every pack entry, in Hindi, Bengali, Hinglish and English. On a fresh set of 20
-correct-advice forwards written after an earlier version of the model was frozen, quick mode flags 8 and gives 4 of them the
+correct-advice forwards written after an earlier version of the model was frozen, quick mode flags 8 and gives 3 of them the
 softer reply, and it still answers 16 of 20 fresh myths. On fresh set 2 (40 myths and 20 correct statements, written after
 the December retrain and committed before it ran), it first answered 16 myths with the right fact and 2 with a wrong one,
 held back on 22, and told 2 correct statements they are false. Most of the 22 were matching gaps: the forwards used
@@ -164,7 +164,13 @@ a clove-studded lemon that keeps dengue mosquitoes away gets the dengue breeding
 antibiotic against dengue gets the fact that antibiotics don't cure viral illness. Both facts are true but neither answers
 the claim. The second one showed a matching bug: "antibiotic" and "एंटीबायोटिक" are one letter apart once reduced to
 consonants, so one word in the forward counted twice. Fixing that removed the off-target answer (set 6 now has 1), and set 6
-is no longer a clean test.
+is no longer a clean test. The other one pointed at a gap the real sets kept showing: home tricks against dengue mosquitoes,
+home cures for COVID-19 and overnight cures for colds turned up in five of the six sets with no entry to answer them. A fourth
+batch adds those three (WHO's dengue fact sheet, WHO's COVID-19 mythbusters, the NHS page on colds), bringing the pack to 111.
+Quick mode now answers all 11 of those earlier real claims with the right fact, the dengue entry is only used when the forward
+mentions dengue or mosquitoes (so a coconut-oil cancer claim doesn't pull it in), and across the six real sets no uncovered
+claim gets an answer any more. Because these entries were chosen from the real sets, those 11 claims are tuned results, not
+clean ones.
 Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp

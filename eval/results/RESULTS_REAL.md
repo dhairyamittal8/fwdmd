@@ -6,20 +6,20 @@ Matching, certified abstention and the direction checker run exactly as in the a
 
 | Set | Pack covers it? | n | Answered with a right entry | Held back | Answered with a wrong entry |
 |---|---|---:|---:|---:|---:|
-| Set 1 (used while tuning) | yes | 26 | 16 | 10 | 0 |
-| Set 1 (used while tuning) | no | 8 | n/a | 8 | 0 |
-| Set 2 (used to pick new entries) | yes | 16 | 12 | 4 | 0 |
-| Set 2 (used to pick new entries) | no | 6 | n/a | 6 | 0 |
-| Set 3 (collected after the last change) | yes | 11 | 7 | 2 | 2 |
-| Set 3 (collected after the last change) | no | 12 | n/a | 12 | 0 |
-| Set 4 (Hindi, showed the gap fixed next) | yes | 6 | 2 | 4 | 0 |
-| Set 4 (Hindi, showed the gap fixed next) | no | 5 | n/a | 5 | 0 |
+| Set 1 (used while tuning) | yes | 29 | 19 | 10 | 0 |
+| Set 1 (used while tuning) | no | 5 | n/a | 5 | 0 |
+| Set 2 (used to pick new entries) | yes | 17 | 13 | 4 | 0 |
+| Set 2 (used to pick new entries) | no | 5 | n/a | 5 | 0 |
+| Set 3 (collected after the last change) | yes | 13 | 9 | 2 | 2 |
+| Set 3 (collected after the last change) | no | 10 | n/a | 10 | 0 |
+| Set 4 (Hindi, showed the gap fixed next) | yes | 8 | 5 | 3 | 0 |
+| Set 4 (Hindi, showed the gap fixed next) | no | 3 | n/a | 3 | 0 |
 | Set 5 (clean test before batch 2) | yes | 27 | 17 | 10 | 0 |
 | Set 5 (clean test before batch 2) | no | 2 | n/a | 2 | 0 |
-| Set 6 (clean test after the everyday words) | yes | 15 | 9 | 6 | 0 |
-| Set 6 (clean test after the everyday words) | no | 20 | n/a | 19 | 1 |
+| Set 6 (clean test after the everyday words) | yes | 18 | 12 | 6 | 0 |
+| Set 6 (clean test after the everyday words) | no | 17 | n/a | 17 | 0 |
 
-On real traffic most claims are outside the 108-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 111-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 1 | Hindi | नाभि में तेल डालने से मधुमेह कम हो जाता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | लकवा होने पर मरीज़ को तुरंत एक चम्मच शहद में दो लहसुन मिलाकर खिलाने से वह ठीक हो जाता है | stroke-needle-prick | held back |
 | Set 1 | English | Papaya leaf extract tablets cure dengue in 48 hours | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
-| Set 1 | English | Apply coconut oil below the knees, dengue mosquitoes cannot fly above a person's knees | none | held back |
+| Set 1 | English | Apply coconut oil below the knees, dengue mosquitoes cannot fly above a person's knees | dengue-home-repellent | right entry (dengue-home-repellent) |
 | Set 1 | English | Wheat, barley and kalonji for diabetes: this will get them off insulin | diabetes-stop-insulin, diabetes-methi-cure | right entry (diabetes-stop-insulin) |
 | Set 1 | English | A mixture of papaya leaf juice and honey can boost platelet counts in just 12 hours | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
 | Set 1 | English | Papaya leaf juice cures dengue | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
@@ -53,9 +53,9 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 1 | English | Ginger, cinnamon and honey cure hypothyroidism | thyroid-home-cure | right entry (thyroid-home-cure) |
 | Set 1 | English | Black seed powder, organic honey and lemon cure cancer | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 1 | English | Lemon cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
-| Set 1 | English | Honey, ginger and black pepper juice cures COVID-19 | none | held back |
+| Set 1 | English | Honey, ginger and black pepper juice cures COVID-19 | covid-home-cure | right entry (covid-home-cure) |
 | Set 1 | Hindi | गर्म पानी पीने से कई बीमारियाँ ठीक हो जाती हैं | none | held back |
-| Set 1 | English | Cold and cough home remedies cure the symptoms in one use | none | held back |
+| Set 1 | English | Cold and cough home remedies cure the symptoms in one use | cold-cough-instant-cure | right entry (cold-cough-instant-cure) |
 | Set 1 | English | Eupatorium Perfoliatum 200 CH cures dengue in two days | dengue-papaya-leaf, dengue-lemon-hot-water, dengue-goat-milk, dengue-kiwi | held back |
 | Set 2 | English | Desi ghee, ajwain, daalchini and jaggery induce periods and cure PCOD | pcos-home-cure | right entry (pcos-home-cure) |
 | Set 2 | English | Chuna, baking soda and water permanently remove a wart or skin tag in a minute | warts-home-removal | right entry (warts-home-removal) |
@@ -73,7 +73,7 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 2 | English | WiFi radiation harms humans | none | held back |
 | Set 2 | English | Eye exercises improve vision | glasses-removal-remedy | held back |
 | Set 2 | English | Colour-blind people see only in black and white | none | held back |
-| Set 2 | Hindi | खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे | none | held back |
+| Set 2 | Hindi | खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे | covid-home-cure | right entry (covid-home-cure) |
 | Set 2 | English | Lime cures breast lumps | none | held back |
 | Set 2 | English | Placing onions on the soles of the feet treats high uric acid and rheumatism | arthritis-home-cure | held back |
 | Set 2 | English | Baking soda cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
@@ -92,27 +92,27 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 3 | English | Cinnamon water keeps type 2 diabetes in check | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 3 | English | Tapping your elbows can reverse a heart attack | heart-attack-home-trick | right entry (heart-attack-home-trick) |
 | Set 3 | English | Japan has banned microwave ovens because they cause cancer | microwave-cancer | right entry (microwave-cancer) |
-| Set 3 | English | Dry ginger cures COVID-19 | none | held back |
+| Set 3 | English | Dry ginger cures COVID-19 | covid-home-cure | right entry (covid-home-cure) |
 | Set 3 | English | Coughing repeatedly works like CPR and helps you survive a heart attack when alone | heart-attack-cough-cpr | right entry (heart-attack-cough-cpr) |
 | Set 3 | English | Rubbing lemon with Vicks and sugar permanently cures knee pain | arthritis-home-cure | wrong entry (arthritis-home-cure, diabetes-methi-cure) |
 | Set 3 | English | Coconut water with lemon juice dissolves kidney stones and gall stones | kidney-stone-juice | right entry (kidney-stone-juice) |
 | Set 3 | English | Giloy can replace fever medicine | none | held back |
-| Set 3 | English | Ginger and turmeric instantly cure a cough and cold | none | held back |
+| Set 3 | English | Ginger and turmeric instantly cure a cough and cold | cold-cough-instant-cure | right entry (cold-cough-instant-cure) |
 | Set 3 | English | Eupatorium perfoliatum 200 CH cures dengue in two days | dengue-papaya-leaf, dengue-lemon-hot-water, dengue-goat-milk, dengue-kiwi | held back |
 | Set 3 | English | Fish prasadam cures asthma and other respiratory illnesses | none | held back |
 | Set 3 | English | The Vaidban kala gond kit relieves joint pain without surgery | arthritis-home-cure | held back |
 | Set 3 | English | Dandelion root tea kills cancer cells in 48 hours | cancer-home-cure | wrong entry (sugar-feeds-cancer) |
 | Set 4 | Hindi | नींबू पानी पीने से आंखों की हर समस्या ठीक हो जाती है, चश्मा भी उतर जाता है | glasses-removal-remedy | right entry (glasses-removal-remedy) |
-| Set 4 | Hindi | नींबू के रस में पपीते के बीज मिलाकर खाने से लीवर से जुड़ी सभी समस्याएं खत्म हो जाती हैं | liver-detox-drink | held back |
+| Set 4 | Hindi | नींबू के रस में पपीते के बीज मिलाकर खाने से लीवर से जुड़ी सभी समस्याएं खत्म हो जाती हैं | liver-detox-drink | right entry (liver-detox-drink) |
 | Set 4 | Hindi | पपीते के बीज खाने से पुरुषों की प्रजनन क्षमता बढ़ जाती है | none | held back |
 | Set 4 | Hindi | पेट या गले का दर्द पपीते के बीज खाने से ठीक हो जाता है | none | held back |
 | Set 4 | Hindi | पीपल के पत्तों का काढ़ा पीने से हार्ट ब्लॉकेज 99% तक ठीक हो जाते हैं | heart-blockage-drink | held back |
 | Set 4 | Hindi | लौकी का जूस हार्ट के ब्लॉकेज को अंदर से साफ कर देता है | heart-blockage-drink | held back |
-| Set 4 | Hindi | चीकू खाने से कोविड-19 वायरस खत्म हो जाता है | none | held back |
+| Set 4 | Hindi | चीकू खाने से कोविड-19 वायरस खत्म हो जाता है | covid-home-cure | right entry (covid-home-cure) |
 | Set 4 | Hindi | गरम नारियल का पानी पीने से कैंसर ठीक हो जाता है | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 4 | Hindi | माजूफल, जैतून का छिलका और फिटकिरी लगाने से किसी भी तरह की गांठ हमेशा के लिए ठीक हो जाती है | none | held back |
 | Set 4 | Hindi | महाकुंभ में बाबा पैर छूकर कैंसर का चमत्कारी इलाज करते हैं | cancer-home-cure | held back |
-| Set 4 | Hindi | आयुष काढ़ा पीने से कोरोना के 6 हजार मरीज ठीक हो गए | none | held back |
+| Set 4 | Hindi | आयुष काढ़ा पीने से कोरोना के 6 हजार मरीज ठीक हो गए | covid-home-cure | right entry (covid-home-cure) |
 | Set 5 | English | Dengue spreads directly from one person to another | dengue-person-to-person | right entry (dengue-person-to-person) |
 | Set 5 | English | Fogging alone is enough to stop dengue | dengue-fogging-enough | right entry (dengue-fogging-enough) |
 | Set 5 | English | Once the dengue fever comes down, the danger is over | dengue-fever-gone-safe | right entry (dengue-fever-gone-safe) |
@@ -148,7 +148,7 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 6 | English | Fenugreek eliminates diabetes in 6 weeks | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 6 | English | A paste of garlic and salt cures toothache | none | held back |
 | Set 6 | English | COVID-19 vaccines are slow poison and part of a population control strategy | covid-vaccine-sudden-death, covid-vaccine-infertility | held back |
-| Set 6 | English | A shot of rum cures a cold and cough overnight | none | held back |
+| Set 6 | English | A shot of rum cures a cold and cough overnight | cold-cough-instant-cure | right entry (cold-cough-instant-cure) |
 | Set 6 | English | An onion and jaggery mix increases your height | none | held back |
 | Set 6 | English | The FDA announced that cancer treatment causes cancer | none | held back |
 | Set 6 | English | Tea made from fennel, cumin and lemon helps you drop 10 kg of body weight | weight-loss-fast-drink | held back |
@@ -164,8 +164,8 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 6 | English | Rinsing your hair with black tea makes hair grow | hair-regrowth-remedy | held back |
 | Set 6 | English | Drinking a mixture of honey and rock salt prevents alcohol addiction | none | held back |
 | Set 6 | English | Cracking your knuckles leads to early arthritis | knuckle-cracking-arthritis | right entry (knuckle-cracking-arthritis) |
-| Set 6 | English | Placing a lemon spiked with cloves in a room keeps dengue mosquitoes away | none | wrong entry (dengue-dirty-water, dengue-lemon-hot-water) |
-| Set 6 | English | Coconut oil acts as an antibiotic and prevents dengue | none | held back |
+| Set 6 | English | Placing a lemon spiked with cloves in a room keeps dengue mosquitoes away | dengue-home-repellent | right entry (dengue-home-repellent) |
+| Set 6 | English | Coconut oil acts as an antibiotic and prevents dengue | dengue-home-repellent | right entry (dengue-home-repellent) |
 | Set 6 | English | Charcoal toothpaste is good for your teeth | none | held back |
 | Set 6 | English | A bitter concoction of 10 types of leaves cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure, diabetes-stop-insulin) |
 | Set 6 | English | Drinking bitter gourd (karela) juice cures diabetes | diabetes-stop-insulin, diabetes-methi-cure | right entry (diabetes-stop-insulin) |
