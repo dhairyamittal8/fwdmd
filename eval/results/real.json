@@ -1,5 +1,5 @@
 {
-  "total": 119,
+  "total": 154,
   "sets": [
     {
       "set": "Set 1 (used while tuning)",
@@ -64,6 +64,19 @@
         "right entry": 0,
         "held back": 2,
         "wrong entry": 0
+      }
+    },
+    {
+      "set": "Set 6 (clean test after the everyday words)",
+      "covered": {
+        "right entry": 9,
+        "held back": 6,
+        "wrong entry": 0
+      },
+      "uncovered": {
+        "right entry": 0,
+        "held back": 18,
+        "wrong entry": 2
       }
     }
   ]
