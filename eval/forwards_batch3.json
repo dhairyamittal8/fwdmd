@@ -1,0 +1,137 @@
+[
+ {
+  "lang": "Hindi",
+  "id": "covid-vaccine-sudden-death",
+  "text": "देखिए कितने जवान लोग जिम में और शादी में नाचते-नाचते अचानक गिरकर मर रहे हैं, यह सब कोरोना वैक्सीन का असर है।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "covid-vaccine-sudden-death",
+  "text": "কত কমবয়সী ছেলেমেয়ে নাচতে নাচতে হঠাৎ মারা যাচ্ছে, সবই করোনার টিকার জন্য হার্ট অ্যাটাক হচ্ছে।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "covid-vaccine-sudden-death",
+  "text": "Jitne bhi young log achanak heart attack se mar rahe hain, sab Covishield vaccine lagwane ki wajah se hai."
+ },
+ {
+  "lang": "Hindi",
+  "id": "seizure-spoon-mouth",
+  "text": "किसी को मिर्गी का दौरा पड़े तो तुरंत उसके मुंह में चम्मच या चाबी डाल दें, वरना वह अपनी जीभ निगल लेगा।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "seizure-spoon-mouth",
+  "text": "কারও মৃগী বা খিঁচুনি উঠলে সঙ্গে সঙ্গে মুখের মধ্যে চামচ ঢুকিয়ে দিন আর হাত-পা চেপে ধরুন।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "seizure-spoon-mouth",
+  "text": "Kisi ko fits aaye toh uske muh mein chammach daal do aur zor se pakad ke rakho, jeebh na kaat le."
+ },
+ {
+  "lang": "Hindi",
+  "id": "chickenpox-no-medicine",
+  "text": "छोटी माता निकलने पर बच्चे को कोई दवा मत देना और नहलाना भी मत, माता रानी नाराज़ हो जाती हैं।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "chickenpox-no-medicine",
+  "text": "জলবসন্ত হলে কোনো ওষুধ খাওয়াবেন না, স্নানও করাবেন না, এমনিই সেরে যাবে।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "chickenpox-no-medicine",
+  "text": "Bacche ko chickenpox ho toh koi dawai mat do, nahlana bhi band, bas neem ke patte rakho, apne aap jayegi."
+ },
+ {
+  "lang": "Hindi",
+  "id": "piles-home-cure",
+  "text": "बवासीर का जड़ से इलाज, सिर्फ तीन दिन मूली का रस पीजिए, खूनी बवासीर भी ठीक, ऑपरेशन की कोई ज़रूरत नहीं।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "piles-home-cure",
+  "text": "পাইলস থেকে রক্ত পড়লেও ডাক্তার লাগবে না, তিন দিন এই চূর্ণ খান, অর্শ একেবারে সেরে যাবে।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "piles-home-cure",
+  "text": "Bawasir ka pakka gharelu ilaaj, 3 din muli ka juice piyo, khooni piles bhi jad se khatam."
+ },
+ {
+  "lang": "Hindi",
+  "id": "hiv-herbal-cure",
+  "text": "बाबा जी की जड़ी-बूटी से एड्स पूरी तरह ठीक हो जाता है, हज़ारों मरीज़ ठीक हो चुके हैं।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "hiv-herbal-cure",
+  "text": "এই আয়ুর্বেদিক ওষুধে এইচআইভি একেবারে সেরে যায়, হাসপাতালের ওষুধ খাওয়ার দরকার নেই।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "hiv-herbal-cure",
+  "text": "HIV ka permanent ilaj mil gaya, ek ayurvedic jadi buti se 3 mahine mein virus khatam."
+ },
+ {
+  "lang": "Hindi",
+  "id": "eyes-tv-dim-light",
+  "text": "बच्चों को टीवी के पास मत बैठने दो और अंधेरे में पढ़ने मत दो, आंखें हमेशा के लिए खराब हो जाती हैं।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "eyes-tv-dim-light",
+  "text": "টিভির কাছে বসে দেখলে আর কম আলোতে পড়লে বাচ্চাদের চোখ চিরকালের মতো খারাপ হয়ে যায়।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "eyes-tv-dim-light",
+  "text": "TV ke bilkul paas baith ke dekhoge ya kam roshni mein padhoge toh nazar kharab ho jayegi."
+ },
+ {
+  "lang": "Hindi",
+  "id": "knuckle-cracking-arthritis",
+  "text": "उंगलियां चटकाने की आदत छोड़ दो, इससे बुढ़ापे में गठिया हो जाता है।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "knuckle-cracking-arthritis",
+  "text": "আঙুল মটকানো বন্ধ করুন, এতে পরে বাত হয়ে যায়।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "knuckle-cracking-arthritis",
+  "text": "Ungliyan chatkane se joints ghis jaate hain aur arthritis ho jata hai, mat karo."
+ },
+ {
+  "lang": "Hindi",
+  "id": "cough-syrup-babies",
+  "text": "छोटे बच्चे को खांसी-जुकाम हो तो बस कफ सिरप दे दो, कोई नुकसान नहीं, डॉक्टर के पास जाने की ज़रूरत नहीं।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "cough-syrup-babies",
+  "text": "এক বছরের বাচ্চার সর্দি-কাশি হলে দোকান থেকে কাশির সিরাপ এনে খাইয়ে দিন, কোনো ক্ষতি নেই।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "cough-syrup-babies",
+  "text": "Baby ko khansi ho toh koi bhi cough syrup de do, bilkul safe hai, doctor ki zarurat nahi."
+ },
+ {
+  "lang": "Hindi",
+  "id": "glasses-weaken-eyes",
+  "text": "चश्मा लगाओगे तो आंखें और कमज़ोर हो जाएंगी और नंबर बढ़ता ही जाएगा, इसलिए चश्मा मत पहनो।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "glasses-weaken-eyes",
+  "text": "চশমা পরলে চোখ আরও দুর্বল হয়ে যায়, পাওয়ার শুধু বাড়তেই থাকে।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "glasses-weaken-eyes",
+  "text": "Chashma pehenne ki aadat mat dalo, aankhein aur kamzor ho jaati hain aur number badhta rehta hai."
+ }
+]

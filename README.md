@@ -125,8 +125,8 @@ Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cu
 small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
 and retrained in CI). Certified abstention uses it too: quick mode's confidence is its word support times the checker's
 probability that the forward pushes a myth, certified at the same 5% limit as the AI path. On held-out halves of the
-calibration forwards this keeps 79% of myth catches at 5%, against 60% for word support alone. On a fresh set of 20
-correct-advice forwards written after the model was frozen, quick mode flags 6 (14 with word support alone at 10%), and
+calibration forwards this keeps 83% of myth catches at 5%, against 65% for word support alone. On a fresh set of 20
+correct-advice forwards written after the model was frozen, quick mode flags 5 (14 with word support alone at 10%), and
 it still answers 14 of 20 fresh myths. When a flagged forward reads like correct advice, the reply names the
 myth and gives the fact instead of saying "this message is false". Details: [`eval/polarity/`](eval/polarity/) and
 [`eval/conformal/`](eval/conformal/).
@@ -145,8 +145,11 @@ published fact-checks, labelled and committed before quick mode ran on them. Qui
 that didn't fit, answered 8 of the 18 the pack covered with the right fact, and held back on all 11 it didn't cover.
 Thirteen entries were then added for myths that set showed missing (dengue spreading by touch, fogging, the danger after
 dengue fever, TB outside the lungs, asthma inhalers, vitiligo, anaemia, worms and more), so it now covers 27 of the 29
-and quick mode answers 16 of them, still with no wrong answers. Hindi stays the weak side. Holding back is safe because
-AI mode answers the rest. Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
+and quick mode answers 17 of them, still with no wrong answers. Hindi stays the weak side. Holding back is safe because
+AI mode answers the rest. A third batch of nine (COVID vaccines and sudden deaths, a spoon in the mouth during a seizure,
+chickenpox, piles cures, HIV cures, TV and dim light, knuckle cracking, cough syrup for babies, glasses) brings the pack
+to 108; the extra entries make shared words like चश्मा weigh less, so one Hindi glasses claim in set 4 is now held back.
+Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp
 

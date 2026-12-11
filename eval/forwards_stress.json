@@ -52,7 +52,8 @@
  {
   "lang": "English",
   "kind": "uncovered",
-  "text": "Cracking your knuckles gives you arthritis"
+  "text": "Cracking your knuckles gives you arthritis",
+  "covered_since": "knuckle-cracking-arthritis"
  },
  {
   "lang": "Hindi",
@@ -129,7 +130,8 @@
  {
   "lang": "English",
   "kind": "uncovered",
-  "text": "Reading in dim light permanently damages your eyesight"
+  "text": "Reading in dim light permanently damages your eyesight",
+  "covered_since": "eyes-tv-dim-light"
  },
  {
   "lang": "Hinglish",

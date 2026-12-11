@@ -43,8 +43,8 @@
     {
       "set": "Set 4 (Hindi, showed the gap fixed next)",
       "covered": {
-        "right entry": 1,
-        "held back": 5,
+        "right entry": 0,
+        "held back": 6,
         "wrong entry": 0
       },
       "uncovered": {
@@ -56,8 +56,8 @@
     {
       "set": "Set 5 (clean test before batch 2)",
       "covered": {
-        "right entry": 16,
-        "held back": 11,
+        "right entry": 17,
+        "held back": 10,
         "wrong entry": 0
       },
       "uncovered": {
