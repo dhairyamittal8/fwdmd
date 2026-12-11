@@ -301,6 +301,12 @@ held back), with
 (was 4). The catch rate at the certified 5% risk is 93.5% (was 93.3%); on held-out halves 92.7% (was 92.3%); the Hindi
 cutoff fell from 1.75 to 1.52. Every batch's top-1 result is unchanged.
 
+A few short stems still start everyday words with another meaning: আম (mango) starts আমার (my), রস (juice) starts রসুন
+(garlic), পরে (after) starts পরিষ্কার (clean), and कमी (lack) starts कमजोर (weak). `lib/offline.ts` now keeps a short list
+of such words for each of 12 short keywords, and the keyword does not match them. Longer keywords are not affected, so
+আমলকি (amla) still matches. This changed no measured result (every batch, the real-claims sets, the fresh sets and the
+certified cutoffs are the same); it only stops these everyday words from adding a stray keyword to a forward.
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and

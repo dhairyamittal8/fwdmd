@@ -42,6 +42,38 @@ const SCRIPT_TRAILING = /[ा-्ंःা-্ং]+$/u;
 
 type Matcher = { key: string; test: (t: string) => boolean };
 
+// Everyday Hindi and Bengali words that start with a short keyword stem but mean something else: আম (mango) and আমার
+// (my), রস (juice) and রসুন (garlic), পরে (after) and পরিষ্কার (clean), कमी (lack) and कमजोर (weak). Each list belongs
+// to one short keyword, so a longer keyword such as আমলকি (amla) still matches its own word. A trailing * means the
+// word and anything longer; otherwise the exact word.
+const FALSE_FRIEND_LISTS: Record<string, string[]> = {
+  "আম": ["আমি", "আমার", "আমরা", "আমাকে", "আমাদের*", "আমেরিক*", "আমলক*"],
+  "পরে": ["পরিষ্কার*", "পরীক্ষা*", "পরামর্শ*", "পরিবার*", "পরিমাণ*", "পরিবর্তন*", "পরিস্থিতি*", "পরিচিত*"],
+  "রস": ["রসুন*", "রসিদ*"],
+  "পাতা": ["পাতলা*"],
+  "সারে": ["সারা", "সারাজীবন*", "সারাদিন*", "সারারাত*"],
+  "বাড়": ["বাড়ি*", "বাড়ী*"],
+  "করলা": ["করলে", "করলেই", "করলাম", "করলেন", "করলো"],
+  "বিষ": ["বিষণ্ণ*", "বিষয়*"],
+  "একা": ["একবার*", "একদম*", "একটু*", "একটা*", "একটি*", "একেবারে*", "একসঙ্গে*", "একই", "একজন*"],
+  "ফ্লু": ["ফ্লেভার*"],
+  "पीले": ["पीलिया*"],
+  "कमी": ["कमजोर*", "कमज़ोर*", "कमरा", "कमरे", "कमाई*"],
+};
+const FALSE_FRIENDS = new Map(
+  Object.entries(FALSE_FRIEND_LISTS).map(([kw, words]) => [
+    normalize(kw).replace(SCRIPT_TRAILING, ""),
+    words.map((w) => {
+      const prefix = w.endsWith("*");
+      return { word: normalize(prefix ? w.slice(0, -1) : w), prefix };
+    }),
+  ]),
+);
+
+function isFalseFriend(stem: string, word: string): boolean {
+  return (FALSE_FRIENDS.get(stem) ?? []).some((f) => (f.prefix ? word.startsWith(f.word) : word === f.word));
+}
+
 function matcherFor(keyword: string): Matcher | null {
   const k = normalize(keyword).trim();
   if (k.length === 0) return null;
@@ -59,8 +91,17 @@ function matcherFor(keyword: string): Matcher | null {
   // last consonant to the next one, so the forward has a different word. Without this, जल (burn) matched जल्दी
   // (quickly), which is in many forwards ("जल्दी शेयर करें"), and any stem matched inside a longer word.
   const body = needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const re = new RegExp(`(?<![\\u0900-\\u097F\\u0980-\\u09FFa-z0-9])${body}(?![\\u094D\\u09CD])`, "u");
-  return { key: needle, test: (t) => re.test(t) };
+  const re = new RegExp(`(?<![\\u0900-\\u097F\\u0980-\\u09FFa-z0-9])${body}(?![\\u094D\\u09CD])`, "gu");
+  return {
+    key: needle,
+    test: (t) => {
+      for (const m of t.matchAll(re)) {
+        const word = t.slice(m.index).match(/^[\u0900-\u097F\u0980-\u09FF]+/)?.[0] ?? needle;
+        if (!isFalseFriend(needle, word)) return true;
+      }
+      return false;
+    },
+  };
 }
 
 export function detectLanguage(text: string): Lang {
