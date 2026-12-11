@@ -8,6 +8,8 @@ import { groundClaims, fixTrueDisplay } from "@/lib/sanitize";
 import { offlineCheck, scoreAll, MIN_SCORE } from "@/lib/offline";
 import { certify, type Thresholds } from "@/lib/certify";
 import { wordByDirection, type PolarityModel } from "@/lib/polarity";
+import { localize, type EvidenceI18n } from "@/lib/localize";
+import I18N from "@/data/evidence-i18n.json";
 import POLARITY from "@/data/polarity-model.json";
 import CERTIFIED from "@/data/certified-thresholds.json";
 import aliases from "@/data/offline-aliases.json";
@@ -94,7 +96,8 @@ async function answer(r: CheckResult) {
 function offlineResponse(text: string) {
   const t = text.trim();
   const certified = certify(offlineCheck(t, EVIDENCE, aliases), t, "offline", THRESHOLDS, EVIDENCE, aliases, POLARITY as PolarityModel);
-  return answer(wordByDirection(certified, t, POLARITY as PolarityModel, EVIDENCE));
+  const worded = wordByDirection(certified, t, POLARITY as PolarityModel, EVIDENCE);
+  return answer(localize(worded, EVIDENCE, I18N as unknown as EvidenceI18n));
 }
 
 // Free AI path: Google Gemini (set GEMINI_API_KEY; optional GEMINI_MODEL). Used when no Anthropic key is set.

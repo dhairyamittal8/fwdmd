@@ -131,6 +131,14 @@ it still answers 14 of 20 fresh myths. When a flagged forward reads like correct
 myth and gives the fact instead of saying "this message is false". Details: [`eval/polarity/`](eval/polarity/) and
 [`eval/conformal/`](eval/conformal/).
 
+Quick mode's reply is written as a "truth sandwich" (Debunking Handbook 2020): a warm opener, the fact first, the
+myth named once with a clear "Myth:" label and the source's verdict, then the advice to see a doctor. Hindi and Bengali
+forwards get the whole answer in their own script: `data/evidence-i18n.json` holds a Hindi and a Bengali version of every
+entry's myth and fact, and `lib/localize.ts` swaps them in after the verdict is decided, so the reply someone sends back
+to the family group is one they can read. A test checks that every number (doses, days, ages) matches the English. The
+translations are AI-written and waiting for native review ([`docs/NATIVE_REVIEW.md`](docs/NATIVE_REVIEW.md)); Hinglish
+forwards still get the English fact.
+
 Each evidence entry also lists what its myth is about (dengue, diabetes, hookah, and so on), and quick mode only uses an
 entry when the forward names one of those. The newest clean test was 29 real viral claims (Hindi and English) taken from
 published fact-checks, labelled and committed before quick mode ran on them. Quick mode answered none of them with a fact
