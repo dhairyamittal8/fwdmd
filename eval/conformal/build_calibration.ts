@@ -36,7 +36,9 @@ const ALARM = new Set(["FALSE", "MISLEADING"]);
 // ---------------------------------------------------------------- offline engine
 // The aliases were written while looking at the 60-forward multilingual set, so its scores are optimistic and it is
 // left out of calibration. Held-out sets, authored negatives and the stress set are used.
-const offlineSets: { set: string; items: { lang: string; kind: string; text: string; target?: string }[] }[] = [
+// A stress row marked covered_since was uncovered when the AI stress runs were made, and a later pack entry now fits it:
+// for the offline engine (which always uses today's pack) answering with that entry is correct.
+const offlineSets: { set: string; items: { lang: string; kind: string; text: string; target?: string; covered_since?: string }[] }[] = [
   { set: "heldout", items: read("forwards_heldout.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
   { set: "heldout2", items: read("forwards_heldout2.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
   { set: "negatives", items: read("forwards_negatives.json") },
@@ -51,7 +53,8 @@ for (const { set, items } of offlineSets) {
     // It never answers on fewer than MIN_MATCHES shared concepts, whatever the cutoff.
     const answers = !!top && top.matched.length >= MIN_MATCHES && top.score > 0;
     const conf = answers ? top.score : -1;
-    const correct = it.kind === "myth" && answers && top.id === it.target;
+    const target = it.kind === "myth" ? it.target : it.covered_since;
+    const correct = !!target && answers && top.id === target;
     rows.push({ system: "offline", set, lang: it.lang, kind: it.kind, conf, wrong: answers && !correct ? 1 : 0, caught: correct ? 1 : 0 });
   }
 }

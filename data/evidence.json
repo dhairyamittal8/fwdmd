@@ -730,5 +730,65 @@
     "source_title": "WHO fact sheet: Mental disorders",
     "source_url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders",
     "url_confidence": "high"
+  },
+  {
+    "id": "thyroid-home-cure",
+    "myth": "A home drink or remedy (coriander water, kachnar tea, ginger, cinnamon, a special tea or exercise) cures thyroid disease, so thyroid tablets can be stopped.",
+    "keywords": ["thyroid", "hypothyroidism", "hyperthyroidism", "cure", "coriander", "dhaniya", "kachnar", "tea", "ginger", "cinnamon", "thyroxine", "थायरॉइड", "थायराइड", "धनिया", "कचनार", "থাইরয়েড", "ধনে"],
+    "anchors": ["thyroid", "hypothyroidism", "hyperthyroidism", "hypothyroid", "hyperthyroid", "thyroxine", "levothyroxine", "थायरॉइड", "थायराइड", "थाइरॉइड", "থাইরয়েড", "থাইরয়েডের"],
+    "verdict": "FALSE",
+    "fact": "No drink, tea or exercise cures thyroid disease. The NHS says an underactive thyroid is treated with tablets (levothyroxine) that replace the missing hormone, usually for life, because stopping them brings the symptoms back. Don't stop thyroid tablets without your doctor.",
+    "source_org": "NHS",
+    "source_title": "NHS: Underactive thyroid (hypothyroidism) treatment",
+    "source_url": "https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/treatment/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "kidney-stone-juice",
+    "myth": "A juice (tomato, onion with sugar, or a herbal drink) dissolves kidney stones in a few days, so no doctor is needed.",
+    "keywords": ["kidney", "stone", "stones", "dissolve", "juice", "tomato", "onion", "pathri", "patthar", "गुर्दे", "किडनी", "पथरी", "কিডনি", "পাথর"],
+    "anchors": ["kidney stone", "kidney stones", "pathri", "पथरी", "किडनी स्टोन", "গুর্দা", "কিডনিতে পাথর", "কিডনির পাথর", "কিডনি স্টোন"],
+    "verdict": "FALSE",
+    "fact": "No juice dissolves kidney stones in days. The NHS says most small stones pass in your urine over a few weeks with plenty of water and painkillers, and stones too big to pass are removed by a procedure such as shock wave lithotripsy or ureteroscopy. See a doctor for severe pain, fever or blood in urine.",
+    "source_org": "NHS",
+    "source_title": "NHS: Kidney stones treatment",
+    "source_url": "https://www.nhs.uk/conditions/kidney-stones/treatment/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "pcos-home-cure",
+    "myth": "A home drink (ajwain, methi, jaggery, ghee, cinnamon) brings on periods within a day and cures PCOD or PCOS.",
+    "keywords": ["pcos", "pcod", "periods", "period", "induce", "ajwain", "jaggery", "gud", "ghee", "methi", "cinnamon", "पीसीओडी", "पीसीओएस", "पीरियड्स", "मासिक", "পিসিওডি", "পিরিয়ড", "মাসিক"],
+    "anchors": ["pcos", "pcod", "pmos", "polycystic", "पीसीओडी", "पीसीओएस", "পিসিওডি", "পিসিওএস"],
+    "verdict": "FALSE",
+    "fact": "There is no cure for PCOS (now also called PMOS), and no home drink fixes it. The NHS says symptoms are managed with lifestyle changes such as losing weight if overweight, and with medicines a doctor prescribes, for example the pill for irregular periods or metformin. See a doctor if periods stop or are very irregular.",
+    "source_org": "NHS",
+    "source_title": "NHS: Polycystic ovary syndrome (PCOS, now PMOS) treatment",
+    "source_url": "https://www.nhs.uk/conditions/polycystic-ovary-syndrome-pcos/treatment/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "liver-detox-drink",
+    "myth": "A drink (lemon, garlic, turmeric, honey, black coffee or mint juice) detoxes the liver and cures fatty liver in a few days.",
+    "keywords": ["liver", "fatty", "detox", "cleanse", "clean", "lemon", "garlic", "coffee", "mint", "pudina", "लिवर", "लीवर", "फैटी", "डिटॉक्स", "साफ", "পুদিনা", "লিভার", "ফ্যাটি"],
+    "anchors": ["liver", "लिवर", "लीवर", "यकृत", "লিভার", "যকৃৎ"],
+    "verdict": "FALSE",
+    "fact": "No drink detoxes the liver or cures fatty liver in days. The NHS says fatty liver is improved by lasting lifestyle changes: a balanced diet, regular exercise, losing weight if overweight, limiting alcohol and not smoking. A doctor should check liver problems.",
+    "source_org": "NHS",
+    "source_title": "NHS: Non-alcoholic fatty liver disease (NAFLD)",
+    "source_url": "https://www.nhs.uk/conditions/non-alcoholic-fatty-liver-disease/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "cancer-home-cure",
+    "myth": "A home remedy (lemon, baking soda, black seed, neem, honey or fasting) cures cancer, so hospital treatment isn't needed.",
+    "keywords": ["cancer", "cure", "lemon", "baking", "soda", "black", "seed", "kalonji", "neem", "honey", "fasting", "कैंसर", "नींबू", "कलौंजी", "नीम", "ক্যান্সার", "লেবু", "নিম"],
+    "anchors": ["cancer", "tumour", "tumor", "कैंसर", "कर्क", "ক্যান্সার", "ক্যানসার"],
+    "verdict": "FALSE",
+    "fact": "Cancer Research UK says there is no evidence that any complementary or alternative therapy cures cancer, and some can be harmful or make real treatment work less well. Cancer is treated by doctors with surgery, radiotherapy, chemotherapy or other proven treatments; early treatment saves lives.",
+    "source_org": "Cancer Research UK",
+    "source_title": "Cancer Research UK: Why people use complementary or alternative therapies",
+    "source_url": "https://www.cancerresearchuk.org/about-cancer/treatment/complementary-alternative-therapies/about/why-used",
+    "url_confidence": "high"
   }
 ]

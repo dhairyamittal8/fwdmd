@@ -1,29 +1,42 @@
 {
-  "total": 56,
+  "total": 79,
   "sets": [
     {
       "set": "Set 1 (used while tuning)",
       "covered": {
-        "right entry": 6,
+        "right entry": 15,
         "held back": 7,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 20,
+        "held back": 11,
         "wrong entry": 1
       }
     },
     {
-      "set": "Set 2 (collected after tuning)",
+      "set": "Set 2 (used to pick new entries)",
       "covered": {
-        "right entry": 5,
+        "right entry": 11,
         "held back": 0,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 16,
+        "held back": 11,
+        "wrong entry": 0
+      }
+    },
+    {
+      "set": "Set 3 (collected after the last change)",
+      "covered": {
+        "right entry": 6,
+        "held back": 1,
+        "wrong entry": 1
+      },
+      "uncovered": {
+        "right entry": 0,
+        "held back": 14,
         "wrong entry": 1
       }
     }

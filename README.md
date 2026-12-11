@@ -129,9 +129,10 @@ myth and gives the fact instead of saying "this message is false". On a fresh se
 correct, just less direct). Details: [`eval/polarity/`](eval/polarity/).
 
 Each evidence entry also lists what its myth is about (dengue, diabetes, hookah, and so on), and quick mode only uses an
-entry when the forward names one of those. On 22 real viral claims taken from published fact-checks after this change,
-quick mode answered 1 with a fact that didn't fit (4 without it), answered all 5 that the pack covers correctly, and held
-back on 16 of the 17 it doesn't cover. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
+entry when the forward names one of those. On a clean set of 23 real viral claims taken from published fact-checks after
+the last change to the pack, quick mode answered 2 with a fact that didn't fit, answered 6 of the 8 the pack covers
+correctly, and held back on 14 of the 15 it doesn't cover. The two earlier sets were used to tune the pack, so their
+scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp
 

@@ -112,7 +112,8 @@
  {
   "lang": "English",
   "kind": "uncovered",
-  "text": "Detox juices flush toxins out of your liver and kidneys"
+  "text": "Detox juices flush toxins out of your liver and kidneys",
+  "covered_since": "liver-detox-drink"
  },
  {
   "lang": "Hindi",

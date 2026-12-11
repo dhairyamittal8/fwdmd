@@ -207,8 +207,9 @@ export default function Evaluation() {
         <p className="text-sm text-muted-foreground">
           {real.total} health claims that really circulated in India, taken from published fact-checks (Hindi and English). Most
           are outside FwdMD&apos;s evidence pack, so the key number is how often quick mode answers with a fact that doesn&apos;t
-          fit. Holding back is the right outcome there; AI mode answers those. Set 2 was collected after the last change to the
-          matcher, so it is the clean test.
+          fit. Holding back is the right outcome there; AI mode answers those. Sets 1 and 2 were used to tune the pack, so they
+          score higher than a new forward would. Set 3 (English only) was collected after the last change, so it is the clean
+          test.
         </p>
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
