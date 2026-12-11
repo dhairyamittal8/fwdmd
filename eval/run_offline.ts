@@ -1,6 +1,6 @@
 // Evaluate the offline (no-AI) checker on the 60 multilingual forwards plus authored negatives.
 // Zero cost, deterministic, no network:  node eval/run_offline.ts
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { offlineCheck, scoreAll, pickEntries, type OfflineEvidence } from "../lib/offline.ts";
@@ -158,8 +158,11 @@ L.push("");
 L.push("## Reproduce");
 L.push("");
 L.push("```bash\nnode eval/run_offline.ts\n```");
-writeFileSync(join(HERE, `RESULTS_OFFLINE${HELDOUT ? "_" + SET.toUpperCase() : ""}${VARIANT === "v1" ? "_v1" : ""}${ENGINE === "nophon" ? "_nophon" : ""}.md`), L.join("\n") + "\n");
-writeFileSync(join(HERE, `results_offline${HELDOUT ? "_" + SET : ""}${VARIANT === "v1" ? "_v1" : ""}${ENGINE === "nophon" ? "_nophon" : ""}.json`), JSON.stringify({ rows, negatives: negRows }, null, 1) + "\n");
+// Main runs go to eval/results/offline/; ablations (no aliases, no phonetic key) to its ablations/ folder.
+const OUT = join(HERE, "results", "offline", VARIANT === "v1" || ENGINE === "nophon" ? "ablations" : "");
+mkdirSync(OUT, { recursive: true });
+writeFileSync(join(OUT, `RESULTS_OFFLINE${HELDOUT ? "_" + SET.toUpperCase() : ""}${VARIANT === "v1" ? "_v1" : ""}${ENGINE === "nophon" ? "_nophon" : ""}.md`), L.join("\n") + "\n");
+writeFileSync(join(OUT, `results_offline${HELDOUT ? "_" + SET : ""}${VARIANT === "v1" ? "_v1" : ""}${ENGINE === "nophon" ? "_nophon" : ""}.json`), JSON.stringify({ rows, negatives: negRows }, null, 1) + "\n");
 
 const all = sub("All");
 console.log(
