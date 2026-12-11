@@ -132,13 +132,12 @@ myth and gives the fact instead of saying "this message is false". Details: [`ev
 [`eval/conformal/`](eval/conformal/).
 
 Each evidence entry also lists what its myth is about (dengue, diabetes, hookah, and so on), and quick mode only uses an
-entry when the forward names one of those. On a clean set of 23 real viral claims taken from published fact-checks after
-the last change to the pack, quick mode answered 2 with a fact that didn't fit, answered 6 of the 8 the pack covers
-correctly, and held back on 14 of the 15 it doesn't cover. A fresh Hindi set of 11 claims showed a gap: no wrong
-answers, but all 5 claims the pack covers were held back, because Hindi lacked the generic words English matches on
-(cure, juice, tea). Adding Hindi and Bengali versions of those words lifted that to 2 of 5, still with no wrong answers,
-and left every other result unchanged. AI mode answers the rest. The two earlier sets were used to tune the pack, so their
-scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
+entry when the forward names one of those. The newest clean test is 29 real viral claims (Hindi and English) taken from
+published fact-checks after the pack's last change, labelled and committed before quick mode ran on them. Quick mode
+answered none of them with a fact that didn't fit. It answered 8 of the 18 the pack covers with the right fact and held
+back on the other 10, and it held back on all 11 the pack doesn't cover. Hindi is the weak side: 2 of 8 covered Hindi
+claims answered, against 6 of 10 in English. Holding back is safe because AI mode answers the rest. Earlier sets were
+used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp
 
