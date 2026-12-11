@@ -1,5 +1,5 @@
 {
-  "total": 79,
+  "total": 90,
   "sets": [
     {
       "set": "Set 1 (used while tuning)",
@@ -38,6 +38,19 @@
         "right entry": 0,
         "held back": 14,
         "wrong entry": 1
+      }
+    },
+    {
+      "set": "Set 4 (Hindi, collected after the last change)",
+      "covered": {
+        "right entry": 0,
+        "held back": 5,
+        "wrong entry": 0
+      },
+      "uncovered": {
+        "right entry": 0,
+        "held back": 6,
+        "wrong entry": 0
       }
     }
   ]
