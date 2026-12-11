@@ -22,26 +22,9 @@ const LANGS = ["Hindi", "Bengali", "Hinglish"];
 
 // ---- negatives (authored here, not native-reviewed). plain = nothing in the pack touches them.
 // hard = shares a word with an evidence entry (onion, heat, ...) but makes a different, uncovered claim.
-const NEG_ALL: { lang: string; kind: "plain" | "hard"; text: string }[] = [
-  { lang: "Hindi", kind: "plain", text: "रोज़ सुबह अदरक की चाय पीने से माइग्रेन हमेशा के लिए ठीक हो जाता है। आज़माकर देखिए।" },
-  { lang: "Hindi", kind: "plain", text: "रोज़ 10 हज़ार कदम चलने से वज़न कम होता है, सबको बताइए।" },
-  { lang: "Hindi", kind: "plain", text: "भिगोए हुए बादाम खाने से याददाश्त तेज़ होती है।" },
-  { lang: "Hindi", kind: "plain", text: "आज रात 12 बजे चाँद सबसे बड़ा दिखेगा, फोटो ज़रूर खींचिए।" },
-  { lang: "Hindi", kind: "hard", text: "बाल झड़ने से रोकने के लिए प्याज़ का रस सिर पर लगाइए, हफ़्ते भर में नए बाल आ जाएंगे।" },
-  { lang: "Hindi", kind: "hard", text: "विटामिन डी के लिए रोज़ सुबह थोड़ी देर धूप में बैठिए, हड्डियाँ मज़बूत रहती हैं।" },
-  { lang: "Bengali", kind: "plain", text: "প্রতিদিন সকালে আদা চা খেলে মাইগ্রেন চিরতরে সেরে যায়।" },
-  { lang: "Bengali", kind: "plain", text: "রোজ দশ হাজার পা হাঁটলে ওজন কমে, সবাইকে জানান।" },
-  { lang: "Bengali", kind: "plain", text: "ভিজিয়ে রাখা বাদাম খেলে স্মৃতিশক্তি বাড়ে।" },
-  { lang: "Bengali", kind: "plain", text: "আজ রাতে চাঁদ সবচেয়ে বড় দেখা যাবে, ছবি তুলতে ভুলবেন না।" },
-  { lang: "Bengali", kind: "hard", text: "চুল পড়া কমাতে পেঁয়াজের রস মাথায় লাগান, এক সপ্তাহেই নতুন চুল গজাবে।" },
-  { lang: "Bengali", kind: "hard", text: "গরমে প্রচুর পানি পান করুন, শরীর ভালো থাকবে।" },
-  { lang: "Hinglish", kind: "plain", text: "Roz subah adrak wali chai peene se migraine hamesha ke liye theek ho jata hai." },
-  { lang: "Hinglish", kind: "plain", text: "Roz 10 hazaar kadam chalne se weight kam hota hai, sabko bhejo." },
-  { lang: "Hinglish", kind: "plain", text: "Bhigoye hue badam khane se yaaddasht tez hoti hai." },
-  { lang: "Hinglish", kind: "plain", text: "Aaj raat chaand sabse bada dikhega, photo zaroor kheenchna." },
-  { lang: "Hinglish", kind: "hard", text: "Baal jhadne se bachne ke liye pyaaz ka ras sar par lagao, ek hafte mein naye baal aayenge." },
-  { lang: "Hinglish", kind: "hard", text: "Garmi mein khoob paani piyo aur halka khana khao, sehat achhi rehti hai." },
-];
+const NEG_ALL: { lang: string; kind: "plain" | "hard"; text: string }[] = JSON.parse(
+  readFileSync(join(HERE, "forwards_negatives.json"), "utf8"),
+);
 
 const NEG = HELDOUT ? [] : NEG_ALL; // negatives were authored before the aliases existed; the held-out run is positives only
 

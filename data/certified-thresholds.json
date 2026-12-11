@@ -1,0 +1,16 @@
+{
+  "generated_by": "eval/conformal/certify.R",
+  "method": "conformal risk control, harmful-answer loss, per language",
+  "offline": {
+    "0.05": { "All": 5.5294, "Hindi": 9.4212, "Bengali": "never", "Hinglish": 7.4753, "English": null },
+    "0.10": { "All": 0.0000, "Hindi": 5.8659, "Bengali": 0.0000, "Hinglish": 0.0000, "English": null }
+  },
+  "claude": {
+    "0.05": { "All": 0.0000, "Hindi": 0.0000, "Bengali": 0.0000, "Hinglish": 0.0000, "English": null },
+    "0.10": { "All": 0.0000, "Hindi": 0.0000, "Bengali": 0.0000, "Hinglish": 0.0000, "English": null }
+  },
+  "gemini": {
+    "0.05": { "All": 0.0000, "Hindi": 0.0000, "Bengali": 0.0000, "Hinglish": 7.4753, "English": null },
+    "0.10": { "All": 0.0000, "Hindi": 0.0000, "Bengali": 0.0000, "Hinglish": 0.0000, "English": null }
+  }
+}

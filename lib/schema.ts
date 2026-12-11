@@ -33,4 +33,6 @@ export type CheckResult = {
   reply: string;
   // "offline" = answered by the deterministic keyword matcher (no AI call); absent/"ai" = Claude.
   mode?: "ai" | "offline";
+  // Certified abstention (lib/certify.ts): whether the answer cleared the calibrated cutoff for its language.
+  certified?: { abstained: boolean; alpha: number; cutoff: number | null; scope: "language" | "pooled" | "none"; confidence: number };
 };

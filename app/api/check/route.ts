@@ -6,6 +6,8 @@ import { EVIDENCE, EVIDENCE_BY_ID } from "@/lib/evidence";
 import { ModelOutput, StrictOutput, type CheckResult } from "@/lib/schema";
 import { groundClaims, fixTrueDisplay } from "@/lib/sanitize";
 import { offlineCheck, scoreAll, MIN_SCORE } from "@/lib/offline";
+import { certify, type Thresholds } from "@/lib/certify";
+import CERTIFIED from "@/data/certified-thresholds.json";
 import aliases from "@/data/offline-aliases.json";
 import { trustedRequests } from "@/lib/internal";
 import { makeLimiter } from "@/lib/whatsapp";
@@ -78,8 +80,11 @@ function isSupported(claim: string, id: string): boolean {
   return !!s && s.matched.length >= 1 && s.score >= MIN_SCORE;
 }
 
+const THRESHOLDS = CERTIFIED as unknown as Thresholds;
+
 function offlineResponse(text: string) {
-  return Response.json(offlineCheck(text.trim(), EVIDENCE, aliases));
+  const t = text.trim();
+  return Response.json(certify(offlineCheck(t, EVIDENCE, aliases), t, "offline", THRESHOLDS, EVIDENCE, aliases));
 }
 
 // Free AI path: Google Gemini (set GEMINI_API_KEY; optional GEMINI_MODEL). Used when no Anthropic key is set.
@@ -174,7 +179,7 @@ export async function POST(req: Request) {
         console.error("zod failed", p, "attempt", attempt + 1, strict.error.issues);
         continue;
       }
-      return {
+      const grounded: CheckResult = {
         detected_language: strict.data.detected_language,
         red_flag: strict.data.red_flag,
         reply: strict.data.reply,
@@ -192,6 +197,8 @@ export async function POST(req: Request) {
           }),
         })),
       };
+      // Screenshots have no text to measure support against, so only text forwards are certified.
+      return body.text.trim() ? certify(grounded, body.text.trim(), p, THRESHOLDS, EVIDENCE, aliases) : grounded;
     }
     throw new FriendlyError("We couldn't read the checker's answer. Please try again.", 502);
   }

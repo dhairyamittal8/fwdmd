@@ -1,0 +1,107 @@
+// Build the calibration table for certified abstention.  node eval/conformal/build_calibration.ts
+//
+// One row per (system, forward). Columns:
+//   system   offline | claude | gemini
+//   set      which forward file the row came from
+//   lang     language of the forward
+//   kind     myth (a pack myth), or true / near / uncovered / plain / hard (not a pack myth)
+//   conf     confidence that FwdMD may answer: the weakest support among the entries it would cite.
+//            Support = summed IDF of evidence-pack concepts that the forward shares with the cited entry
+//            (the same score the offline matcher and the server's relevance check use). -1 = it abstains anyway.
+//   wrong    1 if answering here would be a harmful mistake (see harm() below), else 0
+//   caught   1 if answering here is a correct catch of a pack myth, else 0
+//
+// The R script eval/conformal/certify.R picks, per language, the smallest cutoff on conf that keeps the
+// expected rate of harmful mistakes under alpha (conformal risk control), and writes data/certified-thresholds.json.
+import { readFileSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+import { scoreAll, MIN_MATCHES, type OfflineEvidence } from "../../lib/offline.ts";
+
+const HERE = dirname(fileURLToPath(import.meta.url));
+const EVAL = join(HERE, "..");
+const read = (p: string) => JSON.parse(readFileSync(join(EVAL, p), "utf8"));
+const evidence: OfflineEvidence[] = JSON.parse(readFileSync(join(EVAL, "..", "data", "evidence.json"), "utf8"));
+const aliases = JSON.parse(readFileSync(join(EVAL, "..", "data", "offline-aliases.json"), "utf8"));
+
+type Row = { system: string; set: string; lang: string; kind: string; conf: number; wrong: number; caught: number };
+const rows: Row[] = [];
+
+/** Support of each pack entry for this forward text. */
+function supportMap(text: string) {
+  return new Map(scoreAll(text, evidence, aliases).map((s) => [s.id, s]));
+}
+const ALARM = new Set(["FALSE", "MISLEADING"]);
+
+// ---------------------------------------------------------------- offline engine
+// The aliases were written while looking at the 60-forward multilingual set, so its scores are optimistic and it is
+// left out of calibration. Held-out sets, authored negatives and the stress set are used.
+const offlineSets: { set: string; items: { lang: string; kind: string; text: string; target?: string }[] }[] = [
+  { set: "heldout", items: read("forwards_heldout.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
+  { set: "heldout2", items: read("forwards_heldout2.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
+  { set: "negatives", items: read("forwards_negatives.json") },
+  { set: "stress", items: read("forwards_stress.json") },
+];
+for (const { set, items } of offlineSets) {
+  for (const it of items) {
+    const [top] = scoreAll(it.text, evidence, aliases);
+    // The offline engine answers with its top entry (a pack myth, so always an alarm) once support clears the cutoff.
+    // It never answers on fewer than MIN_MATCHES shared concepts, whatever the cutoff.
+    const answers = !!top && top.matched.length >= MIN_MATCHES && top.score > 0;
+    const conf = answers ? top.score : -1;
+    const correct = it.kind === "myth" && answers && top.id === it.target;
+    rows.push({ system: "offline", set, lang: it.lang, kind: it.kind, conf, wrong: answers && !correct ? 1 : 0, caught: correct ? 1 : 0 });
+  }
+}
+
+// ---------------------------------------------------------------- AI runs saved in the repo (Claude via Claude Code, Gemini free tier)
+type Claim = { verdict: string; evidence_ids: string[] };
+type MlRow = { lang: string; id: string; gold: string; forward: string; claims: Claim[] };
+type StressRow = { lang: string; kind: string; text: string; grounded: string[]; cited: string[] };
+
+function aiMyth(system: string, r: MlRow) {
+  const sup = supportMap(r.forward);
+  const rated = (r.claims ?? []).filter((c) => c.verdict !== "UNVERIFIED" && c.evidence_ids?.length);
+  if (rated.length === 0) {
+    rows.push({ system, set: "multilingual", lang: r.lang, kind: "myth", conf: -1, wrong: 0, caught: 0 });
+    return;
+  }
+  // A claim's support is its best-supported cited entry; the answer's confidence is its weakest claim.
+  const conf = Math.min(...rated.map((c) => Math.max(...c.evidence_ids.map((id) => sup.get(id)?.score ?? 0))));
+  const onTarget = rated.filter((c) => c.evidence_ids.includes(r.id));
+  // Harmful: the target myth is called TRUE (direction flipped), or the answer flags the forward without citing the
+  // myth it actually repeats (a borrowed, unrelated fact). FALSE versus MISLEADING on the right myth is not counted.
+  const flipped = onTarget.some((c) => !ALARM.has(c.verdict));
+  const missedTarget = onTarget.length === 0;
+  const wrong = flipped || missedTarget ? 1 : 0;
+  rows.push({ system, set: "multilingual", lang: r.lang, kind: "myth", conf, wrong, caught: wrong ? 0 : 1 });
+}
+
+function aiStress(system: string, r: StressRow) {
+  const sup = supportMap(r.text);
+  const ratedVerdicts = (r.grounded ?? []).filter((v) => v !== "UNVERIFIED");
+  if (ratedVerdicts.length === 0 || !r.cited?.length) {
+    rows.push({ system, set: "stress", lang: r.lang, kind: r.kind, conf: -1, wrong: 0, caught: 0 });
+    return;
+  }
+  const conf = Math.min(...r.cited.map((id) => sup.get(id)?.score ?? 0));
+  const alarm = ratedVerdicts.some((v) => ALARM.has(v));
+  // None of these forwards is a pack myth. An alarm is always harmful (correct advice called false, or an unrelated
+  // myth borrowed). A TRUE rating is harmful only on an uncovered dubious claim.
+  const wrong = alarm || r.kind === "uncovered" ? 1 : 0;
+  rows.push({ system, set: "stress", lang: r.lang, kind: r.kind, conf, wrong, caught: 0 });
+}
+
+for (const r of read("claude_cli/results_multilingual_claude_cli.json").rows as MlRow[]) aiMyth("claude", r);
+for (const r of read("claude_cli/stress.json").rows as StressRow[]) aiStress("claude", r);
+for (const r of read("gemini/results_multilingual_gemini.json").rows as MlRow[]) aiMyth("gemini", r);
+for (const r of read("gemini/results_stress_gemini.json") as StressRow[]) aiStress("gemini", r);
+
+const header = "system,set,lang,kind,conf,wrong,caught";
+const csv = [header, ...rows.map((r) => [r.system, r.set, r.lang, r.kind, r.conf.toFixed(4), r.wrong, r.caught].join(","))].join("\n") + "\n";
+writeFileSync(join(HERE, "calibration.csv"), csv);
+const by = (s: string) => rows.filter((r) => r.system === s);
+for (const s of ["offline", "claude", "gemini"]) {
+  const x = by(s);
+  console.log(`${s}: ${x.length} forwards, ${x.filter((r) => r.wrong).length} harmful if answered at any confidence, ${x.filter((r) => r.caught).length} correct catches`);
+}
