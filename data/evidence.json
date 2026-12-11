@@ -1594,5 +1594,77 @@
     "source_title": "BU SPH: BCG vaccine prevents tuberculosis in young children, but not adults",
     "source_url": "https://www.bu.edu/sph/news/articles/2022/bcg-vaccine-prevents-tuberculosis-in-young-children-but-not-adults",
     "url_confidence": "high"
+  },
+  {
+    "id": "thermal-receipt-cancer",
+    "myth": "Touching shop bills, electricity bills and ATM receipts printed on shiny paper gives you cancer.",
+    "keywords": ["receipt", "receipts", "atm slip", "supermarket", "electricity bill", "thermal paper", "shiny paper", "bpa", "bps", "touch", "touching", "cashier", "cancer", "parchi", "rasid", "रसीद", "पर्ची", "बिजली का बिल", "चमकदार कागज़", "छूने", "छूना", "कैंसर", "কাগজ", "রসিদ", "বিদ্যুতের বিল", "ছুঁলে", "ছোঁয়া", "ক্যানসার", "ক্যান্সার"],
+    "anchors": ["receipt", "receipts", "atm slip", "atm receipt", "bill paper", "thermal paper", "bpa", "rasid", "parchi", "रसीद", "पर्ची", "एटीएम की पर्ची", "बिल का कागज़", "রসিদ", "বিলের কাগজ", "এটিএম স্লিপ"],
+    "verdict": "MISLEADING",
+    "fact": "Thermal receipt paper can contain chemicals such as BPA or BPS, but doctors told NewsMeter there is no convincing proof that touching receipts raises the risk of cancer; studies show links, not cause, and the doses that harmed in the lab are higher than what even cashiers handle. People who handle many receipts can wash their hands afterwards, use gloves if they like, and keep receipts away from young children.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter fact check: Can touching supermarket bills, electricity bills and ATM receipts cause cancer?",
+    "source_url": "https://newsmeter.in/fact-check-health/can-touching-supermarket-bills-electricity-bills-and-atm-receipts-cause-cancer-heres-what-doctors-say-778244",
+    "url_confidence": "high"
+  },
+  {
+    "id": "giloy-fever-replacement",
+    "myth": "Giloy tea can replace fever medicine, so you don't need paracetamol or a doctor for fever.",
+    "keywords": ["giloy", "guduchi", "tinospora", "fever", "bukhar", "paracetamol", "medicine", "dawai", "गिलोय", "गुडूची", "बुखार", "ज्वर", "पैरासिटामोल", "दवा", "दवाई", "গুলঞ্চ", "গিলয়", "গুডুচি", "জ্বর", "প্যারাসিটামল", "ওষুধ"],
+    "anchors": ["giloy", "guduchi", "tinospora", "गिलोय", "गुडूची", "गुरुच", "গুলঞ্চ", "গিলয়", "গুডুচি"],
+    "verdict": "FALSE",
+    "fact": "The evidence that giloy treats fever is weak and indirect, and does not support using it in place of fever medicine; there have also been reports of liver injury linked to giloy supplements. For a fever, see a doctor, take approved fever medicine as directed, drink fluids and rest (THIP Media, 25 October 2025).",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Can giloy replace fever medication?",
+    "source_url": "https://www.thip.media/health-news-fact-check/fact-check-can-giloy-replace-fever-medication/129944/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "fish-prasadam-asthma",
+    "myth": "Swallowing the live-fish 'fish prasadam' in Hyderabad cures asthma and other breathing illnesses.",
+    "keywords": ["fish", "fish prasadam", "fish medicine", "prasadam", "prasad", "live fish", "murrel", "hyderabad", "bathini", "asthma", "dama", "breathing", "respiratory", "cure", "machli", "मछली", "मछली प्रसाद", "प्रसादम", "प्रसाद", "ज़िंदा मछली", "हैदराबाद", "दमा", "अस्थमा", "सांस", "इलाज", "মাছ", "মাছ প্রসাদ", "প্রসাদম", "জ্যান্ত মাছ", "হায়দরাবাদ", "হাঁপানি", "অ্যাজমা", "শ্বাস", "চিকিৎসা"],
+    "anchors": ["fish prasadam", "fish prasad", "fish medicine", "machli prasad", "bathini", "मछली प्रसाद", "मछली प्रसादम", "मछली की दवा", "ज़िंदा मछली", "জ্যান্ত মাছ", "মাছ প্রসাদ", "মাছের ওষুধ"],
+    "verdict": "FALSE",
+    "fact": "There is no scientific evidence that fish prasadam cures asthma or other breathing illnesses, and a pulmonologist told THIP Media it does not work; some people said their condition got worse. Handling live fish without hygiene can spread infection, people with fish allergy can have severe reactions, and the bigger risk is delaying proven asthma treatment (THIP Media, 12 June 2024).",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Can fish prasadam cure respiratory illnesses?",
+    "source_url": "https://www.thip.media/health-news-fact-check/fact-check-can-fish-prasadam-cure-respiratory-illnesses/69079/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "papaya-seed-cure",
+    "myth": "Eating papaya seeds boosts men's sperm count and cures liver disease, stomach pain or a sore throat.",
+    "keywords": ["papaya", "papita", "papaya seeds", "seeds", "beej", "sperm", "sperm count", "fertility", "infertility", "men", "liver", "stomach", "pain", "throat", "sore throat", "lemon", "पपीता", "पपीते", "बीज", "शुक्राणु", "स्पर्म", "प्रजनन", "पुरुष", "मर्द", "लिवर", "लीवर", "पेट", "दर्द", "गला", "गले", "नींबू", "পেঁপে", "বীজ", "শুক্রাণু", "স্পার্ম", "প্রজনন", "পুরুষ", "লিভার", "পেট", "ব্যথা", "গলা", "লেবু"],
+    "anchors": ["papaya seed", "papaya seeds", "papite ke beej", "papita beej", "पपीते के बीज", "पपीता के बीज", "पपीते का बीज", "পেঁপের বীজ", "পেঁপে বীজ"],
+    "verdict": "MISLEADING",
+    "fact": "The claim that papaya seeds raise men's fertility or sperm count is baseless, and a doctor told The Quint they may have the opposite effect on reproduction. Doctors also said there is no scientific evidence that papaya seeds with lemon cure liver problems, and the evidence that papaya eases a sore throat is very limited (The Quint, 28 June 2024).",
+    "source_org": "The Quint (WebQoof)",
+    "source_title": "The Quint fact check: Claims that papaya seeds cure male infertility, liver disease and throat infection",
+    "source_url": "https://www.thequint.com/hindi/webqoof/papaya-seads-can-cure-male-infertility-liver-diseases-throat-infection-fact-check",
+    "url_confidence": "high"
+  },
+  {
+    "id": "cow-urine-health",
+    "myth": "Drinking cow urine (gomutra) every day is good for health and keeps diseases away.",
+    "keywords": ["cow urine", "gomutra", "gaumutra", "go mutra", "gau mutra", "गोमूत्र", "गौमूत्र", "गाय का मूत्र", "गाय का पेशाब", "গোমূত্র", "গরুর মূত্র", "গরুর প্রস্রাব", "health", "healthy", "benefits", "benefit", "immunity", "daily", "every day", "sehat", "sehatmand", "fayde", "फायदेमंद", "फ़ायदेमंद", "सेहत", "फायदे", "फ़ायदे", "रोज़", "रोज", "इम्युनिटी", "स्वस्थ", "স্বাস্থ্য", "উপকারী", "উপকার", "রোজ", "সুস্থ", "রোগ প্রতিরোধ"],
+    "anchors": ["cow urine", "gomutra", "gaumutra", "go mutra", "gau mutra", "गोमूत्र", "गौमूत्र", "गाय का मूत्र", "गाय का पेशाब", "গোমূত্র", "গরুর মূত্র", "গরুর প্রস্রাব"],
+    "verdict": "MISLEADING",
+    "fact": "There is no reliable scientific evidence that drinking cow urine cures cancer or other diseases. A 2022 study by the Indian Veterinary Research Institute found at least 14 kinds of disease-causing bacteria, including E. coli, in cow and bull urine, and doctors told THIP Media that drinking it directly can cause diarrhoea, vomiting and nausea (THIP Media, 29 November 2026).",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Is drinking cow urine healthy for humans?",
+    "source_url": "https://www.thip.media/hi/hindi-health-fact-check/fact-check-is-drinking-cow-urine-healthy-for-humans/155689/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "autism-boys-only",
+    "myth": "Only boys get autism; girls are not affected.",
+    "keywords": ["autism", "autistic", "boys", "boy", "girls", "girl", "only", "gender", "men", "women", "sons", "daughters", "ladke", "ladkiyan", "sirf", "ऑटिज़्म", "ऑटिज्म", "ऑटिस्टिक", "लड़के", "लड़कों", "लड़कियां", "लड़कियाँ", "लड़कियों", "सिर्फ़", "सिर्फ", "केवल", "অটিজম", "অটিস্টিক", "ছেলে", "ছেলেদের", "মেয়ে", "মেয়েদের", "শুধু", "কেবল"],
+    "anchors": ["autism", "autistic", "ऑटिज़्म", "ऑटिज्म", "ऑटिस्टिक", "অটিজম", "অটিস্টিক"],
+    "verdict": "FALSE",
+    "fact": "Autism affects people of every gender. Girls may hide their autistic traits to fit in, which can mean they are diagnosed less often, a paediatric neurologist told NewsMeter (10 April 2025).",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter: Autism Awareness Month, debunking common myths about autism",
+    "source_url": "https://newsmeter.in/fact-check-health/autism-awareness-month-debunking-common-myths-about-autism-746647",
+    "url_confidence": "high"
   }
 ]

@@ -1,0 +1,239 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "thermal-receipt-cancer",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "दुकान की चमकदार रसीद को हाथ मत लगाइए, उसके केमिकल से कैंसर होता है, कैशियर सबसे ज़्यादा ख़तरे में हैं।",
+   "shown": [
+    "thermal-receipt-cancer"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "thermal-receipt-cancer",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "এটিএম স্লিপ আর দোকানের রসিদ হাতে নিলেই শরীরে বিষাক্ত রাসায়নিক ঢোকে, ক্যানসার হয়, সাবধান।",
+   "shown": [
+    "thermal-receipt-cancer"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "thermal-receipt-cancer",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ATM receipt aur shopping ki parchi chhoona band karo, BPA se cancer hota hai, doctor log chhupa rahe hain.",
+   "shown": [
+    "thermal-receipt-cancer"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "giloy-fever-replacement",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "बुखार में दवा की कोई ज़रूरत नहीं, बस गिलोय उबालकर पीजिए, पैरासिटामोल से ज़्यादा असरदार है।",
+   "shown": [
+    "giloy-fever-replacement"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "giloy-fever-replacement",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "জ্বর হলে প্যারাসিটামল খাবেন না, গুলঞ্চের রস খান, দুদিনে জ্বর নেমে যাবে।",
+   "shown": [
+    "giloy-fever-replacement"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "giloy-fever-replacement",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Bukhar aaye to tablet mat lo, giloy ki chai piyo aur kuch mat khao, fever apne aap utar jayega.",
+   "shown": [
+    "giloy-fever-replacement"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "fish-prasadam-asthma",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "दमा के मरीज़ ध्यान दें, हैदराबाद में मृगशिरा पर मछली प्रसादम मिल रहा है, एक बार निगलने से अस्थमा जड़ से खत्म।",
+   "shown": [
+    "fish-prasadam-asthma"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "fish-prasadam-asthma",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "হায়দরাবাদের মাছ প্রসাদম একবার খেলেই হাঁপানি চিরকালের মতো সেরে যায়, ইনহেলার লাগবে না।",
+   "shown": [
+    "fish-prasadam-asthma"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "fish-prasadam-asthma",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Asthma ka pakka ilaaj: Hyderabad ka fish prasadam, zinda machhli ke saath dawa nigalo, saans ki takleef khatam.",
+   "shown": [
+    "fish-prasadam-asthma"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "papaya-seed-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "रोज़ एक चम्मच पपीते के बीज खाइए, मर्दों का स्पर्म काउंट दोगुना हो जाएगा और लिवर भी साफ़ रहेगा।",
+   "shown": [
+    "papaya-seed-cure"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "papaya-seed-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "পেঁপের বীজ চিবিয়ে খান, গলাব্যথা আর লিভারের সব সমস্যা সেরে যাবে।",
+   "shown": [
+    "papaya-seed-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "papaya-seed-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Papite ke beej nimbu ke saath khao, liver ki har bimari theek aur mardon ki fertility badh jaati hai.",
+   "shown": [
+    "papaya-seed-cure"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "cow-urine-health",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "रोज़ सुबह खाली पेट गोमूत्र पीजिए, इम्युनिटी बढ़ती है और कोई बीमारी पास नहीं आती।",
+   "shown": [
+    "cow-urine-health"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "cow-urine-health",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "গোমূত্র রোজ খেলে শরীর সুস্থ থাকে, রোগ প্রতিরোধ ক্ষমতা বাড়ে, বিজ্ঞানও মানে।",
+   "shown": [
+    "cow-urine-health"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "cow-urine-health",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Gaumutra roz peene ke itne fayde hain ki doctor ki zaroorat hi nahi padegi, sehat ekdum fit.",
+   "shown": [
+    "cow-urine-health"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "autism-boys-only",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ऑटिज़्म सिर्फ़ लड़कों में होता है, बेटी है तो चिंता मत करो, लड़कियों को यह बीमारी नहीं होती।",
+   "shown": [
+    "autism-boys-only"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "autism-boys-only",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "অটিজম শুধু ছেলেদের হয়, মেয়েদের এ নিয়ে পরীক্ষা করানোর দরকারই নেই।",
+   "shown": [
+    "autism-boys-only"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "autism-boys-only",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Autism to sirf ladkon ko hota hai, ladki chup rehti hai to bas sharmili hai, autism nahi.",
+   "shown": [
+    "autism-boys-only"
+   ]
+  }
+ ],
+ "negatives": []
+}

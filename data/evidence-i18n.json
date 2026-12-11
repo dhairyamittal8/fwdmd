@@ -1862,6 +1862,90 @@
     "myth": "Janam ke samay laga BCG ka teeka zindagi bhar TB se bachata hai.",
     "fact": "Janam ke samay laga BCG chhote bachchon ko TB se bachata hai: The Lancet Global Health mein chhapi ek badi study mein yeh 5 saal se chhote bachchon mein 37% asardar paaya gaya. Usi study mein teenagers aur badon mein isse koi bachav nahi mila (Boston University School of Public Health, 9 August 2022)."
    }
+  },
+  "thermal-receipt-cancer": {
+   "Hindi": {
+    "myth": "दुकान के बिल, बिजली के बिल और एटीएम की चमकदार पर्ची छूने से कैंसर होता है।",
+    "fact": "चमकदार (थर्मल) पर्ची के कागज़ में BPA या BPS जैसे रसायन हो सकते हैं, लेकिन डॉक्टरों ने NewsMeter को बताया कि पर्ची छूने से कैंसर का ख़तरा बढ़ने का कोई पक्का सबूत नहीं है; अध्ययन सिर्फ़ संबंध दिखाते हैं, कारण नहीं, और लैब में नुकसान जिन मात्राओं पर दिखा वे कैशियरों तक के संपर्क से ज़्यादा हैं। जो लोग रोज़ बहुत सारी पर्चियाँ छूते हैं वे बाद में हाथ धो लें, चाहें तो दस्ताने पहनें, और पर्चियाँ छोटे बच्चों से दूर रखें।"
+   },
+   "Bengali": {
+    "myth": "দোকানের বিল, বিদ্যুতের বিল আর এটিএমের চকচকে রসিদ ছুঁলে ক্যানসার হয়।",
+    "fact": "চকচকে (থার্মাল) রসিদের কাগজে BPA বা BPS-এর মতো রাসায়নিক থাকতে পারে, কিন্তু ডাক্তাররা NewsMeter-কে বলেছেন রসিদ ছুঁলে ক্যানসারের ঝুঁকি বাড়ে এমন কোনো জোরালো প্রমাণ নেই; গবেষণায় শুধু যোগসূত্র দেখা গেছে, কারণ নয়, আর ল্যাবে যে মাত্রায় ক্ষতি দেখা গেছে তা ক্যাশিয়ারদের সংস্পর্শের চেয়েও বেশি। যাঁরা রোজ অনেক রসিদ ধরেন তাঁরা পরে হাত ধুয়ে নিন, চাইলে দস্তানা পরুন, আর রসিদ ছোট বাচ্চাদের থেকে দূরে রাখুন।"
+   },
+   "Hinglish": {
+    "myth": "Dukaan ke bill, bijli ke bill aur ATM ki chamakdar parchi chhoone se cancer hota hai.",
+    "fact": "Chamakdar (thermal) parchi ke kagaz mein BPA ya BPS jaise chemicals ho sakte hain, lekin doctors ne NewsMeter ko bataya ki parchi chhoone se cancer ka risk badhne ka koi pakka saboot nahi hai; studies sirf link dikhati hain, cause nahi, aur lab mein nuksaan jin doses par dikha woh cashiers ke exposure se bhi zyada hain. Jo log roz bahut parchiyan chhoote hain woh baad mein haath dho lein, chahein to gloves pehnein, aur parchiyan chhote bachchon se door rakhein."
+   }
+  },
+  "giloy-fever-replacement": {
+   "Hindi": {
+    "myth": "गिलोय की चाय बुखार की दवा की जगह ले सकती है, इसलिए बुखार में पैरासिटामोल या डॉक्टर की ज़रूरत नहीं।",
+    "fact": "गिलोय से बुखार ठीक होने के सबूत कमज़ोर और अप्रत्यक्ष हैं, और ये बुखार की दवा की जगह इसे लेने का समर्थन नहीं करते; गिलोय सप्लीमेंट से लिवर को नुकसान की ख़बरें भी आई हैं। बुखार हो तो डॉक्टर को दिखाएँ, मंज़ूर की गई बुखार की दवा बताए अनुसार लें, पानी पिएँ और आराम करें (THIP Media, 25 अक्टूबर 2025)।"
+   },
+   "Bengali": {
+    "myth": "গুলঞ্চ (গিলয়) চা জ্বরের ওষুধের জায়গা নিতে পারে, তাই জ্বরে প্যারাসিটামল বা ডাক্তারের দরকার নেই।",
+    "fact": "গুলঞ্চে জ্বর সারে এমন প্রমাণ দুর্বল ও পরোক্ষ, আর তা জ্বরের ওষুধের বদলে এটা খাওয়াকে সমর্থন করে না; গুলঞ্চের সাপ্লিমেন্ট থেকে লিভারের ক্ষতির খবরও এসেছে। জ্বর হলে ডাক্তার দেখান, অনুমোদিত জ্বরের ওষুধ নির্দেশমতো খান, জল খান আর বিশ্রাম নিন (THIP Media, ২৫ অক্টোবর ২০২৫)।"
+   },
+   "Hinglish": {
+    "myth": "Giloy ki chai bukhar ki dawai ki jagah le sakti hai, isliye bukhar mein paracetamol ya doctor ki zaroorat nahi.",
+    "fact": "Giloy se bukhar theek hone ke saboot kamzor aur indirect hain, aur yeh bukhar ki dawai ki jagah ise lene ko support nahi karte; giloy supplements se liver ko nuksaan ki reports bhi aayi hain. Bukhar ho to doctor ko dikhayein, approved bukhar ki dawai bataye anusaar lein, paani piyein aur aaraam karein (THIP Media, 25 October 2025)."
+   }
+  },
+  "fish-prasadam-asthma": {
+   "Hindi": {
+    "myth": "हैदराबाद में ज़िंदा मछली वाला 'मछली प्रसादम' निगलने से दमा और सांस की दूसरी बीमारियाँ ठीक हो जाती हैं।",
+    "fact": "इसका कोई वैज्ञानिक सबूत नहीं है कि मछली प्रसादम दमा या सांस की दूसरी बीमारियाँ ठीक करता है, और एक पल्मोनोलॉजिस्ट ने THIP Media को बताया कि यह काम नहीं करता; कुछ लोगों ने कहा कि उनकी हालत और बिगड़ी। ज़िंदा मछली को बिना साफ़-सफ़ाई के संभालने से संक्रमण फैल सकता है, मछली से एलर्जी वालों को गंभीर प्रतिक्रिया हो सकती है, और सबसे बड़ा ख़तरा दमा का असरदार इलाज टालना है (THIP Media, 12 जून 2024)।"
+   },
+   "Bengali": {
+    "myth": "হায়দরাবাদে জ্যান্ত মাছের 'মাছ প্রসাদম' গিললে হাঁপানি আর শ্বাসের অন্য অসুখ সেরে যায়।",
+    "fact": "মাছ প্রসাদম হাঁপানি বা শ্বাসের অন্য অসুখ সারায় এমন কোনো বৈজ্ঞানিক প্রমাণ নেই, আর একজন পালমোনোলজিস্ট THIP Media-কে বলেছেন এটা কাজ করে না; কেউ কেউ বলেছেন তাঁদের অবস্থা আরও খারাপ হয়েছে। জ্যান্ত মাছ পরিচ্ছন্নতা ছাড়া নাড়াচাড়া করলে সংক্রমণ ছড়াতে পারে, মাছে অ্যালার্জি থাকলে মারাত্মক প্রতিক্রিয়া হতে পারে, আর সবচেয়ে বড় ঝুঁকি হাঁপানির কার্যকর চিকিৎসা পিছিয়ে দেওয়া (THIP Media, ১২ জুন ২০২৪)।"
+   },
+   "Hinglish": {
+    "myth": "Hyderabad mein zinda machhli wala 'fish prasadam' nigalne se dama aur saans ki doosri bimariyan theek ho jaati hain.",
+    "fact": "Iska koi scientific saboot nahi hai ki fish prasadam dama ya saans ki doosri bimariyan theek karta hai, aur ek pulmonologist ne THIP Media ko bataya ki yeh kaam nahi karta; kuch logon ne kaha unki haalat aur bigdi. Zinda machhli ko bina saaf-safai ke sambhalne se infection fail sakta hai, machhli se allergy walon ko serious reaction ho sakta hai, aur sabse bada khatra dama ka asli ilaaj taalna hai (THIP Media, 12 June 2024)."
+   }
+  },
+  "papaya-seed-cure": {
+   "Hindi": {
+    "myth": "पपीते के बीज खाने से पुरुषों का स्पर्म काउंट बढ़ता है और लिवर की बीमारी, पेट दर्द या गले का दर्द ठीक हो जाता है।",
+    "fact": "पपीते के बीज से पुरुषों की प्रजनन क्षमता या स्पर्म काउंट बढ़ने का दावा निराधार है, और एक डॉक्टर ने The Quint को बताया कि इनका प्रजनन पर उल्टा असर हो सकता है। डॉक्टरों ने यह भी कहा कि पपीते के बीज और नींबू से लिवर की समस्याएँ ठीक होने का कोई वैज्ञानिक सबूत नहीं है, और पपीते से गले का दर्द ठीक होने के सबूत बहुत सीमित हैं (The Quint, 28 जून 2024)।"
+   },
+   "Bengali": {
+    "myth": "পেঁপের বীজ খেলে পুরুষদের স্পার্ম কাউন্ট বাড়ে আর লিভারের অসুখ, পেটব্যথা বা গলাব্যথা সেরে যায়।",
+    "fact": "পেঁপের বীজে পুরুষদের প্রজনন ক্ষমতা বা স্পার্ম কাউন্ট বাড়ার দাবি ভিত্তিহীন, আর একজন ডাক্তার The Quint-কে বলেছেন প্রজননে এর উল্টো প্রভাব হতে পারে। ডাক্তাররা আরও বলেছেন পেঁপের বীজ আর লেবুতে লিভারের সমস্যা সারে এমন কোনো বৈজ্ঞানিক প্রমাণ নেই, আর পেঁপেতে গলাব্যথা কমার প্রমাণ খুবই সীমিত (The Quint, ২৮ জুন ২০২৪)।"
+   },
+   "Hinglish": {
+    "myth": "Papite ke beej khane se mardon ka sperm count badhta hai aur liver ki bimari, pet dard ya gale ka dard theek ho jaata hai.",
+    "fact": "Papite ke beej se mardon ki fertility ya sperm count badhne ka daava baseless hai, aur ek doctor ne The Quint ko bataya ki inka fertility par ulta asar ho sakta hai. Doctors ne yeh bhi kaha ki papite ke beej aur nimbu se liver ki problems theek hone ka koi scientific saboot nahi hai, aur papite se gale ka dard theek hone ke saboot bahut limited hain (The Quint, 28 June 2024)."
+   }
+  },
+  "cow-urine-health": {
+   "Hindi": {
+    "myth": "रोज़ गोमूत्र पीना सेहत के लिए अच्छा है और बीमारियों को दूर रखता है।",
+    "fact": "इसका कोई भरोसेमंद वैज्ञानिक सबूत नहीं है कि गोमूत्र पीने से कैंसर या दूसरी बीमारियाँ ठीक होती हैं। भारतीय पशु चिकित्सा अनुसंधान संस्थान (IVRI) के 2022 के एक अध्ययन में गाय और बैल के मूत्र में E. coli समेत कम से कम 14 तरह के बीमारी फैलाने वाले बैक्टीरिया मिले, और डॉक्टरों ने THIP Media को बताया कि इसे सीधे पीने से दस्त, उल्टी और मतली हो सकती है (THIP Media, 29 नवंबर 2026)।"
+   },
+   "Bengali": {
+    "myth": "রোজ গোমূত্র খাওয়া স্বাস্থ্যের জন্য ভালো আর অসুখ দূরে রাখে।",
+    "fact": "গোমূত্র খেলে ক্যানসার বা অন্য অসুখ সারে এমন কোনো নির্ভরযোগ্য বৈজ্ঞানিক প্রমাণ নেই। ইন্ডিয়ান ভেটেরিনারি রিসার্চ ইনস্টিটিউটের (IVRI) ২০২২ সালের একটি গবেষণায় গরু ও ষাঁড়ের মূত্রে E. coli সহ অন্তত ১৪ ধরনের রোগ ছড়ানো ব্যাকটেরিয়া পাওয়া গেছে, আর ডাক্তাররা THIP Media-কে বলেছেন সরাসরি খেলে ডায়রিয়া, বমি আর বমিভাব হতে পারে (THIP Media, ২৯ নভেম্বর ২০২৬)।"
+   },
+   "Hinglish": {
+    "myth": "Roz gomutra peena sehat ke liye achha hai aur bimariyon ko door rakhta hai.",
+    "fact": "Iska koi bharosemand scientific saboot nahi hai ki gomutra peene se cancer ya doosri bimariyan theek hoti hain. Indian Veterinary Research Institute (IVRI) ki 2022 ki ek study mein gaay aur bail ke mutra mein E. coli samet kam se kam 14 tarah ke bimari failane wale bacteria mile, aur doctors ne THIP Media ko bataya ki ise seedha peene se dast, ulti aur ji machlana ho sakta hai (THIP Media, 29 November 2026)."
+   }
+  },
+  "autism-boys-only": {
+   "Hindi": {
+    "myth": "ऑटिज़्म सिर्फ़ लड़कों को होता है, लड़कियों को नहीं।",
+    "fact": "ऑटिज़्म हर लिंग के लोगों को होता है। लड़कियाँ घुलने-मिलने के लिए अपने ऑटिज़्म के लक्षण छिपा सकती हैं, जिससे उनकी पहचान कम हो पाती है, एक बाल न्यूरोलॉजिस्ट ने NewsMeter को बताया (10 अप्रैल 2025)।"
+   },
+   "Bengali": {
+    "myth": "অটিজম শুধু ছেলেদের হয়, মেয়েদের হয় না।",
+    "fact": "অটিজম সব লিঙ্গের মানুষের হয়। মেয়েরা মানিয়ে নিতে নিজেদের অটিজমের বৈশিষ্ট্য লুকিয়ে রাখতে পারে, ফলে তাদের রোগনির্ণয় কম হতে পারে, একজন শিশু স্নায়ুরোগ বিশেষজ্ঞ NewsMeter-কে বলেছেন (১০ এপ্রিল ২০২৫)।"
+   },
+   "Hinglish": {
+    "myth": "Autism sirf ladkon ko hota hai, ladkiyon ko nahi.",
+    "fact": "Autism har gender ke logon ko hota hai. Ladkiyan fit in karne ke liye apne autism ke traits chhupa sakti hain, jisse unka diagnosis kam ho paata hai, ek paediatric neurologist ne NewsMeter ko bataya (10 April 2025)."
+   }
   }
  }
 }
