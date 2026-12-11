@@ -26,6 +26,7 @@ const SETS: [string, Row[]][] = [
   ["Set 4 (Hindi, showed the gap fixed next)", read("forwards_real4.json")],
   ["Set 5 (clean test before batch 2)", read("forwards_real5.json")],
   ["Set 6 (clean test after the everyday words)", read("forwards_real6.json")],
+  ["Set 7 (clean test after batch 5)", read("forwards_real7.json")],
 ];
 
 type Outcome = "right entry" | "held back" | "wrong entry";
