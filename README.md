@@ -157,6 +157,12 @@ AI mode answers the rest. A third batch of nine (COVID vaccines and sudden death
 chickenpox, piles cures, HIV cures, TV and dim light, knuckle cracking, cough syrup for babies, glasses) brings the pack
 to 108. Retraining the direction checker on every entry then brought two Hindi claims in set 4 back (cancer and glasses
 cures), while one English set-5 claim (asthma and exercise) is now held back and one (Aparajita tea for diabetes) answered.
+The newest clean test is set 6: 35 more real claims (29 English, 6 Hindi), collected after everyday words were added to
+every entry and labelled before quick mode ran. Of the 15 the pack covers, quick mode answers 9 with the right fact and holds
+back on 6, with no wrong answers. Of the 20 it doesn't cover, it holds back on 18 and answers 2 with a fact that doesn't fit:
+a clove-studded lemon that keeps dengue mosquitoes away gets the dengue breeding-water fact, and coconut oil as an
+antibiotic against dengue gets the fact that antibiotics don't cure viral illness. Both facts are true but neither answers
+the claim.
 Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp
