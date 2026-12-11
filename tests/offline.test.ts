@@ -130,8 +130,12 @@ test("an entry is only used when the forward names what its myth is about", () =
   // so it must get the thyroid entry, never the diabetes one.
   const thyroid = check("Ginger, cinnamon and honey cure hypothyroidism");
   assert.equal(thyroid.claims[0].sources[0]?.id, "thyroid-home-cure");
-  // Shares "juice" with the kidney-stone entry but names no topic the pack covers.
-  assert.equal(check("Celery juice reverses receding gums").claims[0].verdict, "UNVERIFIED");
+  // Shares "juice" with the kidney-stone entry. Since batch 12 the pack covers receding gums, so it must get the
+  // celery entry, never the kidney-stone one.
+  const gums = check("Celery juice reverses receding gums");
+  assert.equal(gums.claims[0].sources[0]?.id, "celery-juice-gums");
+  // A juice claim about a topic the pack still does not cover stays unverified.
+  assert.equal(check("Beetroot juice cures colour of tattoos fading").claims[0].verdict, "UNVERIFIED");
   const diabetes = check("Cinnamon and methi water cures diabetes, stop your tablets");
   assert.equal(diabetes.claims[0].sources[0]?.id, "diabetes-methi-cure");
 });

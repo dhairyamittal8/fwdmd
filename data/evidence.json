@@ -1810,5 +1810,77 @@
     "source_title": "THIP Media fact check: Can a jamun stick purify water to make it safe for drinking?",
     "source_url": "https://www.thip.media/hi/hindi-health-fact-check/fact-check-can-jamun-stick-purify-water-to-make-it-safe-for-drinking/155665/",
     "url_confidence": "high"
+  },
+  {
+    "id": "celery-juice-gums",
+    "myth": "Drinking celery juice reverses receding gums and makes lost gum tissue grow back.",
+    "keywords": ["celery", "celery juice", "juice", "gums", "gum", "receding", "receding gums", "gum recession", "recession", "grow back", "regrow", "reverse", "reverses", "masude", "masoodhe", "teeth", "daant", "अजवाइन की पत्ती", "सेलेरी", "सेलरी", "जूस", "रस", "मसूड़े", "मसूड़ों", "मसूड़े खिसकना", "दांत", "সেলারি", "রস", "জুস", "মাড়ি", "মাড়ি সরে যাওয়া", "দাঁত"],
+    "anchors": ["receding", "recession", "receding gums", "gum recession", "gums receding", "masude khisak", "masoode khisak", "मसूड़े खिसक", "मसूड़ों का खिसक", "मसूड़े पीछे", "মাড়ি সরে", "মাড়ি নেমে"],
+    "verdict": "FALSE",
+    "fact": "Receding gums do not grow back with celery juice or any other diet, and no study shows celery juice regrows gum tissue, dentists told Medical Dialogues (15 April 2025). A dentist can stop recession from getting worse, and clinical treatment such as gum grafting is the proven way to repair it.",
+    "source_org": "Medical Dialogues",
+    "source_title": "Medical Dialogues fact check: Can celery juice help reverse receding gums?",
+    "source_url": "https://health.medicaldialogues.in/fact-check/dental-and-oral-health-fact-check/fact-check-can-celery-juice-help-reverse-receding-gums-146677",
+    "url_confidence": "high"
+  },
+  {
+    "id": "flavoured-oxygen-bar",
+    "myth": "Breathing flavoured oxygen at an oxygen bar removes pollution from the body, gives energy and helps depression and pain.",
+    "keywords": ["oxygen", "oxygen bar", "oxygen bars", "flavoured oxygen", "flavored oxygen", "aroma", "aromatherapy", "pollution", "pradushan", "energy", "fresh", "refreshed", "depression", "pain", "lungs", "ऑक्सीजन", "ऑक्सीजन बार", "फ्लेवर्ड ऑक्सीजन", "खुशबूदार ऑक्सीजन", "प्रदूषण", "एनर्जी", "ताज़गी", "फेफड़े", "অক্সিজেন", "অক্সিজেন বার", "ফ্লেভারড অক্সিজেন", "দূষণ", "শক্তি", "ফুসফুস"],
+    "anchors": ["oxygen bar", "oxygen bars", "flavoured oxygen", "flavored oxygen", "flavour oxygen", "ऑक्सीजन बार", "फ्लेवर्ड ऑक्सीजन", "खुशबूदार ऑक्सीजन", "অক্সিজেন বার", "ফ্লেভারড অক্সিজেন"],
+    "verdict": "MISLEADING",
+    "fact": "A healthy person's blood already carries nearly all the oxygen it can, so a session at an oxygen bar gives no proven benefit, and oxygen cannot wash pollution particles out of the lungs, a pulmonologist told NewsMeter (29 August 2026). The fresh feeling comes from the scent and the break. Scented vapours can irritate the airways, especially with asthma or allergies, and people with lung or heart disease should use oxygen only on a doctor's advice.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter fact check: Flavoured oxygen removes pollution from body, improves health? Here's what expert says",
+    "source_url": "https://newsmeter.in/fact-check-health/flavoured-oxygen-removes-pollution-from-body-improves-health-heres-what-expert-says-774501",
+    "url_confidence": "high"
+  },
+  {
+    "id": "eye-wash-cup",
+    "myth": "Washing your eyes every day with an eye wash cup removes dust and pollution and keeps them healthy.",
+    "keywords": ["eye wash", "eye wash cup", "eye wash cups", "eyewash", "eye cup", "eye cups", "cup", "wash", "eyes", "dust", "pollution", "dhool", "bike", "daily", "aankh dhona", "आई वॉश", "आई वॉश कप", "आईवॉश", "आंख धोने का कप", "आँख धोने का कप", "कप", "आंखें", "धूल", "प्रदूषण", "আই ওয়াশ", "আই ওয়াশ কাপ", "চোখ ধোয়ার কাপ", "কাপ", "চোখ", "ধুলো", "দূষণ"],
+    "anchors": ["eye wash", "eyewash", "eye-wash", "eye cup", "eye cups", "eyecup", "आई वॉश", "आईवॉश", "आंख धोने का कप", "आँख धोने का कप", "आंख धोने वाला कप", "আই ওয়াশ", "চোখ ধোয়ার কাপ"],
+    "verdict": "MISLEADING",
+    "fact": "Tears and blinking already clean small dust out of the eyes, and there is no evidence that daily eye wash cups help, an ophthalmologist told NewsMeter (6 August 2026). Tap water is not like tears and can carry germs that cause infection, especially for contact lens users. Rinsing with clean water matters after a chemical splash, and if something stays stuck in the eye, see a doctor.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter fact check: Can viral Instagram eye wash cups really remove dust and pollution? Here's what ophthalmologists say",
+    "source_url": "https://newsmeter.in/fact-check-health/can-viral-instagram-eye-wash-cups-really-remove-dust-and-pollution-heres-what-ophthalmologists-say-773142",
+    "url_confidence": "high"
+  },
+  {
+    "id": "amla-hormonal-imbalance",
+    "myth": "Eating amla or drinking amla juice regularly cures hormonal imbalance and brings periods back to normal.",
+    "keywords": ["amla", "amla juice", "gooseberry", "indian gooseberry", "hormone", "hormones", "hormonal", "hormonal imbalance", "hormone imbalance", "imbalance", "periods", "menstrual cycle", "cure", "balance", "आंवला", "आँवला", "आंवले का जूस", "हार्मोन", "हार्मोनल", "हार्मोन असंतुलन", "हार्मोनल असंतुलन", "असंतुलन", "पीरियड्स", "माहवारी", "আমলকি", "আমলা", "হরমোন", "হরমোনের ভারসাম্যহীনতা", "ভারসাম্য", "পিরিয়ড", "মাসিক"],
+    "anchors": ["hormonal imbalance", "hormone imbalance", "hormonal imbalances", "hormone imbalances", "hormones", "hormonal", "हार्मोन असंतुलन", "हार्मोनल असंतुलन", "हार्मोनल", "हार्मोन", "হরমোন", "হরমোনের ভারসাম্য"],
+    "verdict": "FALSE",
+    "fact": "There is no scientific evidence that amla cures hormonal imbalance, gynaecologists told Medical Dialogues (23 November 2026). Hormone problems usually come from causes such as PCOS, thyroid disorders or menopause and are managed with a doctor's care rather than cured by a food. Amla is nutritious, but relying on it alone can delay proper treatment.",
+    "source_org": "Medical Dialogues",
+    "source_title": "Medical Dialogues fact check: Can amla cure hormonal imbalances?",
+    "source_url": "https://medicaldialogues.in/amp/fact-check/fact-check-can-amla-cure-hormonal-imbalances-145581",
+    "url_confidence": "high"
+  },
+  {
+    "id": "fda-cancer-treatment-hoax",
+    "myth": "The US FDA admitted that cancer treatment itself causes cancer.",
+    "keywords": ["fda", "us fda", "usfda", "food and drug administration", "admitted", "admits", "announced", "cancer", "cancer treatment", "treatment", "chemotherapy", "chemo", "car-t", "car t", "causes cancer", "एफडीए", "अमेरिकी एफडीए", "कैंसर", "कैंसर का इलाज", "इलाज", "कीमोथेरेपी", "कैंसर होता है", "माना", "এফডিএ", "ক্যান্সার", "ক্যান্সারের চিকিৎসা", "চিকিৎসা", "কেমোথেরাপি", "স্বীকার"],
+    "anchors": ["fda", "us fda", "usfda", "food and drug administration", "car-t", "car t", "एफडीए", "यूएसएफडीए", "এফডিএ"],
+    "verdict": "FALSE",
+    "fact": "The FDA never said that cancer treatment in general causes cancer. Its notice of 28 November 2023 was about one kind of therapy, CAR-T cell therapy for blood cancers, after reports of new T-cell cancers in some treated patients, and it did not restrict that therapy (NewsMeter, 15 December 2023). Don't stop or refuse cancer treatment because of this post; ask your cancer doctor about any risk.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter fact check: FDA did not announce that cancer treatment causes cancer",
+    "source_url": "https://newsmeter.in/fact-check/fda-did-not-announce-that-cancer-treatment-causes-cancer-know-the-truth-722043",
+    "url_confidence": "high"
+  },
+  {
+    "id": "nutmeg-dark-spots",
+    "myth": "A paste of nutmeg (jaiphal) on the face removes dark spots for good and makes skin look younger.",
+    "keywords": ["nutmeg", "jaiphal", "jayphal", "paste", "face", "dark spots", "dark spot", "spots", "pigmentation", "hyperpigmentation", "younger", "skin", "glow", "kale daag", "jaiphal ka lep", "जायफल", "जायफल का लेप", "लेप", "चेहरा", "काले धब्बे", "दाग", "धब्बे", "झाइयां", "त्वचा", "জায়ফল", "প্রলেপ", "মুখ", "কালো দাগ", "দাগ", "ছোপ", "ত্বক"],
+    "anchors": ["nutmeg", "jaiphal", "jayphal", "jaifal", "जायफल", "জায়ফল", "জাইফল"],
+    "verdict": "MISLEADING",
+    "fact": "Nutmeg is not a proven or medically recognised cure for dark spots; studies of one of its compounds are early and do not show that a home paste works, according to THIP Media (26 November 2023). It can redden and irritate the skin, so try a small patch first, and never eat large amounts. Daily sunscreen and treatment from a dermatologist are the proven ways to fade dark spots.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Can nutmeg (jaiphal) cure dark spots?",
+    "source_url": "https://www.thip.media/health-news-fact-check/fact-check-can-nutmeg-jaiphal-cure-dark-spots/54359/",
+    "url_confidence": "high"
   }
 ]
