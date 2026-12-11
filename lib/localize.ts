@@ -1,6 +1,7 @@
 // Quick mode answers from an evidence pack written in English. This step puts the claim, the explanation and the
-// reply into the forward's own language (Hindi or Bengali) when data/evidence-i18n.json has that entry, so a
-// grandmother who forwarded a Hindi message gets a Hindi reply she can read and send back. It changes wording only:
+// reply into the forward's own language (Hindi, Bengali, or Hinglish in Roman Hindi) when data/evidence-i18n.json has
+// that entry, so a grandmother who forwarded a Hindi message gets a Hindi reply she can read and send back. English
+// forwards keep the English pack text. It changes wording only:
 // verdicts, sources, certification and the direction check are decided before it runs and stay as they were.
 // Pure function, relative imports only, so `node --test` can import it.
 import { aboutMythReply, mythReply, type EntryText, type Lang, type OfflineEvidence, type Verdict } from "./offline.ts";
