@@ -1450,5 +1450,77 @@
     "source_title": "Cancer Research UK: 15 myths about sun safety debunked",
     "source_url": "https://news.cancerresearchuk.org/2026/07/20/15-myths-about-sun-safety-debunked/",
     "url_confidence": "high"
+  },
+  {
+    "id": "samosa-warning-label",
+    "myth": "The Health Ministry has ordered cigarette-style health warning labels on samosa, jalebi and laddoo.",
+    "keywords": ["samosa", "samose", "jalebi", "laddoo", "ladoo", "pakora", "street food", "snacks", "warning", "warnings", "warning label", "label", "labels", "cigarette", "health ministry", "ministry", "government", "sarkar", "advisory", "oil", "sugar", "समोसा", "समोसे", "जलेबी", "लड्डू", "पकौड़ा", "चेतावनी", "लेबल", "सिगरेट", "स्वास्थ्य मंत्रालय", "मंत्रालय", "सरकार", "तेल", "चीनी", "সিঙাড়া", "শিঙাড়া", "জিলিপি", "লাড্ডু", "সতর্কবার্তা", "লেবেল", "সিগারেট", "স্বাস্থ্য মন্ত্রক", "সরকার", "তেল", "চিনি"],
+    "anchors": ["samosa", "samose", "jalebi", "laddoo", "ladoo", "समोसा", "समोसे", "जलेबी", "लड्डू", "সিঙাড়া", "শিঙাড়া", "জিলিপি", "লাড্ডু"],
+    "verdict": "FALSE",
+    "fact": "The Union Health Ministry called reports that it had directed warning labels on samosa, jalebi and laddoo misleading, incorrect and baseless (PIB, 15 July 2025). Its advisory asks workplaces to put up boards about hidden fat and excess sugar in food, as a nudge against obesity. It does not put warning labels on food sold by vendors.",
+    "source_org": "Press Information Bureau (Ministry of Health and Family Welfare)",
+    "source_title": "PIB: Health Ministry clarifies its advisory does not direct warning labels on food products",
+    "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2144885",
+    "url_confidence": "high"
+  },
+  {
+    "id": "paracetamol-virus-hoax",
+    "myth": "Doctors warn that new white, shiny P-500 paracetamol tablets carry the deadly Machupo virus.",
+    "keywords": ["paracetamol", "p-500", "p500", "p 500", "tablet", "tablets", "goli", "machupo", "virus", "white", "shiny", "deadly", "doctors warn", "warning", "पैरासिटामोल", "टैबलेट", "गोली", "माचुपो", "वायरस", "सफेद", "चमकदार", "जानलेवा", "প্যারাসিটামল", "ট্যাবলেট", "বড়ি", "মাচুপো", "ভাইরাস", "সাদা", "চকচকে", "মারাত্মক"],
+    "anchors": ["machupo", "माचुपो", "মাচুপো", "p-500", "p 500", "p500", "पी-500", "पी 500"],
+    "verdict": "FALSE",
+    "fact": "This message has gone round since 2017 and is a hoax. Singapore's Health Sciences Authority called it inaccurate, and Uganda's National Drug Authority said the Machupo virus cannot survive the tablet-making process. Machupo infection has been seen only in South America, and it spreads mainly through the saliva, urine and droppings of infected rodents.",
+    "source_org": "BOOM",
+    "source_title": "BOOM fact check: Paracetamol P-500 does not contain Machupo virus",
+    "source_url": "https://www.boomlive.in/fact-check/paracetamol-p-500-machupo-virus-hoax-fact-check-health-hoax-22075",
+    "url_confidence": "high"
+  },
+  {
+    "id": "lemon-skin-remedy",
+    "myth": "Rubbing lemon juice, alone or with coffee, honey or besan, on the face makes skin fair, glowing and spot-free.",
+    "keywords": ["lemon", "nimbu", "lime", "citrus", "coffee", "honey", "besan", "rub", "rubbing", "face pack", "skin", "face", "fair", "fairness", "glow", "glowing", "spots", "dark spots", "tan", "नींबू", "नीबू", "कॉफी", "शहद", "बेसन", "रगड़", "फेस पैक", "त्वचा", "चेहरा", "चेहरे", "गोरा", "गोरी", "निखार", "दाग", "टैनिंग", "লেবু", "কফি", "মধু", "বেসন", "ঘষ", "ফেস প্যাক", "ত্বক", "মুখ", "মুখে", "ফর্সা", "উজ্জ্বল", "দাগ", "ট্যান"],
+    "anchors": ["lemon", "lemons", "lemon juice", "nimbu", "neembu", "lime juice", "citrus", "नींबू", "नीबू", "निम्बू", "লেবু", "পাতিলেবু"],
+    "verdict": "MISLEADING",
+    "fact": "Lemon, lime and other citrus juice on skin that then gets sun can cause a burn-like reaction called phytophotodermatitis: redness, blisters, itching and patches of darker skin, usually worst 2 to 3 days later. Wash citrus juice off the skin soon, avoid long sun exposure after handling it, and use sunscreen or cover up.",
+    "source_org": "Sydney Children's Hospitals Network (NSW Health)",
+    "source_title": "Phytophotodermatitis (margarita burn) factsheet",
+    "source_url": "https://www.schn.health.nsw.gov.au/phytophotodermatitis-margarita-burn",
+    "url_confidence": "high"
+  },
+  {
+    "id": "grey-hair-reversal",
+    "myth": "Onion juice, curry leaves, amla or another home mix turns grey or white hair black again for good.",
+    "keywords": ["grey", "gray", "white", "hair", "black", "kala", "kaale", "safed", "baal", "onion", "pyaz", "curry leaves", "curry patta", "amla", "mehndi", "henna", "mint", "pudina", "oil", "naturally", "permanently", "beard", "daadhi", "सफेद", "सफ़ेद", "बाल", "बालों", "काले", "काला", "प्याज", "करी पत्ता", "कड़ी पत्ता", "आंवला", "मेहंदी", "पुदीना", "तेल", "दाढ़ी", "পাকা", "সাদা", "চুল", "কালো", "পেঁয়াজ", "কারি পাতা", "আমলকী", "মেহেদি", "পুদিনা", "তেল", "দাড়ি"],
+    "anchors": ["grey hair", "gray hair", "white hair", "grey beard", "greying", "graying", "safed baal", "safed baalon", "safed daadhi", "सफेद बाल", "सफ़ेद बाल", "सफेद बालों", "सफ़ेद बालों", "सफेद दाढ़ी", "पके बाल", "পাকা চুল", "সাদা চুল", "চুল পাকা", "পাকা দাড়ি"],
+    "verdict": "MISLEADING",
+    "fact": "Hair turns grey when the hair follicles stop making the pigment melanin. The American Academy of Dermatology says there are no effective medical treatments to bring colour back to grey hair, and more research is needed to know whether greying can be reversed. A healthy diet may help delay greying, and a doctor can check for a vitamin shortage. Plucking grey hairs can thin hair, and they grow back grey.",
+    "source_org": "American Academy of Dermatology",
+    "source_title": "AAD: What causes gray hair, and can I stop it?",
+    "source_url": "https://aad.org/public/everyday-care/hair-scalp-care/hair/gray-hair-causes",
+    "url_confidence": "high"
+  },
+  {
+    "id": "height-increase-remedy",
+    "myth": "A home mix, tonic, pill or stretching routine will make you taller, even after your teens.",
+    "keywords": ["height", "taller", "tall", "grow", "inches", "lambai", "lamba", "kad", "badhao", "adult", "after 18", "onion", "jaggery", "gud", "ashwagandha", "milk", "hanging", "stretching", "skipping", "tonic", "लंबाई", "लंबा", "कद", "हाइट", "इंच", "बढ़", "गुड़", "प्याज", "अश्वगंधा", "दूध", "लटकना", "टॉनिक", "উচ্চতা", "হাইট", "লম্বা", "ইঞ্চি", "বাড়", "গুড়", "পেঁয়াজ", "অশ্বগন্ধা", "দুধ", "ঝুল", "টনিক"],
+    "anchors": ["height", "taller", "grow tall", "lambai", "kad badh", "hight", "लंबाई", "कद", "हाइट", "उंचाई", "ऊंचाई", "উচ্চতা", "হাইট"],
+    "verdict": "FALSE",
+    "fact": "Adult height depends on the genes a person inherits and on their health and nutrition while they are growing. Bones grow at growth plates, which fuse at the end of puberty; after that there is no more increase in height, and no medicine will increase it. Leg-lengthening surgery is not normally done to make adults taller because of the risk of fracture and infection.",
+    "source_org": "Society for Endocrinology (You and Your Hormones)",
+    "source_title": "You and Your Hormones: Growth and height",
+    "source_url": "https://www.yourhormones.info/topical-issues/growth-and-height/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "impotence-home-cure",
+    "myth": "Cardamom, shilajit or another home remedy cures erection problems (impotence) for good.",
+    "keywords": ["impotence", "impotent", "erectile", "erection", "dysfunction", "men", "sexual", "weakness", "stamina", "cardamom", "elaichi", "shilajit", "ashwagandha", "night", "permanently", "mardana", "kamzori", "napunsakta", "नपुंसकता", "मर्दाना", "कमजोरी", "कमज़ोरी", "ताकत", "यौन", "इलायची", "शिलाजीत", "अश्वगंधा", "रात", "পুরুষত্বহীনতা", "যৌন", "দুর্বলতা", "এলাচ", "শিলাজিৎ", "অশ্বগন্ধা", "রাত"],
+    "anchors": ["impotence", "impotent", "erectile", "erection", "napunsakta", "mardana kamzori", "mardani kamzori", "sexual weakness", "नपुंसकता", "मर्दाना कमजोरी", "मर्दाना कमज़ोरी", "मर्दाना ताकत", "यौन कमजोरी", "यौन कमज़ोरी", "পুরুষত্বহীনতা", "যৌন দুর্বলতা", "ইরেকটাইল", "পুরুষত্ব"],
+    "verdict": "MISLEADING",
+    "fact": "Occasional erection problems are common and usually come from stress, tiredness or alcohol. If they keep happening, see a doctor: they can be a sign of a condition that can be treated, such as high blood pressure, high cholesterol, diabetes, depression or a hormone problem. Proven medicines and other treatments usually help. Many medicines sold online are fake.",
+    "source_org": "NHS",
+    "source_title": "NHS: Erection problems (erectile dysfunction)",
+    "source_url": "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/",
+    "url_confidence": "high"
   }
 ]

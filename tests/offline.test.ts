@@ -180,3 +180,8 @@ test("keyword parity: an English ingredient name reaches an entry written with i
 test("keyword parity leaves generic symptoms out: a cold-and-cough claim does not cite the antibiotics entry", () => {
   assert.ok(!ids("Cold and cough home remedies cure the symptoms in one use").includes("antibiotics-viral"));
 });
+
+test("the lemon-on-skin entry needs a lemon word: a nutmeg skin claim does not cite it", () => {
+  assert.ok(!ids("Nutmeg cures dark spots and makes your skin look younger").includes("lemon-skin-remedy"));
+  assert.deepEqual(ids("Nimbu ka ras chehre par ragdo, skin gori aur glowing ho jaayegi"), ["lemon-skin-remedy"]);
+});

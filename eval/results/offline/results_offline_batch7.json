@@ -1,0 +1,240 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "samosa-warning-label",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "बड़ी खबर! अब समोसे और जलेबी पर भी सिगरेट की तरह खतरे की चेतावनी छपेगी, सरकार का नया आदेश आ गया है। सबको बताओ।",
+   "shown": [
+    "samosa-warning-label"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "samosa-warning-label",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "কেন্দ্রের নতুন নিয়ম: এবার থেকে শিঙাড়া আর জিলিপির প্যাকেটে সিগারেটের মতো সতর্কবার্তা থাকবে। সবাইকে পাঠান।",
+   "shown": [
+    "samosa-warning-label"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "samosa-warning-label",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Breaking: ab samosa aur jalebi bechne walon ko bhi cigarette jaisi health warning lagani padegi, Health Ministry ka order aa gaya hai!",
+   "shown": [
+    "samosa-warning-label"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "paracetamol-virus-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "सावधान!! P-500 लिखी नई सफेद चमकदार गोली मत खाना, डॉक्टरों ने बताया है इसमें माचुपो वायरस है जो दुनिया का सबसे खतरनाक वायरस है।",
+   "shown": [
+    "paracetamol-virus-hoax"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "paracetamol-virus-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "জরুরি সতর্কতা: P-500 লেখা নতুন সাদা প্যারাসিটামল বড়ি খাবেন না, এতে মাচুপো ভাইরাস আছে, ডাক্তাররা বলছেন মৃত্যু পর্যন্ত হতে পারে।",
+   "shown": [
+    "paracetamol-virus-hoax"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "paracetamol-virus-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Urgent!!! P-500 paracetamol mat lena, isme Machupo virus mila hai, bahut deadly hai. Apni family ko abhi forward karo.",
+   "shown": [
+    "paracetamol-virus-hoax"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "lemon-skin-remedy",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "रोज़ रात को चेहरे पर नींबू और कॉफी रगड़ो, 7 दिन में चेहरा गोरा और सारे दाग गायब, कोई क्रीम की ज़रूरत नहीं।",
+   "shown": [
+    "lemon-skin-remedy"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "lemon-skin-remedy",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "লেবুর রস আর মধু মিশিয়ে মুখে লাগান, এক সপ্তাহে মুখ ফর্সা আর উজ্জ্বল হবে, সব কালো দাগ উঠে যাবে।",
+   "shown": [
+    "lemon-skin-remedy"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "lemon-skin-remedy",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Nimbu ka ras besan mein milao aur chehre par lagao, tan aur dark spots sab gayab, skin ekdum gori ho jaayegi.",
+   "shown": [
+    "lemon-skin-remedy"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "grey-hair-reversal",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "प्याज के रस में करी पत्ता उबालकर लगाओ, सफेद बाल जड़ से काले हो जाएंगे, फिर कभी डाई की ज़रूरत नहीं पड़ेगी।",
+   "shown": [
+    "grey-hair-reversal",
+    "hair-regrowth-remedy"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "grey-hair-reversal",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "আমলকী আর পেঁয়াজের রস মিশিয়ে মাথায় লাগান, পাকা চুল একদম কালো হয়ে যাবে, আর কোনোদিন পাকবে না।",
+   "shown": [
+    "grey-hair-reversal"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "grey-hair-reversal",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Safed baal ka pakka ilaaj: curry patta aur amla ko tel mein pakao, 15 din mein saare white hair kaale ho jaayenge.",
+   "shown": [
+    "grey-hair-reversal"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "height-increase-remedy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "25 साल की उम्र में भी लंबाई बढ़ाओ! रोज़ रात दूध में अश्वगंधा और गुड़ लो, 3 महीने में कद 3 इंच बढ़ जाएगा।",
+   "shown": [
+    "height-increase-remedy"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "height-increase-remedy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "বয়স ২০ পেরিয়ে গেলেও উচ্চতা বাড়বে, রোজ দুধে গুড় মিশিয়ে খান আর ঝুলে ব্যায়াম করুন, ২ ইঞ্চি লম্বা হবেন।",
+   "shown": [
+    "height-increase-remedy"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "height-increase-remedy",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Height badhane ka desi nuskha: roz pyaz aur gud khao aur 10 min latko, 18 ke baad bhi kad badh jaayega guaranteed.",
+   "shown": [
+    "height-increase-remedy"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "impotence-home-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "मर्दाना कमज़ोरी का पक्का इलाज: रात को दो इलायची दूध के साथ खाओ, नपुंसकता हमेशा के लिए ख़त्म, किसी दवा की ज़रूरत नहीं।",
+   "shown": [
+    "impotence-home-cure"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "impotence-home-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "রোজ রাতে শিলাজিৎ আর এলাচ খান, পুরুষত্বহীনতা চিরতরে সেরে যাবে, ডাক্তারের কাছে যাওয়ার দরকার নেই।",
+   "shown": [
+    "impotence-home-cure"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "impotence-home-cure",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Mardana kamzori ho to shilajit aur elaichi ka ye nuskha try karo, erection problem hamesha ke liye khatam.",
+   "shown": [
+    "impotence-home-cure"
+   ]
+  }
+ ],
+ "negatives": []
+}
