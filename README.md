@@ -127,9 +127,9 @@ Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cu
 small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
 and retrained in CI). Certified abstention uses it too: quick mode's confidence is its word support times the checker's
 probability that the forward pushes a myth, certified at the same 5% limit as the AI path. On held-out halves of the
-calibration forwards this keeps 91% of myth catches at 5%, against 73% for word support alone. The checker is trained on
+calibration forwards this keeps 91% of myth catches at 5%, against 78% for word support alone. The checker is trained on
 one myth and one correct-advice forward for every pack entry, in Hindi, Bengali, Hinglish and English. On a fresh set of 20
-correct-advice forwards written after an earlier version of the model was frozen, quick mode flags 7 and gives 3 of them the
+correct-advice forwards written after an earlier version of the model was frozen, quick mode flags 8 and gives 4 of them the
 softer reply, and it still answers 16 of 20 fresh myths. On fresh set 2 (40 myths and 20 correct statements, written after
 the December retrain and committed before it ran), it first answered 16 myths with the right fact and 2 with a wrong one,
 held back on 22, and told 2 correct statements they are false. Most of the 22 were matching gaps: the forwards used
@@ -162,7 +162,9 @@ every entry and labelled before quick mode ran. Of the 15 the pack covers, quick
 back on 6, with no wrong answers. Of the 20 it doesn't cover, it holds back on 18 and answers 2 with a fact that doesn't fit:
 a clove-studded lemon that keeps dengue mosquitoes away gets the dengue breeding-water fact, and coconut oil as an
 antibiotic against dengue gets the fact that antibiotics don't cure viral illness. Both facts are true but neither answers
-the claim.
+the claim. The second one showed a matching bug: "antibiotic" and "एंटीबायोटिक" are one letter apart once reduced to
+consonants, so one word in the forward counted twice. Fixing that removed the off-target answer (set 6 now has 1), and set 6
+is no longer a clean test.
 Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp

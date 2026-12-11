@@ -224,7 +224,13 @@ export function scoreAll(text: string, evidence: OfflineEvidence[], aliases: Ali
       if (!m) continue;
       const phon = usePhonetic ? phoneticMatcher(norm) : null;
       // A trailing "s" (plural) must not make a second concept: "platelets" and "प्लेटलेट" are one word, one vote.
-      const key = phon ? "p:" + (phon.key.length >= 5 ? phon.key.replace(/s$/, "") : phon.key) : m.key;
+      let key = phon ? "p:" + (phon.key.length >= 5 ? phon.key.replace(/s$/, "") : phon.key) : m.key;
+      // Two spellings whose skeletons are one letter apart (antibiotic / एंटीबायोटिक: ntbtk / ntbytk) match the same
+      // forward word through the one-slip rule, so they are one concept too, not two votes for one word.
+      if (phon && !byKey.has(key)) {
+        const near = [...byKey.keys()].find((k) => k.startsWith("p:") && !k.includes(" ") && !key.includes(" ") && Math.min(k.length, key.length) >= 7 && within1(k, key));
+        if (near) key = near;
+      }
       const c = byKey.get(key) ?? { key, direct: [], phon };
       c.direct.push(m);
       byKey.set(key, c);

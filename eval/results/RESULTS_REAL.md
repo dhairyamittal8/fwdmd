@@ -17,7 +17,7 @@ Matching, certified abstention and the direction checker run exactly as in the a
 | Set 5 (clean test before batch 2) | yes | 27 | 17 | 10 | 0 |
 | Set 5 (clean test before batch 2) | no | 2 | n/a | 2 | 0 |
 | Set 6 (clean test after the everyday words) | yes | 15 | 9 | 6 | 0 |
-| Set 6 (clean test after the everyday words) | no | 20 | n/a | 18 | 2 |
+| Set 6 (clean test after the everyday words) | no | 20 | n/a | 19 | 1 |
 
 On real traffic most claims are outside the 108-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
@@ -165,7 +165,7 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 6 | English | Drinking a mixture of honey and rock salt prevents alcohol addiction | none | held back |
 | Set 6 | English | Cracking your knuckles leads to early arthritis | knuckle-cracking-arthritis | right entry (knuckle-cracking-arthritis) |
 | Set 6 | English | Placing a lemon spiked with cloves in a room keeps dengue mosquitoes away | none | wrong entry (dengue-dirty-water, dengue-lemon-hot-water) |
-| Set 6 | English | Coconut oil acts as an antibiotic and prevents dengue | none | wrong entry (antibiotics-viral) |
+| Set 6 | English | Coconut oil acts as an antibiotic and prevents dengue | none | held back |
 | Set 6 | English | Charcoal toothpaste is good for your teeth | none | held back |
 | Set 6 | English | A bitter concoction of 10 types of leaves cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure, diabetes-stop-insulin) |
 | Set 6 | English | Drinking bitter gourd (karela) juice cures diabetes | diabetes-stop-insulin, diabetes-methi-cure | right entry (diabetes-stop-insulin) |
