@@ -2380,6 +2380,48 @@
     "myth": "Pregnancy mein papita khaane se miscarriage ho jaata hai.",
     "fact": "Paka papita miscarriage nahi karta aur seemit matra mein surakshit maana jaata hai, ek gynaecologist ne THIP Media (25 April 2023 ko update) ko bataya. Kacche ya adhpake papite mein latex hota hai jo garbhashay mein contractions kar sakta hai, isliye pregnancy mein usse bachna behtar hai. Khaan-paan badalne se pehle doctor se poochein, aur doctor ki dekhrekh ke bina kabhi garbh girane ki koshish na karein."
    }
+  },
+  "cold-water-meal-cancer": {
+   "Hindi": {
+    "myth": "खाने के बाद ठंडा पानी पीने से खाने की चर्बी जमकर कीचड़ बन जाती है और कैंसर होता है।",
+    "fact": "खाने के बाद ठंडा पानी पीने से कैंसर नहीं होता और खाने की चर्बी जमकर कीचड़ नहीं बनती; कैंसर विशेषज्ञ इस दावे को खारिज कर चुके हैं, THIP Media (7 जुलाई 2020 को अपडेट) के अनुसार, जिसने पूरी पोस्ट को आधा सच बताया। बाकी सलाह सही है: गुनगुना या सामान्य तापमान का पानी पाचन के लिए अच्छा है, पर ठंडे पानी से आम हालात में सेहत को नुकसान साबित नहीं हुआ है।"
+   },
+   "Bengali": {
+    "myth": "খাওয়ার পর ঠান্ডা জল খেলে খাবারের চর্বি জমে কাদার মতো হয় আর ক্যান্সার হয়।",
+    "fact": "খাওয়ার পর ঠান্ডা জল খেলে ক্যান্সার হয় না আর খাবারের চর্বি জমে কাদা হয় না; ক্যান্সার বিশেষজ্ঞরা এই দাবি নাকচ করেছেন, THIP Media (৭ জুলাই ২০২০-এ হালনাগাদ) অনুযায়ী, যারা পুরো পোস্টটিকে আধা সত্য বলেছে। বাকি পরামর্শ ঠিক: কুসুম গরম বা ঘরের তাপমাত্রার জল হজমে সাহায্য করে, কিন্তু স্বাভাবিক অবস্থায় ঠান্ডা জল স্বাস্থ্যের ক্ষতি করে বলে প্রমাণ নেই।"
+   },
+   "Hinglish": {
+    "myth": "Khaane ke baad thanda paani peene se khaane ki charbi jamkar keechad ban jaati hai aur cancer hota hai.",
+    "fact": "Khaane ke baad thanda paani peene se cancer nahi hota aur khaane ki charbi jamkar keechad nahi banti; cancer specialists is daave ko khaarij kar chuke hain, THIP Media (7 July 2020 ko update) ke mutabik, jisne poori post ko aadha sach bataya. Baaki salah sahi hai: gunguna ya normal temperature ka paani digestion ke liye achha hai, par thande paani se aam haalat mein sehat ko nuksaan saabit nahi hua hai."
+   }
+  },
+  "eggs-summer-heat": {
+   "Hindi": {
+    "myth": "अंडे शरीर की गर्मी बढ़ाते हैं, इसलिए गर्मियों में अंडे नुकसान करते हैं और नहीं खाने चाहिए।",
+    "fact": "ऐसा कोई डेटा नहीं कि गर्मियों में अंडे शरीर का अंदरूनी तापमान बढ़ाते हैं, एक डायबिटीज़ विशेषज्ञ ने The Week (28 फरवरी 2026) को बताया; गरम और ठंडी तासीर वाले खाने की सोच सांस्कृतिक है, वैज्ञानिक नहीं। गर्मियों में अंडे खाना सुरक्षित है और ये बहुत पौष्टिक हैं। असली खतरा हर मौसम में खाने की सफाई का है, इसलिए अंडे पूरी तरह पकाएं, अधपके न खाएं। हाई कोलेस्ट्रॉल, डायबिटीज़ या दिल की बीमारी वाले लोग डॉक्टर से पूछ लें कि कितने खाएं।"
+   },
+   "Bengali": {
+    "myth": "ডিম শরীর গরম করে, তাই গরমকালে ডিম ক্ষতিকর আর খাওয়া উচিত নয়।",
+    "fact": "গরমকালে ডিম শরীরের ভেতরের তাপমাত্রা বাড়ায়, এমন কোনো তথ্য নেই, একজন ডায়াবেটিস বিশেষজ্ঞ The Week-কে (২৮ ফেব্রুয়ারি ২০২৬) জানিয়েছেন; গরম আর ঠান্ডা খাবারের ধারণা সাংস্কৃতিক, বৈজ্ঞানিক নয়। গরমকালে ডিম খাওয়া নিরাপদ আর খুব পুষ্টিকর। আসল ঝুঁকি যে কোনো ঋতুতে খাবারের পরিচ্ছন্নতা, তাই ডিম পুরোপুরি রান্না করুন, আধসেদ্ধ খাবেন না। হাই কোলেস্টেরল, ডায়াবেটিস বা হৃদরোগ থাকলে কটা খাবেন তা ডাক্তারকে জিজ্ঞেস করুন।"
+   },
+   "Hinglish": {
+    "myth": "Ande sharir ki garmi badhaate hain, isliye garmiyon mein ande nuksaan karte hain aur nahi khaane chahiye.",
+    "fact": "Aisa koi data nahi ki garmiyon mein ande sharir ka andar ka temperature badhaate hain, ek diabetologist ne The Week (28 February 2026) ko bataya; garam aur thandi taseer wale khaane ki soch cultural hai, scientific nahi. Garmiyon mein ande khaana surakshit hai aur ye bahut poshtik hain. Asli khatra har mausam mein khaane ki safai ka hai, isliye ande poori tarah pakayein, adhpake na khayein. High cholesterol, diabetes ya dil ki bimari wale log doctor se pooch lein ki kitne khayein."
+   }
+  },
+  "karnataka-hiv-students-hoax": {
+   "Hindi": {
+    "myth": "कर्नाटक में 7,000 से ज़्यादा कॉलेज छात्र एचआईवी पॉजिटिव मिले हैं और सभी कॉलेजों में एचआईवी टेस्ट अनिवार्य कर दिया गया है।",
+    "fact": "7,000 का आंकड़ा गलत पढ़ा गया है: कर्नाटक की एड्स रोकथाम सोसाइटी ने बताया कि 2004 से अब तक 18 से 35 साल के करीब 39,000 लोग एचआईवी का इलाज ले रहे हैं, ये 7,000 कॉलेज छात्र नहीं हैं, NewsMeter (30 जुलाई 2026) के अनुसार। एचआईवी टेस्ट अनिवार्य नहीं किया गया और कानूनन किया भी नहीं जा सकता; यह सिर्फ काउंसलिंग और सहमति से होता है। सरकारी केंद्रों पर मुफ्त और अपनी मर्ज़ी से टेस्ट कराया जा सकता है।"
+   },
+   "Bengali": {
+    "myth": "কর্ণাটকে ৭,০০০-এর বেশি কলেজ ছাত্রছাত্রী এইচআইভি পজিটিভ পাওয়া গেছে আর সব কলেজে এইচআইভি পরীক্ষা বাধ্যতামূলক করা হয়েছে।",
+    "fact": "৭,০০০-এর সংখ্যাটা ভুল পড়া হয়েছে: কর্ণাটকের এইডস প্রতিরোধ সোসাইটি জানিয়েছে, ২০০৪ থেকে এখন পর্যন্ত ১৮ থেকে ৩৫ বছর বয়সী প্রায় ৩৯,০০০ মানুষ এইচআইভির চিকিৎসা নিচ্ছেন, তাঁরা ৭,০০০ কলেজ ছাত্রছাত্রী নন, NewsMeter (৩০ জুলাই ২০২৬) অনুযায়ী। এইচআইভি পরীক্ষা বাধ্যতামূলক করা হয়নি আর আইন অনুযায়ী করা যায়ও না; কাউন্সেলিং আর সম্মতি নিয়েই পরীক্ষা হয়। সরকারি কেন্দ্রে বিনামূল্যে, নিজের ইচ্ছায় পরীক্ষা করানো যায়।"
+   },
+   "Hinglish": {
+    "myth": "Karnataka mein 7,000 se zyada college students HIV positive mile hain aur sabhi colleges mein HIV test compulsory kar diya gaya hai.",
+    "fact": "7,000 ka aankda galat padha gaya hai: Karnataka ki AIDS Prevention Society ne bataya ki 2004 se ab tak 18 se 35 saal ke kareeb 39,000 log HIV ka ilaaj le rahe hain, ye 7,000 college students nahi hain, NewsMeter (30 July 2026) ke mutabik. HIV test compulsory nahi kiya gaya aur kanoon ke hisaab se kiya bhi nahi ja sakta; yeh sirf counselling aur sahmati se hota hai. Sarkari centres par free aur apni marzi se test karaya ja sakta hai."
+   }
   }
  }
 }

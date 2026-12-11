@@ -212,6 +212,13 @@ test("batch 13: the methi skin entry needs methi and skin words, and the IBS ent
   assert.ok(!ids("Vijaysar ke glass ka paani peene se sugar control hota hai").includes("vijaysar-glass-ibs"));
 });
 
+test("batch 16: egg claims about bird flu or vitiligo keep their own entries, and cold water without a meal word does not cite the cold-water entry", () => {
+  assert.equal(check("बर्ड फ्लू चल रहा है, अंडे और चिकन बिल्कुल मत खाओ").claims[0].sources[0]?.id, "birdflu-cooked-chicken");
+  assert.ok(!ids("Oil extracted from egg yolks treats vitiligo").includes("eggs-summer-heat"));
+  assert.ok(!ids("बुखार की गोली खाकर ठंडा पानी या कोल्ड ड्रिंक पी ली तो दिल रुक सकता है").includes("cold-water-meal-cancer"));
+  assert.ok(!ids("জ্বর হলে পায়ের তলায় বা মোজার ভেতরে পেঁয়াজের টুকরো রেখে শুয়ে থাকুন").includes("cold-water-meal-cancer"));
+});
+
 test("batch 15: the papaya pregnancy entry needs a papaya word, and the fair-baby entry does not take a lemon fairness claim", () => {
   // Pregnancy words sound alike (गर्भवती, गर्भपात, गर्भावस्था), so anchoring on them let a pregnancy diet claim reach the papaya entry.
   assert.ok(!ids("गर्भवती महिला को दो लोगों का खाना खाना चाहिए").includes("papaya-pregnancy-miscarriage"));

@@ -2038,5 +2038,41 @@
     "source_title": "THIP Media fact check on papaya in pregnancy and miscarriage",
     "source_url": "https://www.thip.media/?p=41603",
     "url_confidence": "medium"
+  },
+  {
+    "id": "cold-water-meal-cancer",
+    "myth": "Drinking cold water after a meal hardens the fat in food into sludge and causes cancer.",
+    "keywords": ["cold water", "chilled water", "thanda paani", "thanda pani", "thande paani", "fridge water", "after meal", "after meals", "after eating", "after food", "khane ke baad", "khana khane ke baad", "cancer", "fat", "sludge", "solidify", "jam jaata", "warm water", "garam paani", "gunguna paani", "digestion", "pachan", "ठंडा पानी", "ठंडे पानी", "फ्रिज का पानी", "खाने के बाद", "खाना खाने के बाद", "कैंसर", "चर्बी", "वसा", "जम जाती", "गुनगुना पानी", "गरम पानी", "पाचन", "ঠান্ডা জল", "ঠান্ডা পানি", "ফ্রিজের জল", "খাওয়ার পর", "খাবার পর", "খাওয়ার পরে", "ক্যান্সার", "চর্বি", "জমে", "গরম জল", "কুসুম গরম জল", "হজম"],
+    "anchors": ["after meal", "after meals", "after a meal", "after eating", "after food", "after lunch", "after dinner", "khane ke baad", "khana khane ke baad", "khaane ke baad", "bhojan ke baad", "खाने के बाद", "खाना खाने के बाद", "भोजन के बाद", "খাওয়ার পর", "খাবার পর", "খাওয়ার পরে", "খাবারের পর", "খাওয়াদাওয়ার পর"],
+    "verdict": "MISLEADING",
+    "fact": "Drinking cold water after a meal does not cause cancer and does not turn the fat in food into sludge; cancer specialists have rejected this claim, according to THIP Media (updated 7 July 2020), which rated the whole post half true. Its other advice holds: warm or room-temperature water is good for digestion, but cold water has not been shown to harm health in normal conditions.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Does drinking cold water after meals cause cancer?",
+    "source_url": "https://www.thip.media/?p=4527",
+    "url_confidence": "medium"
+  },
+  {
+    "id": "eggs-summer-heat",
+    "myth": "Eggs raise body heat, so they are harmful in summer and should be avoided.",
+    "keywords": ["egg", "eggs", "anda", "ande", "summer", "summers", "garmi", "garmiyon", "heat", "body heat", "sharir ki garmi", "garam taseer", "taseer", "heatstroke", "avoid", "अंडा", "अंडे", "गर्मी", "गर्मियों", "गरम तासीर", "तासीर", "शरीर की गर्मी", "लू", "ডিম", "গরমে", "গরমকালে", "গ্রীষ্মে", "শরীর গরম", "শরীরের তাপ", "গরম প্রকৃতি"],
+    "anchors": ["egg", "eggs", "anda", "ande", "अंडा", "अंडे", "अण्डा", "अण्डे", "ডিম", "ডিমের"],
+    "verdict": "FALSE",
+    "fact": "There is no data showing that eggs raise the body's core temperature in summer, a diabetologist told The Week (28 February 2026); the idea of hot and cold foods is cultural, not scientific. Eggs are safe to eat in summer and are very nutritious. The real risk is food safety in any season, so cook eggs fully and do not eat them half-cooked. People with high cholesterol, diabetes or heart disease can ask a doctor how many to eat.",
+    "source_org": "The Week",
+    "source_title": "The Week fact check: Does eating eggs in summer increase body heat and should they be avoided?",
+    "source_url": "https://www.theweek.in/news/health/2026/02/28/fact-check-does-eating-eggs-in-summer-increase-body-heat-and-should-they-be-avoided.html",
+    "url_confidence": "high"
+  },
+  {
+    "id": "karnataka-hiv-students-hoax",
+    "myth": "Karnataka has found more than 7,000 HIV-positive college students and made HIV testing mandatory in all colleges.",
+    "keywords": ["karnataka", "ksaps", "hiv", "aids", "hiv positive", "college", "college students", "students", "7000", "7,000", "mandatory", "testing", "test compulsory", "कर्नाटक", "एचआईवी", "एड्स", "कॉलेज", "छात्र", "छात्रों", "अनिवार्य", "टेस्ट", "जांच", "কর্ণাটক", "কর্নাটক", "এইচআইভি", "এইডস", "কলেজ", "ছাত্র", "ছাত্রছাত্রী", "বাধ্যতামূলক", "পরীক্ষা"],
+    "anchors": ["karnataka", "ksaps", "bengaluru", "bangalore", "कर्नाटक", "कर्नाटका", "बेंगलुरु", "কর্ণাটক", "কর্নাটক", "কর্ণাটকে", "কর্নাটকে", "বেঙ্গালুরু"],
+    "verdict": "FALSE",
+    "fact": "The 7,000 figure is a misreading: Karnataka's AIDS Prevention Society said about 39,000 people aged 18 to 35 have been on HIV treatment since 2004, not 7,000 college students, according to NewsMeter (30 July 2026). HIV testing has not been made mandatory and by law cannot be; it is done only with counselling and consent. Free, voluntary testing is available at government centres.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter fact check: Karnataka detects over 7,000 HIV-positive college students, makes testing mandatory? No, here's the truth",
+    "source_url": "https://newsmeter.in/fact-check-health/fact-check-karnataka-detects-over-7000-hiv-positive-college-students-makes-testing-mandatory-no-heres-the-truth-772676",
+    "url_confidence": "high"
   }
 ]

@@ -337,6 +337,17 @@ five kept, the extra calibration forwards lowered the Hindi cutoff from 1.52 to 
 sets quick mode now answers 157 claims with the right fact (was 154), with 4 wrong answers (unchanged) and none for an
 uncovered claim. The catch rate at the certified 5% risk is 94.2% (was 93.5%); on held-out halves 93.4% (was 92.8%).
 
+A sixteenth batch adds three more, each from a page we read: cold water after a meal causing cancer (THIP Media: cancer
+specialists reject it; it rates the whole post half true, since warm water does help digestion), eggs raising body heat
+so they should be avoided in summer (The Week: no data shows this; cook eggs fully), and a viral report that Karnataka
+found 7,000 HIV-positive college students and made testing mandatory (NewsMeter: the number is a misreading of everyone
+aged 18 to 35 on treatment since 2004, and HIV testing cannot be made mandatory), bringing the pack to 173. All 9 of its
+new test forwards find the right entry first and are answered; none of its 4 correct test statements is flagged. A
+fourth entry, Vicks on the soles of the feet curing a cough (Medical Dialogues), was dropped after the run because its
+"soles of the feet" anchor took an older Bengali test forward about onion in socks for fever; its 3 test forwards were
+removed. Every older test set and the real-claims count are unchanged (157 right, 4 wrong, none for an uncovered
+claim). The catch rate at the certified 5% risk is 94.3%; on held-out halves 93.6%.
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and
