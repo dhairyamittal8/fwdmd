@@ -7,13 +7,13 @@ Rated = quick mode still gives a FALSE or MISLEADING verdict after certified abs
 |---|---|---:|---:|---:|
 | heldout | myth | 30 | 25 | 0 |
 | heldout2 | myth | 30 | 29 | 1 |
-| expansion | myth | 57 | 52 | 7 |
+| expansion | myth | 57 | 51 | 6 |
 | expansion_near | not a pack myth | 19 | 3 | 1 |
 | stress (true + near) | not a pack myth | 20 | 2 | 1 |
 | batch1 | myth | 60 | 58 | 9 |
-| batch1_near | not a pack myth | 20 | 0 | 0 |
+| batch1_near | not a pack myth | 20 | 1 | 1 |
 | batch2 | myth | 39 | 39 | 6 |
-| batch2_near | not a pack myth | 13 | 3 | 2 |
+| batch2_near | not a pack myth | 13 | 4 | 3 |
 | batch3 | myth | 27 | 27 | 1 |
 | batch3_near | not a pack myth | 12 | 3 | 1 |
 | batch4 | myth | 9 | 9 | 0 |
@@ -26,9 +26,9 @@ Rated = quick mode still gives a FALSE or MISLEADING verdict after certified abs
 | batch7_near | not a pack myth | 6 | 1 | 0 |
 | batch8 | myth | 18 | 18 | 0 |
 | batch8_near | not a pack myth | 6 | 2 | 0 |
-| batch9 | myth | 18 | 16 | 1 |
+| batch9 | myth | 18 | 17 | 1 |
 | batch9_near | not a pack myth | 6 | 1 | 0 |
-| batch10 | myth | 18 | 18 | 1 |
+| batch10 | myth | 18 | 17 | 0 |
 | batch10_near | not a pack myth | 6 | 1 | 0 |
 | batch11 | myth | 18 | 17 | 1 |
 | batch11_near | not a pack myth | 6 | 1 | 0 |
@@ -38,6 +38,8 @@ Rated = quick mode still gives a FALSE or MISLEADING verdict after certified abs
 | batch13_near | not a pack myth | 4 | 0 | 0 |
 | batch14 | myth | 12 | 11 | 1 |
 | batch14_near | not a pack myth | 5 | 0 | 0 |
+| batch15 | myth | 15 | 15 | 2 |
+| batch15_near | not a pack myth | 6 | 1 | 0 |
 | negatives | not a pack myth | 12 | 0 | 0 |
 | fresh myths | myth | 20 | 16 | 1 |
 | fresh correct advice | not a pack myth | 20 | 5 | 2 |
