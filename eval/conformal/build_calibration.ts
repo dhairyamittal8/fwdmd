@@ -46,8 +46,9 @@ const ALARM = new Set(["FALSE", "MISLEADING"]);
 // The aliases were written while looking at the 60-forward multilingual set, so its scores are optimistic and it is
 // left out of calibration. Held-out sets, authored negatives and the stress set are used.
 // A stress row marked covered_since was uncovered when the AI stress runs were made, and a later pack entry now fits it:
-// for the offline engine (which always uses today's pack) answering with that entry is correct.
-const offlineSets: { set: string; items: { lang: string; kind: string; text: string; target?: string; covered_since?: string }[] }[] = [
+// for the offline engine (which always uses today's pack) answering with that entry is correct. When two entries
+// both fit (a detox-juice claim is both the liver-detox myth and the general detox-cleanse myth), it lists both.
+const offlineSets: { set: string; items: { lang: string; kind: string; text: string; target?: string; covered_since?: string | string[] }[] }[] = [
   { set: "heldout", items: read("forwards_heldout.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
   { set: "heldout2", items: read("forwards_heldout2.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
   { set: "negatives", items: read("forwards_negatives.json") },
@@ -65,6 +66,8 @@ const offlineSets: { set: string; items: { lang: string; kind: string; text: str
   { set: "batch4_near", items: read("forwards_batch4_near.json").map((f: { lang: string; text: string }) => ({ lang: f.lang, kind: "near", text: f.text })) },
   { set: "batch5", items: read("forwards_batch5.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
   { set: "batch5_near", items: read("forwards_batch5_near.json").map((f: { lang: string; text: string }) => ({ lang: f.lang, kind: "near", text: f.text })) },
+  { set: "batch6", items: read("forwards_batch6.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
+  { set: "batch6_near", items: read("forwards_batch6_near.json").map((f: { lang: string; text: string }) => ({ lang: f.lang, kind: "near", text: f.text })) },
 ];
 for (const { set, items } of offlineSets) {
   for (const it of items) {
@@ -75,8 +78,8 @@ for (const { set, items } of offlineSets) {
     const p = pMyth(it.text);
     const support = answers ? top.score : -1;
     const conf = answers ? top.score * p : -1;
-    const target = it.kind === "myth" ? it.target : it.covered_since;
-    const correct = !!target && answers && top.id === target;
+    const targets = [it.kind === "myth" ? it.target : it.covered_since].flat().filter(Boolean);
+    const correct = answers && targets.includes(top.id);
     rows.push({ system: "offline", set, lang: it.lang, kind: it.kind, conf, wrong: answers && !correct ? 1 : 0, caught: correct ? 1 : 0, support, p_myth: p });
   }
 }

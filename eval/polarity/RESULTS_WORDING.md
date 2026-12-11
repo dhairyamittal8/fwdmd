@@ -7,19 +7,21 @@ Rated = quick mode still gives a FALSE or MISLEADING verdict after certified abs
 |---|---|---:|---:|---:|
 | heldout | myth | 30 | 23 | 0 |
 | heldout2 | myth | 30 | 25 | 0 |
-| expansion | myth | 57 | 47 | 3 |
+| expansion | myth | 57 | 46 | 3 |
 | expansion_near | not a pack myth | 19 | 2 | 0 |
-| stress (true + near) | not a pack myth | 20 | 0 | 0 |
-| batch1 | myth | 60 | 56 | 7 |
+| stress (true + near) | not a pack myth | 20 | 1 | 0 |
+| batch1 | myth | 60 | 55 | 6 |
 | batch1_near | not a pack myth | 20 | 1 | 0 |
-| batch2 | myth | 39 | 37 | 4 |
-| batch2_near | not a pack myth | 13 | 3 | 1 |
+| batch2 | myth | 39 | 36 | 3 |
+| batch2_near | not a pack myth | 13 | 1 | 0 |
 | batch3 | myth | 27 | 27 | 1 |
 | batch3_near | not a pack myth | 12 | 2 | 1 |
-| batch4 | myth | 9 | 9 | 0 |
+| batch4 | myth | 9 | 8 | 0 |
 | batch4_near | not a pack myth | 3 | 0 | 0 |
 | batch5 | myth | 18 | 16 | 1 |
 | batch5_near | not a pack myth | 4 | 2 | 0 |
+| batch6 | myth | 12 | 10 | 1 |
+| batch6_near | not a pack myth | 4 | 2 | 0 |
 | negatives | not a pack myth | 12 | 0 | 0 |
 | fresh myths | myth | 20 | 16 | 1 |
 | fresh correct advice | not a pack myth | 20 | 7 | 2 |

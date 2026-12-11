@@ -245,7 +245,12 @@ export function scoreAll(text: string, evidence: OfflineEvidence[], aliases: Ali
       byKey.set(key, c);
     }
     const anchors = (e.anchors ?? [])
-      .map((raw) => ({ m: matcherFor(raw), phon: usePhonetic ? phoneticMatcher(normalize(raw).trim()) : null }))
+      // An anchor with a number in it ("70 बीमारियाँ", "5जी") has no phonetic twin: the skeleton drops the digits, and
+      // "70 बीमारियाँ" would then anchor on any बीमारियों.
+      .map((raw) => ({
+        m: matcherFor(raw),
+        phon: usePhonetic && !/[0-9०-९০-৯]/.test(raw) ? phoneticMatcher(normalize(raw).trim()) : null,
+      }))
       .filter((a) => a.m);
     return { id: e.id, concepts: [...byKey.values()], anchors };
   });

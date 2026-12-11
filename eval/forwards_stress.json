@@ -115,12 +115,13 @@
   "lang": "English",
   "kind": "uncovered",
   "text": "Detox juices flush toxins out of your liver and kidneys",
-  "covered_since": "liver-detox-drink"
+  "covered_since": ["liver-detox-drink", "detox-cleanse"]
  },
  {
   "lang": "Hindi",
   "kind": "uncovered",
-  "text": "सुबह खाली पेट पानी पीने से हर बीमारी ठीक हो जाती है"
+  "text": "सुबह खाली पेट पानी पीने से हर बीमारी ठीक हो जाती है",
+  "covered_since": "cure-all-remedy"
  },
  {
   "lang": "Hinglish",

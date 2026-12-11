@@ -1638,6 +1638,62 @@
     "myth": "Deodorant, bartan ya foil mein maujood aluminium se Alzheimer ya dementia hota hai.",
     "fact": "Dementia Australia kehta hai ki is baat ka koi saboot nahi hai ki aluminium se dementia hota hai, aur vaigyanik sahmati yeh hai ki Alzheimer rog hone mein aluminium ki koi khaas bhumika nahi hai."
    }
+  },
+  "cure-all-remedy": {
+   "Hindi": {
+    "myth": "कोई एक खाना, पेय, तेल, उपवास या घरेलू नुस्खा (जैसे चूना या गर्म पानी) दर्जनों या सारी बीमारियाँ ठीक कर देता है।",
+    "fact": "अमेरिका का FDA कहता है कि जो भी चीज़ बहुत सारी बीमारियाँ ठीक करने का दावा करे, उस पर शक करें: ऐसे चमत्कारी इलाज होते ही नहीं, और \"पूरी तरह प्राकृतिक\" का मतलब सुरक्षित नहीं है। \"इससे मेरी डायबिटीज़ ठीक हो गई\" जैसी कहानियाँ आसानी से गढ़ी जाती हैं और वैज्ञानिक सबूत नहीं हैं। किसी बिना जाँचे नुस्खे से पहले डॉक्टर से पूछें।"
+   },
+   "Bengali": {
+    "myth": "একটা খাবার, পানীয়, তেল, উপবাস বা ঘরোয়া টোটকা (যেমন চুন বা গরম জল) ডজন ডজন রোগ, এমনকি সব রোগ সারিয়ে দেয়।",
+    "fact": "আমেরিকার FDA বলছে, যে জিনিস অনেক রকম রোগ সারানোর দাবি করে, তাকে সন্দেহ করুন: এমন অলৌকিক চিকিৎসা হয় না, আর \"সম্পূর্ণ প্রাকৃতিক\" মানেই নিরাপদ নয়। \"এতে আমার ডায়াবেটিস সেরে গেছে\" ধরনের গল্প সহজেই বানানো যায়, এগুলো বৈজ্ঞানিক প্রমাণ নয়। যাচাই না হওয়া টোটকা নেওয়ার আগে ডাক্তারকে জিজ্ঞেস করুন।"
+   },
+   "Hinglish": {
+    "myth": "Koi ek khana, drink, tel, upvas ya gharelu nuskha (jaise chuna ya garam paani) darjanon ya saari bimariyan theek kar deta hai.",
+    "fact": "America ka FDA kehta hai ki jo bhi cheez bahut saari bimariyan theek karne ka daava kare, us par shak karein: aise chamatkari ilaj hote hi nahi, aur \"poori tarah natural\" ka matlab safe nahi hai. \"Isse meri diabetes theek ho gayi\" jaisi kahaniyan aasani se gadhi jaati hain aur scientific saboot nahi hain. Kisi bina jaanche nuskhe se pehle doctor se poochhein."
+   }
+  },
+  "lump-home-cure": {
+   "Hindi": {
+    "myth": "कोई घरेलू लेप या जड़ी-बूटी लिपोमा, स्तन की गांठ या किसी भी गांठ को गला देती है, इसलिए डॉक्टर की ज़रूरत नहीं।",
+    "fact": "NHS कहता है कि लिपोमा त्वचा के नीचे की नरम, चर्बी वाली गांठें हैं जो धीरे बढ़ती हैं और आमतौर पर इलाज की ज़रूरत नहीं होती; इन्हें तभी निकाला जाता है जब ये बढ़ रही हों या परेशानी दे रही हों। शरीर में कहीं भी गांठ हो, या गांठ में दर्द हो, लाल या गर्म हो, सख्त हो और हिले नहीं, या बढ़ रही हो, तो डॉक्टर को दिखाएँ, क्योंकि कभी-कभी त्वचा के नीचे की गांठ किसी गंभीर बीमारी का संकेत हो सकती है। घरेलू लेप NHS की सलाह में नहीं है।"
+   },
+   "Bengali": {
+    "myth": "কোনো ঘরোয়া প্রলেপ বা ভেষজ লাইপোমা, স্তনের চাকা বা যেকোনো দলা গলিয়ে দেয়, তাই ডাক্তারের দরকার নেই।",
+    "fact": "NHS বলছে লাইপোমা হলো চামড়ার নিচের নরম, চর্বির দলা, যা ধীরে বাড়ে আর সাধারণত চিকিৎসার দরকার হয় না; এটা তখনই কেটে বাদ দেওয়া হয় যখন বাড়ছে বা সমস্যা করছে। শরীরের যেকোনো জায়গায় দলা হলে, বা দলায় ব্যথা হলে, লাল বা গরম হলে, শক্ত হয়ে নড়াচড়া না করলে, বা বড় হতে থাকলে ডাক্তার দেখান, কারণ কখনো কখনো চামড়ার নিচের দলা গুরুতর কিছুর লক্ষণ হতে পারে। ঘরোয়া প্রলেপ NHS-এর পরামর্শে নেই।"
+   },
+   "Hinglish": {
+    "myth": "Koi gharelu lep ya jadi-booti lipoma, breast ki gaanth ya kisi bhi gaanth ko gala deti hai, isliye doctor ki zaroorat nahi.",
+    "fact": "NHS kehta hai ki lipoma twacha ke neeche ki naram, charbi wali gaanthein hain jo dheere badhti hain aur aamtaur par ilaj ki zaroorat nahi hoti; inhe tabhi nikala jata hai jab ye badh rahi hon ya pareshani de rahi hon. Sharir mein kahin bhi gaanth ho, ya gaanth mein dard ho, laal ya garam ho, sakht ho aur hile nahi, ya badh rahi ho, toh doctor ko dikhayein, kyunki kabhi-kabhi twacha ke neeche ki gaanth kisi gambhir bimari ka sanket ho sakti hai. Gharelu lep NHS ki salah mein nahi hai."
+   }
+  },
+  "detox-cleanse": {
+   "Hindi": {
+    "myth": "कोई पेय, जड़ी-बूटी या तरीका शरीर, खून या किडनी को डिटॉक्स करके ज़हरीले पदार्थ बाहर निकाल देता है।",
+    "fact": "Queensland Health कहता है कि डिटॉक्स डाइट और पेय शरीर के किसी भी हिस्से को डिटॉक्स या साफ नहीं करते, और ऐसा कोई भरोसेमंद शोध नहीं है जो दिखाए कि डिटॉक्स से सेहत की समस्याएँ सुधरती हैं। लिवर ज़हरीले पदार्थों को कचरे में बदलता है और किडनी उन्हें बाहर निकालती है। सख्त डिटॉक्स से ज़रूरी पोषक तत्वों की कमी हो सकती है और बीमार लोगों, खासकर डायबिटीज़ वालों के लिए यह खतरनाक हो सकता है।"
+   },
+   "Bengali": {
+    "myth": "কোনো পানীয়, ভেষজ বা নিয়ম শরীর, রক্ত বা কিডনিকে ডিটক্স করে বিষাক্ত পদার্থ বের করে দেয়।",
+    "fact": "Queensland Health বলছে ডিটক্স ডায়েট আর পানীয় শরীরের কোনো অংশকেই ডিটক্স বা পরিষ্কার করে না, আর ডিটক্সে স্বাস্থ্যের সমস্যা ভালো হয় এমন কোনো বিশ্বাসযোগ্য গবেষণা নেই। লিভার বিষাক্ত পদার্থকে বর্জ্যে বদলায় আর কিডনি সেগুলো বের করে দেয়। কড়া ডিটক্সে দরকারি পুষ্টির ঘাটতি হতে পারে, আর অসুস্থ মানুষের, বিশেষ করে ডায়াবেটিস রোগীদের জন্য এটা বিপজ্জনক হতে পারে।"
+   },
+   "Hinglish": {
+    "myth": "Koi drink, jadi-booti ya tareeka sharir, khoon ya kidney ko detox karke zehreele padarth bahar nikaal deta hai.",
+    "fact": "Queensland Health kehta hai ki detox diet aur drinks sharir ke kisi bhi hisse ko detox ya saaf nahi karte, aur aisa koi bharosemand research nahi hai jo dikhaye ki detox se sehat ki samasyayein sudharti hain. Liver zehreele padarthon ko kachre mein badalta hai aur kidney unhe bahar nikaalti hai. Sakht detox se zaroori poshak tatvon ki kami ho sakti hai aur beemar logon, khaaskar diabetes walon ke liye yeh khatarnak ho sakta hai."
+   }
+  },
+  "sunscreen-harmful": {
+   "Hindi": {
+    "myth": "सनस्क्रीन से त्वचा का कैंसर होता है या विटामिन डी नहीं बनता, इसलिए इसे न लगाना ही बेहतर है।",
+    "fact": "Cancer Research UK कहता है कि अभी तक कोई सबूत नहीं है कि सनस्क्रीन की चीज़ों से कैंसर होता है, और धूप से त्वचा को होने वाला नुकसान मेलानोमा त्वचा कैंसर की सबसे बड़ी वजह है। कम से कम SPF 30 वाली सनस्क्रीन छाँव और ढके कपड़ों के साथ सबसे अच्छा काम करती है। विटामिन डी के लिए धूप सेंकने या जलने का खतरा उठाने की ज़रूरत नहीं, यह खाने या सप्लीमेंट से भी मिल सकता है।"
+   },
+   "Bengali": {
+    "myth": "সানস্ক্রিন থেকে ত্বকের ক্যান্সার হয় বা ভিটামিন ডি তৈরি হয় না, তাই না মাখাই ভালো।",
+    "fact": "Cancer Research UK বলছে সানস্ক্রিনের উপাদান থেকে ক্যান্সার হয় এমন কোনো প্রমাণ এখনো নেই, আর রোদে ত্বকের ক্ষতিই মেলানোমা ত্বকের ক্যান্সারের এক নম্বর কারণ। অন্তত SPF 30-এর সানস্ক্রিন ছায়া আর ঢাকা পোশাকের সঙ্গে সবচেয়ে ভালো কাজ করে। ভিটামিন ডি-র জন্য রোদ পোহানো বা রোদে পোড়ার ঝুঁকি নেওয়ার দরকার নেই, খাবার বা সাপ্লিমেন্ট থেকেও এটা পাওয়া যায়।"
+   },
+   "Hinglish": {
+    "myth": "Sunscreen se skin cancer hota hai ya vitamin D nahi banta, isliye ise na lagana hi behtar hai.",
+    "fact": "Cancer Research UK kehta hai ki abhi tak koi saboot nahi hai ki sunscreen ki cheezon se cancer hota hai, aur dhoop se twacha ko hone wala nuksaan melanoma skin cancer ki sabse badi wajah hai. Kam se kam SPF 30 wali sunscreen chhaanv aur dhake kapdon ke saath sabse achha kaam karti hai. Vitamin D ke liye dhoop sekne ya jalne ka khatra uthane ki zaroorat nahi, yeh khane ya supplement se bhi mil sakta hai."
+   }
   }
  }
 }

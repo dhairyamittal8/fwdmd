@@ -150,3 +150,12 @@ test("one word matched in two spellings counts once for the two-word rule (milk-
   assert.deepEqual(ids("The WHO warned that 87 per cent of Indians will get cancer from milk adulteration"), []);
   assert.equal(ids("Gaumutra peene se cancer theek ho jaata hai")[0], "cow-urine-cancer");
 });
+
+test("an anchor with a number in it needs the number (\"70 बीमारियाँ\" is not any बीमारियों)", () => {
+  // Real set 1 thyroid claim: the phonetic skeleton of "70 बीमारियाँ" dropped the digits and anchored the cure-all
+  // entry on "थायरॉइड संबंधी बीमारियों", so the claim cited cure-all next to thyroid.
+  const thyroid = scoreAll("कचनार की चाय पीने से थायरॉइड संबंधी बीमारियों का इलाज हो जाता है", evidence, aliases);
+  assert.equal(thyroid.find((s) => s.id === "cure-all-remedy")?.score, 0);
+  const cureAll = scoreAll("इस तेल से 70 बीमारियाँ ठीक होती हैं", evidence, aliases);
+  assert.equal(cureAll[0].id, "cure-all-remedy");
+});
