@@ -8,7 +8,7 @@ import { groundClaims, fixTrueDisplay } from "@/lib/sanitize";
 import { offlineCheck, scoreAll, MIN_SCORE } from "@/lib/offline";
 import { certify, type Thresholds } from "@/lib/certify";
 import { wordByDirection, type PolarityModel } from "@/lib/polarity";
-import { localize, type EvidenceI18n } from "@/lib/localize";
+import { localize, localizeAiCard, type EvidenceI18n } from "@/lib/localize";
 import I18N from "@/data/evidence-i18n.json";
 import POLARITY from "@/data/polarity-model.json";
 import CERTIFIED from "@/data/certified-thresholds.json";
@@ -211,7 +211,8 @@ export async function POST(req: Request) {
         })),
       };
       // Screenshots have no text to measure support against, so only text forwards are certified.
-      return body.text.trim() ? certify(grounded, body.text.trim(), p, THRESHOLDS, EVIDENCE, aliases) : grounded;
+      const checked = body.text.trim() ? certify(grounded, body.text.trim(), p, THRESHOLDS, EVIDENCE, aliases) : grounded;
+      return localizeAiCard(checked, I18N as unknown as EvidenceI18n);
     }
     throw new FriendlyError("We couldn't read the checker's answer. Please try again.", 502);
   }

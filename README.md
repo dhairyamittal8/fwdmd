@@ -145,7 +145,9 @@ Hinglish forwards get the whole answer in their own language and script: `data/e
 Bengali and a Hinglish (Roman Hindi) version of every entry's myth and fact, and `lib/localize.ts` swaps them in after the verdict is decided, so the reply someone sends back
 to the family group is one they can read. A test checks that every number (doses, days, ages) matches the English. The
 translations are AI-written and waiting for native review ([`docs/NATIVE_REVIEW.md`](docs/NATIVE_REVIEW.md)). English
-forwards get the English pack text.
+forwards get the English pack text. The AI path writes its claim card in English (so the grounding checks can compare
+it with the pack), so for a Hindi, Bengali or Hinglish forward `localizeAiCard` swaps in the cited entry's translated
+fact, and for a FALSE or MISLEADING claim its translated myth too. The AI's own reply is already in the forward's language.
 
 Each evidence entry also lists what its myth is about (dengue, diabetes, hookah, and so on), and quick mode only uses an
 entry when the forward names one of those. The newest clean test was 29 real viral claims (Hindi and English) taken from
