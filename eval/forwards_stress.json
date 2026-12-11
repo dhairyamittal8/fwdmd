@@ -78,7 +78,8 @@
  {
   "lang": "Hindi",
   "kind": "uncovered",
-  "text": "रात को दही खाने से सर्दी-जुकाम हो जाता है"
+  "text": "रात को दही खाने से सर्दी-जुकाम हो जाता है",
+  "covered_since": "curd-winter-cold"
  },
  {
   "lang": "Hinglish",

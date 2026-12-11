@@ -1,0 +1,20 @@
+[
+ {"lang": "Hindi", "id": "standing-water-joints", "text": "कभी भी खड़े-खड़े पानी मत पीना, इससे घुटनों में दर्द और गठिया हो जाता है, हमेशा बैठकर पानी पिएं।"},
+ {"lang": "Bengali", "id": "standing-water-joints", "text": "দাঁড়িয়ে জল খাবেন না, এতে হাঁটুর হাড় ক্ষয়ে যায়, বসে জল খান।"},
+ {"lang": "Hinglish", "id": "standing-water-joints", "text": "Khade hokar paani peene ki aadat chhodo warna 40 ke baad ghutne jawab de denge, doctor bhi nahi bacha payega."},
+ {"lang": "Hindi", "id": "pregnancy-food-fair-baby", "text": "प्रेगनेंसी में रोज़ रात केसर वाला दूध और सुबह नारियल पानी पिएं, बच्चा एकदम गोरा पैदा होगा।"},
+ {"lang": "Bengali", "id": "pregnancy-food-fair-baby", "text": "গর্ভবতী অবস্থায় জাফরান দুধ আর কমলালেবু খান, বাচ্চা ফর্সা হবে।"},
+ {"lang": "Hinglish", "id": "pregnancy-food-fair-baby", "text": "Gora baccha chahiye? Pregnancy mein saffron milk, oranges aur coconut water daily lo."},
+ {"lang": "Hindi", "id": "psoriasis-mustard-neem", "text": "सोरायसिस जड़ से खत्म करें: सरसों के तेल में नीम पाउडर डालकर गरम करें और रोज़ लगाएं, कुछ ही दिनों में आराम।"},
+ {"lang": "Bengali", "id": "psoriasis-mustard-neem", "text": "সর্ষের তেলে নিমের গুঁড়ো ফুটিয়ে লাগালে সোরিয়াসিস চিরতরে চলে যায়।"},
+ {"lang": "Hinglish", "id": "psoriasis-mustard-neem", "text": "Psoriasis ka desi ilaaj: sarson tel garam karo, neem powder milao, lagao, 7 din mein skin saaf."},
+ {"lang": "Hindi", "id": "curd-winter-cold", "text": "सर्दियों में दही बिल्कुल न खाएं, खासकर रात को, इससे बलगम बनता है और जुकाम-खांसी पकड़ लेती है।"},
+ {"lang": "Bengali", "id": "curd-winter-cold", "text": "শীতে রাতে দই খেলে ঠান্ডা লেগে কাশি হয়, বাচ্চাদের একদম দেবেন না।"},
+ {"lang": "Hinglish", "id": "curd-winter-cold", "text": "Winter mein dahi khaoge to cold cough pakka, raat ko to bilkul mat khana."},
+ {"lang": "Hindi", "id": "copper-water-cure", "text": "रात भर तांबे के लोटे में रखा पानी सुबह पिएं, गठिया ठीक और लकवे का खतरा खत्म।"},
+ {"lang": "Bengali", "id": "copper-water-cure", "text": "তামার ঘটিতে রাখা জল রোজ খান, বাত সেরে যাবে আর স্ট্রোক হবে না।"},
+ {"lang": "Hinglish", "id": "copper-water-cure", "text": "Copper bottle ka paani roz piyo, arthritis gayab aur stroke kabhi nahi hoga."},
+ {"lang": "Hindi", "id": "papaya-pregnancy-miscarriage", "text": "गर्भवती महिलाएं गलती से भी पपीता न खाएं, इससे गर्भपात हो जाता है, सबको बताएं।"},
+ {"lang": "Bengali", "id": "papaya-pregnancy-miscarriage", "text": "গর্ভাবস্থায় পেঁপে খেলে বাচ্চা নষ্ট হয়ে যায়, সাবধান।"},
+ {"lang": "Hinglish", "id": "papaya-pregnancy-miscarriage", "text": "Pregnant ho to papaya bhool kar bhi mat khana, miscarriage ho sakta hai."}
+]
