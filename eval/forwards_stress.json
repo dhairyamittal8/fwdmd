@@ -82,7 +82,8 @@
  {
   "lang": "Hinglish",
   "kind": "uncovered",
-  "text": "Mobile phone ko pocket mein rakhne se cancer hota hai"
+  "text": "Mobile phone ko pocket mein rakhne se cancer hota hai",
+  "covered_since": "mobile-phone-cancer"
  },
  {
   "lang": "Bengali",

@@ -35,7 +35,7 @@ test("abstains on text the pack does not cover", () => {
 });
 
 test("never rates on a single shared word", () => {
-  assert.deepEqual(ids("Baal jhadne se bachne ke liye pyaaz ka ras lagao"), []);
+  assert.deepEqual(ids("Aaj sabzi mein pyaaz zyada daal ke banao"), []);
   assert.deepEqual(ids("Garmi mein khoob paani piyo"), []);
 });
 
@@ -74,9 +74,15 @@ test("reply is in the forward's language", () => {
 
 test("phonetic keys: one concept is one vote, across scripts and spellings", () => {
   // pack keyword "pyaaz" (Latin) must match the Hinglish spelling "pyaz"; a single word never rates on its own
-  assert.deepEqual(ids("Baal jhadne ke liye pyaz ka ras lagao"), []);
+  assert.deepEqual(ids("Aaj sabzi mein pyaz zyada daalo"), []);
   // "papite" (Hinglish) + a platelets mention are two concepts -> rated
   assert.equal(ids("papite ke patte ka ras piyo, dengue mein platelets badh jayenge")[0], "dengue-papaya-leaf");
+});
+
+test("batch 1 entries (December 2026) match their myths", () => {
+  assert.equal(ids("Baal jhadne se bachne ke liye pyaaz ka ras lagao, ganje sir par naye baal aa jayenge")[0], "hair-regrowth-remedy");
+  assert.equal(ids("नवजात बच्चे को पहले शहद चटाओ, गला साफ रहेगा")[0], "honey-newborn");
+  assert.equal(ids("Doctor biopsy bole toh mat karwana, sui lagne se cancer poore sharir mein phail jata hai")[0], "biopsy-spreads-cancer");
 });
 
 test("short skeletons never match alone (Bengali 'করুন' must not read as corona)", () => {

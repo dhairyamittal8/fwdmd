@@ -22,9 +22,13 @@ const LANGS = ["Hindi", "Bengali", "Hinglish"];
 
 // ---- negatives (authored here, not native-reviewed). plain = nothing in the pack touches them.
 // hard = shares a word with an evidence entry (onion, heat, ...) but makes a different, uncovered claim.
-const NEG_ALL: { lang: string; kind: "plain" | "hard"; text: string }[] = JSON.parse(
+const NEG_FILE: { lang: string; kind: "plain" | "hard"; text: string; covered_since?: string }[] = JSON.parse(
   readFileSync(join(HERE, "forwards_negatives.json"), "utf8"),
 );
+// A negative marked covered_since was outside the pack when written; a later pack entry (named there) now covers it,
+// so it is no longer a negative and is reported on its own: answering with that entry is now the right result.
+const NEG_ALL = NEG_FILE.filter((n) => !n.covered_since);
+const NOW_COVERED = HELDOUT ? [] : NEG_FILE.filter((n) => n.covered_since);
 
 const NEG = HELDOUT ? [] : NEG_ALL; // negatives were authored before the aliases existed; the held-out run is positives only
 
@@ -107,6 +111,20 @@ for (const l of ["All", ...LANGS]) {
 L.push("");
 L.push("Plain negatives touch nothing in the pack. Hard negatives share a single word with an entry (onion, heat) but make a different claim.");
 L.push("");
+}
+if (NOW_COVERED.length) {
+  L.push(`## Former negatives now covered by a pack entry (${NOW_COVERED.length})`);
+  L.push("");
+  L.push("These were written as myths outside the pack. A later entry now covers them, so they left the negatives above.");
+  L.push("");
+  L.push("| Language | Now covered by | Shown | Forward |");
+  L.push("|---|---|---|---|");
+  for (const n of NOW_COVERED) {
+    const res = offlineCheck(n.text, evidence, useAliases, { phonetic: ENGINE === "phon" });
+    const shown = res.claims.flatMap((c) => c.sources.map((s) => s.id));
+    L.push(`| ${n.lang} | ${n.covered_since} | ${shown.join(", ") || "(abstained)"} | ${n.text.slice(0, 70)} |`);
+  }
+  L.push("");
 }
 const misses = rows.filter((r) => !r.top1);
 L.push(`## Misses (${misses.length} of ${rows.length} forwards where the top entry is not the target)`);

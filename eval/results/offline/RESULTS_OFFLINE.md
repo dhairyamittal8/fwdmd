@@ -1,6 +1,6 @@
 # Offline (no-AI) checker evaluation, v2: pack keywords + data/offline-aliases.json
 
-`lib/offline.ts`: deterministic multilingual keyword retrieval over the 66-entry evidence pack. No model, no network, no cost. Evaluated on 60 forwards (the same 60 as the AI replay) plus 18 authored negatives. Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 10:57 UTC.
+`lib/offline.ts`: deterministic multilingual keyword retrieval over the 86-entry evidence pack. No model, no network, no cost. Evaluated on 60 forwards (the same 60 as the AI replay) plus 12 authored negatives. Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 11:01 UTC.
 
 ## Matching the right entry (60 forwards)
 
@@ -15,12 +15,25 @@
 
 | Language | Plain negatives abstained | Hard negatives abstained |
 |---|---:|---:|
-| **All** | 12/12 | 6/6 |
-| Hindi | 4/4 | 2/2 |
-| Bengali | 4/4 | 2/2 |
-| Hinglish | 4/4 | 2/2 |
+| **All** | 9/9 | 3/3 |
+| Hindi | 3/3 | 1/1 |
+| Bengali | 3/3 | 1/1 |
+| Hinglish | 3/3 | 1/1 |
 
 Plain negatives touch nothing in the pack. Hard negatives share a single word with an entry (onion, heat) but make a different claim.
+
+## Former negatives now covered by a pack entry (6)
+
+These were written as myths outside the pack. A later entry now covers them, so they left the negatives above.
+
+| Language | Now covered by | Shown | Forward |
+|---|---|---|---|
+| Hindi | migraine-quick-cure | migraine-quick-cure | रोज़ सुबह अदरक की चाय पीने से माइग्रेन हमेशा के लिए ठीक हो जाता है। आज |
+| Hindi | hair-regrowth-remedy | hair-regrowth-remedy | बाल झड़ने से रोकने के लिए प्याज़ का रस सिर पर लगाइए, हफ़्ते भर में नए  |
+| Bengali | migraine-quick-cure | migraine-quick-cure | প্রতিদিন সকালে আদা চা খেলে মাইগ্রেন চিরতরে সেরে যায়। |
+| Bengali | hair-regrowth-remedy | hair-regrowth-remedy | চুল পড়া কমাতে পেঁয়াজের রস মাথায় লাগান, এক সপ্তাহেই নতুন চুল গজাবে। |
+| Hinglish | migraine-quick-cure | (abstained) | Roz subah adrak wali chai peene se migraine hamesha ke liye theek ho j |
+| Hinglish | hair-regrowth-remedy | hair-regrowth-remedy | Baal jhadne se bachne ke liye pyaaz ka ras sar par lagao, ek hafte mei |
 
 ## Misses (1 of 60 forwards where the top entry is not the target)
 

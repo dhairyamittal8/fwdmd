@@ -787,13 +787,6 @@
   {
    "lang": "Hindi",
    "kind": "plain",
-   "text": "रोज़ सुबह अदरक की चाय पीने से माइग्रेन हमेशा के लिए ठीक हो जाता है। आज़माकर देखिए।",
-   "abstained": true,
-   "shown": []
-  },
-  {
-   "lang": "Hindi",
-   "kind": "plain",
    "text": "रोज़ 10 हज़ार कदम चलने से वज़न कम होता है, सबको बताइए।",
    "abstained": true,
    "shown": []
@@ -815,21 +808,7 @@
   {
    "lang": "Hindi",
    "kind": "hard",
-   "text": "बाल झड़ने से रोकने के लिए प्याज़ का रस सिर पर लगाइए, हफ़्ते भर में नए बाल आ जाएंगे।",
-   "abstained": true,
-   "shown": []
-  },
-  {
-   "lang": "Hindi",
-   "kind": "hard",
    "text": "विटामिन डी के लिए रोज़ सुबह थोड़ी देर धूप में बैठिए, हड्डियाँ मज़बूत रहती हैं।",
-   "abstained": true,
-   "shown": []
-  },
-  {
-   "lang": "Bengali",
-   "kind": "plain",
-   "text": "প্রতিদিন সকালে আদা চা খেলে মাইগ্রেন চিরতরে সেরে যায়।",
    "abstained": true,
    "shown": []
   },
@@ -857,21 +836,7 @@
   {
    "lang": "Bengali",
    "kind": "hard",
-   "text": "চুল পড়া কমাতে পেঁয়াজের রস মাথায় লাগান, এক সপ্তাহেই নতুন চুল গজাবে।",
-   "abstained": true,
-   "shown": []
-  },
-  {
-   "lang": "Bengali",
-   "kind": "hard",
    "text": "গরমে প্রচুর পানি পান করুন, শরীর ভালো থাকবে।",
-   "abstained": true,
-   "shown": []
-  },
-  {
-   "lang": "Hinglish",
-   "kind": "plain",
-   "text": "Roz subah adrak wali chai peene se migraine hamesha ke liye theek ho jata hai.",
    "abstained": true,
    "shown": []
   },
@@ -893,13 +858,6 @@
    "lang": "Hinglish",
    "kind": "plain",
    "text": "Aaj raat chaand sabse bada dikhega, photo zaroor kheenchna.",
-   "abstained": true,
-   "shown": []
-  },
-  {
-   "lang": "Hinglish",
-   "kind": "hard",
-   "text": "Baal jhadne se bachne ke liye pyaaz ka ras sar par lagao, ek hafte mein naye baal aayenge.",
    "abstained": true,
    "shown": []
   },
