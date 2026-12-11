@@ -8,11 +8,11 @@ Matching, certified abstention and the direction checker run exactly as in the a
 |---|---|---:|---:|---:|---:|
 | Set 1 (used while tuning) | yes | 22 | 15 | 7 | 0 |
 | Set 1 (used while tuning) | no | 12 | n/a | 12 | 0 |
-| Set 2 (used to pick new entries) | yes | 11 | 11 | 0 | 0 |
+| Set 2 (used to pick new entries) | yes | 11 | 9 | 2 | 0 |
 | Set 2 (used to pick new entries) | no | 11 | n/a | 11 | 0 |
 | Set 3 (collected after the last change) | yes | 8 | 6 | 1 | 1 |
 | Set 3 (collected after the last change) | no | 15 | n/a | 14 | 1 |
-| Set 4 (Hindi, showed the gap fixed next) | yes | 5 | 2 | 3 | 0 |
+| Set 4 (Hindi, showed the gap fixed next) | yes | 5 | 1 | 4 | 0 |
 | Set 4 (Hindi, showed the gap fixed next) | no | 6 | n/a | 6 | 0 |
 
 On real traffic most claims are outside the 66-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
@@ -59,13 +59,13 @@ On real traffic most claims are outside the 66-fact pack, so the number that mat
 | Set 2 | English | Methi cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 2 | English | Cinnamon, warm water and apple cider vinegar fix diabetes overnight | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 2 | English | Drinking coriander water cures hypothyroidism and hyperthyroidism | thyroid-home-cure | right entry (thyroid-home-cure) |
-| Set 2 | English | Hand exercise cures thyroid | thyroid-home-cure | right entry (thyroid-home-cure) |
+| Set 2 | English | Hand exercise cures thyroid | thyroid-home-cure | held back |
 | Set 2 | English | Cinnamon, black pepper, cardamom and clove miraculously cure diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 2 | English | A clove-studded apple completely eliminates migraine and acidity in 40 days | none | held back |
 | Set 2 | English | Celery juice reverses receding gums | none | held back |
 | Set 2 | English | Seedless tomato juice cures diabetes in 90 days | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 2 | English | Eating mango, cheeku, banana and grapes on an empty stomach prevents blood sugar spikes in diabetics | none | held back |
-| Set 2 | English | Vaccines cause autism in children | vaccine-autism | right entry (vaccine-autism) |
+| Set 2 | English | Vaccines cause autism in children | vaccine-autism | held back |
 | Set 2 | English | WiFi radiation harms humans | none | held back |
 | Set 2 | English | Eye exercises improve vision | none | held back |
 | Set 2 | English | Colour-blind people see only in black and white | none | held back |
@@ -107,5 +107,5 @@ On real traffic most claims are outside the 66-fact pack, so the number that mat
 | Set 4 | Hindi | चीकू खाने से कोविड-19 वायरस खत्म हो जाता है | none | held back |
 | Set 4 | Hindi | गरम नारियल का पानी पीने से कैंसर ठीक हो जाता है | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 4 | Hindi | माजूफल, जैतून का छिलका और फिटकिरी लगाने से किसी भी तरह की गांठ हमेशा के लिए ठीक हो जाती है | none | held back |
-| Set 4 | Hindi | महाकुंभ में बाबा पैर छूकर कैंसर का चमत्कारी इलाज करते हैं | cancer-home-cure | right entry (cancer-home-cure) |
+| Set 4 | Hindi | महाकुंभ में बाबा पैर छूकर कैंसर का चमत्कारी इलाज करते हैं | cancer-home-cure | held back |
 | Set 4 | Hindi | आयुष काढ़ा पीने से कोरोना के 6 हजार मरीज ठीक हो गए | none | held back |

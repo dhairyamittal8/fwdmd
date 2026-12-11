@@ -2,16 +2,12 @@
   "generated_by": "eval/conformal/certify.R",
   "method": "conformal risk control, harmful-answer loss, per language",
   "offline": {
+    "0.05": { "All": 3.2579, "Hindi": 4.1526, "Bengali": 3.6273, "Hinglish": 2.4032, "English": null },
+    "0.10": { "All": 0.4846, "Hindi": 1.9865, "Bengali": 2.1583, "Hinglish": 0.0000, "English": null }
+  },
+  "offline_support": {
     "0.05": { "All": 8.8801, "Hindi": 10.7772, "Bengali": 16.7586, "Hinglish": 8.2923, "English": null },
     "0.10": { "All": 4.9781, "Hindi": 6.9930, "Bengali": 8.8801, "Hinglish": 0.0000, "English": null }
-  },
-  "offline_myth": {
-    "0.05": { "All": 4.9781, "Hindi": 7.2807, "Bengali": 0.0000, "Hinglish": 5.6067, "English": null },
-    "0.10": { "All": 0.0000, "Hindi": 6.0767, "Bengali": 0.0000, "Hinglish": 0.0000, "English": null }
-  },
-  "offline_advice": {
-    "0.05": { "All": 20.9483, "Hindi": null, "Bengali": null, "Hinglish": null, "English": null },
-    "0.10": { "All": 14.9669, "Hindi": null, "Bengali": null, "Hinglish": null, "English": null }
   },
   "claude": {
     "0.05": { "All": 0.0000, "Hindi": 0.0000, "Bengali": 0.0000, "Hinglish": 0.0000, "English": null },
