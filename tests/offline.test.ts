@@ -198,6 +198,13 @@ test("a Hindi or Bengali keyword must start a word and not run into a conjunct: 
   assert.deepEqual(ids("जलने पर टूथपेस्ट लगाओ"), ["burns-home-paste"]);
 });
 
+test("a short keyword stem does not match an everyday word that starts the same way: আম (mango) in আমার (my), রস (juice) in রসুন (garlic)", () => {
+  const words = (t: string) => scoreAll(t, evidence, aliases).flatMap((s) => s.matched);
+  for (const w of words("আমার পরিবার রসুন খায়, পাতলা ঝোল একবার পরীক্ষা করুন")) assert.ok(!["আম", "রস", "পরে", "পাতা", "একা"].includes(w), w);
+  for (const w of words("कमजोरी में कमरे में आराम करें")) assert.ok(!["कमी"].includes(w), w);
+  assert.ok(ids("আম খাওয়ার পরে ঠান্ডা পানীয় খেলে মৃত্যু হয়").includes("mango-cold-drink-death"));
+});
+
 test("batch 13: the methi skin entry needs methi and skin words, and the IBS entry needs an IBS word", () => {
   // A lemon glow claim stays with the lemon entry, and a methi sugar claim stays with the diabetes entry.
   assert.ok(!ids("Nimbu ka ras chehre par ragdo, skin gori aur glowing ho jaayegi").includes("methi-water-glowing-skin"));
