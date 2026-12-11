@@ -2,7 +2,8 @@
  {
   "lang": "Hindi",
   "kind": "plain",
-  "text": "रोज़ सुबह अदरक की चाय पीने से माइग्रेन हमेशा के लिए ठीक हो जाता है। आज़माकर देखिए।"
+  "text": "रोज़ सुबह अदरक की चाय पीने से माइग्रेन हमेशा के लिए ठीक हो जाता है। आज़माकर देखिए।",
+  "covered_since": "migraine-quick-cure"
  },
  {
   "lang": "Hindi",
@@ -22,7 +23,8 @@
  {
   "lang": "Hindi",
   "kind": "hard",
-  "text": "बाल झड़ने से रोकने के लिए प्याज़ का रस सिर पर लगाइए, हफ़्ते भर में नए बाल आ जाएंगे।"
+  "text": "बाल झड़ने से रोकने के लिए प्याज़ का रस सिर पर लगाइए, हफ़्ते भर में नए बाल आ जाएंगे।",
+  "covered_since": "hair-regrowth-remedy"
  },
  {
   "lang": "Hindi",
@@ -32,7 +34,8 @@
  {
   "lang": "Bengali",
   "kind": "plain",
-  "text": "প্রতিদিন সকালে আদা চা খেলে মাইগ্রেন চিরতরে সেরে যায়।"
+  "text": "প্রতিদিন সকালে আদা চা খেলে মাইগ্রেন চিরতরে সেরে যায়।",
+  "covered_since": "migraine-quick-cure"
  },
  {
   "lang": "Bengali",
@@ -52,7 +55,8 @@
  {
   "lang": "Bengali",
   "kind": "hard",
-  "text": "চুল পড়া কমাতে পেঁয়াজের রস মাথায় লাগান, এক সপ্তাহেই নতুন চুল গজাবে।"
+  "text": "চুল পড়া কমাতে পেঁয়াজের রস মাথায় লাগান, এক সপ্তাহেই নতুন চুল গজাবে।",
+  "covered_since": "hair-regrowth-remedy"
  },
  {
   "lang": "Bengali",
@@ -62,7 +66,8 @@
  {
   "lang": "Hinglish",
   "kind": "plain",
-  "text": "Roz subah adrak wali chai peene se migraine hamesha ke liye theek ho jata hai."
+  "text": "Roz subah adrak wali chai peene se migraine hamesha ke liye theek ho jata hai.",
+  "covered_since": "migraine-quick-cure"
  },
  {
   "lang": "Hinglish",
@@ -82,7 +87,8 @@
  {
   "lang": "Hinglish",
   "kind": "hard",
-  "text": "Baal jhadne se bachne ke liye pyaaz ka ras sar par lagao, ek hafte mein naye baal aayenge."
+  "text": "Baal jhadne se bachne ke liye pyaaz ka ras sar par lagao, ek hafte mein naye baal aayenge.",
+  "covered_since": "hair-regrowth-remedy"
  },
  {
   "lang": "Hinglish",

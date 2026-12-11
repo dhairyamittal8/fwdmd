@@ -125,8 +125,8 @@ Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cu
 small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
 and retrained in CI). Certified abstention uses it too: quick mode's confidence is its word support times the checker's
 probability that the forward pushes a myth, certified at the same 5% limit as the AI path. On held-out halves of the
-calibration forwards this keeps 72% of myth catches at 5%, against 44% for word support alone. On a fresh set of 20
-correct-advice forwards written after the model was frozen, quick mode flags 6 (14 with word support alone at 10%), and
+calibration forwards this keeps 76% of myth catches at 5%, against 51% for word support alone. On a fresh set of 20
+correct-advice forwards written after the model was frozen, quick mode flags 7 (14 with word support alone at 10%), and
 it still answers 14 of 20 fresh myths. When a flagged forward reads like correct advice, the reply names the
 myth and gives the fact instead of saying "this message is false". Details: [`eval/polarity/`](eval/polarity/) and
 [`eval/conformal/`](eval/conformal/).
