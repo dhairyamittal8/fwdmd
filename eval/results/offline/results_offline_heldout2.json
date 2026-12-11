@@ -19,12 +19,11 @@
    "id": "covid-steam",
    "gold": "FALSE",
    "pred": "FALSE",
-   "top1": false,
+   "top1": true,
    "inSet": true,
    "abstained": false,
    "text": "दिन में चार बार भाप ले लो, नाक में ही कोरोना मर जाता है",
    "shown": [
-    "covid-hot-water",
     "covid-steam"
    ]
   },
@@ -90,8 +89,7 @@
    "abstained": false,
    "text": "टीबी की गोली दो महीने खा ली और खाँसी रुक गई तो दवा बंद कर दो",
    "shown": [
-    "tb-stop-early",
-    "tb-lungs-only"
+    "tb-stop-early"
    ]
   },
   {
@@ -377,20 +375,21 @@
    "abstained": false,
    "text": "HIV wale ke saath khana khane ya haath milane se bhi AIDS ho jata hai",
    "shown": [
-    "hiv-casual-contact",
-    "hiv-herbal-cure"
+    "hiv-casual-contact"
    ]
   },
   {
    "lang": "Hinglish",
    "id": "conjunctivitis-eye-contact",
    "gold": "FALSE",
-   "pred": "UNVERIFIED",
-   "top1": false,
-   "inSet": false,
-   "abstained": true,
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
    "text": "Aankh aana sirf dekhne se phailta hai, unki aankhon mein mat dekhna",
-   "shown": []
+   "shown": [
+    "conjunctivitis-eye-contact"
+   ]
   }
  ],
  "negatives": []

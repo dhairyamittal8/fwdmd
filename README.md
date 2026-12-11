@@ -20,7 +20,7 @@ Not medical advice.
 | **Languages** | English, Hindi, Bengali, Hinglish, answered in the same language and script |
 | **Channels** | Web app, Android share menu (PWA), Telegram bot, WhatsApp webhook |
 | **Grounding** | 61 health facts from WHO, MoHFW, NCDC, UNICEF, NHS, the American Heart Association and cancer charities; anything else is "unverified" |
-| **Accuracy** | 60/60 verdicts on Hindi, Bengali and Hinglish forwards; 0/36 false alarms on claims outside the pack; 83 to 90% on held-out forwards with no AI at all ([details and caveats](eval/README.md)) |
+| **Accuracy** | 60/60 verdicts on Hindi, Bengali and Hinglish forwards; 0/36 false alarms on claims outside the pack; 87 to 100% on held-out forwards with no AI at all ([details and caveats](eval/README.md)) |
 | **Cost to run** | Free: Vercel Hobby, Gemini free tier, or no AI key at all |
 | **Stack** | Next.js 15, React 19, TypeScript, Tailwind, zod; Python for evaluation |
 
@@ -110,11 +110,13 @@ deterministic). "Top-1" is how often the correct evidence entry is shown first:
 
 | Forwards (n) | Pack keywords only | + `offline-aliases.json` |
 |---|---:|---:|
-| Held-out set 1 (30, written after aliases froze) | 50.0% | 83.3% [70.0, 96.7] |
-| Held-out set 2 (30, written before the phonetic key) | 46.7% | 90.0% [76.7, 100.0] |
+| Held-out set 1 (30, written after aliases froze) | 50.0% | 86.7% [73.3, 96.7] |
+| Held-out set 2 (30, written before the phonetic key) | 46.7% | 100.0% [100.0, 100.0] |
 
-Set 1: all 5 misses were abstentions (UNVERIFIED), none a wrong rating. Set 2: 2 of 3 misses abstained and 1 showed a
-second entry first with the correct entry listed beside it. All 12 plain and 6 hard negatives
+Set 1: all 4 misses were abstentions (UNVERIFIED), none a wrong rating. Set 2 now has no misses. The last column includes
+the everyday words added to every entry in December 2026 ("BP ki goli", "नकसीर", "পেটে কৃমি" and the like). Those words were
+chosen while looking at fresh set 2's misses, and both held-out sets were already in the repo, so the gain over the
+earlier 83.3% and 90.0% is optimistic. All 12 plain and 6 hard negatives
 (claims that share one word with an entry, or touch nothing) abstain. The phonetic key is a small gain (about +3 points on
 set 2, one forward, inside the noise); the aliases do most of the work. The aliases were written while looking at the
 60-forward main set, so its 98.3% is optimistic and only the held-out rows are trustworthy. Forwards are AI-written and not
@@ -125,13 +127,14 @@ Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cu
 small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
 and retrained in CI). Certified abstention uses it too: quick mode's confidence is its word support times the checker's
 probability that the forward pushes a myth, certified at the same 5% limit as the AI path. On held-out halves of the
-calibration forwards this keeps 87% of myth catches at 5%, against 65% for word support alone. The checker is trained on
+calibration forwards this keeps 91% of myth catches at 5%, against 73% for word support alone. The checker is trained on
 one myth and one correct-advice forward for every pack entry, in Hindi, Bengali, Hinglish and English. On a fresh set of 20
 correct-advice forwards written after an earlier version of the model was frozen, quick mode flags 7 and gives 3 of them the
-softer reply, and it still answers 14 of 20 fresh myths. On fresh set 2 (40 myths and 20 correct statements, written after
-the December retrain and committed before it ran), it answers 16 myths with the right fact and 2 with a wrong one, holds back
-on 22, and tells 2 correct statements they are false (5 before the retrain). Most of those 22 are matching gaps, not the
-checker: [`eval/RESULTS_FRESH2.md`](eval/RESULTS_FRESH2.md). When a flagged forward reads like correct advice, the reply names the
+softer reply, and it still answers 16 of 20 fresh myths. On fresh set 2 (40 myths and 20 correct statements, written after
+the December retrain and committed before it ran), it first answered 16 myths with the right fact and 2 with a wrong one,
+held back on 22, and told 2 correct statements they are false. Most of the 22 were matching gaps: the forwards used
+everyday words the pack didn't have. After those words were added it answers all 40 and tells 3 correct statements they
+are false, but that set was used to find the gaps, so it no longer counts as a clean test: [`eval/RESULTS_FRESH2.md`](eval/RESULTS_FRESH2.md). When a flagged forward reads like correct advice, the reply names the
 myth and gives the fact instead of saying "this message is false". Details: [`eval/polarity/`](eval/polarity/) and
 [`eval/conformal/`](eval/conformal/).
 

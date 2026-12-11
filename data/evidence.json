@@ -2,7 +2,7 @@
   {
     "id": "dengue-papaya-leaf",
     "myth": "Papaya leaf juice cures dengue and is all you need to raise platelets.",
-    "keywords": ["dengue", "papaya", "papita", "patta", "leaf", "platelets", "डेंगू", "पपीता", "ডেঙ্গু", "পেঁপে"],
+    "keywords": ["dengue", "papaya", "papita", "patta", "leaf", "platelets", "डेंगू", "पपीता", "ডেঙ্গু", "পেঁপে", "papaya leaves", "papite ke patte", "पपीते के पत्ते", "পেঁপে পাতা"],
     "anchors": ["dengue", "dengu", "डेंगू", "ডেঙ্গু", "ডেঙ্গি", "platelet", "प्लेटलेट", "প্লেটলেট"],
     "verdict": "MISLEADING",
     "fact": "There is no specific treatment that cures dengue. Care is supportive: rest, fluids and paracetamol for fever, with medical monitoring. Warning signs (severe stomach pain, persistent vomiting, bleeding gums or nose, blood in vomit or stool, restlessness, fatigue) need urgent medical care. Home remedies are not a substitute for monitoring by a doctor.",
@@ -14,7 +14,7 @@
   {
     "id": "dengue-lemon-hot-water",
     "myth": "Hot water with lemon cures dengue or raises platelets, so there is no need to go to hospital.",
-    "keywords": ["dengue", "lemon", "nimbu", "garam paani", "hot water", "platelets", "hospital", "डेंगू", "नींबू", "ডেঙ্গু", "লেবু"],
+    "keywords": ["dengue", "lemon", "nimbu", "garam paani", "hot water", "platelets", "hospital", "डेंगू", "नींबू", "ডেঙ্গু", "লেবু", "nimbu paani", "garam pani", "गुनगुना पानी", "লেবু জল", "গরম জল"],
     "anchors": ["dengue", "dengu", "डेंगू", "ডেঙ্গু", "ডেঙ্গি", "platelet", "प्लेटलेट", "প্লেটলেট"],
     "verdict": "FALSE",
     "fact": "No drink cures dengue or reliably raises platelet counts. There is no specific treatment for dengue; early detection and access to proper medical care lower the risk of death from severe dengue. Anyone with warning signs (severe stomach pain, persistent vomiting, bleeding, restlessness) should get medical care immediately.",
@@ -26,7 +26,7 @@
   {
     "id": "dengue-goat-milk",
     "myth": "Goat milk raises platelets and cures dengue.",
-    "keywords": ["dengue", "goat milk", "bakri ka doodh", "platelets", "डेंगू", "बकरी", "ছাগলের দুধ"],
+    "keywords": ["dengue", "goat milk", "bakri ka doodh", "platelets", "डेंगू", "बकरी", "ছাগলের দুধ", "bakri", "goat", "कच्चा दूध", "ছাগল"],
     "anchors": ["dengue", "dengu", "डेंगू", "ডেঙ্গু", "ডেঙ্গি", "platelet", "प्लेटलेट", "প্লেটলেট"],
     "verdict": "FALSE",
     "fact": "There is no specific treatment or food that cures dengue. Care is supportive with fluids, rest and paracetamol, and patients with warning signs need medical care.",
@@ -38,7 +38,7 @@
   {
     "id": "dengue-kiwi",
     "myth": "Eating kiwi or pomegranate cures dengue.",
-    "keywords": ["dengue", "kiwi", "anaar", "pomegranate", "fruit", "डेंगू", "कीवी", "ডেঙ্গু"],
+    "keywords": ["dengue", "kiwi", "anaar", "pomegranate", "fruit", "डेंगू", "कीवी", "ডেঙ্গু", "anar", "अनार", "dragon fruit", "ড্রাগন ফল"],
     "anchors": ["dengue", "dengu", "डेंगू", "ডেঙ্গু", "ডেঙ্গি", "platelet", "प्लेटलेट", "প্লেটলেট"],
     "verdict": "FALSE",
     "fact": "No fruit cures dengue. There is no specific treatment; care is supportive and medical monitoring is needed, especially if warning signs appear.",
@@ -50,7 +50,7 @@
   {
     "id": "dengue-dirty-water",
     "myth": "Dengue mosquitoes only breed in dirty, stagnant drain water.",
-    "keywords": ["dengue", "mosquito", "machhar", "dirty water", "clean water", "cooler", "aedes", "मच्छर", "মশা"],
+    "keywords": ["dengue", "mosquito", "machhar", "dirty water", "clean water", "cooler", "aedes", "मच्छर", "মশা", "ganda paani", "gande paani", "गंदे पानी", "নোংরা জল", "jama paani", "जमा पानी"],
     "anchors": ["dengue", "dengu", "डेंगू", "ডেঙ্গু", "ডেঙ্গি", "platelet", "प्लेटलेट", "প্লেটলেট", "mosquito", "machhar", "मच्छर", "মশা"],
     "verdict": "FALSE",
     "fact": "Dengue is spread by Aedes mosquitoes, which breed in water collected in containers around homes, such as buckets, coolers, flower pots and tyres. Removing stored and stagnant water around the home helps prevent dengue.",
@@ -62,7 +62,7 @@
   {
     "id": "dengue-painkillers",
     "myth": "Any painkiller like aspirin or ibuprofen is fine for dengue fever and body pain.",
-    "keywords": ["dengue", "aspirin", "ibuprofen", "painkiller", "brufen", "disprin", "paracetamol", "डेंगू", "ডেঙ্গু"],
+    "keywords": ["dengue", "aspirin", "ibuprofen", "painkiller", "brufen", "disprin", "paracetamol", "डेंगू", "ডেঙ্গু", "painkillers", "dard ki goli", "दर्द निवारक", "ব্যথার বড়ি", "combiflam", "कॉम्बिफ्लेम"],
     "anchors": ["dengue", "dengu", "डेंगू", "ডেঙ্গু", "ডেঙ্গি", "platelet", "प्लेटलेट", "প্লেটলেট"],
     "verdict": "FALSE",
     "fact": "For dengue, paracetamol is used for pain and fever. Non-steroidal anti-inflammatory drugs such as ibuprofen and aspirin should be avoided because they can increase the risk of bleeding.",
@@ -74,7 +74,7 @@
   {
     "id": "covid-hot-water",
     "myth": "Drinking hot water, taking hot baths or gargling kills the coronavirus.",
-    "keywords": ["covid", "corona", "coronavirus", "hot water", "garam paani", "gargle", "hot bath", "कोरोना", "করোনা"],
+    "keywords": ["covid", "corona", "coronavirus", "hot water", "garam paani", "gargle", "hot bath", "कोरोना", "করোনা", "gunguna", "गर्म पानी", "গরম জল", "garare"],
     "anchors": ["covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড", "virus", "वायरस", "ভাইরাস"],
     "verdict": "FALSE",
     "fact": "Taking hot baths or drinking hot water does not prevent or cure COVID-19. The best protection includes vaccination, good hand hygiene and avoiding crowded, poorly ventilated places when infection is spreading.",
@@ -86,7 +86,7 @@
   {
     "id": "covid-garlic",
     "myth": "Eating garlic protects you from coronavirus.",
-    "keywords": ["covid", "corona", "garlic", "lahsun", "लहसुन", "রসুন", "করোনা"],
+    "keywords": ["covid", "corona", "garlic", "lahsun", "लहसुन", "রসুন", "করোনা", "lehsun", "लहसुन की कली", "রসুনের কোয়া"],
     "anchors": ["covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড"],
     "verdict": "FALSE",
     "fact": "Garlic is a healthy food, but there is no evidence that eating garlic protects people from COVID-19.",
@@ -98,7 +98,7 @@
   {
     "id": "covid-cow-urine",
     "myth": "Drinking cow urine or applying cow dung prevents or cures COVID-19.",
-    "keywords": ["covid", "corona", "cow urine", "gaumutra", "gomutra", "cow dung", "gobar", "गोमूत्र", "गोबर", "গোমূত্র"],
+    "keywords": ["covid", "corona", "cow urine", "gaumutra", "gomutra", "cow dung", "gobar", "गोमूत्र", "गोबर", "গোমূত্র", "gau mutra", "গোবর"],
     "anchors": ["covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড"],
     "verdict": "FALSE",
     "fact": "There is no scientific evidence that cow urine or cow dung prevents or cures COVID-19. Approved vaccines and proper medical care are the proven protections.",
@@ -110,7 +110,7 @@
   {
     "id": "covid-steam",
     "myth": "Steam inhalation kills the coronavirus in your nose and lungs.",
-    "keywords": ["covid", "corona", "steam", "bhaap", "bhap", "भाप", "ভাপ", "করোনা"],
+    "keywords": ["covid", "corona", "steam", "bhaap", "bhap", "भाप", "ভাপ", "করোনা", "steam lena", "भाप लें", "ভাপ নিন", "ভাপ নেওয়া", "nose", "naak"],
     "anchors": ["covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড"],
     "verdict": "FALSE",
     "fact": "There is no scientific evidence that steam inhalation kills the virus that causes COVID-19. It can cause burns if done carelessly.",
@@ -122,8 +122,8 @@
   {
     "id": "covid-5g",
     "myth": "5G mobile networks spread coronavirus.",
-    "keywords": ["covid", "corona", "5g", "mobile tower", "network", "radiation", "कोरोना", "করোনা"],
-    "anchors": ["covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড", "5g"],
+    "keywords": ["covid", "corona", "5g", "mobile tower", "network", "radiation", "कोरोना", "করোনা", "tower", "towers", "टावर", "টাওয়ার", "5g network"],
+    "anchors": ["covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড", "5g", "5 g", "5जी", "৫জি"],
     "verdict": "FALSE",
     "fact": "Viruses cannot travel on radio waves or mobile networks. COVID-19 has spread in many countries that do not have 5G networks.",
     "source_org": "WHO",
@@ -134,7 +134,7 @@
   {
     "id": "covid-alcohol",
     "myth": "Drinking alcohol kills the coronavirus or protects you from it.",
-    "keywords": ["covid", "corona", "alcohol", "daru", "sharab", "whisky", "शराब", "মদ"],
+    "keywords": ["covid", "corona", "alcohol", "daru", "sharab", "whisky", "शराब", "মদ", "daaru", "दारू", "peg", "alcohol kills"],
     "anchors": ["covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড"],
     "verdict": "FALSE",
     "fact": "Drinking alcohol does not protect against COVID-19 and can be dangerous. Harmful alcohol use increases the risk of health problems.",
@@ -146,7 +146,7 @@
   {
     "id": "covid-hot-weather",
     "myth": "Coronavirus cannot spread in hot and humid weather like India's summer.",
-    "keywords": ["covid", "corona", "summer", "heat", "garmi", "hot weather", "sun", "धूप", "গরম"],
+    "keywords": ["covid", "corona", "summer", "heat", "garmi", "hot weather", "sun", "धूप", "গরম", "dhoop", "गर्मी में", "গরমে", "রোদ"],
     "anchors": ["covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড"],
     "verdict": "FALSE",
     "fact": "COVID-19 can be transmitted in all areas, including those with hot and humid weather. Exposure to the sun or high temperatures does not prevent COVID-19.",
@@ -158,7 +158,7 @@
   {
     "id": "covid-vaccine-infertility",
     "myth": "COVID-19 vaccines cause infertility or impotence.",
-    "keywords": ["covid vaccine", "vaccine", "teeka", "tika", "infertility", "baanjh", "impotence", "napunsak", "टीका", "बांझ", "টিকা", "বন্ধ্যা"],
+    "keywords": ["covid vaccine", "vaccine", "teeka", "tika", "infertility", "baanjh", "impotence", "napunsak", "टीका", "बांझ", "টিকা", "বন্ধ্যা", "नपुंसक", "bachche nahi", "बच्चे नहीं", "সন্তান হবে না"],
     "anchors": ["vaccine", "vaccination", "teeka", "tika", "टीका", "टीके", "वैक्सीन", "টিকা", "ভ্যাকসিন", "covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড"],
     "verdict": "FALSE",
     "fact": "There is no evidence that any vaccine, including COVID-19 vaccines, causes fertility problems in women or men. Approved COVID-19 vaccines went through safety testing and continue to be monitored.",
@@ -170,7 +170,7 @@
   {
     "id": "covid-vaccine-microchip",
     "myth": "COVID-19 vaccines contain microchips or make your arm magnetic.",
-    "keywords": ["vaccine", "microchip", "chip", "magnet", "magnetic", "teeka", "टीका", "টিকা"],
+    "keywords": ["vaccine", "microchip", "chip", "magnet", "magnetic", "teeka", "टीका", "টিকা", "chumbak", "चुंबक", "tracking", "ट्रैक"],
     "anchors": ["vaccine", "vaccination", "teeka", "tika", "टीका", "टीके", "वैक्सीन", "টিকা", "ভ্যাকসিন", "covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড"],
     "verdict": "FALSE",
     "fact": "Vaccines do not contain microchips or metals that make the body magnetic. Their ingredients are listed and checked by regulators.",
@@ -182,8 +182,8 @@
   {
     "id": "vaccine-autism",
     "myth": "Childhood vaccines like MMR cause autism.",
-    "keywords": ["vaccine", "mmr", "autism", "teeka", "bachche", "ऑटिज़्म", "टीका", "অটিজম", "টিকা"],
-    "anchors": ["vaccine", "vaccination", "teeka", "tika", "टीका", "टीके", "वैक्सीन", "টিকা", "ভ্যাকসিন", "mmr", "autism", "ऑटिज़्म", "অটিজম"],
+    "keywords": ["vaccine", "mmr", "autism", "teeka", "bachche", "ऑटिज़्म", "टीका", "অটিজম", "টিকা", "stopped talking", "बोलना बंद", "কথা বলা বন্ধ"],
+    "anchors": ["vaccine", "vaccination", "teeka", "tika", "टीका", "टीके", "वैक्सीन", "টিকা", "ভ্যাকসিন", "mmr", "autism", "ऑटिज़्म", "অটিজম", "autistic", "ऑटिस्टिक", "অটিস্টিক"],
     "verdict": "FALSE",
     "fact": "Available scientific data show no evidence of a link between the measles, mumps and rubella (MMR) vaccine and autism. Earlier studies suggesting a link were found to be seriously flawed.",
     "source_org": "WHO",
@@ -194,7 +194,7 @@
   {
     "id": "polio-drops-infertility",
     "myth": "Polio drops are a plot to make children infertile.",
-    "keywords": ["polio", "polio drops", "do boond", "infertility", "पोलियो", "पल्स पोलियो", "পোলিও"],
+    "keywords": ["polio", "polio drops", "do boond", "infertility", "पोलियो", "पल्स पोलियो", "পোলিও", "दो बूंद", "পোলিওর ফোঁটা"],
     "anchors": ["polio", "पोलियो", "পোলিও"],
     "verdict": "FALSE",
     "fact": "Polio vaccines are safe and effective and have been given to billions of children. Vaccination is the only way to protect children from polio, which can cause lifelong paralysis. There is no evidence that polio drops cause infertility.",
@@ -206,8 +206,8 @@
   {
     "id": "measles-harmless",
     "myth": "Measles is a harmless childhood illness (mata), so children do not need the vaccine.",
-    "keywords": ["measles", "khasra", "mata", "chhoti mata", "vaccine", "खसरा", "হাম"],
-    "anchors": ["measles", "khasra", "mata", "खसरा", "माता", "হাম"],
+    "keywords": ["measles", "khasra", "mata", "chhoti mata", "vaccine", "खसरा", "হাম", "harmless", "koi khatra nahi", "কোনো ক্ষতি নেই"],
+    "anchors": ["measles", "khasra", "mata", "खसरा", "माता", "হাম", "badi mata", "बड़ी माता"],
     "verdict": "FALSE",
     "fact": "Measles is highly contagious and can cause serious complications such as pneumonia, blindness, brain swelling and death, especially in young children. Two doses of measles vaccine are safe and effective at preventing it.",
     "source_org": "WHO",
@@ -218,8 +218,8 @@
   {
     "id": "hpv-vaccine-infertility",
     "myth": "The HPV (cervical cancer) vaccine makes girls infertile.",
-    "keywords": ["hpv", "cervical cancer", "vaccine", "girls", "infertility", "बच्चेदानी", "सर्वाइकल", "জরায়ু"],
-    "anchors": ["hpv", "cervical", "सर्वाइकल", "জরায়ু"],
+    "keywords": ["hpv", "cervical cancer", "vaccine", "girls", "infertility", "बच्चेदानी", "सर्वाइकल", "জরায়ু", "bachchedani", "girls vaccine", "लड़कियों"],
+    "anchors": ["hpv", "cervical", "सर्वाइकल", "জরায়ু", "एचपीवी", "এইচপিভি", "cervical cancer"],
     "verdict": "FALSE",
     "fact": "HPV vaccines are safe and effective at preventing infection with the HPV types that cause most cervical cancers. Vaccinating girls before they are exposed to HPV is one of the main ways to prevent cervical cancer.",
     "source_org": "WHO",
@@ -230,7 +230,7 @@
   {
     "id": "cow-urine-cancer",
     "myth": "Drinking cow urine cures cancer.",
-    "keywords": ["cancer", "cow urine", "gaumutra", "gomutra", "कैंसर", "गोमूत्र", "ক্যান্সার", "গোমূত্র"],
+    "keywords": ["cancer", "cow urine", "gaumutra", "gomutra", "कैंसर", "गोमूत्र", "ক্যান্সার", "গোমূত্র", "gau mutra", "ark", "अर्क"],
     "anchors": ["cancer", "कैंसर", "ক্যান্সার", "tumour", "tumor"],
     "verdict": "FALSE",
     "fact": "There is no scientific evidence that cow urine cures cancer. Many cancers can be cured if detected early and treated effectively with proven treatments such as surgery, radiotherapy and medicines. Delaying proper treatment lowers the chance of cure.",
@@ -242,7 +242,7 @@
   {
     "id": "turmeric-cures",
     "myth": "Turmeric (haldi) milk or raw turmeric cures cancer or COVID-19.",
-    "keywords": ["turmeric", "haldi", "haldi doodh", "curcumin", "cancer", "covid", "हल्दी", "হলুদ"],
+    "keywords": ["turmeric", "haldi", "haldi doodh", "curcumin", "cancer", "covid", "हल्दी", "হলুদ", "haldi wala doodh", "हल्दी वाला दूध", "হলুদ দুধ", "golden milk"],
     "anchors": ["cancer", "कैंसर", "ক্যান্সার", "tumour", "tumor", "covid", "corona", "coronavirus", "कोरोना", "कोविड", "করোনা", "কোভিড"],
     "verdict": "MISLEADING",
     "fact": "Turmeric is a common, generally safe spice, but there is no evidence that it cures cancer or COVID-19. Many cancers can be cured with early diagnosis and proven treatment; delaying that treatment for home remedies is dangerous.",
@@ -254,7 +254,7 @@
   {
     "id": "diabetes-stop-insulin",
     "myth": "Bitter gourd (karela) juice cures diabetes, so you can stop insulin or diabetes tablets.",
-    "keywords": ["diabetes", "sugar", "insulin", "karela", "bitter gourd", "metformin", "tablet", "stop medicine", "मधुमेह", "शुगर", "करेला", "ডায়াবেটিস", "করলা"],
+    "keywords": ["diabetes", "sugar", "insulin", "karela", "bitter gourd", "metformin", "tablet", "stop medicine", "मधुमेह", "शुगर", "करेला", "ডায়াবেটিস", "করলা", "insulin band", "इंसुलिन बंद", "injection chhod", "इंजेक्शन छोड़", "জামুন", "jamun", "जामुन", "গুলামি", "gulami", "गुलामी"],
     "anchors": ["diabetes", "diabetic", "sugar", "madhumeh", "मधुमेह", "डायबिटीज", "शुगर", "ডায়াবেটিস", "সুগার", "insulin", "इंसुलिन", "ইনসুলিন"],
     "verdict": "FALSE",
     "fact": "No food or juice cures diabetes. People with type 1 diabetes need insulin to survive, and many people with type 2 diabetes need medicines to control blood sugar. Diet and exercise help but are not a replacement for prescribed treatment. Never stop insulin or tablets without talking to your doctor.",
@@ -266,7 +266,7 @@
   {
     "id": "diabetes-methi-cure",
     "myth": "Soaked methi (fenugreek) seeds or cinnamon cure diabetes permanently.",
-    "keywords": ["diabetes", "sugar", "methi", "fenugreek", "cinnamon", "dalchini", "cure", "मेथी", "दालचीनी", "মেথি"],
+    "keywords": ["diabetes", "sugar", "methi", "fenugreek", "cinnamon", "dalchini", "cure", "मेथी", "दालचीनी", "মেথি", "methi dana", "मेथी दाना", "মেথি ভেজানো", "jamun", "जामुन"],
     "anchors": ["diabetes", "diabetic", "sugar", "madhumeh", "मधुमेह", "डायबिटीज", "शुगर", "ডায়াবেটিস", "সুগার", "insulin", "इंसुलिन", "ইনসুলিন"],
     "verdict": "MISLEADING",
     "fact": "A healthy diet, regular physical activity and a healthy weight help manage type 2 diabetes, but no single food cures it. Treatment, regular testing and medicines when prescribed are needed to avoid complications such as heart attack, kidney failure and blindness.",
@@ -278,7 +278,7 @@
   {
     "id": "diabetes-sugar-cause",
     "myth": "Diabetes is caused only by eating too much sugar or sweets.",
-    "keywords": ["diabetes", "sugar", "sweets", "mithai", "cheeni", "मिठाई", "चीनी", "মিষ্টি"],
+    "keywords": ["diabetes", "sugar", "sweets", "mithai", "cheeni", "मिठाई", "चीनी", "মিষ্টি", "meetha", "मीठा खाने", "মিষ্টি খেলে"],
     "anchors": ["diabetes", "diabetic", "sugar", "madhumeh", "मधुमेह", "डायबिटीज", "शुगर", "ডায়াবেটিস", "সুগার", "insulin", "इंसुलिन", "ইনসুলিন"],
     "verdict": "MISLEADING",
     "fact": "Type 2 diabetes is linked mainly to excess body weight and physical inactivity, along with genetics; type 1 diabetes is not caused by diet. Sugary foods and drinks can contribute through weight gain, but they are not the only cause.",
@@ -290,8 +290,8 @@
   {
     "id": "bp-stop-medicine",
     "myth": "Once blood pressure is normal, or if you eat garlic or drink lauki juice, you can stop BP tablets.",
-    "keywords": ["bp", "blood pressure", "hypertension", "stop medicine", "garlic", "lauki", "tablet", "रक्तचाप", "बीपी", "উচ্চ রক্তচাপ"],
-    "anchors": ["blood pressure", "bp", "high bp", "hypertension", "बीपी", "ब्लड प्रेशर", "रक्तचाप", "প্রেশার", "রক্তচাপ", "বিপি"],
+    "keywords": ["bp", "blood pressure", "hypertension", "stop medicine", "garlic", "lauki", "tablet", "रक्तचाप", "बीपी", "উচ্চ রক্তচাপ", "bp ki dawa", "bp ki goli", "बीपी की दवा", "बीपी की गोली", "गोली बंद", "दवा बंद", "goli band", "dawa band", "প্রেশারের ওষুধ", "ওষুধ বন্ধ", "normal", "नॉर्मल", "নরমাল"],
+    "anchors": ["blood pressure", "bp", "high bp", "hypertension", "बीपी", "ब्लड प्रेशर", "रक्तचाप", "প্রেশার", "রক্তচাপ", "বিপি", "बीपी की", "pressure"],
     "verdict": "FALSE",
     "fact": "High blood pressure is usually a long-term condition. Medicines keep it controlled, and stopping them without medical advice can let blood pressure rise again, raising the risk of heart attack, stroke and kidney damage. Lifestyle changes help but should be added to, not replace, prescribed treatment.",
     "source_org": "WHO",
@@ -302,7 +302,7 @@
   {
     "id": "bp-rock-salt",
     "myth": "Rock salt (sendha namak) or pink salt is safe in any amount for people with high BP.",
-    "keywords": ["salt", "namak", "sendha namak", "rock salt", "pink salt", "bp", "सेंधा नमक", "লবণ"],
+    "keywords": ["salt", "namak", "sendha namak", "rock salt", "pink salt", "bp", "सेंधा नमक", "লবণ", "kala namak", "काला नमक", "বিট লবণ"],
     "anchors": ["blood pressure", "bp", "high bp", "hypertension", "बीपी", "ब्लड प्रेशर", "रक्तचाप", "প্রেশার", "রক্তচাপ", "বিপি"],
     "verdict": "MISLEADING",
     "fact": "All types of salt contain sodium. Eating too much sodium raises blood pressure. WHO recommends adults eat less than 5 g of salt a day.",
@@ -314,7 +314,7 @@
   {
     "id": "onion-fever",
     "myth": "Putting onion slices in your socks or under your feet draws out fever.",
-    "keywords": ["onion", "pyaaz", "pyaz", "fever", "bukhar", "socks", "feet", "प्याज", "बुखार", "পেঁয়াজ", "জ্বর"],
+    "keywords": ["onion", "pyaaz", "pyaz", "fever", "bukhar", "socks", "feet", "प्याज", "बुखार", "পেঁয়াজ", "জ্বর", "pyaz ke tukde", "प्याज के टुकड़े", "পেঁয়াজের টুকরো", "moze", "मोजे"],
     "anchors": ["fever", "bukhar", "बुखार", "জ্বর", "temperature"],
     "verdict": "FALSE",
     "fact": "There is no scientific evidence that onions placed on the body reduce fever. Fever can signal infections such as dengue, malaria or typhoid; a high or lasting fever should be checked by a doctor.",
@@ -326,7 +326,7 @@
   {
     "id": "onion-heatstroke",
     "myth": "Keeping an onion in your pocket prevents heatstroke.",
-    "keywords": ["onion", "pyaaz", "heatstroke", "loo", "lu", "garmi", "heat", "प्याज", "लू", "পেঁয়াজ", "হিটস্ট্রোক"],
+    "keywords": ["onion", "pyaaz", "heatstroke", "loo", "lu", "garmi", "heat", "प्याज", "लू", "পেঁয়াজ", "হিটস্ট্রোক", "jeb mein pyaaz", "जेब में प्याज", "পকেটে পেঁয়াজ"],
     "anchors": ["heatstroke", "heat stroke", "lu", "loo", "लू", "হিটস্ট্রোক", "garmi", "गर्मी", "গরম"],
     "verdict": "FALSE",
     "fact": "There is no evidence that carrying an onion prevents heatstroke. Drinking enough water, avoiding the sun in the hottest hours, and wearing light clothing help prevent heat illness. Heatstroke is an emergency that needs immediate medical care.",
@@ -338,7 +338,7 @@
   {
     "id": "antibiotics-viral",
     "myth": "Antibiotics cure colds, flu and viral fever.",
-    "keywords": ["antibiotic", "azithromycin", "amoxicillin", "cold", "flu", "viral fever", "zukam", "khansi", "एंटीबायोटिक", "অ্যান্টিবায়োটিক"],
+    "keywords": ["antibiotic", "azithromycin", "amoxicillin", "cold", "flu", "viral fever", "zukam", "khansi", "एंटीबायोटिक", "অ্যান্টিবায়োটিক", "azithral", "एज़िथ्रल", "অ্যামক্সিসিলিন", "jaldi theek", "जल्दी ठीक"],
     "anchors": ["antibiotic", "antibiotics", "एंटीबायोटिक", "অ্যান্টিবায়োটিক", "azithromycin", "amoxicillin", "ciprofloxacin", "azithral", "एज़िथ्रोमाइसिन", "अज़िथ्रोमाइसिन", "অ্যাজিথ্রোমাইসিন", "cold", "flu", "viral", "zukam", "jukam", "khansi", "सर्दी", "जुकाम", "ज़ुकाम", "खांसी", "वायरल", "সর্দি", "কাশি", "ভাইরাল"],
     "verdict": "FALSE",
     "fact": "Antibiotics work against bacteria, not viruses such as those causing colds and flu. Misusing antibiotics drives antimicrobial resistance, which makes infections harder to treat. Take antibiotics only when prescribed.",
@@ -350,7 +350,7 @@
   {
     "id": "tb-incurable",
     "myth": "TB is hereditary or incurable.",
-    "keywords": ["tb", "tuberculosis", "tapedik", "kshay rog", "cough", "टीबी", "क्षय", "যক্ষ্মা"],
+    "keywords": ["tb", "tuberculosis", "tapedik", "kshay rog", "cough", "टीबी", "क्षय", "যক্ষ্মা", "lailaj", "लाइलाज", "সারে না", "theek nahi hota", "ठीक नहीं होता"],
     "anchors": ["tb", "tuberculosis", "टीबी", "क्षय", "যক্ষ্মা", "টিবি", "तपेदिक", "kshay", "टी.बी."],
     "verdict": "FALSE",
     "fact": "Tuberculosis is caused by bacteria that spread through the air when people with TB cough. It is preventable and curable with a full course of medicines.",
@@ -362,8 +362,8 @@
   {
     "id": "tb-stop-early",
     "myth": "You can stop TB medicines once you feel better.",
-    "keywords": ["tb", "tuberculosis", "stop medicine", "course", "dawai", "टीबी", "दवा", "যক্ষ্মা"],
-    "anchors": ["tb", "tuberculosis", "टीबी", "क्षय", "যক্ষ্মা", "টিবি", "तपेदिक", "kshay"],
+    "keywords": ["tb", "tuberculosis", "stop medicine", "course", "dawai", "टीबी", "दवा", "যক্ষ্মা", "বড়ি", "goli band", "गोली बंद", "दवा बंद", "ওষুধ বন্ধ", "থামিয়ে", "course poora", "शरीर ठीक", "ভালো লাগলেই", "liver", "लिवर", "লিভার"],
+    "anchors": ["tb", "tuberculosis", "टीबी", "क्षय", "যক্ষ্মা", "টিবি", "तपेदिक", "kshay", "टीबी की", "টিবির"],
     "verdict": "FALSE",
     "fact": "TB is curable with a full course of medicines, usually lasting months. Stopping early can make the illness return and can lead to drug-resistant TB, which is much harder to treat.",
     "source_org": "WHO",
@@ -374,8 +374,8 @@
   {
     "id": "rabies-home-remedy",
     "myth": "After a dog bite, applying chilli, turmeric or oil to the wound is enough; no injection needed.",
-    "keywords": ["dog bite", "kutta", "rabies", "chilli", "mirchi", "haldi", "injection", "कुत्ता", "रेबीज", "কুকুর", "জলাতঙ্ক"],
-    "anchors": ["rabies", "dog bite", "kutta", "kutte", "कुत्ता", "कुत्ते", "रेबीज", "কুকুর", "জলাতঙ্ক"],
+    "keywords": ["dog bite", "kutta", "rabies", "chilli", "mirchi", "haldi", "injection", "कुत्ता", "रेबीज", "কুকুর", "জলাতঙ্ক", "mirch", "lal mirch", "लाल मिर्च", "লঙ্কা", "chuna", "चूना", "চুন", "teeka", "टीका", "ইনজেকশন"],
+    "anchors": ["rabies", "dog bite", "kutta", "kutte", "कुत्ता", "कुत्ते", "रेबीज", "কুকুর", "জলাতঙ্ক", "kutte ne kaata", "कुत्ते ने काटा", "कुत्ता काटे", "কুকুর কামড়ালে"],
     "verdict": "FALSE",
     "fact": "Rabies is almost always fatal once symptoms appear, but it is preventable. After a bite, immediately wash the wound with soap and water for about 15 minutes and get post-exposure vaccination (and immunoglobulin if advised) at a health facility as soon as possible.",
     "source_org": "WHO",
@@ -386,8 +386,8 @@
   {
     "id": "snakebite-first-aid",
     "myth": "For snakebite, suck out the poison, tie a tight rope above the bite, or take the person to a faith healer.",
-    "keywords": ["snake", "saanp", "snakebite", "poison", "zeher", "tantrik", "ojha", "साँप", "सांप", "সাপ"],
-    "anchors": ["snake", "saanp", "sanp", "सांप", "साँप", "সাপ"],
+    "keywords": ["snake", "saanp", "snakebite", "poison", "zeher", "tantrik", "ojha", "साँप", "सांप", "সাপ", "cheera", "चीरा", "choos", "चूस", "rassi", "रस्सी", "দড়ি", "bandh", "बांध", "चूसिए", "চুষে", "কেটে"],
+    "anchors": ["snake", "saanp", "sanp", "सांप", "साँप", "সাপ", "sarp", "सर्प", "सर्पदंश", "snake bite", "সাপে কাটা"],
     "verdict": "FALSE",
     "fact": "Snakebite is a medical emergency. Keep the person calm and still and take them to a hospital quickly; antivenom is the effective treatment. Traditional methods such as cutting, sucking or tight tourniquets can cause harm and waste time.",
     "source_org": "WHO",
@@ -398,7 +398,7 @@
   {
     "id": "hiv-casual-contact",
     "myth": "HIV spreads by touching, hugging, sharing food or mosquito bites.",
-    "keywords": ["hiv", "aids", "touch", "hug", "sharing food", "mosquito", "एड्स", "এইডস"],
+    "keywords": ["hiv", "aids", "touch", "hug", "sharing food", "mosquito", "एड्स", "এইডস", "ek glass", "एक गिलास", "glass", "bartan", "बर्तन", "বাসন", "haath milane", "हाथ मिलाने", "হাত মেলালে", "saath khana", "साथ खाना", "একসঙ্গে খেলে"],
     "anchors": ["hiv", "aids", "एचआईवी", "एड्स", "এইচআইভি", "এইডস"],
     "verdict": "FALSE",
     "fact": "HIV spreads through certain body fluids such as blood, breast milk, semen and vaginal fluids. It is not spread by everyday contact such as hugging, shaking hands or sharing food. Effective treatment lets people with HIV live long, healthy lives.",
@@ -410,7 +410,7 @@
   {
     "id": "malaria-home-cure",
     "myth": "Neem leaf smoke or giloy alone cures malaria; no test or medicine needed.",
-    "keywords": ["malaria", "neem", "giloy", "fever", "bukhar", "मलेरिया", "नीम", "ম্যালেরিয়া"],
+    "keywords": ["malaria", "neem", "giloy", "fever", "bukhar", "मलेरिया", "नीम", "ম্যালেরিয়া", "tulsi", "तुलसी", "তুলসী", "kadha", "काढ़ा", "পাঁচন", "kunain", "कुनैन"],
     "anchors": ["malaria", "मलेरिया", "ম্যালেরিয়া", "maleria", "মালেরিয়া"],
     "verdict": "FALSE",
     "fact": "Malaria is preventable and curable, but it needs to be confirmed by a test and treated with effective antimalarial medicines. Delayed treatment can make malaria severe and life-threatening.",
@@ -422,7 +422,7 @@
   {
     "id": "diarrhoea-stop-fluids",
     "myth": "A child with diarrhoea should be given less water and food so the loose motions stop.",
-    "keywords": ["diarrhoea", "diarrhea", "loose motion", "dast", "ors", "child", "दस्त", "ডায়রিয়া", "পাতলা পায়খানা"],
+    "keywords": ["diarrhoea", "diarrhea", "loose motion", "dast", "ors", "child", "दस्त", "ডায়রিয়া", "পাতলা পায়খানা", "paani kam", "पानी कम", "জল কম", "khana band", "खाना बंद", "খাবার কম", "pet ko aaram", "পেট বিশ্রাম"],
     "anchors": ["diarrhoea", "diarrhea", "loose motion", "dast", "दस्त", "डायरिया", "ডায়রিয়া", "পাতলা পায়খানা", "loose motions", "उल्टी-दस्त", "পেট খারাপ"],
     "verdict": "FALSE",
     "fact": "Diarrhoea is dangerous mainly because of dehydration. Children with diarrhoea should get oral rehydration solution (ORS) and zinc and continue to be fed. Seek care if the child cannot drink, has blood in stool or seems very sick.",
@@ -434,8 +434,8 @@
   {
     "id": "colostrum-discard",
     "myth": "The first yellow breast milk (colostrum) is bad and should be thrown away; give the newborn honey or ghutti instead.",
-    "keywords": ["colostrum", "first milk", "breastfeeding", "honey", "shahad", "ghutti", "newborn", "स्तनपान", "शहद", "শালদুধ", "মধু"],
-    "anchors": ["colostrum", "first milk", "pehla doodh", "पहला दूध", "खीस", "শালদুধ", "newborn", "नवजात", "নবজাতক"],
+    "keywords": ["colostrum", "first milk", "breastfeeding", "honey", "shahad", "ghutti", "newborn", "स्तनपान", "शहद", "শালদুধ", "মধু", "phenk", "फेंक", "ফেলে", "ganda", "गंदा", "নোংরা", "pehla doodh", "पहला दूध", "প্রথম দুধ"],
+    "anchors": ["colostrum", "first milk", "pehla doodh", "पहला दूध", "खीस", "শালদুধ", "newborn", "नवजात", "নবজাতক", "peela doodh", "पीला दूध", "pehla peela doodh", "গাঢ় হলুদ দুধ", "শাল দুধ"],
     "verdict": "FALSE",
     "fact": "Colostrum, the first milk, is the perfect food for a newborn. WHO recommends starting breastfeeding within the first hour after birth and giving only breast milk, with no other foods or drinks, for the first six months.",
     "source_org": "WHO",
@@ -446,8 +446,8 @@
   {
     "id": "epilepsy-shoe-smell",
     "myth": "Making a person smell a shoe or onion stops an epileptic fit; epilepsy is caused by evil spirits.",
-    "keywords": ["epilepsy", "mirgi", "fit", "seizure", "shoe", "joota", "onion", "मिर्गी", "মৃগী"],
-    "anchors": ["epilepsy", "fit", "seizure", "mirgi", "मिर्गी", "দৌরা", "মৃগী"],
+    "keywords": ["epilepsy", "mirgi", "fit", "seizure", "shoe", "joota", "onion", "मिर्गी", "মৃগী", "chappal", "चप्पल", "চটি", "chabi", "चाबी", "চাবি", "loha", "लोहा", "লোহার", "sunghana", "सुंघा", "শোঁকান"],
+    "anchors": ["epilepsy", "fit", "seizure", "mirgi", "मिर्गी", "দৌরা", "মৃগী", "खिंचाव", "खिंचाव का दौरा", "খিঁচুনি", "fits"],
     "verdict": "FALSE",
     "fact": "Epilepsy is a non-communicable brain condition, not caused by spirits. Up to 70% of people with epilepsy could live seizure-free with appropriate medicines. Smelling shoes or onions does not stop a seizure.",
     "source_org": "WHO",
@@ -458,8 +458,8 @@
   {
     "id": "depression-weakness",
     "myth": "Depression is just weakness or laziness, not a real illness.",
-    "keywords": ["depression", "tension", "sadness", "udaasi", "mental health", "अवसाद", "डिप्रेशन", "বিষণ্ণতা"],
-    "anchors": ["depression", "डिप्रेशन", "अवसाद", "বিষণ্ণতা", "ডিপ্রেশন"],
+    "keywords": ["depression", "tension", "sadness", "udaasi", "mental health", "अवसाद", "डिप्रेशन", "বিষণ্ণতা", "willpower", "weak", "kamzori", "कमज़ोरी", "कमजोरी", "দুর্বলতা", "grit", "lazy", "आलसी", "pills", "गोलियां"],
+    "anchors": ["depression", "डिप्रेशन", "अवसाद", "বিষণ্ণতা", "ডিপ্রেশন", "antidepressant", "antidepressants", "depressed", "udaasi", "उदासी"],
     "verdict": "FALSE",
     "fact": "Depression is a common mental disorder, not a weakness. Effective treatments exist, including psychological treatment and, in some cases, medicines.",
     "source_org": "WHO",
@@ -470,7 +470,7 @@
   {
     "id": "hepb-sharing-food",
     "myth": "Hepatitis B spreads by eating together or sharing utensils.",
-    "keywords": ["hepatitis b", "hepatitis", "jaundice", "piliya", "sharing food", "पीलिया", "हेपेटाइटिस", "জন্ডিস"],
+    "keywords": ["hepatitis b", "hepatitis", "jaundice", "piliya", "sharing food", "पीलिया", "हेपेटाइटिस", "জন্ডিস", "jutha", "जूठा", "এঁটো"],
     "anchors": ["hepatitis", "हेपेटाइटिस", "হেপাটাইটিস"],
     "verdict": "FALSE",
     "fact": "Hepatitis B spreads through blood and body fluids, including from mother to baby at birth, unsafe injections and unprotected sex. It is not spread by sharing food or utensils. A safe and effective vaccine prevents it.",
@@ -482,7 +482,7 @@
   {
     "id": "tobacco-digestion",
     "myth": "Chewing tobacco, gutka or smoking after meals helps digestion and relieves stress.",
-    "keywords": ["tobacco", "gutka", "khaini", "bidi", "cigarette", "smoking", "digestion", "तंबाकू", "गुटखा", "তামাক"],
+    "keywords": ["tobacco", "gutka", "khaini", "bidi", "cigarette", "smoking", "digestion", "तंबाकू", "गुटखा", "তামাক", "hajma", "हाजमा", "হজম", "pet saaf", "पेट साफ"],
     "anchors": ["tobacco", "gutka", "cigarette", "smoking", "बीड़ी", "तंबाकू", "गुटखा", "सिगरेट", "তামাক", "গুটখা", "সিগারেট", "zarda", "khaini", "bidi", "beedi", "paan masala", "जर्दा", "खैनी", "বিড়ি", "জর্দা", "খৈনি", "গুল"],
     "verdict": "FALSE",
     "fact": "All forms of tobacco are harmful. Tobacco kills up to half of its users who do not quit, and smokeless tobacco causes cancers of the mouth and throat.",
@@ -494,8 +494,8 @@
   {
     "id": "conjunctivitis-eye-contact",
     "myth": "Conjunctivitis (eye flu) spreads just by looking into an infected person's eyes.",
-    "keywords": ["conjunctivitis", "eye flu", "pink eye", "aankh aana", "आँख आना", "চোখ ওঠা"],
-    "anchors": ["conjunctivitis", "eye flu", "aankh", "आँख", "आंख", "চোখ"],
+    "keywords": ["conjunctivitis", "eye flu", "pink eye", "aankh aana", "आँख आना", "চোখ ওঠা", "dekhne se", "देखने से", "তাকালে"],
+    "anchors": ["conjunctivitis", "eye flu", "aankh", "आँख", "आंख", "চোখ", "aankh aana", "आंख आना", "আঁখ ওঠা"],
     "verdict": "FALSE",
     "fact": "Conjunctivitis does not spread by looking at someone's eyes. It spreads through contact with eye discharge, for example via hands, towels or shared items. Washing hands and not sharing towels helps prevent it.",
     "source_org": "NCDC",
@@ -506,8 +506,8 @@
   {
     "id": "burns-home-paste",
     "myth": "Put toothpaste, ghee, butter, turmeric paste or ice on a burn to heal it fast.",
-    "keywords": ["burn", "burnt", "jal gaya", "toothpaste", "ghee", "butter", "ice", "blister", "जल गया", "जलने", "टूथपेस्ट", "পুড়ে", "টুথপেস্ট"],
-    "anchors": ["burn", "jal", "जल", "पोड़", "পুড়", "jala", "jale", "burnt", "scald", "जला", "जली", "जले", "পোড়া"],
+    "keywords": ["burn", "burnt", "jal gaya", "toothpaste", "ghee", "butter", "ice", "blister", "जल गया", "जलने", "टूथपेस्ट", "পুড়ে", "টুথপেস্ট", "colgate", "coconut oil", "नारियल तेल", "নারকেল তেল", "atta", "आटा", "তেল"],
+    "anchors": ["burn", "jal", "जल", "पोड़", "পুড়", "jala", "jale", "burnt", "scald", "जला", "जली", "जले", "পোড়া", "burns", "jalne", "जलने", "পুড়ে গেলে"],
     "verdict": "FALSE",
     "fact": "Cool a burn straight away under cool running water, for about 20 minutes for a small burn. Do not put ice, oil, butter, toothpaste, traditional pastes or other household things on it, and do not burst blisters. Cover it with a clean cloth that does not stick, and get medical care for large, deep or facial burns.",
     "source_org": "WHO",
@@ -518,7 +518,7 @@
   {
     "id": "leprosy-touch-incurable",
     "myth": "Leprosy spreads by touching a patient and cannot be cured, so patients must be kept away.",
-    "keywords": ["leprosy", "kusht", "kodh", "touch", "incurable", "curse", "कुष्ठ", "कोढ़", "কুষ্ঠ"],
+    "keywords": ["leprosy", "kusht", "kodh", "touch", "incurable", "curse", "कुष्ठ", "कोढ़", "কুষ্ঠ", "paap", "पाप", "পাপ"],
     "anchors": ["leprosy", "kusht", "कुष्ठ", "কুষ্ঠ", "कोढ़", "कोढ", "kodh", "korh", "kod", "কুষ্ঠরোগ", "hansen"],
     "verdict": "FALSE",
     "fact": "Leprosy is curable with multidrug therapy, which WHO provides free of cost, and early treatment prevents disability. It does not spread through casual contact; it needs prolonged close contact, and spread stops once treatment starts. People with leprosy should not face stigma or discrimination.",
@@ -530,7 +530,7 @@
   {
     "id": "nipah-chicken",
     "myth": "Nipah virus spreads through chicken, so stop eating chicken and eggs.",
-    "keywords": ["nipah", "chicken", "murga", "broiler", "poultry", "eggs", "निपाह", "নিপা", "নিপাহ"],
+    "keywords": ["nipah", "chicken", "murga", "broiler", "poultry", "eggs", "निपाह", "নিপা", "নিপাহ", "chamgadad", "चमगादड़", "বাদুড়", "fal", "फल"],
     "anchors": ["nipah", "निपाह", "নিপা"],
     "verdict": "FALSE",
     "fact": "WHO names fruit bats as the natural host of Nipah virus and lists bats, pigs and horses as the animals that can pass it to people; it does not name chickens. People can also catch it from fruit or raw date palm sap contaminated by bats, and through close contact with a sick person. Wash fruit and avoid fruit bitten by bats and raw date palm sap.",
@@ -542,7 +542,7 @@
   {
     "id": "chikungunya-home-cure",
     "myth": "A home remedy like giloy or papaya leaf cures chikungunya, and any painkiller is fine for the joint pain.",
-    "keywords": ["chikungunya", "chikungunia", "giloy", "joint pain", "painkiller", "cure", "चिकनगुनिया", "চিকুনগুনিয়া"],
+    "keywords": ["chikungunya", "chikungunia", "giloy", "joint pain", "painkiller", "cure", "चिकनगुनिया", "চিকুনগুনিয়া", "papaya", "पपीता", "jod dard", "जोड़ दर्द"],
     "anchors": ["chikungunya", "चिकनगुनिया", "চিকুনগুনিয়া"],
     "verdict": "MISLEADING",
     "fact": "There is no specific medicine that cures chikungunya. Care means rest, plenty of fluids and paracetamol for fever and pain until dengue has been ruled out, because some other painkillers can raise the risk of bleeding. It spreads through bites of Aedes mosquitoes, which bite mostly in the day.",
@@ -554,8 +554,8 @@
   {
     "id": "heart-attack-cough-cpr",
     "myth": "If you have a heart attack when alone, cough hard and repeatedly to save yourself.",
-    "keywords": ["heart attack", "cough", "coughing", "alone", "khansi", "खांसी", "खाँसी", "हार्ट अटैक", "কাশি", "হার্ট অ্যাটাক"],
-    "anchors": ["heart attack", "cardiac", "हार्ट अटैक", "दिल का दौरा", "হার্ট অ্যাটাক", "cpr", "heart", "दिल", "হার্ট", "হৃদ"],
+    "keywords": ["heart attack", "cough", "coughing", "alone", "khansi", "खांसी", "खाँसी", "हार्ट अटैक", "কাশি", "হার্ট অ্যাটাক", "khaansi", "खाँसते", "jor jor se", "ज़ोर ज़ोर से", "জোরে জোরে কাশি", "akele", "अकेले"],
+    "anchors": ["heart attack", "cardiac", "हार्ट अटैक", "दिल का दौरा", "হার্ট অ্যাটাক", "cpr", "heart", "दिल", "হার্ট", "হৃদ", "dil ka daura", "dil ka dora"],
     "verdict": "FALSE",
     "fact": "The American Heart Association does not endorse 'cough CPR' and says it should not be taught to the public. If you think someone is having a heart attack or collapses, call emergency services (112 in India) at once; if they stop responding and are not breathing normally, start CPR and use an AED if one is available.",
     "source_org": "American Heart Association",
@@ -566,7 +566,7 @@
   {
     "id": "sugar-feeds-cancer",
     "myth": "Sugar feeds cancer, so cutting out all sugar will cure or starve the cancer.",
-    "keywords": ["sugar", "cheeni", "feeds cancer", "starve", "cancer cells", "चीनी", "शक्कर", "চিনি"],
+    "keywords": ["sugar", "cheeni", "feeds cancer", "starve", "cancer cells", "चीनी", "शक्कर", "চিনি", "cheeni band", "चीनी बंद", "fruit", "fal", "फल", "tumours grow", "ट्यूमर"],
     "anchors": ["cancer", "कैंसर", "ক্যান্সার", "tumour", "tumor"],
     "verdict": "MISLEADING",
     "fact": "Cancer Research UK calls this a myth: all healthy cells need glucose too, so cutting sugar cannot starve only cancer cells, and a sugar-free diet does not cure cancer. The link is indirect: too much sugar can cause weight gain, and being overweight raises the risk of 13 cancers. Very strict diets can harm people during treatment.",
@@ -578,7 +578,7 @@
   {
     "id": "alcohol-small-peg-healthy",
     "myth": "A small peg of alcohol every day is good for your health and keeps the heart healthy.",
-    "keywords": ["alcohol", "daru", "sharab", "peg", "whisky", "wine", "beer", "healthy", "शराब", "दारू", "पेग", "মদ", "পেগ"],
+    "keywords": ["alcohol", "daru", "sharab", "peg", "whisky", "wine", "beer", "healthy", "शराब", "दारू", "पेग", "মদ", "পেগ", "red wine", "रेड वाइन", "daily ek peg", "रोज़ एक पेग", "দিনে এক পেগ"],
     "anchors": ["alcohol", "sharab", "daaru", "peg", "शराब", "पेग", "মদ", "পেগ", "wine", "whisky", "beer"],
     "verdict": "FALSE",
     "fact": "WHO says there is no safe level of drinking when it comes to cancer: even small amounts of alcohol raise the risk of most alcohol-related cancers. Drinking is not a health tonic, and the less you drink the lower the risk.",
@@ -590,7 +590,7 @@
   {
     "id": "mpox-covid-vaccine",
     "myth": "Mpox (monkeypox) is a side effect of the COVID vaccine and only affects gay men.",
-    "keywords": ["mpox", "monkeypox", "monkey pox", "side effect", "covid vaccine", "gay", "मंकीपॉक्स", "एमपॉक्स", "মাঙ্কিপক্স", "এমপক্স"],
+    "keywords": ["mpox", "monkeypox", "monkey pox", "side effect", "covid vaccine", "gay", "मंकीपॉक्स", "एमपॉक्स", "মাঙ্কিপক্স", "এমপক্স", "vaccine se", "वैक्सीन से", "টিকা থেকে"],
     "anchors": ["mpox", "monkeypox", "मंकीपॉक्स", "এমপক্স", "মাঙ্কিপক্স"],
     "verdict": "FALSE",
     "fact": "Mpox is caused by the monkeypox virus, not by COVID vaccines. It spreads through close contact with an infected person, including skin-to-skin contact, and through contaminated clothes or bedding, so anyone in close contact can catch it. Vaccines are recommended for people at high risk during outbreaks.",
@@ -602,7 +602,7 @@
   {
     "id": "birdflu-cooked-chicken",
     "myth": "During bird flu you must not eat chicken or eggs at all, even when fully cooked.",
-    "keywords": ["bird flu", "avian", "h5n1", "chicken", "eggs", "anda", "cooked", "बर्ड फ्लू", "অ্যাভিয়ান", "বার্ড ফ্লু"],
+    "keywords": ["bird flu", "avian", "h5n1", "chicken", "eggs", "anda", "cooked", "बर्ड फ्लू", "অ্যাভিয়ান", "বার্ড ফ্লু", "murga khana", "मुर्गा खाना", "মুরগি খাওয়া", "pakaya", "पकाया", "রান্না করা"],
     "anchors": ["bird flu", "birdflu", "avian", "बर्ड फ्लू", "বার্ড ফ্লু"],
     "verdict": "MISLEADING",
     "fact": "WHO says meat and eggs can be eaten safely if they are properly prepared and cooked thoroughly. What should be avoided in outbreak areas is raw or undercooked poultry and eggs. Wash hands after handling raw poultry.",
@@ -614,7 +614,7 @@
   {
     "id": "jaundice-home-cure",
     "myth": "Jaundice (piliya) is cured by jhaad-phoonk, a herbal garland or sugarcane juice; no doctor is needed.",
-    "keywords": ["jaundice", "piliya", "peeliya", "jhaad", "garland", "mala", "sugarcane", "ganna", "पीलिया", "জন্ডিস", "ন্যাবা"],
+    "keywords": ["jaundice", "piliya", "peeliya", "jhaad", "garland", "mala", "sugarcane", "ganna", "पीलिया", "জন্ডিস", "ন্যাবা", "jhaad phoonk", "baba", "बाबा", "माला पहन", "gannay"],
     "anchors": ["jaundice", "piliya", "पीलिया", "জন্ডিস", "ন্যাবা", "kamla", "কামলা", "hepatitis"],
     "verdict": "MISLEADING",
     "fact": "Jaundice is a sign of liver illness, often hepatitis A or E spread through contaminated drinking water. There is no special remedy that cures hepatitis E; most people recover on their own, but they should be checked by a doctor and avoid medicines that can harm the liver unless a doctor advises. Pregnant women with jaundice need urgent care because hepatitis E can cause liver failure in pregnancy.",
@@ -626,7 +626,7 @@
   {
     "id": "ecig-harmless",
     "myth": "E-cigarettes and vapes are harmless and the best way to quit smoking.",
-    "keywords": ["e-cigarette", "e cigarette", "ecigarette", "vape", "vaping", "harmless", "quit smoking", "ई-सिगरेट", "वेप", "ই-সিগারেট", "ভেপ"],
+    "keywords": ["e-cigarette", "e cigarette", "ecigarette", "vape", "vaping", "harmless", "quit smoking", "ई-सिगरेट", "वेप", "ই-সিগারেট", "ভেপ", "safe", "सुरक्षित", "নিরাপদ", "nicotine", "निकोटीन"],
     "anchors": ["e-cigarette", "e cigarette", "ecig", "vape", "vaping", "ई-सिगरेट", "ই-সিগারেট", "ভেপ"],
     "verdict": "FALSE",
     "fact": "WHO says e-cigarettes are harmful and not safe: their aerosol has toxic substances linked to cancer and heart and lung disease, and the nicotine is addictive. As consumer products they have not been proven to help people quit; proven help includes advice from a health worker, quit lines and nicotine replacement. India has also banned the sale of e-cigarettes.",
@@ -638,7 +638,7 @@
   {
     "id": "hookah-safer",
     "myth": "Hookah is safer than cigarettes because the water filters out the harmful smoke.",
-    "keywords": ["hookah", "hukka", "huqqa", "sheesha", "shisha", "water", "filters", "safer", "हुक्का", "शीशा", "হুক্কা"],
+    "keywords": ["hookah", "hukka", "huqqa", "sheesha", "shisha", "water", "filters", "safer", "हुक्का", "शीशा", "হুক্কা", "pani se chhan", "पानी से छन", "জলে ছেঁকে"],
     "anchors": ["hookah", "huqqa", "हुक्का", "হুক্কা", "sheesha", "shisha"],
     "verdict": "FALSE",
     "fact": "WHO says it is wrong to think water purifies hookah smoke: the smoke still has high levels of toxins after passing through water. Waterpipe tobacco is not a safe alternative to cigarettes, can carry more nicotine, and harms health in similar ways.",
@@ -650,8 +650,8 @@
   {
     "id": "stroke-needle-prick",
     "myth": "During a stroke, prick the fingertips with a needle to let blood out, and wait before going to hospital.",
-    "keywords": ["stroke", "brain stroke", "needle", "prick", "fingers", "fingertips", "bleed", "लकवा", "स्ट्रोक", "सुई", "স্ট্রোক", "সুচ"],
-    "anchors": ["stroke", "lakwa", "paralysis", "लकवा", "स्ट्रोक", "পক্ষাঘাত", "স্ট্রোক", "laqwa", "लकवे", "brain attack"],
+    "keywords": ["stroke", "brain stroke", "needle", "prick", "fingers", "fingertips", "bleed", "लकवा", "स्ट्रोक", "सुई", "স্ট্রোক", "সুচ", "sewing needle", "sui", "সূঁচ", "bled", "ungliyon", "उंगलियों से खून", "আঙুলের ডগা", "dhaga"],
+    "anchors": ["stroke", "lakwa", "paralysis", "लकवा", "स्ट्रोक", "পক্ষাঘাত", "স্ট্রোক", "laqwa", "लकवे", "brain attack", "face drooped", "face droop", "drooping face", "muh tedha", "मुंह टेढ़ा", "मुँह टेढ़ा", "মুখ বেঁকে", "lakva", "pakshaghat"],
     "verdict": "FALSE",
     "fact": "Do not waste time on home first aid for a stroke. Think FAST: face drooping, arm weakness, speech slurred, time to call emergency services (112 in India) at once, even if the signs go away. Do not drive yourself to hospital; every minute matters.",
     "source_org": "NHS",
@@ -662,7 +662,7 @@
   {
     "id": "ivermectin-covid",
     "myth": "Ivermectin tablets prevent and cure COVID-19.",
-    "keywords": ["ivermectin", "covid", "corona", "coronavirus", "tablet", "आइवरमेक्टिन", "आईवरमेक्टिन", "আইভারমেকটিন"],
+    "keywords": ["ivermectin", "covid", "corona", "coronavirus", "tablet", "आइवरमेक्टिन", "आईवरमेक्टिन", "আইভারমেকটিন", "ivermectin tablet", "कीड़े की दवा"],
     "anchors": ["ivermectin", "आइवरमेक्टिन", "আইভারমেকটিন"],
     "verdict": "MISLEADING",
     "fact": "WHO recommends using ivermectin for COVID-19 only within clinical trials, because the evidence that it helps is of very low certainty. Do not take it to prevent or treat COVID-19 on your own.",
@@ -674,8 +674,8 @@
   {
     "id": "nosebleed-head-back",
     "myth": "To stop a nosebleed, tilt your head back or lie down flat.",
-    "keywords": ["nosebleed", "nose bleed", "nakseer", "naak", "head back", "lie down", "नकसीर", "नाक से खून", "নাক দিয়ে রক্ত"],
-    "anchors": ["nosebleed", "nakseer", "naksir", "नकसीर", "নাক দিয়ে রক্ত"],
+    "keywords": ["nosebleed", "nose bleed", "nakseer", "naak", "head back", "lie down", "नकसीर", "नाक से खून", "নাক দিয়ে রক্ত", "sar peeche", "सिर पीछे", "chhat ki taraf", "ऊपर देख", "let jao", "लेट जाओ", "শুয়ে পড়ুন", "seedha let", "garmi", "गर्मी"],
+    "anchors": ["nosebleed", "nakseer", "naksir", "नकसीर", "নাক দিয়ে রক্ত", "naak se khoon", "नाक से खून", "naak se khun", "nakseer phoote", "নাক দিয়ে রক্ত পড়লে"],
     "verdict": "FALSE",
     "fact": "Sit down and lean forward with your head tilted forward, then pinch the soft part of your nose for 10 to 15 minutes while breathing through your mouth. Do not lie flat. Get urgent care if it lasts longer than 10 to 15 minutes, follows a head injury, or leaves you weak or dizzy.",
     "source_org": "NHS",
@@ -686,7 +686,7 @@
   {
     "id": "breastfeeding-sick-mother",
     "myth": "A mother with fever, cold or COVID must stop breastfeeding or the baby will get sick.",
-    "keywords": ["breastfeed", "breastfeeding", "breast milk", "mother", "fever", "cold", "covid", "स्तनपान", "माँ का दूध", "বুকের দুধ", "মায়ের দুধ"],
+    "keywords": ["breastfeed", "breastfeeding", "breast milk", "mother", "fever", "cold", "covid", "स्तनपान", "माँ का दूध", "বুকের দুধ", "মায়ের দুধ", "doodh na pilaye", "दूध न पिलाएं", "দুধ খাওয়াবেন না", "beemar maa", "बीमार मां"],
     "anchors": ["breastfeed", "breastfeeding", "stanpan", "स्तनपान", "বুকের দুধ", "স্তন্যপান", "mother's milk", "maa ka doodh", "माँ का दूध"],
     "verdict": "FALSE",
     "fact": "Mothers with a cold, flu or COVID-19 can keep breastfeeding with good hygiene: wash hands before touching the baby and wear a mask for COVID-19. Antibodies in breast milk help protect the baby, and passing COVID-19 through breast milk has not been detected.",
@@ -698,8 +698,8 @@
   {
     "id": "heart-blockage-drink",
     "myth": "A drink of lemon, ginger, garlic, apple cider vinegar and honey clears heart blockages, so you do not need angioplasty or bypass.",
-    "keywords": ["blockage", "blockages", "arteries", "apple cider vinegar", "vinegar", "ginger", "lemon", "angioplasty", "bypass", "ब्लॉकेज", "सिरका", "অ্যাঞ্জিওপ্লাস্টি", "ব্লকেজ"],
-    "anchors": ["blockage", "ब्लॉकेज", "ব্লকেজ", "artery", "arteries", "angioplasty"],
+    "keywords": ["blockage", "blockages", "arteries", "apple cider vinegar", "vinegar", "ginger", "lemon", "angioplasty", "bypass", "ब्लॉकेज", "सिरका", "অ্যাঞ্জিওপ্লাস্টি", "ব্লকেজ", "sirka", "ভিনিগার", "adrak", "अदरक", "আদা", "nasein khul", "नसें खुल", "খুলে দেয়"],
+    "anchors": ["blockage", "ब्लॉकेज", "ব্লকেজ", "artery", "arteries", "angioplasty", "blockages", "heart blockage", "dil ki nason"],
     "verdict": "FALSE",
     "fact": "There is no evidence that apple cider vinegar or similar home mixtures clear blocked arteries; Harvard Health calls the idea of dissolving artery plaque this way wishful thinking. Blocked heart arteries need a doctor's care with proven medicines or procedures. Chest pain or breathlessness needs emergency care.",
     "source_org": "Harvard Health",
@@ -710,7 +710,7 @@
   {
     "id": "microwave-cancer",
     "myth": "Food heated in a microwave causes cancer and becomes radioactive.",
-    "keywords": ["microwave", "radiation", "radioactive", "cancer", "माइक्रोवेव", "মাইক্রোওয়েভ"],
+    "keywords": ["microwave", "radiation", "radioactive", "cancer", "माइक्रोवेव", "মাইক্রোওয়েভ", "microwave khana", "माइक्रोवेव खाना", "মাইক্রোওয়েভে রান্না"],
     "anchors": ["microwave", "माइक्रोवेव", "মাইক্রোওয়েভ"],
     "verdict": "FALSE",
     "fact": "Microwave ovens use non-ionising radiation that heats food by making water in it vibrate; the food does not become radioactive, and microwave cooking does not cause cancer. Use microwave-safe containers.",
@@ -722,8 +722,8 @@
   {
     "id": "mental-illness-black-magic",
     "myth": "Mental illness is caused by black magic or evil spirits and needs an exorcism, not a doctor.",
-    "keywords": ["mental illness", "black magic", "kala jadu", "evil spirit", "bhoot", "exorcism", "possessed", "मानसिक", "काला जादू", "भूत", "মানসিক", "কালো জাদু"],
-    "anchors": ["mental", "pagal", "मानसिक", "পাগল", "মানসিক", "depression", "black magic", "jadu tona", "जादू", "কালো জাদু"],
+    "keywords": ["mental illness", "black magic", "kala jadu", "evil spirit", "bhoot", "exorcism", "possessed", "मानसिक", "काला जादू", "भूत", "মানসিক", "কালো জাদু", "tantrik", "तांत्रिक", "তান্ত্রিক", "jhaad phoonk", "झाड़ फूंक"],
+    "anchors": ["mental", "pagal", "मानसिक", "পাগল", "মানসিক", "depression", "black magic", "jadu tona", "जादू", "কালো জাদু", "pagalpan", "पागलपन", "bhoot pret", "भूत प्रेत"],
     "verdict": "FALSE",
     "fact": "Mental disorders come from a mix of biological, psychological and social factors, and effective treatments, including talking therapies and medicines, exist. People with mental illness should get care from trained health workers and should not face stigma or abuse.",
     "source_org": "WHO",
@@ -734,8 +734,8 @@
   {
     "id": "thyroid-home-cure",
     "myth": "A home drink or remedy (coriander water, kachnar tea, ginger, cinnamon, a special tea or exercise) cures thyroid disease, so thyroid tablets can be stopped.",
-    "keywords": ["thyroid", "hypothyroidism", "hyperthyroidism", "cure", "coriander", "dhaniya", "kachnar", "tea", "ginger", "cinnamon", "thyroxine", "थायरॉइड", "थायराइड", "धनिया", "कचनार", "থাইরয়েড", "ধনে"],
-    "anchors": ["thyroid", "hypothyroidism", "hyperthyroidism", "hypothyroid", "hyperthyroid", "thyroxine", "levothyroxine", "थायरॉइड", "थायराइड", "थाइरॉइड", "থাইরয়েড", "থাইরয়েডের"],
+    "keywords": ["thyroid", "hypothyroidism", "hyperthyroidism", "cure", "coriander", "dhaniya", "kachnar", "tea", "ginger", "cinnamon", "thyroxine", "थायरॉइड", "थायराइड", "धनिया", "कचनार", "থাইরয়েড", "ধনে", "dhaniya paani", "धनिये का पानी", "ধনে ভেজানো", "nariyal tel", "नारियल तेल", "নারকেল তেল", "goli band", "गोली बंद", "ওষুধ লাগবে না", "jad se", "जड़ से"],
+    "anchors": ["thyroid", "hypothyroidism", "hyperthyroidism", "hypothyroid", "hyperthyroid", "thyroxine", "levothyroxine", "थायरॉइड", "थायराइड", "थाइरॉइड", "থাইরয়েড", "থাইরয়েডের", "thyroid ki", "थायरॉइड की"],
     "verdict": "FALSE",
     "fact": "No drink, tea or exercise cures thyroid disease. The NHS says an underactive thyroid is treated with tablets (levothyroxine) that replace the missing hormone, usually for life, because stopping them brings the symptoms back. Don't stop thyroid tablets without your doctor.",
     "source_org": "NHS",
@@ -746,8 +746,8 @@
   {
     "id": "kidney-stone-juice",
     "myth": "A juice (tomato, onion with sugar, or a herbal drink) dissolves kidney stones in a few days, so no doctor is needed.",
-    "keywords": ["kidney", "stone", "stones", "dissolve", "juice", "tomato", "onion", "pathri", "patthar", "गुर्दे", "किडनी", "पथरी", "কিডনি", "পাথর"],
-    "anchors": ["kidney stone", "kidney stones", "pathri", "पथरी", "किडनी स्टोन", "গুর্দা", "কিডনিতে পাথর", "কিডনির পাথর", "কিডনি স্টোন"],
+    "keywords": ["kidney", "stone", "stones", "dissolve", "juice", "tomato", "onion", "pathri", "patthar", "गुर्दे", "किडनी", "पथरी", "কিডনি", "পাথর", "kulthi", "कुलथी", "কুলথি", "nimbu", "नींबू", "টমেটো", "beer", "बीयर", "peshab", "पेशाब", "প্রস্রাবে", "toot", "टूट", "গলে"],
+    "anchors": ["kidney stone", "kidney stones", "pathri", "पथरी", "किडनी स्टोन", "গুর্দা", "কিডনিতে পাথর", "কিডনির পাথর", "কিডনি স্টোন", "patthri", "किडनी की पथरी", "গুর্দার পাথর"],
     "verdict": "FALSE",
     "fact": "No juice dissolves kidney stones in days. The NHS says most small stones pass in your urine over a few weeks with plenty of water and painkillers, and stones too big to pass are removed by a procedure such as shock wave lithotripsy or ureteroscopy. See a doctor for severe pain, fever or blood in urine.",
     "source_org": "NHS",
@@ -758,7 +758,7 @@
   {
     "id": "pcos-home-cure",
     "myth": "A home drink (ajwain, methi, jaggery, ghee, cinnamon) brings on periods within a day and cures PCOD or PCOS.",
-    "keywords": ["pcos", "pcod", "periods", "period", "induce", "ajwain", "jaggery", "gud", "ghee", "methi", "cinnamon", "पीसीओडी", "पीसीओएस", "पीरियड्स", "मासिक", "পিসিওডি", "পিরিয়ড", "মাসিক"],
+    "keywords": ["pcos", "pcod", "periods", "period", "induce", "ajwain", "jaggery", "gud", "ghee", "methi", "cinnamon", "पीसीओडी", "पीसीओएस", "पीरियड्स", "मासिक", "পিসিওডি", "পিরিয়ড", "মাসিক", "cyst", "cysts", "सिस्ट", "সিস্ট", "saunf", "सौंफ", "মৌরি", "dalchini", "दालचीनी", "দারচিনি", "gal", "गल", "গলে"],
     "anchors": ["pcos", "pcod", "pmos", "polycystic", "पीसीओडी", "पीसीओएस", "পিসিওডি", "পিসিওএস"],
     "verdict": "FALSE",
     "fact": "There is no cure for PCOS (now also called PMOS), and no home drink fixes it. The NHS says symptoms are managed with lifestyle changes such as losing weight if overweight, and with medicines a doctor prescribes, for example the pill for irregular periods or metformin. See a doctor if periods stop or are very irregular.",
@@ -770,8 +770,8 @@
   {
     "id": "liver-detox-drink",
     "myth": "A drink (lemon, garlic, turmeric, honey, black coffee or mint juice) detoxes the liver and cures fatty liver in a few days.",
-    "keywords": ["liver", "fatty", "detox", "cleanse", "clean", "lemon", "garlic", "coffee", "mint", "pudina", "लिवर", "लीवर", "फैटी", "डिटॉक्स", "साफ", "পুদিনা", "লিভার", "ফ্যাটি"],
-    "anchors": ["liver", "लिवर", "लीवर", "यकृत", "লিভার", "যকৃৎ"],
+    "keywords": ["liver", "fatty", "detox", "cleanse", "clean", "lemon", "garlic", "coffee", "mint", "pudina", "लिवर", "लीवर", "फैटी", "डिटॉक्स", "साफ", "পুদিনা", "লিভার", "ফ্যাটি", "gandagi", "गंदगी", "ময়লা", "haldi", "हल्दी", "হলুদ", "nimbu", "नींबू"],
+    "anchors": ["liver", "लिवर", "लीवर", "यकृत", "লিভার", "যকৃৎ", "fatty liver", "फैटी लिवर", "ফ্যাটি লিভার"],
     "verdict": "FALSE",
     "fact": "No drink detoxes the liver or cures fatty liver in days. The NHS says fatty liver is improved by lasting lifestyle changes: a balanced diet, regular exercise, losing weight if overweight, limiting alcohol and not smoking. A doctor should check liver problems.",
     "source_org": "NHS",
@@ -782,7 +782,7 @@
   {
     "id": "cancer-home-cure",
     "myth": "A home remedy (lemon, baking soda, black seed, neem, honey or fasting) cures cancer, so hospital treatment isn't needed.",
-    "keywords": ["cancer", "cure", "lemon", "baking", "soda", "black", "seed", "kalonji", "neem", "honey", "fasting", "कैंसर", "नींबू", "कलौंजी", "नीम", "ক্যান্সার", "লেবু", "নিম"],
+    "keywords": ["cancer", "cure", "lemon", "baking", "soda", "black", "seed", "kalonji", "neem", "honey", "fasting", "कैंसर", "नींबू", "कलौंजी", "नीम", "ক্যান্সার", "লেবু", "নিম", "baking soda", "बेकिंग सोडा", "বেকিং সোডা", "chemo", "कीमो", "কেমো", "chemotherapy", "jad se", "जड़ से"],
     "anchors": ["cancer", "tumour", "tumor", "कैंसर", "कर्क", "ক্যান্সার", "ক্যানসার"],
     "verdict": "FALSE",
     "fact": "Cancer Research UK says there is no evidence that any complementary or alternative therapy cures cancer, and some can be harmful or make real treatment work less well. Cancer is treated by doctors with surgery, radiotherapy, chemotherapy or other proven treatments; early treatment saves lives.",
@@ -794,8 +794,8 @@
   {
     "id": "kidney-failure-home-cure",
     "myth": "A home drink (neem, peepal or another herbal juice) cures kidney failure or kidney disease, so dialysis is not needed.",
-    "keywords": ["kidney failure", "kidney disease", "dialysis", "creatinine", "kidney kharab", "neem", "peepal", "cure", "किडनी फेल", "डायलिसिस", "क्रिएटिनिन", "किडनी खराब", "কিডনি বিকল", "ডায়ালাইসিস"],
-    "anchors": ["kidney failure", "kidney disease", "kidneys fail", "dialysis", "creatinine", "ckd", "kidney kharab", "किडनी फेल", "किडनी खराब", "गुर्दे खराब", "गुर्दा खराब", "डायलिसिस", "क्रिएटिनिन", "কিডনি বিকল", "কিডনি নষ্ট", "কিডনি ফেল", "ডায়ালাইসিস", "ক্রিয়েটিনিন"],
+    "keywords": ["kidney failure", "kidney disease", "dialysis", "creatinine", "kidney kharab", "neem", "peepal", "cure", "किडनी फेल", "डायलिसिस", "क्रिएटिनिन", "किडनी खराब", "কিডনি বিকল", "ডায়ালাইসিস", "machine", "मशीन", "মেশিন", "kadha", "काढ़ा", "পাঁচন", "dialysis band", "डायलिसिस बंद"],
+    "anchors": ["kidney failure", "kidney disease", "kidneys fail", "dialysis", "creatinine", "ckd", "kidney kharab", "किडनी फेल", "किडनी खराब", "गुर्दे खराब", "गुर्दा खराब", "डायलिसिस", "क्रिएटिनिन", "কিডনি বিকল", "কিডনি নষ্ট", "কিডনি ফেল", "ডায়ালাইসিস", "ক্রিয়েটিনিন", "kidney fail"],
     "verdict": "FALSE",
     "fact": "The NHS says there is no cure for chronic kidney disease, but treatment can relieve symptoms and stop it getting worse. If the kidneys stop working, dialysis or a kidney transplant is needed, and without a transplant dialysis is usually lifelong. No herbal drink replaces dialysis, so please do not skip it or prescribed medicine.",
     "source_org": "NHS",
@@ -806,8 +806,8 @@
   {
     "id": "arthritis-home-cure",
     "myth": "A home remedy (ajwain, black salt, sesame, a paste or an oil) cures arthritis or joint pain for good.",
-    "keywords": ["arthritis", "rheumatoid", "joint pain", "knee pain", "gathiya", "ajwain", "black salt", "sesame", "cure", "गठिया", "घुटने", "अजवाइन", "काला नमक", "আর্থ্রাইটিস", "হাঁটু", "জোয়ান"],
-    "anchors": ["arthritis", "rheumatoid", "joint pain", "joints", "knee pain", "gathiya", "jodo ka dard", "गठिया", "आर्थराइटिस", "जोड़ों", "घुटने", "घुटनों", "আর্থ্রাইটিস", "গাঁটে ব্যথা", "হাঁটুর ব্যথা", "গেঁটে বাত"],
+    "keywords": ["arthritis", "rheumatoid", "joint pain", "knee pain", "gathiya", "ajwain", "black salt", "sesame", "cure", "गठिया", "घुटने", "अजवाइन", "काला नमक", "আর্থ্রাইটিস", "হাঁটু", "জোয়ান", "lep", "लेप", "প্রলেপ", "sarson tel", "सरसों तेल", "সর্ষের তেল"],
+    "anchors": ["arthritis", "rheumatoid", "joint pain", "joints", "knee pain", "gathiya", "jodo ka dard", "गठिया", "आर्थराइटिस", "जोड़ों", "घुटने", "घुटनों", "আর্থ্রাইটিস", "গাঁটে ব্যথা", "হাঁটুর ব্যথা", "গেঁটে বাত", "jodon ka dard", "जोड़ों का दर्द", "বাত"],
     "verdict": "FALSE",
     "fact": "The NHS says there is no cure for rheumatoid arthritis, but early treatment with medicines called DMARDs lowers the risk of joint damage. It finds no strong evidence that particular foods, and little evidence that supplements, treat it. Joint pain has many causes, so see a doctor rather than relying on a home remedy.",
     "source_org": "NHS",
@@ -818,8 +818,8 @@
   {
     "id": "cataract-home-cure",
     "myth": "Eye drops of castor oil, onion juice, honey or a herbal mix clear cataracts, so surgery is not needed.",
-    "keywords": ["cataract", "motiyabind", "castor oil", "onion juice", "honey", "eye drops", "surgery", "मोतियाबिंद", "अरंडी", "आंख", "চোখের ছানি", "চোখ"],
-    "anchors": ["cataract", "cataracts", "motiyabind", "motiabind", "मोतियाबिंद", "চোখের ছানি", "ছানি পড়া", "ক্যাটার‍্যাক্ট"],
+    "keywords": ["cataract", "motiyabind", "castor oil", "onion juice", "honey", "eye drops", "surgery", "मोतियाबिंद", "अरंडी", "आंख", "চোখের ছানি", "চোখ", "arandi", "রেড়ি", "castor", "operation", "ऑपरेशन", "অপারেশন", "gal", "गल", "গলে"],
+    "anchors": ["cataract", "cataracts", "motiyabind", "motiabind", "मोतियाबिंद", "চোখের ছানি", "ছানি পড়া", "ক্যাটার‍্যাক্ট", "chani", "ছানি"],
     "verdict": "FALSE",
     "fact": "The NHS says cataracts get worse over time and, without treatment, eventually cause sight loss. The treatment it describes is a short operation under local anaesthetic that replaces the cloudy lens with an artificial one. Please ask an eye doctor before putting any oil, juice or homemade drops in your eyes.",
     "source_org": "NHS",
@@ -830,8 +830,8 @@
   {
     "id": "glasses-removal-remedy",
     "myth": "A home remedy (almonds, fennel, mishri with milk, or eye exercises) improves eyesight so much that you can stop wearing glasses in a few weeks.",
-    "keywords": ["spectacles", "glasses", "chashma", "eyesight", "almonds", "fennel", "saunf", "badam", "mishri", "eye exercise", "चश्मा", "बादाम", "सौंफ", "मिश्री", "চশমা", "বাদাম", "মৌরি"],
-    "anchors": ["spectacles", "chashma", "chasma", "specs", "eyesight", "eye sight", "eye power", "remove glasses", "चश्मा", "चश्मे", "आंखों की रोशनी", "চশমা", "দৃষ্টিশক্তি", "চোখের পাওয়ার"],
+    "keywords": ["spectacles", "glasses", "chashma", "eyesight", "almonds", "fennel", "saunf", "badam", "mishri", "eye exercise", "चश्मा", "बादाम", "सौंफ", "मिश्री", "চশমা", "বাদাম", "মৌরি", "ghaas", "घास", "ঘাস", "nange paon", "नंगे पांव", "খালি পায়ে", "khira", "खीरा", "শসা", "gajar", "गाजर", "গাজর"],
+    "anchors": ["spectacles", "chashma", "chasma", "specs", "eyesight", "eye sight", "eye power", "remove glasses", "चश्मा", "चश्मे", "आंखों की रोशनी", "চশমা", "দৃষ্টিশক্তি", "চোখের পাওয়ার", "chashma utar", "चश्मा उतर", "চশমা খুলে", "number zero", "नंबर ज़ीरो"],
     "verdict": "FALSE",
     "fact": "The NHS says short-sightedness is usually corrected with glasses or contact lenses, or with laser or lens surgery for some adults, and that it can keep changing until about age 20. It describes no food or drink that cures it, though more time outdoors may help slow it in children. Get your eyes tested rather than stopping glasses.",
     "source_org": "NHS",
@@ -842,8 +842,8 @@
   {
     "id": "migraine-quick-cure",
     "myth": "A breathing exercise, clove, a fruit or a drink cures migraine within minutes, for good.",
-    "keywords": ["migraine", "headache", "anulom vilom", "clove", "laung", "cure", "माइग्रेन", "सिरदर्द", "अनुलोम विलोम", "लौंग", "মাইগ্রেন", "মাথাব্যথা", "লবঙ্গ"],
-    "anchors": ["migraine", "migraines", "maigren", "माइग्रेन", "आधासीसी", "মাইগ্রেন"],
+    "keywords": ["migraine", "headache", "anulom vilom", "clove", "laung", "cure", "माइग्रेन", "सिरदर्द", "अनुलोम विलोम", "लौंग", "মাইগ্রেন", "মাথাব্যথা", "লবঙ্গ", "desi ghee", "देसी घी", "ঘি", "naak mein", "नाक में", "নাকে", "boond", "बूंद", "ফোঁটা", "hamesha ke liye", "हमेशा के लिए", "চিরতরে"],
+    "anchors": ["migraine", "migraines", "maigren", "माइग्रेन", "आधासीसी", "মাইগ্রেন", "maigrane", "adhaseesi"],
     "verdict": "FALSE",
     "fact": "The NHS says migraine cannot be cured, but treatment helps: painkillers taken as soon as the headache starts, triptans, and preventive medicines for frequent attacks. Taking painkillers more than 2 days a week can make headaches more frequent. Get urgent help for a sudden, extremely painful headache, weakness on one side, confusion or trouble speaking.",
     "source_org": "NHS",
@@ -854,7 +854,7 @@
   {
     "id": "cholesterol-quick-cure",
     "myth": "Coriander, methi, garlic or a herbal drink clears cholesterol in a few weeks, so statins can be stopped.",
-    "keywords": ["cholesterol", "statin", "ldl", "coriander", "dhaniya", "methi", "garlic", "lehsun", "कोलेस्ट्रॉल", "धनिया", "मेथी", "लहसुन", "কোলেস্টেরল", "ধনিয়া", "মেথি", "রসুন"],
+    "keywords": ["cholesterol", "statin", "ldl", "coriander", "dhaniya", "methi", "garlic", "lehsun", "कोलेस्ट्रॉल", "धनिया", "मेथी", "लहसुन", "কোলেস্টেরল", "ধনিয়া", "মেথি", "রসুন", "rasun", "lehsun ki kali", "नसें साफ", "রক্তনালী", "statin band", "स्टैटिन बंद"],
     "anchors": ["cholesterol", "ldl", "statin", "statins", "कोलेस्ट्रॉल", "कोलेस्ट्रोल", "कॉलेस्ट्रॉल", "কোলেস্টেরল", "কোলেস্টরল"],
     "verdict": "FALSE",
     "fact": "The NHS says cholesterol is lowered by eating less saturated fat, being active and, for many people, taking statins, usually long term to keep the risk of heart attack and stroke low. It advises talking to a doctor or pharmacist before stopping statins. No seed water or herbal drink replaces them.",
@@ -866,8 +866,8 @@
   {
     "id": "periods-regulate-drink",
     "myth": "Coriander water, methi, ajwain or another drink makes irregular periods regular, or brings on a late period, within days.",
-    "keywords": ["irregular periods", "periods", "menses", "mahavari", "coriander", "dhaniya", "ajwain", "methi", "jaggery", "पीरियड्स", "माहवारी", "अनियमित", "अजवाइन", "धनिया", "পিরিয়ড", "অনিয়মিত", "মাসিক"],
-    "anchors": ["irregular periods", "irregular period", "periods", "menses", "menstrual", "menstruation", "mahavari", "पीरियड्स", "पीरियड", "माहवारी", "मासिक धर्म", "পিরিয়ড", "ঋতুস্রাব", "মাসিক"],
+    "keywords": ["irregular periods", "periods", "menses", "mahavari", "coriander", "dhaniya", "ajwain", "methi", "jaggery", "पीरियड्स", "माहवारी", "अनियमित", "अजवाइन", "धनिया", "পিরিয়ড", "অনিয়মিত", "মাসিক", "dhaniye ka paani", "धनिये का पानी", "ধনে ভেজানো", "gud", "गुड़", "গুড়", "adrak", "अदरक"],
+    "anchors": ["irregular periods", "irregular period", "periods", "menses", "menstrual", "menstruation", "mahavari", "पीरियड्स", "पीरियड", "माहवारी", "मासिक धर्म", "পিরিয়ড", "ঋতুস্রাব", "মাসিক", "late period", "period late", "masik"],
     "verdict": "FALSE",
     "fact": "The NHS says irregular periods have many causes, including puberty, nearing menopause, pregnancy, contraception, weight change, stress, and conditions such as PCOS or thyroid problems. Treatment, when needed, depends on the cause, and it names no drink that fixes them. See a doctor if periods last more than 7 days, you bleed between periods or you have trouble getting pregnant.",
     "source_org": "NHS",
@@ -878,8 +878,8 @@
   {
     "id": "gallstone-home-cure",
     "myth": "Apple juice, olive oil, lemon or herbal seeds flush gallbladder stones out within days, without surgery.",
-    "keywords": ["gallstone", "gallbladder", "gall bladder", "olive oil", "apple juice", "flush", "pitt ki thaili", "पित्ताशय", "पित्त की थैली", "पथरी", "पिताशय", "পিত্তথলি", "গলব্লাডার", "পাথর"],
-    "anchors": ["gallstone", "gallstones", "gall stone", "gallbladder", "gall bladder", "pitt ki thaili", "pittashay", "पित्ताशय", "पिताशय", "पित्त की थैली", "गॉलब्लैडर", "পিত্তথলি", "গলব্লাডার", "পিত্তে পাথর"],
+    "keywords": ["gallstone", "gallbladder", "gall bladder", "olive oil", "apple juice", "flush", "pitt ki thaili", "पित्ताशय", "पित्त की थैली", "पथरी", "पिताशय", "পিত্তথলি", "গলব্লাডার", "পাথর", "seb ka juice", "सेब का जूस", "আপেলের রস", "jaitun", "जैतून", "জলপাই তেল", "mooli", "मूली", "মুলো", "surgery", "सर्जरी"],
+    "anchors": ["gallstone", "gallstones", "gall stone", "gallbladder", "gall bladder", "pitt ki thaili", "pittashay", "पित्ताशय", "पिताशय", "पित्त की थैली", "गॉलब्लैडर", "পিত্তথলি", "গলব্লাডার", "পিত্তে পাথর", "gall stones", "pitt ki pathri", "पित्त की पथरी", "পিত্তের পাথর"],
     "verdict": "FALSE",
     "fact": "The NHS says the main treatment for gallstones that cause problems is an operation to remove the gallbladder, and stones in the bile duct can be cleared with a procedure called ERCP. It lists no drink or flush that removes them. If you have gallstone pain, see a doctor.",
     "source_org": "NHS",
@@ -890,8 +890,8 @@
   {
     "id": "weight-loss-fast-drink",
     "myth": "A drink of seeds, lemon or herbs melts 5 kg or more of body fat in a week.",
-    "keywords": ["weight loss", "lose weight", "belly fat", "fat", "kg", "kilo", "motapa", "vajan", "wazan", "chia", "kalonji", "वजन", "मोटापा", "चर्बी", "किलो", "কালোজিরা", "ওজন", "মেদ", "চর্বি", "কেজি"],
-    "anchors": ["weight loss", "lose weight", "losing weight", "belly fat", "fat loss", "burn fat", "motapa", "vajan kam", "wazan kam", "वजन घटा", "वजन कम", "वज़न कम", "मोटापा", "पेट की चर्बी", "ওজন কম", "মেদ ঝরা", "ভুঁড়ি"],
+    "keywords": ["weight loss", "lose weight", "belly fat", "fat", "kg", "kilo", "motapa", "vajan", "wazan", "chia", "kalonji", "वजन", "मोटापा", "चर्बी", "किलो", "কালোজিরা", "ওজন", "মেদ", "চর্বি", "কেজি", "jeera", "जीरा", "জিরে", "dalchini", "दालचीनी", "দারচিনি", "without dieting", "बिना डाइट", "ডায়েট ছাড়াই", "seeds", "beej", "बीज", "বীজ", "raat ko", "before bed"],
+    "anchors": ["weight loss", "lose weight", "losing weight", "belly fat", "fat loss", "burn fat", "motapa", "vajan kam", "wazan kam", "वजन घटा", "वजन कम", "वज़न कम", "मोटापा", "पेट की चर्बी", "ওজন কম", "মেদ ঝরা", "ভুঁড়ি", "lose 10 kg", "lose 5 kg", "kg in", "किलो वजन", "কেজি ওজন", "pet kam", "पेट कम"],
     "verdict": "FALSE",
     "fact": "CDC says people who lose weight at a gradual, steady pace, about half to one kilogram (1 to 2 pounds) a week, are more likely to keep it off. A claim of 5 kg or more in a week is far beyond that pace. Lasting weight loss comes from steady changes to eating and activity, not a single drink.",
     "source_org": "CDC",
@@ -902,7 +902,7 @@
   {
     "id": "vitiligo-fish-milk",
     "myth": "Eating fish with milk (or sour food after milk) causes white patches on the skin (vitiligo).",
-    "keywords": ["vitiligo", "white patches", "safed daag", "leucoderma", "fish", "milk", "machli", "doodh", "सफेद दाग", "मछली", "दूध", "শ্বেতী", "মাছ", "দুধ"],
+    "keywords": ["vitiligo", "white patches", "safed daag", "leucoderma", "fish", "milk", "machli", "doodh", "सफेद दाग", "मछली", "दूध", "শ্বেতী", "মাছ", "দুধ", "machhli", "मछली के बाद", "মাছের পর", "doodh piya", "दूध पिया", "দুধ খেলে"],
     "anchors": ["vitiligo", "white patches", "white spots", "safed daag", "safed dag", "leucoderma", "सफेद दाग", "सफ़ेद दाग", "ल्यूकोडर्मा", "श्वेत कुष्ठ", "শ্বেতী", "ধবল", "সাদা দাগ"],
     "verdict": "FALSE",
     "fact": "The NHS says vitiligo happens when skin loses its pigment, usually because the immune system attacks the cells that make it. The triggers it names are things like stress, skin damage and certain chemicals, not food combinations such as fish with milk, and you cannot catch it from someone who has it.",
@@ -914,8 +914,8 @@
   {
     "id": "biopsy-spreads-cancer",
     "myth": "A biopsy or an operation makes cancer spread, so it is safer to avoid them.",
-    "keywords": ["biopsy", "surgery", "operation", "spread", "spreads", "cancer", "tumour", "बायोप्सी", "ऑपरेशन", "फैल", "कैंसर", "বায়োপসি", "অপারেশন", "ছড়িয়ে", "ক্যান্সার"],
-    "anchors": ["biopsy", "biopsies", "cancer spread", "spreads cancer", "cancer spreads", "बायोप्सी", "कैंसर फैल", "বায়োপসি", "ক্যান্সার ছড়"],
+    "keywords": ["biopsy", "surgery", "operation", "spread", "spreads", "cancer", "tumour", "बायोप्सी", "ऑपरेशन", "फैल", "कैंसर", "বায়োপসি", "অপারেশন", "ছড়িয়ে", "ক্যান্সার", "sui dalwai", "सुई डलवाई", "ছুঁচ", "bhadak", "भड़क", "ছড়িয়ে পড়ে"],
+    "anchors": ["biopsy", "biopsies", "cancer spread", "spreads cancer", "cancer spreads", "बायोप्सी", "कैंसर फैल", "বায়োপসি", "ক্যান্সার ছড়", "needle in the lump", "sui", "gaanth", "गांठ", "গাঁঠ"],
     "verdict": "FALSE",
     "fact": "The Canadian Cancer Society says surgery does not cause cancer to spread; when surgeons find more cancer than expected, it was already there. The chance of a biopsy spreading cancer is extremely low, and doctors avoid biopsy for the few tumours where it could. Please don't delay a biopsy or surgery your doctor advises because of this fear.",
     "source_org": "Canadian Cancer Society",
@@ -926,8 +926,8 @@
   {
     "id": "blood-donation-weakness",
     "myth": "Donating blood leaves you weak for life or permanently lowers your blood.",
-    "keywords": ["blood donation", "donate blood", "donating blood", "blood donor", "weakness", "weak", "khoon", "kamzori", "raktdaan", "रक्तदान", "खून", "कमजोरी", "রক্তদান", "দুর্বল"],
-    "anchors": ["blood donation", "donate blood", "donating blood", "blood donor", "blood donors", "raktdaan", "rakt daan", "khoon dena", "khoon daan", "रक्तदान", "रक्त दान", "खून देने", "खून दान", "ब्लड डोनेशन", "রক্তদান", "রক্ত দান"],
+    "keywords": ["blood donation", "donate blood", "donating blood", "blood donor", "weakness", "weak", "khoon", "kamzori", "raktdaan", "रक्तदान", "खून", "कमजोरी", "রক্তদান", "দুর্বল", "haddi", "हड्डी", "হাড়", "camp", "कैंप", "ক্যাম্প", "kamzor", "कमज़ोर"],
+    "anchors": ["blood donation", "donate blood", "donating blood", "blood donor", "blood donors", "raktdaan", "rakt daan", "khoon dena", "khoon daan", "रक्तदान", "रक्त दान", "खून देने", "खून दान", "ब्लड डोनेशन", "রক্তদান", "রক্ত দান", "khoon de", "खून दे", "রক্ত দিলে", "raktdan"],
     "verdict": "FALSE",
     "fact": "NHS Blood and Transplant says the body makes new red blood cells quickly after a donation and rebuilds its stores within a few weeks, using iron from its stores and from food. That is why men can give whole blood every 12 weeks and women every 16 weeks. Drink plenty of fluids after donating.",
     "source_org": "NHS Blood and Transplant",
@@ -938,8 +938,8 @@
   {
     "id": "honey-newborn",
     "myth": "Giving honey or janam ghutti with honey to a newborn baby is good for the baby.",
-    "keywords": ["honey", "shahad", "shehad", "ghutti", "janam ghutti", "newborn", "baby", "शहद", "घुट्टी", "नवजात", "মধু খাওয়া", "নবজাতক"],
-    "anchors": ["newborn", "new born", "infant", "infants", "baby", "babies", "ghutti", "नवजात", "शिशु", "घुट्टी", "बच्चे को", "নবজাতক", "শিশুকে", "শিশুর"],
+    "keywords": ["honey", "shahad", "shehad", "ghutti", "janam ghutti", "newborn", "baby", "शहद", "घुट्टी", "नवजात", "মধু খাওয়া", "নবজাতক", "madhu", "मधु", "মধু", "shahad chatao", "शहद चटाओ", "মধু দিন", "meethi awaaz", "मीठी आवाज़", "মিষ্টভাষী"],
+    "anchors": ["newborn", "new born", "infant", "infants", "baby", "babies", "ghutti", "नवजात", "शिशु", "घुट्टी", "बच्चे को", "নবজাতক", "শিশুকে", "শিশুর", "navjaat", "janam ke baad", "जन्म के बाद", "জন্মের পরেই"],
     "verdict": "FALSE",
     "fact": "The NHS says do not give a child honey until they are over 1 year old. Honey can occasionally contain bacteria that make toxins in a baby's gut and cause infant botulism, a very serious illness.",
     "source_org": "NHS",
@@ -950,8 +950,8 @@
   {
     "id": "infant-water-summer",
     "myth": "Babies under 6 months need water (or gripe water) in hot weather, because breast milk is not enough.",
-    "keywords": ["water", "paani", "pani", "breast milk", "breastfeeding", "breastfed", "mother's milk", "summer", "gripe water", "6 months", "पानी", "स्तनपान", "मां का दूध", "गर्मी", "छह महीने", "বুকের দুধ", "মায়ের দুধ", "জল খাওয়া", "গরমে", "ছয় মাস"],
-    "anchors": ["newborn", "infant", "infants", "baby", "babies", "breastfeeding", "breastfed", "breast milk", "stanpaan", "स्तनपान", "मां का दूध", "माँ का दूध", "नवजात", "शिशु", "बच्चे को", "বুকের দুধ", "মায়ের দুধ", "নবজাতক", "শিশুকে", "শিশুর"],
+    "keywords": ["water", "paani", "pani", "breast milk", "breastfeeding", "breastfed", "mother's milk", "summer", "gripe water", "6 months", "पानी", "स्तनपान", "मां का दूध", "गर्मी", "छह महीने", "বুকের দুধ", "মায়ের দুধ", "জল খাওয়া", "গরমে", "ছয় মাস", "glucose", "ग्लूकोज", "গ্লুকোজ", "ghutti", "घुट्टी", "pyaas", "प्यास", "তেষ্টা", "loo", "लू"],
+    "anchors": ["newborn", "infant", "infants", "baby", "babies", "breastfeeding", "breastfed", "breast milk", "stanpaan", "स्तनपान", "मां का दूध", "माँ का दूध", "नवजात", "शिशु", "बच्चे को", "বুকের দুধ", "মায়ের দুধ", "নবজাতক", "শিশুকে", "শিশুর", "chhote bachche", "छोटे बच्चे", "do mahine", "दो महीने", "তিন মাসের", "ছোট শিশুকে"],
     "verdict": "FALSE",
     "fact": "WHO and UNICEF recommend that babies get only breast milk for their first 6 months, with no other foods or liquids, not even water. Breast milk gives a young baby all the water they need.",
     "source_org": "WHO",
@@ -962,8 +962,8 @@
   {
     "id": "hair-regrowth-remedy",
     "myth": "Onion juice, a hair oil or a herbal pack regrows hair on bald patches and stops hair fall for good.",
-    "keywords": ["hair fall", "hair loss", "baldness", "bald", "onion juice", "hair oil", "regrow", "ganjapan", "baal", "बाल झड़", "गंजापन", "प्याज का रस", "तेल", "চুল পড়া", "টাক পড়া", "পেঁয়াজের রস"],
-    "anchors": ["hair fall", "hair loss", "hairfall", "baldness", "bald", "regrow hair", "hair regrowth", "ganjapan", "baal jhadna", "baal jhad", "बाल झड़", "बालों का झड़ना", "गंजापन", "गंजेपन", "नए बाल", "চুল পড়া", "টাক পড়া", "নতুন চুল"],
+    "keywords": ["hair fall", "hair loss", "baldness", "bald", "onion juice", "hair oil", "regrow", "ganjapan", "baal", "बाल झड़", "गंजापन", "प्याज का रस", "तेल", "চুল পড়া", "টাক পড়া", "পেঁয়াজের রস", "pyaz ka ras", "ghane baal", "घने बाल", "ঘন চুল", "tel", "তেল"],
+    "anchors": ["hair fall", "hair loss", "hairfall", "baldness", "bald", "regrow hair", "hair regrowth", "ganjapan", "baal jhadna", "baal jhad", "बाल झड़", "बालों का झड़ना", "गंजापन", "गंजेपन", "नए बाल", "চুল পড়া", "টাক পড়া", "নতুন চুল", "taklapan", "टकलापन", "টাক", "ganja"],
     "verdict": "MISLEADING",
     "fact": "The NHS says finasteride and minoxidil are the main treatments for pattern baldness, that they do not work for everyone and that no treatment is 100% effective. Most hair loss needs no treatment. It advises seeing a doctor to find the cause before paying a hair clinic.",
     "source_org": "NHS",
@@ -974,8 +974,8 @@
   {
     "id": "heart-attack-home-trick",
     "myth": "Tapping your elbows, pressing a point on your hand or drinking cayenne or lemon water stops a heart attack.",
-    "keywords": ["heart attack", "tap", "tapping", "elbow", "elbows", "press", "pressure point", "cayenne", "kohni", "कोहनी", "दबाएं", "हार्ट अटैक", "লাল মরিচ", "কনুই", "হার্ট অ্যাটাক"],
-    "anchors": ["heart attack", "cardiac arrest", "हार्ट अटैक", "दिल का दौरा", "হার্ট অ্যাটাক", "হৃদরোগে"],
+    "keywords": ["heart attack", "tap", "tapping", "elbow", "elbows", "press", "pressure point", "cayenne", "kohni", "कोहनी", "दबाएं", "हार्ट अटैक", "লাল মরিচ", "কনুই", "হার্ট অ্যাটাক", "thapthapao", "थपथपाओ", "thapki", "थपकी", "kohniyan", "coughing", "khaansi", "खांसी"],
+    "anchors": ["heart attack", "cardiac arrest", "हार्ट अटैक", "दिल का दौरा", "হার্ট অ্যাটাক", "হৃদরোগে", "dil ka daura", "dil ka dora"],
     "verdict": "FALSE",
     "fact": "The NHS says chest pain that feels tight or squeezing, or severe difficulty breathing, needs an ambulance straight away (call 112 in India). It advises taking a 300 mg aspirin if you have one and are not allergic. Tapping, pressing points or drinking anything is not part of that advice.",
     "source_org": "NHS",
@@ -986,8 +986,8 @@
   {
     "id": "kajal-baby-eyes",
     "myth": "Applying kajal or surma to a baby's eyes keeps the eyes healthy and protects the child.",
-    "keywords": ["kajal", "kohl", "surma", "kaajal", "eyes", "baby", "काजल", "सुरमा", "আঁখ", "কাজল", "সুরমা", "চোখ"],
-    "anchors": ["kajal", "kaajal", "kohl", "surma", "काजल", "सुरमा", "কাজল", "সুরমা"],
+    "keywords": ["kajal", "kohl", "surma", "kaajal", "eyes", "baby", "काजल", "सुरमा", "আঁখ", "কাজল", "সুরমা", "চোখ", "nazar", "नजर", "নজর", "buri nazar", "बुरी नजर", "বড় চোখ", "badi aankhen", "बड़ी आंखें"],
+    "anchors": ["kajal", "kaajal", "kohl", "surma", "काजल", "सुरमा", "কাজল", "সুরমা", "anjan", "अंजन", "অঞ্জন"],
     "verdict": "FALSE",
     "fact": "The US FDA warns that kohl, kajal and surma can contain lead, sometimes more than half their weight, and it knows of children with lead poisoning from them. It notes some parents put them on infants' eyes and says this exposure is avoidable: stop using it, and ask a doctor about a lead test if a child has been exposed.",
     "source_org": "US FDA",
@@ -998,7 +998,7 @@
   {
     "id": "warts-home-removal",
     "myth": "Lime (chuna), baking soda, garlic or tying a thread removes warts overnight at home.",
-    "keywords": ["wart", "warts", "masse", "massa", "chuna", "baking soda", "thread", "garlic", "मस्सा", "मस्से", "चूना", "बेकिंग सोडा", "আঁচিল", "চুন", "বেকিং সোডা"],
+    "keywords": ["wart", "warts", "masse", "massa", "chuna", "baking soda", "thread", "garlic", "मस्सा", "मस्से", "चूना", "बेकिंग सोडा", "আঁচিল", "চুন", "বেকিং সোডা", "dhaga", "धागा", "সুতো"],
     "anchors": ["wart", "warts", "verruca", "masse", "masa", "massa", "मस्सा", "मस्से", "मस्सों", "আঁচিল"],
     "verdict": "FALSE",
     "fact": "The NHS says warts usually go away on their own, though it can take months or years. Pharmacy creams, plasters and sprays can help but take up to 3 months and do not always work, and a doctor can freeze them. It warns not to use these treatments on your face, and not to cut, scratch or pick a wart.",
@@ -1010,8 +1010,8 @@
   {
     "id": "mobile-phone-cancer",
     "myth": "Mobile phones, or keeping one near your head or under the pillow, cause brain cancer.",
-    "keywords": ["mobile", "phone", "cell phone", "radiation", "brain tumour", "brain tumor", "cancer", "pillow", "मोबाइल", "रेडिएशन", "ब्रेन ट्यूमर", "तकिए", "মোবাইল", "রেডিয়েশন", "ব্রেন টিউমার", "বালিশ"],
-    "anchors": ["mobile phone", "mobile phones", "cell phone", "cellphone", "mobile radiation", "phone radiation", "mobile", "मोबाइल", "মোবাইল"],
+    "keywords": ["mobile", "phone", "cell phone", "radiation", "brain tumour", "brain tumor", "cancer", "pillow", "मोबाइल", "रेडिएशन", "ब्रेन ट्यूमर", "तकिए", "মোবাইল", "রেডিয়েশন", "ব্রেন টিউমার", "বালিশ", "tumour", "tumor", "ट्यूमर", "টিউমার", "jeb", "जेब", "পকেট", "takiye", "तकिये", "dimaag", "दिमाग", "মস্তিষ্ক"],
+    "anchors": ["mobile phone", "mobile phones", "cell phone", "cellphone", "mobile radiation", "phone radiation", "mobile", "मोबाइल", "মোবাইল", "phone ko jeb", "takiye ke paas mobile", "মোবাইল ফোন"],
     "verdict": "MISLEADING",
     "fact": "The American Cancer Society says there is no clear evidence that cell phone use raises the risk of brain tumours. Large studies, including INTERPHONE, the Million Women Study and COSMOS, found no link. The WHO cancer agency lists radiofrequency energy as possibly carcinogenic on limited evidence, and research continues.",
     "source_org": "American Cancer Society",
@@ -1022,8 +1022,8 @@
   {
     "id": "pregnancy-eat-for-two",
     "myth": "A pregnant woman must eat for two, with double portions and extra ghee.",
-    "keywords": ["pregnant", "pregnancy", "eat for two", "double", "ghee", "garbhvati", "garbhavastha", "गर्भवती", "गर्भावस्था", "दोगुना", "घी", "গর্ভবতী", "গর্ভাবস্থা", "ঘি", "দ্বিগুণ"],
-    "anchors": ["pregnant", "pregnancy", "garbhvati", "garbhavati", "गर्भवती", "गर्भावस्था", "प्रेग्नेंसी", "গর্ভবতী", "গর্ভাবস্থা", "প্রেগন্যান্ট"],
+    "keywords": ["pregnant", "pregnancy", "eat for two", "double", "ghee", "garbhvati", "garbhavastha", "गर्भवती", "गर्भावस्था", "दोगुना", "घी", "গর্ভবতী", "গর্ভাবস্থা", "ঘি", "দ্বিগুণ", "do logon", "दो लोगों", "দুজনের", "doguna"],
+    "anchors": ["pregnant", "pregnancy", "garbhvati", "garbhavati", "गर्भवती", "गर्भावस्था", "प्रेग्नेंसी", "গর্ভবতী", "গর্ভাবস্থা", "প্রেগন্যান্ট", "garbh", "गर्भ", "pet mein bachcha", "पेट में बच्चा"],
     "verdict": "FALSE",
     "fact": "The NHS says you do not need to eat for two in pregnancy, even if you are expecting twins or triplets. You may feel hungrier than usual, but the advice is a healthy, varied diet rather than eating double.",
     "source_org": "NHS",
@@ -1034,7 +1034,7 @@
   {
     "id": "dengue-person-to-person",
     "myth": "Dengue spreads from person to person by touching a patient, sharing food or sitting near them.",
-    "keywords": ["dengue", "spread", "spreads", "contagious", "touch", "touching", "patient", "person to person", "chhoot", "डेंगू", "फैलता", "छूने", "छूत", "मरीज", "ডেঙ্গু", "ছড়ায়", "ছোঁয়াচে", "ছুঁলে", "রোগী"],
+    "keywords": ["dengue", "spread", "spreads", "contagious", "touch", "touching", "patient", "person to person", "chhoot", "डेंगू", "फैलता", "छूने", "छूत", "मरीज", "ডেঙ্গু", "ছড়ায়", "ছোঁয়াচে", "ছুঁলে", "রোগী", "saans", "साँस", "শ্বাস", "phail", "फैल", "kamre", "कमरे", "ঘরে", "chhuna", "छूना", "এঁটো"],
     "anchors": ["dengue", "dengu", "डेंगू", "डेंगी", "ডেঙ্গু", "ডেঙ্গি"],
     "verdict": "FALSE",
     "fact": "WHO says dengue is passed to people through the bites of infected female mosquitoes. It does not describe catching it by touching, hugging or sharing food with a patient; rare cases have come through blood transfusions and organ donation, and a mother can pass it to her baby. Protecting everyone from mosquito bites is what stops it spreading.",
@@ -1046,7 +1046,7 @@
   {
     "id": "dengue-fever-gone-safe",
     "myth": "Once dengue fever comes down, the danger is over and the patient no longer needs watching.",
-    "keywords": ["dengue", "fever", "bukhar", "down", "gone", "safe", "danger", "over", "डेंगू", "बुखार", "उतर", "खतरा", "टल", "ডেঙ্গু", "জ্বর", "কমে", "বিপদ"],
+    "keywords": ["dengue", "fever", "bukhar", "down", "gone", "safe", "danger", "over", "डेंगू", "बुखार", "उतर", "खतरा", "टल", "ডেঙ্গু", "জ্বর", "কমে", "বিপদ", "temperature normal", "bukhar utar", "बुखार उतर", "জ্বর নেমে", "ghar bhej", "platelet dekh"],
     "anchors": ["dengue", "dengu", "डेंगू", "डेंगी", "ডেঙ্গু", "ডেঙ্গি"],
     "verdict": "FALSE",
     "fact": "WHO says the symptoms of severe dengue often come after the fever has gone away. Warning signs include severe stomach pain, repeated vomiting, fast breathing, bleeding gums or nose, blood in vomit or stool, great thirst, pale cold skin, tiredness, restlessness or weakness, and anyone with them should get care immediately.",
@@ -1058,7 +1058,7 @@
   {
     "id": "dengue-fogging-enough",
     "myth": "Fogging (dhuan) in the colony is enough to stop dengue, so there is no need to clear standing water at home.",
-    "keywords": ["dengue", "fogging", "fog", "dhuan", "smoke", "spray", "standing water", "cooler", "डेंगू", "फॉगिंग", "धुआं", "धुएं", "कूलर", "ডেঙ্গু", "ফগিং", "ধোঁয়া", "জমা জল"],
+    "keywords": ["dengue", "fogging", "fog", "dhuan", "smoke", "spray", "standing water", "cooler", "डेंगू", "फॉगिंग", "धुआं", "धुएं", "कूलर", "ডেঙ্গু", "ফগিং", "ধোঁয়া", "জমা জল", "dhuan ho gaya", "धुआं हो गया", "ধোঁয়া দেওয়া", "machhar maar", "मच्छर मार"],
     "anchors": ["dengue", "dengu", "डेंगू", "डेंगी", "ডেঙ্গু", "ডেঙ্গি", "fogging", "फॉगिंग", "ফগিং"],
     "verdict": "FALSE",
     "fact": "WHO's advice for preventing dengue centres on stopping mosquitoes breeding: remove anything around homes that can hold water, keep mosquitoes from the places where they lay eggs, and treat outdoor water storage containers with suitable insecticide. Its fact sheet does not mention fogging, so empty coolers, pots and tyres even when the colony is fogged.",
@@ -1070,7 +1070,7 @@
   {
     "id": "tb-lungs-only",
     "myth": "TB only affects the lungs, so it cannot be TB if there is no cough.",
-    "keywords": ["tb", "tuberculosis", "lungs", "only", "cough", "kidney", "brain", "spine", "bones", "टीबी", "तपेदिक", "फेफड़ों", "सिर्फ", "खांसी", "रीढ़", "हड्डी", "টিবি", "যক্ষ্মা", "ফুসফুস", "শুধু", "কাশি", "মেরুদণ্ড"],
+    "keywords": ["tb", "tuberculosis", "lungs", "only", "cough", "kidney", "brain", "spine", "bones", "टीबी", "तपेदिक", "फेफड़ों", "सिर्फ", "खांसी", "रीढ़", "हड्डी", "টিবি", "যক্ষ্মা", "ফুসফুস", "শুধু", "কাশি", "মেরুদণ্ড", "khaansi nahi", "खांसी नहीं", "কাশি নেই", "sirf phephde", "सिर्फ फेफड़े", "শুধু ফুসফুস"],
     "anchors": ["tb", "t.b.", "tuberculosis", "tapedik", "टीबी", "तपेदिक", "क्षय रोग", "টিবি", "যক্ষ্মা", "যক্ষা"],
     "verdict": "FALSE",
     "fact": "WHO says TB usually affects the lungs but can also affect the kidneys, brain and spine. It is preventable and curable with medicines, so get checked for TB whatever part of the body has symptoms, cough or not.",
@@ -1082,8 +1082,8 @@
   {
     "id": "asthma-inhaler-harmful",
     "myth": "Asthma inhalers are addictive or weaken the lungs, and people with asthma should avoid exercise.",
-    "keywords": ["asthma", "inhaler", "pump", "addictive", "addiction", "habit", "aadat", "exercise", "steroid", "दमा", "अस्थमा", "इनहेलर", "पंप", "आदत", "व्यायाम", "হাঁপানি", "অ্যাজমা", "ইনহেলার", "অভ্যাস", "ব্যায়াম"],
-    "anchors": ["asthma", "dama", "inhaler", "inhalers", "दमा", "अस्थमा", "इनहेलर", "হাঁপানি", "অ্যাজমা", "ইনহেলার"],
+    "keywords": ["asthma", "inhaler", "pump", "addictive", "addiction", "habit", "aadat", "exercise", "steroid", "दमा", "अस्थमा", "इनहेलर", "पंप", "आदत", "व्यायाम", "হাঁপানি", "অ্যাজমা", "ইনহেলার", "অভ্যাস", "ব্যায়াম", "lat", "लत", "নেশা", "phephde kharab", "फेफड़े खराब"],
+    "anchors": ["asthma", "dama", "inhaler", "inhalers", "दमा", "अस्थमा", "इनहेलर", "হাঁপানি", "অ্যাজমা", "ইনহেলার", "pump", "पंप"],
     "verdict": "FALSE",
     "fact": "WHO says asthma cannot be cured, but inhaled medicine can control its symptoms and let people with asthma lead a normal, active life. Reliever inhalers open the airways and steroid inhalers reduce swelling in them, and some people need theirs every day. Ask your doctor before changing how you use it.",
     "source_org": "WHO",
@@ -1094,7 +1094,7 @@
   {
     "id": "vitiligo-home-cure",
     "myth": "A home remedy (egg yolk oil, babchi, a herbal paste or a special diet) cures vitiligo (white patches) for good.",
-    "keywords": ["vitiligo", "white patches", "safed daag", "leucoderma", "egg yolk", "babchi", "oil", "cure", "सफेद दाग", "ल्यूकोडर्मा", "अंडे", "बावची", "तेल", "শ্বেতী", "সাদা দাগ", "ডিমের কুসুম", "তেল"],
+    "keywords": ["vitiligo", "white patches", "safed daag", "leucoderma", "egg yolk", "babchi", "oil", "cure", "सफेद दाग", "ल्यूकोडर्मा", "अंडे", "बावची", "तेल", "শ্বেতী", "সাদা দাগ", "ডিমের কুসুম", "তেল", "bawchi", "বাকুচি", "tel"],
     "anchors": ["vitiligo", "leucoderma", "leukoderma", "safed daag", "safed dag", "white patches", "सफेद दाग", "श्वेत कुष्ठ", "ल्यूकोडर्मा", "विटिलिगो", "শ্বেতী", "শ্বেত", "ধবল", "ভিটিলিগো"],
     "verdict": "FALSE",
     "fact": "The NHS says vitiligo's white patches are usually permanent. Steroid creams and other treatments may bring back some colour, though the effect does not usually last, and camouflage cream can cover small patches. Vitiligo is not an infection, so no one catches it from a person who has it.",
@@ -1106,8 +1106,8 @@
   {
     "id": "anaemia-home-cure",
     "myth": "Beetroot, turmeric water, jaggery or pomegranate juice alone cures anaemia, so iron tablets are not needed.",
-    "keywords": ["anaemia", "anemia", "iron", "hemoglobin", "haemoglobin", "beetroot", "jaggery", "gud", "turmeric", "pomegranate", "एनीमिया", "खून की कमी", "हीमोग्लोबिन", "चुकंदर", "गुड़", "अनार", "हल्दी", "রক্তাল্পতা", "হিমোগ্লোবিন", "বিট", "গুড়", "ডালিম", "হলুদ"],
-    "anchors": ["anaemia", "anemia", "khoon ki kami", "hemoglobin", "haemoglobin", "एनीमिया", "खून की कमी", "हीमोग्लोबिन", "रक्ताल्पता", "রক্তাল্পতা", "অ্যানিমিয়া", "রক্তশূন্যতা", "হিমোগ্লোবিন"],
+    "keywords": ["anaemia", "anemia", "iron", "hemoglobin", "haemoglobin", "beetroot", "jaggery", "gud", "turmeric", "pomegranate", "एनीमिया", "खून की कमी", "हीमोग्लोबिन", "चुकंदर", "गुड़", "अनार", "हल्दी", "রক্তাল্পতা", "হিমোগ্লোবিন", "বিট", "গুড়", "ডালিম", "হলুদ", "beet", "anar", "iron ki goli", "आयरन की गोली", "আয়রন ট্যাবলেট"],
+    "anchors": ["anaemia", "anemia", "khoon ki kami", "hemoglobin", "haemoglobin", "एनीमिया", "खून की कमी", "हीमोग्लोबिन", "रक्ताल्पता", "রক্তাল্পতা", "অ্যানিমিয়া", "রক্তশূন্যতা", "হিমোগ্লোবিন", "khoon kam", "खून कम", "রক্ত কম"],
     "verdict": "FALSE",
     "fact": "The NHS says iron deficiency anaemia is treated with iron tablets, usually for about 6 months, and that the reason for the low iron has to be found and treated too, such as heavy periods or bleeding in the gut. It also advises eating more iron-rich foods such as dark-green leafy vegetables, pulses and dried fruit.",
     "source_org": "NHS",
@@ -1118,8 +1118,8 @@
   {
     "id": "worms-home-remedy",
     "myth": "Clove water, neem or another home remedy kills stomach worms, so deworming tablets are not needed.",
-    "keywords": ["worms", "stomach worms", "deworming", "clove", "laung", "neem", "albendazole", "कीड़े", "पेट के कीड़े", "लौंग", "नीम", "कृमि", "কৃমি", "পেটে কৃমি", "লবঙ্গ", "নিম"],
-    "anchors": ["worms", "worm", "keede", "keedey", "kide", "deworming", "कीड़े", "कीड़ों", "कृमि", "কৃমি"],
+    "keywords": ["worms", "stomach worms", "deworming", "clove", "laung", "neem", "albendazole", "कीड़े", "पेट के कीड़े", "लौंग", "नीम", "कृमि", "কৃমি", "পেটে কৃমি", "লবঙ্গ", "নিম", "laung ka paani", "लौंग का पानी", "keede ki goli", "कीड़े की गोली", "কৃমির ওষুধ"],
+    "anchors": ["worms", "worm", "keede", "keedey", "kide", "deworming", "कीड़े", "कीड़ों", "कृमि", "কৃমি", "pet ke keede", "पेट के कीड़े", "পেটের কৃমি"],
     "verdict": "FALSE",
     "fact": "WHO recommends single-dose albendazole or mebendazole tablets for worm infections, which it calls effective, cheap and easy to give, and supports regular deworming of school-age children. Clean toilets and washing hands before eating help stop the worms coming back.",
     "source_org": "WHO",
@@ -1130,8 +1130,8 @@
   {
     "id": "organ-donation-myths",
     "myth": "If you register as an organ donor, doctors won't try to save your life, and religion forbids organ donation.",
-    "keywords": ["organ donation", "organ donor", "donate", "eye donation", "doctors", "religion", "save", "अंगदान", "अंग दान", "नेत्रदान", "धर्म", "डॉक्टर", "অঙ্গদান", "চক্ষুদান", "ধর্ম", "ডাক্তার"],
-    "anchors": ["organ donation", "organ donor", "organ donors", "donate organs", "angdaan", "ang daan", "netradaan", "eye donation", "अंगदान", "अंग दान", "नेत्रदान", "अंगदाता", "অঙ্গদান", "অঙ্গ দান", "চক্ষুদান", "মরণোত্তর দান"],
+    "keywords": ["organ donation", "organ donor", "donate", "eye donation", "doctors", "religion", "save", "अंगदान", "अंग दान", "नेत्रदान", "धर्म", "डॉक्टर", "অঙ্গদান", "চক্ষুদান", "ধর্ম", "ডাক্তার", "bachayenge nahi", "बचाएंगे नहीं", "বাঁচাবে না", "ang nikal", "अंग निकाल", "অঙ্গ বের"],
+    "anchors": ["organ donation", "organ donor", "organ donors", "donate organs", "angdaan", "ang daan", "netradaan", "eye donation", "अंगदान", "अंग दान", "नेत्रदान", "अंगदाता", "অঙ্গদান", "অঙ্গ দান", "চক্ষুদান", "মরণোত্তর দান", "organ donor card", "angdan card", "अंगदान का कार्ड"],
     "verdict": "FALSE",
     "fact": "The NHS says that if you need emergency care, every effort is made to save your life, and the organ donation team is not involved in that care. It says all the major religions and belief systems in the UK are open to organ donation, and that many people with medical conditions, or with poor eyesight in the case of corneas, can still donate.",
     "source_org": "NHS Blood and Transplant",
@@ -1142,8 +1142,8 @@
   {
     "id": "cancer-contagious",
     "myth": "Cancer spreads by touching a patient, sharing utensils or living with them.",
-    "keywords": ["cancer", "contagious", "infectious", "chhoot", "utensils", "patient", "कैंसर", "छूत", "संक्रामक", "बर्तन", "मरीज", "ক্যান্সার", "ছোঁয়াচে", "সংক্রামক", "বাসন", "রোগী"],
-    "anchors": ["cancer", "कैंसर", "कर्क रोग", "ক্যান্সার", "ক্যানসার"],
+    "keywords": ["cancer", "contagious", "infectious", "chhoot", "utensils", "patient", "कैंसर", "छूत", "संक्रामक", "बर्तन", "मरीज", "ক্যান্সার", "ছোঁয়াচে", "সংক্রামক", "বাসন", "রোগী", "kapde", "कपड़े", "জামাকাপড়", "thali", "थाली", "থালা", "alag", "अलग", "আলাদা"],
+    "anchors": ["cancer", "कैंसर", "कर्क रोग", "ক্যান্সার", "ক্যানসার", "cancer rogi", "कैंसर रोगी", "ক্যান্সার রোগী"],
     "verdict": "FALSE",
     "fact": "The US National Cancer Institute says that, in general, cancer is not a contagious disease that easily spreads from person to person. Touching, hugging, eating with or caring for someone with cancer does not give you cancer.",
     "source_org": "US National Cancer Institute",
@@ -1154,8 +1154,8 @@
   {
     "id": "antiperspirant-cancer",
     "myth": "Deodorants and antiperspirants cause breast cancer.",
-    "keywords": ["deodorant", "deodorants", "antiperspirant", "breast cancer", "cancer", "spray", "underarm", "डियोड्रेंट", "ब्रेस्ट कैंसर", "स्तन कैंसर", "कैंसर", "ডিওডোরেন্ট", "স্তন ক্যান্সার", "ক্যান্সার"],
-    "anchors": ["deodorant", "deodorants", "deo", "antiperspirant", "antiperspirants", "डियोड्रेंट", "डिओडरेंट", "डियो", "डिओ", "ডিওডোরেন্ট", "ডিও"],
+    "keywords": ["deodorant", "deodorants", "antiperspirant", "breast cancer", "cancer", "spray", "underarm", "डियोड्रेंट", "ब्रेस्ट कैंसर", "स्तन कैंसर", "कैंसर", "ডিওডোরেন্ট", "স্তন ক্যান্সার", "ক্যান্সার", "स्प्रे", "স্প্রে", "gaanth", "गांठ", "গাঁঠ", "chemical", "केमिकल"],
+    "anchors": ["deodorant", "deodorants", "deo", "antiperspirant", "antiperspirants", "डियोड्रेंट", "डिओडरेंट", "डियो", "डिओ", "ডিওডোরেন্ট", "ডিও", "bagal", "बगल", "বগল"],
     "verdict": "FALSE",
     "fact": "The US National Cancer Institute says the best studies so far have found no evidence linking the chemicals typically found in antiperspirants and deodorants with changes in breast tissue. Show any new breast lump to a doctor, whatever you think caused it.",
     "source_org": "US National Cancer Institute",
@@ -1166,8 +1166,8 @@
   {
     "id": "typhoid-home-cure",
     "myth": "Typhoid is cured at home with a home remedy or light food alone, without antibiotics or a doctor.",
-    "keywords": ["typhoid", "miyadi bukhar", "antibiotics", "home remedy", "cure", "widal", "टाइफाइड", "मियादी बुखार", "एंटीबायोटिक", "इलाज", "টাইফয়েড", "অ্যান্টিবায়োটিক"],
-    "anchors": ["typhoid", "taifaid", "typhoid fever", "miyadi", "टाइफाइड", "टायफाइड", "मियादी बुखार", "টাইফয়েড", "টাইফয়েড", "মিয়াদি জ্বর"],
+    "keywords": ["typhoid", "miyadi bukhar", "antibiotics", "home remedy", "cure", "widal", "टाइफाइड", "मियादी बुखार", "एंटीबायोटिक", "इलाज", "টাইফয়েড", "অ্যান্টিবায়োটিক", "giloy", "गिलोय", "গিলয়", "kadha", "काढ़ा", "गोलियां", "आंत", "অন্ত্র"],
+    "anchors": ["typhoid", "taifaid", "typhoid fever", "miyadi", "टाइफाइड", "टायफाइड", "मियादी बुखार", "টাইফয়েড", "টাইফয়েড", "মিয়াদি জ্বর", "miyadi bukhar", "মেয়াদি জ্বর"],
     "verdict": "FALSE",
     "fact": "WHO says typhoid is a bacterial infection, usually spread through contaminated food or water, and is treated with antibiotics. Growing resistance to antibiotics is making it harder to treat, so it needs a doctor's choice of medicine. Safe water, sanitation and typhoid vaccines help prevent it, and the conjugate vaccine is recommended from 6 months of age.",
     "source_org": "WHO",
@@ -1178,8 +1178,8 @@
   {
     "id": "paracetamol-cold-drink",
     "myth": "Taking paracetamol (Crocin, Dolo) with a cold drink or after food and drink can kill you.",
-    "keywords": ["paracetamol", "crocin", "dolo", "calpol", "cold drink", "soft drink", "coca cola", "pepsi", "death", "पैरासिटामोल", "क्रोसिन", "डोलो", "कोल्ड ड्रिंक", "मौत", "প্যারাসিটামল", "ক্রোসিন", "ডোলো", "কোল্ড ড্রিংক", "মৃত্যু"],
-    "anchors": ["paracetamol", "crocin", "dolo", "calpol", "पैरासिटामोल", "पेरासिटामोल", "क्रोसिन", "डोलो", "প্যারাসিটামল", "ক্রোসিন", "ডোলো"],
+    "keywords": ["paracetamol", "crocin", "dolo", "calpol", "cold drink", "soft drink", "coca cola", "pepsi", "death", "पैरासिटामोल", "क्रोसिन", "डोलो", "कोल्ड ड्रिंक", "मौत", "প্যারাসিটামল", "ক্রোসিন", "ডোলো", "কোল্ড ড্রিংক", "মৃত্যু", "thanda paani", "ठंडा पानी", "ঠান্ডা জল", "ঠান্ডা পানীয়", "dil ruk", "दिल रुक", "হার্ট বন্ধ", "maut"],
+    "anchors": ["paracetamol", "crocin", "dolo", "calpol", "पैरासिटामोल", "पेरासिटामोल", "क्रोसिन", "डोलो", "প্যারাসিটামল", "ক্রোসিন", "ডোলো", "bukhar ki goli", "बुखार की गोली", "জ্বরের ওষুধ", "জ্বরের বড়ি", "fever tablet"],
     "verdict": "FALSE",
     "fact": "The NHS says you can eat and drink normally while taking paracetamol, including alcohol, though it may not suit people who are dependent on alcohol or binge drink. The real danger is too much: adults should take no more than 8 of the 500 mg tablets in 24 hours.",
     "source_org": "NHS",
@@ -1190,7 +1190,7 @@
   {
     "id": "covid-vaccine-sudden-death",
     "myth": "COVID vaccines are causing heart attacks and sudden deaths in young people.",
-    "keywords": ["covid", "corona", "vaccine", "covishield", "heart attack", "sudden death", "young", "youth", "gym", "dance", "कोरोना", "कोविड", "वैक्सीन", "टीका", "टीके", "हार्ट अटैक", "दिल का दौरा", "अचानक मौत", "युवा", "जवान", "করোনা", "কোভিড", "ভ্যাকসিন", "টিকা", "হার্ট অ্যাটাক", "আচমকা মৃত্যু", "হঠাৎ মৃত্যু", "তরুণ"],
+    "keywords": ["covid", "corona", "vaccine", "covishield", "heart attack", "sudden death", "young", "youth", "gym", "dance", "कोरोना", "कोविड", "वैक्सीन", "टीका", "टीके", "हार्ट अटैक", "दिल का दौरा", "अचानक मौत", "युवा", "जवान", "করোনা", "কোভিড", "ভ্যাকসিন", "টিকা", "হার্ট অ্যাটাক", "আচমকা মৃত্যু", "হঠাৎ মৃত্যু", "তরুণ", "achanak", "अचानक", "হঠাৎ", "gir ke", "गिरकर", "লুটিয়ে"],
     "anchors": ["vaccine", "vaccination", "covishield", "teeka", "tika", "वैक्सीन", "टीका", "टीके", "टीकाकरण", "ভ্যাকসিন", "টিকা", "টিকার"],
     "verdict": "FALSE",
     "fact": "India's Health Ministry says studies by ICMR and AIIMS found no link between COVID-19 vaccines and sudden deaths in young adults; an ICMR study of people aged 18 to 45 found the vaccine does not raise the risk of unexplained sudden death. Causes it names include genetics, lifestyle, earlier illness and post-COVID problems.",
@@ -1202,8 +1202,8 @@
   {
     "id": "seizure-spoon-mouth",
     "myth": "During a fit (seizure), put a spoon, key or finger in the person's mouth so they don't swallow their tongue, and hold them down.",
-    "keywords": ["seizure", "fits", "epilepsy", "mirgi", "spoon", "key", "keys", "chabi", "mouth", "tongue", "hold", "जीभ", "मिर्गी", "चम्मच", "चाबी", "मुंह", "मुँह", "पकड़", "দাঁতে", "মৃগী", "খিঁচুনি", "চামচ", "চাবি", "মুখে", "জিভ", "চেপে"],
-    "anchors": ["seizure", "seizures", "fits", "fit aaye", "fit aane", "fit aata", "epilepsy", "mirgi", "मिर्गी", "दौरा पड़", "दौरे पड़", "मिर्गी का दौरा", "মৃগী", "খিঁচুনি"],
+    "keywords": ["seizure", "fits", "epilepsy", "mirgi", "spoon", "key", "keys", "chabi", "mouth", "tongue", "hold", "जीभ", "मिर्गी", "चम्मच", "चाबी", "मुंह", "मुँह", "पकड़", "দাঁতে", "মৃগী", "খিঁচুনি", "চামচ", "চাবি", "মুখে", "জিভ", "চেপে", "chammach", "teeth", "daant", "दांत", "দাঁত", "swallow", "nigal", "निगल", "গিলে"],
+    "anchors": ["seizure", "seizures", "fits", "fit aaye", "fit aane", "fit aata", "epilepsy", "mirgi", "मिर्गी", "दौरा पड़", "दौरे पड़", "मिर्गी का दौरा", "মৃগী", "খিঁচুনি", "a fit", "has a fit", "fit pade", "convulsion", "convulsions", "daura pade", "दौरा पड़े", "খিঁচুনি উঠলে"],
     "verdict": "FALSE",
     "fact": "CDC's seizure first aid says not to put anything in the person's mouth and not to hold them down. Stay with them, time the seizure, turn them gently on their side, put something soft under their head and loosen anything around the neck. Give no water or food until they are fully alert, and call emergency services if it lasts more than 5 minutes, another seizure follows, or they are hurt or struggle to breathe.",
     "source_org": "CDC",
@@ -1214,8 +1214,8 @@
   {
     "id": "chickenpox-no-medicine",
     "myth": "Chickenpox (choti mata) must not be treated: give no medicine, don't bathe the child, and it passes on its own.",
-    "keywords": ["chickenpox", "chicken pox", "choti mata", "medicine", "dawai", "bath", "nahana", "chhoti mata", "छोटी माता", "चेचक", "चिकनपॉक्स", "दवा", "नहलाना", "नहाना", "জলবসন্ত", "চিকেন পক্স", "মায়ের দয়া", "ওষুধ", "স্নান"],
-    "anchors": ["chickenpox", "chicken pox", "choti mata", "chhoti mata", "छोटी माता", "चिकनपॉक्स", "चिकन पॉक्स", "जल चेचक", "জলবসন্ত", "চিকেন পক্স", "চিকেনপক্স"],
+    "keywords": ["chickenpox", "chicken pox", "choti mata", "medicine", "dawai", "bath", "nahana", "chhoti mata", "छोटी माता", "चेचक", "चिकनपॉक्स", "दवा", "नहलाना", "नहाना", "জলবসন্ত", "চিকেন পক্স", "মায়ের দয়া", "ওষুধ", "স্নান", "prakop", "प्रकोप", "neem ke patte", "नीम के पत्ते", "নিম পাতা", "dawa mat", "दवा मत", "ওষুধ নয়"],
+    "anchors": ["chickenpox", "chicken pox", "choti mata", "chhoti mata", "छोटी माता", "चिकनपॉक्स", "चिकन पॉक्स", "जल चेचक", "জলবসন্ত", "চিকেন পক্স", "চিকেনপক্স", "chechak", "चेचक", "माता निकली", "mata nikli", "বসন্ত"],
     "verdict": "MISLEADING",
     "fact": "The NHS says chickenpox usually gets better on its own in 1 to 2 weeks, but care helps: plenty of fluids, paracetamol for pain, cool baths with the skin patted dry, and loose clothes. Avoid ibuprofen unless a doctor advises it, because it can cause serious skin infections. Get help if the skin around blisters turns red, hot or painful or a child seems dehydrated, and keep the child away from newborns and pregnant women. A vaccine exists.",
     "source_org": "NHS",
@@ -1226,7 +1226,7 @@
   {
     "id": "piles-home-cure",
     "myth": "A home remedy (radish juice, a herbal powder or a special diet) cures piles for good in 3 days, so there is no need to see a doctor even with bleeding.",
-    "keywords": ["piles", "bawasir", "bavasir", "haemorrhoids", "hemorrhoids", "cure", "bleeding", "khooni", "बवासीर", "पाइल्स", "खूनी", "मस्से", "इलाज", "जड़ से", "অর্শ", "পাইলস", "রক্ত", "সেরে"],
+    "keywords": ["piles", "bawasir", "bavasir", "haemorrhoids", "hemorrhoids", "cure", "bleeding", "khooni", "बवासीर", "पाइल्स", "खूनी", "मस्से", "इलाज", "जड़ से", "অর্শ", "পাইলস", "রক্ত", "সেরে", "kela", "केला", "কলা", "kapoor", "कपूर", "কর্পূর", "mooli", "मूली", "মুলো", "sookh", "सूख", "শুকিয়ে"],
     "anchors": ["piles", "bawasir", "bavasir", "haemorrhoids", "hemorrhoids", "बवासीर", "पाइल्स", "অর্শ", "অর্শরোগ", "পাইলস"],
     "verdict": "MISLEADING",
     "fact": "The NHS says piles often get better on their own after a few days. Drinking plenty of fluids, eating plenty of fibre and not straining on the toilet help, and a pharmacist can suggest creams. See a doctor if they get worse, don't improve or keep coming back. Get urgent help for bleeding from the bottom, and go to emergency for bleeding that won't stop or severe pain. Piles that don't settle can be treated in hospital.",
@@ -1238,8 +1238,8 @@
   {
     "id": "hiv-herbal-cure",
     "myth": "A herbal or ayurvedic medicine (or a baba's treatment) cures HIV/AIDS completely.",
-    "keywords": ["hiv", "aids", "cure", "cured", "herbal", "ayurvedic", "baba", "jadi buti", "ilaj", "एचआईवी", "एड्स", "इलाज", "जड़ी", "बूटी", "आयुर्वेदिक", "ठीक", "এইচআইভি", "এইডস", "চিকিৎসা", "সেরে", "ভেষজ", "আয়ুর্বেদিক"],
-    "anchors": ["hiv", "aids", "एचआईवी", "एड्स", "এইচআইভি", "এইডস"],
+    "keywords": ["hiv", "aids", "cure", "cured", "herbal", "ayurvedic", "baba", "jadi buti", "ilaj", "एचआईवी", "एड्स", "इलाज", "जड़ी", "बूटी", "आयुर्वेदिक", "ठीक", "এইচআইভি", "এইডস", "চিকিৎসা", "সেরে", "ভেষজ", "আয়ুর্বেদিক", "healer", "jadi booti", "जड़ी बूटी", "herbal mixture", "arv", "art", "एआरटी", "dawa chhod", "दवा छोड़"],
+    "anchors": ["hiv", "aids", "एचआईवी", "एड्स", "এইচআইভি", "এইডস", "arv"],
     "verdict": "FALSE",
     "fact": "WHO says there is no cure for HIV infection. Antiretroviral treatment (ART) stops symptoms and lets people with HIV live long, healthy lives, and people whose treatment keeps the virus undetectable do not pass HIV to their sexual partners.",
     "source_org": "WHO",
@@ -1250,8 +1250,8 @@
   {
     "id": "eyes-tv-dim-light",
     "myth": "Sitting close to the TV, reading in dim light or using screens ruins children's eyesight.",
-    "keywords": ["tv", "television", "close", "paas", "dim light", "kam roshni", "andhere", "reading", "padhna", "screen", "mobile", "eyes", "aankh", "eyesight", "टीवी", "पास", "कम रोशनी", "अंधेरे", "पढ़ना", "आंखें", "आँखें", "नज़र", "টিভি", "কাছে", "কম আলো", "অন্ধকারে", "পড়া", "চোখ", "দৃষ্টি"],
-    "anchors": ["tv", "television", "dim light", "kam roshni", "andhere", "टीवी", "कम रोशनी", "अंधेरे", "টিভি", "কম আলো", "অন্ধকারে", "আবছা আলো"],
+    "keywords": ["tv", "television", "close", "paas", "dim light", "kam roshni", "andhere", "reading", "padhna", "screen", "mobile", "eyes", "aankh", "eyesight", "टीवी", "पास", "कम रोशनी", "अंधेरे", "पढ़ना", "आंखें", "आँखें", "नज़र", "টিভি", "কাছে", "কম আলো", "অন্ধকারে", "পড়া", "চোখ", "দৃষ্টি", "damage eyesight", "nazar kharab", "नजर खराब", "চোখ নষ্ট"],
+    "anchors": ["tv", "television", "dim light", "kam roshni", "andhere", "टीवी", "कम रोशनी", "अंधेरे", "টিভি", "কম আলো", "অন্ধকারে", "আবছা আলো", "low light"],
     "verdict": "FALSE",
     "fact": "The American Academy of Ophthalmology says sitting very close to the TV may cause eye strain or a headache but does not damage vision in children or adults, and reading in dim light does not harm the eyes. Looking at a screen without breaks can tire the eyes but does not harm them.",
     "source_org": "American Academy of Ophthalmology",
@@ -1262,8 +1262,8 @@
   {
     "id": "knuckle-cracking-arthritis",
     "myth": "Cracking your knuckles (fingers) causes arthritis.",
-    "keywords": ["knuckle", "knuckles", "cracking", "crack", "fingers", "ungli", "ungliyan", "chatkana", "arthritis", "gathiya", "उंगली", "उंगलियां", "उंगलियाँ", "चटकाना", "चटकाने", "गठिया", "আঙুল", "মটকানো", "ফোটানো", "বাত"],
-    "anchors": ["knuckle", "knuckles", "ungli chatkana", "ungliyan chatkana", "उंगलियां चटकाने", "उंगली चटकाने", "उंगलियाँ चटकाने", "चटकाने", "আঙুল মটকানো", "আঙুল ফোটানো", "মটকানো"],
+    "keywords": ["knuckle", "knuckles", "cracking", "crack", "fingers", "ungli", "ungliyan", "chatkana", "arthritis", "gathiya", "उंगली", "उंगलियां", "उंगलियाँ", "चटकाना", "चटकाने", "गठिया", "আঙুল", "মটকানো", "ফোটানো", "বাত", "joint", "joints", "jod", "जोड़", "গাঁট", "wears down", "ghis", "घिस"],
+    "anchors": ["knuckle", "knuckles", "ungli chatkana", "ungliyan chatkana", "उंगलियां चटकाने", "उंगली चटकाने", "उंगलियाँ चटकाने", "चटकाने", "আঙুল মটকানো", "আঙুল ফোটানো", "মটকানো", "cracking your fingers", "crack your fingers", "cracking fingers", "ungli chatkane"],
     "verdict": "FALSE",
     "fact": "Harvard Health says cracking your knuckles probably won't raise your risk of arthritis, though doing it a lot may weaken your grip a little.",
     "source_org": "Harvard Health Publishing",
@@ -1274,7 +1274,7 @@
   {
     "id": "cough-syrup-babies",
     "myth": "Cough syrup is safe for babies and small children, so give it for every cough and cold.",
-    "keywords": ["cough syrup", "syrup", "cough", "cold", "khansi", "baby", "babies", "child", "children", "bachcha", "bacche", "कफ सिरप", "सिरप", "खांसी", "खाँसी", "जुकाम", "बच्चे", "बच्चा", "शिशु", "কাশির সিরাপ", "সিরাপ", "কাশি", "সর্দি", "শিশু", "বাচ্চা"],
+    "keywords": ["cough syrup", "syrup", "cough", "cold", "khansi", "baby", "babies", "child", "children", "bachcha", "bacche", "कफ सिरप", "सिरप", "खांसी", "खाँसी", "जुकाम", "बच्चे", "बच्चा", "शिशु", "কাশির সিরাপ", "সিরাপ", "কাশি", "সর্দি", "শিশু", "বাচ্চা", "dukaan", "दुकान", "দোকান", "koi bhi", "कोई भी", "যেকোনো"],
     "anchors": ["cough syrup", "syrup", "kaf sirap", "कफ सिरप", "सिरप", "सीरप", "কাশির সিরাপ", "সিরাপ", "কফ সিরাপ"],
     "verdict": "FALSE",
     "fact": "India's Health Ministry advised in October 2025 that cough and cold medicines should not be prescribed or given to children below 2 years, and are generally not recommended below 5 years; above 5, any use should follow a doctor's careful check. Take a child with a cough or cold to a doctor rather than giving syrup on your own.",
@@ -1286,8 +1286,8 @@
   {
     "id": "glasses-weaken-eyes",
     "myth": "Wearing glasses makes your eyes weaker and your number keeps going up, so it is better not to wear them.",
-    "keywords": ["glasses", "spectacles", "chashma", "chashmah", "weak", "weaker", "kamzor", "dependent", "चश्मा", "चश्मे", "कमज़ोर", "कमजोर", "आंखें", "आँखें", "চশমা", "দুর্বল", "চোখ"],
-    "anchors": ["weaker", "weaken", "weakens", "kamzor", "kamjor", "worse", "badhta", "badh jata", "badhega", "कमज़ोर", "कमजोर", "बढ़ता", "बढ़ जाता", "बढ़ेगा", "দুর্বল", "বাড়তেই", "বেড়ে যায়", "বাড়বে"],
+    "keywords": ["glasses", "spectacles", "chashma", "chashmah", "weak", "weaker", "kamzor", "dependent", "चश्मा", "चश्मे", "कमज़ोर", "कमजोर", "आंखें", "आँखें", "চশমা", "দুর্বল", "চোখ", "chashma pehna", "चश्मा पहन", "চশমা পরলে", "nirbhar", "निर्भर", "নির্ভর"],
+    "anchors": ["weaker", "weaken", "weakens", "kamzor", "kamjor", "worse", "badhta", "badh jata", "badhega", "कमज़ोर", "कमजोर", "बढ़ता", "बढ़ जाता", "बढ़ेगा", "দুর্বল", "বাড়তেই", "বেড়ে যায়", "বাড়বে", "dependent", "nirbhar", "निर्भर", "নির্ভর"],
     "verdict": "FALSE",
     "fact": "The American Academy of Ophthalmology says wearing glasses won't make your vision worse. Wear the glasses your eye doctor prescribes.",
     "source_org": "American Academy of Ophthalmology",

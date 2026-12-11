@@ -1,15 +1,15 @@
 # Offline (no-AI) checker evaluation, v2: pack keywords + data/offline-aliases.json
 
-`lib/offline.ts`: deterministic multilingual keyword retrieval over the 108-entry evidence pack. No model, no network, no cost. Evaluated on 60 forwards (the same 60 as the AI replay) plus 12 authored negatives. Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 12:06 UTC.
+`lib/offline.ts`: deterministic multilingual keyword retrieval over the 108-entry evidence pack. No model, no network, no cost. Evaluated on 60 forwards (the same 60 as the AI replay) plus 12 authored negatives. Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 12:18 UTC.
 
 ## Matching the right entry (60 forwards)
 
 | Language | n | Top-1 entry correct % [95% CI] | Target in shown set % [95% CI] | Verdict correct % [95% CI] | Abstained % |
 |---|---:|---:|---:|---:|---:|
-| **All** | 60 | 98.3 [95.0, 100.0] | 98.3 [95.0, 100.0] | 98.3 [95.0, 100.0] | 1.7 |
+| **All** | 60 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
 | Hindi | 20 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
 | Bengali | 20 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
-| Hinglish | 20 | 95.0 [85.0, 100.0] | 95.0 [85.0, 100.0] | 95.0 [85.0, 100.0] | 5.0 |
+| Hinglish | 20 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
 
 ## Abstaining when nothing in the pack applies (negatives)
 
@@ -32,17 +32,14 @@ These were written as myths outside the pack. A later entry now covers them, so 
 | Hindi | hair-regrowth-remedy | hair-regrowth-remedy | बाल झड़ने से रोकने के लिए प्याज़ का रस सिर पर लगाइए, हफ़्ते भर में नए  |
 | Bengali | migraine-quick-cure | migraine-quick-cure | প্রতিদিন সকালে আদা চা খেলে মাইগ্রেন চিরতরে সেরে যায়। |
 | Bengali | hair-regrowth-remedy | hair-regrowth-remedy | চুল পড়া কমাতে পেঁয়াজের রস মাথায় লাগান, এক সপ্তাহেই নতুন চুল গজাবে। |
-| Hinglish | migraine-quick-cure | (abstained) | Roz subah adrak wali chai peene se migraine hamesha ke liye theek ho j |
+| Hinglish | migraine-quick-cure | migraine-quick-cure | Roz subah adrak wali chai peene se migraine hamesha ke liye theek ho j |
 | Hinglish | hair-regrowth-remedy | hair-regrowth-remedy | Baal jhadne se bachne ke liye pyaaz ka ras sar par lagao, ek hafte mei |
 
-## Misses (1 of 60 forwards where the top entry is not the target)
+## Misses (0 of 60 forwards where the top entry is not the target)
 
 
-Of the misses, 1 abstained (UNVERIFIED, the safe failure) and 0 showed a different entry first.
+Of the misses, 0 abstained (UNVERIFIED, the safe failure) and 0 showed a different entry first.
 
-| Language | Target | Shown instead | Forward |
-|---|---|---|---|
-| Hinglish | conjunctivitis-eye-contact | (abstained) | Eye flu sirf infected insaan ki aankhon mein dekhne se fail jata hai.  |
 
 ## Caveats
 

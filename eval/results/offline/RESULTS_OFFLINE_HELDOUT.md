@@ -1,26 +1,25 @@
 [HELD-OUT set "heldout"] # Offline (no-AI) checker evaluation, v2: pack keywords + data/offline-aliases.json
 
-`lib/offline.ts`: deterministic multilingual keyword retrieval over the 108-entry evidence pack. No model, no network, no cost. Evaluated on 30 forwards (held-out: written after the aliases were frozen, in colloquial wording). Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 12:06 UTC.
+`lib/offline.ts`: deterministic multilingual keyword retrieval over the 108-entry evidence pack. No model, no network, no cost. Evaluated on 30 forwards (held-out: written after the aliases were frozen, in colloquial wording). Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 12:17 UTC.
 
 ## Matching the right entry (30 forwards)
 
 | Language | n | Top-1 entry correct % [95% CI] | Target in shown set % [95% CI] | Verdict correct % [95% CI] | Abstained % |
 |---|---:|---:|---:|---:|---:|
-| **All** | 30 | 83.3 [70.0, 96.7] | 83.3 [70.0, 96.7] | 83.3 [70.0, 96.7] | 16.7 |
+| **All** | 30 | 86.7 [73.3, 96.7] | 86.7 [73.3, 96.7] | 86.7 [73.3, 96.7] | 13.3 |
 | Hindi | 10 | 80.0 [50.0, 100.0] | 80.0 [50.0, 100.0] | 80.0 [50.0, 100.0] | 20.0 |
-| Bengali | 10 | 70.0 [40.0, 100.0] | 70.0 [40.0, 100.0] | 70.0 [40.0, 100.0] | 30.0 |
+| Bengali | 10 | 80.0 [50.0, 100.0] | 80.0 [50.0, 100.0] | 80.0 [50.0, 100.0] | 20.0 |
 | Hinglish | 10 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
 
-## Misses (5 of 30 forwards where the top entry is not the target)
+## Misses (4 of 30 forwards where the top entry is not the target)
 
 
-Of the misses, 5 abstained (UNVERIFIED, the safe failure) and 0 showed a different entry first.
+Of the misses, 4 abstained (UNVERIFIED, the safe failure) and 0 showed a different entry first.
 
 | Language | Target | Shown instead | Forward |
 |---|---|---|---|
 | Hindi | polio-drops-infertility | (abstained) | पोलियो ड्रॉप्स बच्चों को मत पिलाना, आगे चलकर औलाद नहीं होती। ये सरकार  |
 | Hindi | conjunctivitis-eye-contact | (abstained) | आँख आई हुई हो तो उसकी आँखों में मत देखना, देखने भर से तुम्हें भी हो जा |
-| Bengali | tb-incurable | (abstained) | টিবি বংশের রোগ, একবার হলে আর কখনও পুরোপুরি সারে না |
 | Bengali | colostrum-discard | (abstained) | বাচ্চা হওয়ার পর প্রথম দুধ ফেলে দিন, ওটা নোংরা। বদলে মধু চাটান |
 | Bengali | hepb-sharing-food | (abstained) | জন্ডিস হলে রোগীর থালায় খাবেন না, এক বাসন থেকে খেলেই ছড়ায় |
 

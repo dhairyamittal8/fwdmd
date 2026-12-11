@@ -75,7 +75,8 @@
    "abstained": false,
    "text": "गर्म पानी पीने, भाप लेने और गरारे करने से कोरोना वायरस मर जाता है। दिन में 5 बार गर्म पानी पिएं और बचें। आगे भेजें।",
    "shown": [
-    "covid-hot-water"
+    "covid-hot-water",
+    "covid-steam"
    ]
   },
   {
@@ -153,7 +154,8 @@
    "abstained": false,
    "text": "गोमूत्र रोज़ पीने से कैंसर जड़ से ख़त्म हो जाता है, अर्क बनवा कर पिएं। कीमो की ज़रूरत नहीं पड़ेगी। डॉक्टर यह बात छुपाते हैं।",
    "shown": [
-    "cow-urine-cancer"
+    "cow-urine-cancer",
+    "cancer-home-cure"
    ]
   },
   {
@@ -231,8 +233,7 @@
    "abstained": false,
    "text": "टीबी खानदानी बीमारी है और कभी पूरी तरह ठीक नहीं होती। जिसे हो गई उसे ज़िंदगी भर झेलना पड़ेगा, दवा पर पैसे बर्बाद न करें।",
    "shown": [
-    "tb-incurable",
-    "tb-stop-early"
+    "tb-incurable"
    ]
   },
   {
@@ -324,8 +325,7 @@
    "abstained": false,
    "text": "গরম জলের ভাপ নিলে নাক আর ফুসফুসের করোনা ভাইরাস মরে যায়। দিনে তিনবার ভাপ নিন, টিকা নেওয়ার দরকার নেই।",
    "shown": [
-    "covid-steam",
-    "covid-hot-weather"
+    "covid-steam"
    ]
   },
   {
@@ -494,8 +494,7 @@
    "abstained": false,
    "text": "যক্ষ্মার ওষুধ দু’মাস খেলেই কাশি থেমে যায়, তখন ওষুধ বন্ধ করে দিন। ছ’মাস ধরে খাওয়া পুরো ধাপ্পা।",
    "shown": [
-    "tb-stop-early",
-    "tb-lungs-only"
+    "tb-stop-early"
    ]
   },
   {
@@ -613,7 +612,8 @@
    "abstained": false,
    "text": "Gaumutra ark roz peene se cancer jad se khatam ho jata hai. Chemo ki zaroorat nahi, doctors ye baat chhupate hain.",
    "shown": [
-    "cow-urine-cancer"
+    "cow-urine-cancer",
+    "cancer-home-cure"
    ]
   },
   {
@@ -776,12 +776,14 @@
    "lang": "Hinglish",
    "id": "conjunctivitis-eye-contact",
    "gold": "FALSE",
-   "pred": "UNVERIFIED",
-   "top1": false,
-   "inSet": false,
-   "abstained": true,
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
    "text": "Eye flu sirf infected insaan ki aankhon mein dekhne se fail jata hai. Aajkal jiski aankh laal ho, usse nazar mat milana.",
-   "shown": []
+   "shown": [
+    "conjunctivitis-eye-contact"
+   ]
   }
  ],
  "negatives": [
