@@ -15,7 +15,7 @@ export type OfflineEvidence = {
   source_url: string;
 };
 
-type Lang = "English" | "Hindi" | "Bengali" | "Hinglish";
+export type Lang = "English" | "Hindi" | "Bengali" | "Hinglish";
 type Verdict = "TRUE" | "FALSE" | "MISLEADING" | "UNVERIFIED";
 
 export const MIN_SCORE = 2.2; // summed IDF of matched keywords needed to rate a claim
@@ -259,6 +259,11 @@ const WORD: Record<Lang, Record<Exclude<Verdict, "UNVERIFIED" | "TRUE">, string>
   Hindi: { FALSE: "ग़लत", MISLEADING: "भ्रामक", TRUE: "सही" },
   Bengali: { FALSE: "ভুল", MISLEADING: "বিভ্রান্তিকর", TRUE: "সঠিক" },
 };
+
+/** The kind "couldn't confirm this, please ask a doctor" reply in the forward's language. */
+export function unverifiedReply(lang: Lang): string {
+  return replyFor(lang, "UNVERIFIED", null);
+}
 
 function replyFor(lang: Lang, verdict: Verdict, e: OfflineEvidence | null): string {
   if (verdict === "UNVERIFIED" || !e) {

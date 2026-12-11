@@ -205,6 +205,16 @@ export default function Checker() {
             </p>
           )}
           <p className="text-sm text-muted-foreground">Detected language: {result.detected_language}</p>
+          {result.certified && (
+            <p className="text-xs text-muted-foreground">
+              {result.certified.abstained
+                ? "Held back: the evidence for this forward is below FwdMD's tested safety bar for this language, so it is not rated."
+                : `Safety bar: FwdMD only rates forwards when tested evidence keeps expected harmful answers at or below ${Math.round(
+                    result.certified.alpha * 100,
+                  )}%.`}{" "}
+              <a className="underline" href="/how-it-works#certified">How this works</a>
+            </p>
+          )}
 
           {result.claims.map((c, i) => (
             <Card key={i}>

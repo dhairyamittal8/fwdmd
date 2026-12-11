@@ -41,6 +41,23 @@ export default function HowItWorks() {
         </ul>
       </section>
 
+      <section id="certified" className="space-y-2">
+        <h2 className="text-lg font-semibold">Certified abstention</h2>
+        <p>
+          Every answer gets a confidence: how strongly the forward&apos;s own words support each evidence entry it cites,
+          taking the weakest one. FwdMD gives a verdict only when that confidence clears a cutoff set separately for
+          Hindi, Bengali and Hinglish. Each cutoff is chosen from tested forwards with a statistical method called
+          conformal risk control, so that on forwards like the tested ones the expected share of harmful answers (correct
+          advice called false, a myth called true, or the wrong myth cited) stays at or below a fixed limit: 5% for the AI
+          checker and 10% for quick mode.
+        </p>
+        <p>
+          The guarantee is only as good as the tested forwards. Today they are AI-written and not yet reviewed by native
+          speakers, so treat it as a working method that will be re-run on real forwards. The calibration is done in R
+          and published in the repository with every number, including where it fails.
+        </p>
+      </section>
+
       <p className="text-sm text-muted-foreground">
         FwdMD is a hackathon prototype. It is not medical advice. In an emergency, see a doctor.
       </p>
