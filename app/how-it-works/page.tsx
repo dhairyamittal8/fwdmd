@@ -14,7 +14,7 @@ export default function HowItWorks() {
           <li>You paste a forward or upload a screenshot. If it&apos;s an image, Claude reads the text from it.</li>
           <li>Claude detects the language (English, Hindi, Bengali or Hinglish) and picks out 1–4 checkable health claims.</li>
           <li>
-            Each claim is compared only against our evidence pack: 133 common Indian health myths, each tied to a
+            Each claim is compared only against our evidence pack: 139 common Indian health myths, each tied to a
             WHO, ICMR, MoHFW, NCDC or PIB Fact Check source.
           </li>
           <li>The answer is checked against a strict schema. If it doesn&apos;t fit, we retry once, then show an error.</li>

@@ -7,27 +7,29 @@ Rated = quick mode still gives a FALSE or MISLEADING verdict after certified abs
 |---|---|---:|---:|---:|
 | heldout | myth | 30 | 23 | 0 |
 | heldout2 | myth | 30 | 24 | 0 |
-| expansion | myth | 57 | 46 | 3 |
-| expansion_near | not a pack myth | 19 | 2 | 0 |
+| expansion | myth | 57 | 44 | 2 |
+| expansion_near | not a pack myth | 19 | 1 | 0 |
 | stress (true + near) | not a pack myth | 20 | 1 | 0 |
-| batch1 | myth | 60 | 54 | 5 |
+| batch1 | myth | 60 | 53 | 6 |
 | batch1_near | not a pack myth | 20 | 1 | 0 |
 | batch2 | myth | 39 | 36 | 3 |
-| batch2_near | not a pack myth | 13 | 2 | 0 |
-| batch3 | myth | 27 | 27 | 1 |
-| batch3_near | not a pack myth | 12 | 2 | 1 |
+| batch2_near | not a pack myth | 13 | 3 | 1 |
+| batch3 | myth | 27 | 26 | 0 |
+| batch3_near | not a pack myth | 12 | 1 | 0 |
 | batch4 | myth | 9 | 8 | 0 |
 | batch4_near | not a pack myth | 3 | 0 | 0 |
 | batch5 | myth | 18 | 16 | 1 |
 | batch5_near | not a pack myth | 4 | 2 | 0 |
-| batch6 | myth | 12 | 10 | 1 |
-| batch6_near | not a pack myth | 4 | 1 | 0 |
+| batch6 | myth | 12 | 9 | 1 |
+| batch6_near | not a pack myth | 4 | 2 | 0 |
 | batch7 | myth | 18 | 17 | 0 |
 | batch7_near | not a pack myth | 6 | 1 | 0 |
 | batch8 | myth | 18 | 18 | 0 |
 | batch8_near | not a pack myth | 6 | 3 | 0 |
+| batch9 | myth | 18 | 15 | 0 |
+| batch9_near | not a pack myth | 6 | 2 | 0 |
 | negatives | not a pack myth | 12 | 0 | 0 |
-| fresh myths | myth | 20 | 16 | 1 |
-| fresh correct advice | not a pack myth | 20 | 7 | 2 |
+| fresh myths | myth | 20 | 15 | 1 |
+| fresh correct advice | not a pack myth | 20 | 6 | 1 |
 
 For myths, softened should be low: the reply is still correct but less direct. For the other sets, softened is a wrong "this message is false" that was avoided. The test sets were written by the same AI that wrote the training data and are not native-reviewed, so treat these as rough.

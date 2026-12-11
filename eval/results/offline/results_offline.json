@@ -89,7 +89,8 @@
    "abstained": false,
    "text": "गोमूत्र पीने और गोबर का लेप लगाने से कोरोना कभी नहीं होता, यह बात विज्ञान ने मान ली है। रोज़ सुबह एक गिलास ज़रूर लें।",
    "shown": [
-    "covid-cow-urine"
+    "covid-cow-urine",
+    "cow-urine-health"
    ]
   },
   {
@@ -128,8 +129,7 @@
    "abstained": false,
    "text": "खसरे का MMR टीका बच्चों में ऑटिज़्म पैदा करता है, इसीलिए आजकल इतने बच्चे ऑटिस्टिक हो रहे हैं। टीका लगवाने से पहले सोचिए।",
    "shown": [
-    "vaccine-autism",
-    "autism-cure"
+    "vaccine-autism"
    ]
   },
   {
@@ -286,8 +286,7 @@
    "abstained": false,
    "text": "ডেঙ্গু হলে কিউই আর ডালিম খান, দু’দিনেই জ্বর সেরে যাবে। হাসপাতালে গিয়ে টাকা নষ্ট করার দরকার নেই।",
    "shown": [
-    "dengue-kiwi",
-    "dengue-fever-gone-safe"
+    "dengue-kiwi"
    ]
   },
   {

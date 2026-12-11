@@ -39,6 +39,8 @@ const sets: { name: string; myth: boolean; items: Item[] }[] = [
   { name: "batch7_near", myth: false, items: read("forwards_batch7_near.json") },
   { name: "batch8", myth: true, items: read("forwards_batch8.json") },
   { name: "batch8_near", myth: false, items: read("forwards_batch8_near.json") },
+  { name: "batch9", myth: true, items: read("forwards_batch9.json") },
+  { name: "batch9_near", myth: false, items: read("forwards_batch9_near.json") },
   { name: "negatives", myth: false, items: (read("forwards_negatives.json") as (Item & { covered_since?: string })[]).filter((x) => !x.covered_since) },
   // Written after the model and gate were frozen, and not looked at while tuning.
   { name: "fresh myths", myth: true, items: (read("polarity/test_fresh.json") as Item[]).filter((x) => x.kind === "myth") },

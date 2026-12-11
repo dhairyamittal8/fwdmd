@@ -192,3 +192,10 @@ test("batch 8 entries need their topic word: Hindi aam in 'aam aadmi' or a TB cl
   assert.deepEqual(ids("आम खाने के बाद कोल्ड ड्रिंक पीने से मौत हो जाती है"), ["mango-cold-drink-death"]);
   assert.deepEqual(ids("BCG ka teeka laga hai to TB kabhi nahi hoga"), ["bcg-lifelong-protection"]);
 });
+
+test("batch 9 entries stay off nearby topics: cow-urine cancer and giloy cancer claims keep their own entries", () => {
+  assert.ok(!ids("Drinking cow urine cures cancer").includes("cow-urine-health"));
+  assert.ok(!ids("गिलोय के काढ़े से कैंसर का इलाज हो जाता है, अस्पताल जाने की जरूरत नहीं").includes("giloy-fever-replacement"));
+  assert.ok(!ids("Keep your ATM receipt safe").includes("thermal-receipt-cancer"));
+  assert.deepEqual(ids("Giloy can replace fever medicine"), ["giloy-fever-replacement"]);
+});
