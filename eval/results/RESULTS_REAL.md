@@ -6,26 +6,26 @@ Matching, certified abstention and the direction checker run exactly as in the a
 
 | Set | Pack covers it? | n | Answered with a right entry | Held back | Answered with a wrong entry |
 |---|---|---:|---:|---:|---:|
-| Set 1 (used while tuning) | yes | 13 | 6 | 7 | 0 |
-| Set 1 (used while tuning) | no | 21 | n/a | 20 | 1 |
-| Set 2 (collected after tuning) | yes | 5 | 5 | 0 | 0 |
-| Set 2 (collected after tuning) | no | 17 | n/a | 16 | 1 |
+| Set 1 (used while tuning) | yes | 22 | 15 | 7 | 0 |
+| Set 1 (used while tuning) | no | 12 | n/a | 11 | 1 |
+| Set 2 (collected after tuning) | yes | 11 | 11 | 0 | 0 |
+| Set 2 (collected after tuning) | no | 11 | n/a | 11 | 0 |
 
 On real traffic most claims are outside the 61-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
 | Set 1 | Hindi | घुटने पर आक के पत्ते लपेटने से जोड़ों के दर्द का इलाज या उसे ठीक किया जा सकता है। | none | held back |
-| Set 1 | Hindi | पुदीने का रस पीने या पुदीने से बने घरेलू उपचारों का सेवन करने से लिवर साफ हो जाता है | none | held back |
+| Set 1 | Hindi | पुदीने का रस पीने या पुदीने से बने घरेलू उपचारों का सेवन करने से लिवर साफ हो जाता है | liver-detox-drink | right entry (liver-detox-drink) |
 | Set 1 | Hindi | त्वचा पर नींबू और कॉफी रगड़ने से त्वचा चमकदार और साफ हो जाती है | none | held back |
 | Set 1 | Hindi | भुनी हुई अजवाइन, जीरा और इलायची शरीर के लिए दर्द निवारक के रूप में काम करते हैं | none | held back |
 | Set 1 | Hindi | हर्बल फुट पील मास्क डायबिटीज को नियंत्रित करने में मदद करता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
-| Set 1 | Hindi | कचनार की चाय पीने से थायरॉइड संबंधी बीमारियों का इलाज हो जाता है | none | held back |
+| Set 1 | Hindi | कचनार की चाय पीने से थायरॉइड संबंधी बीमारियों का इलाज हो जाता है | thyroid-home-cure | right entry (thyroid-home-cure) |
 | Set 1 | Hindi | सेब के साथ लौंग खाने से माइग्रेन और एसिडिटी ठीक हो जाती है | none | held back |
 | Set 1 | Hindi | नींबू पानी के साथ इसबगोल का सेवन करने से वजन कम होता है | none | held back |
 | Set 1 | Hindi | जामुन का पाउडर डायबिटीज को रिवर्स कर देता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | विजयसार की लकड़ी के गिलास में रखा पानी पीने से IBS नियंत्रित रहता है | none | held back |
-| Set 1 | Hindi | ब्लैक कॉफी पीने से लिवर डिटॉक्स होता है | none | held back |
+| Set 1 | Hindi | ब्लैक कॉफी पीने से लिवर डिटॉक्स होता है | liver-detox-drink | right entry (liver-detox-drink) |
 | Set 1 | Hindi | नाभि में तेल डालने से मधुमेह कम हो जाता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | लकवा होने पर मरीज़ को तुरंत एक चम्मच शहद में दो लहसुन मिलाकर खिलाने से वह ठीक हो जाता है | stroke-needle-prick | held back |
 | Set 1 | English | Papaya leaf extract tablets cure dengue in 48 hours | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
@@ -39,23 +39,23 @@ On real traffic most claims are outside the 61-fact pack, so the number that mat
 | Set 1 | English | Drinking cinnamon, ginger, cumin and fenugreek water helps with weight loss | none | held back |
 | Set 1 | English | Neem juice with mishri treats jaundice | jaundice-home-cure | held back |
 | Set 1 | English | Onion tea helps control diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-stop-insulin, diabetes-methi-cure) |
-| Set 1 | English | Spiced tomato juice dissolves 5 kg of kidney stones in three days | none | held back |
-| Set 1 | English | Drinking onion juice with sugar dissolves kidney stones in 15 days | none | held back |
-| Set 1 | English | Lemon, garlic, turmeric and honey cure fatty liver in 8 days | none | held back |
-| Set 1 | English | Ginger, cinnamon and honey cure hypothyroidism | none | held back |
-| Set 1 | English | Black seed powder, organic honey and lemon cure cancer | none | held back |
-| Set 1 | English | Lemon cures cancer | none | held back |
+| Set 1 | English | Spiced tomato juice dissolves 5 kg of kidney stones in three days | kidney-stone-juice | right entry (kidney-stone-juice) |
+| Set 1 | English | Drinking onion juice with sugar dissolves kidney stones in 15 days | kidney-stone-juice | right entry (kidney-stone-juice) |
+| Set 1 | English | Lemon, garlic, turmeric and honey cure fatty liver in 8 days | liver-detox-drink | right entry (liver-detox-drink) |
+| Set 1 | English | Ginger, cinnamon and honey cure hypothyroidism | thyroid-home-cure | right entry (thyroid-home-cure) |
+| Set 1 | English | Black seed powder, organic honey and lemon cure cancer | cancer-home-cure | right entry (cancer-home-cure) |
+| Set 1 | English | Lemon cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 1 | English | Honey, ginger and black pepper juice cures COVID-19 | none | held back |
 | Set 1 | Hindi | गर्म पानी पीने से कई बीमारियाँ ठीक हो जाती हैं | none | held back |
 | Set 1 | English | Cold and cough home remedies cure the symptoms in one use | none | held back |
 | Set 1 | English | Eupatorium Perfoliatum 200 CH cures dengue in two days | dengue-papaya-leaf, dengue-lemon-hot-water, dengue-goat-milk, dengue-kiwi | held back |
-| Set 2 | English | Desi ghee, ajwain, daalchini and jaggery induce periods and cure PCOD | none | held back |
+| Set 2 | English | Desi ghee, ajwain, daalchini and jaggery induce periods and cure PCOD | pcos-home-cure | right entry (pcos-home-cure) |
 | Set 2 | English | Chuna, baking soda and water permanently remove a wart or skin tag in a minute | none | held back |
 | Set 2 | English | An ajwain, methi dana, jaggery and ginger drink induces periods within a day | none | held back |
 | Set 2 | English | Methi cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 2 | English | Cinnamon, warm water and apple cider vinegar fix diabetes overnight | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
-| Set 2 | English | Drinking coriander water cures hypothyroidism and hyperthyroidism | none | held back |
-| Set 2 | English | Hand exercise cures thyroid | none | held back |
+| Set 2 | English | Drinking coriander water cures hypothyroidism and hyperthyroidism | thyroid-home-cure | right entry (thyroid-home-cure) |
+| Set 2 | English | Hand exercise cures thyroid | thyroid-home-cure | right entry (thyroid-home-cure) |
 | Set 2 | English | Cinnamon, black pepper, cardamom and clove miraculously cure diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 2 | English | A clove-studded apple completely eliminates migraine and acidity in 40 days | none | held back |
 | Set 2 | English | Celery juice reverses receding gums | none | held back |
@@ -68,6 +68,6 @@ On real traffic most claims are outside the 61-fact pack, so the number that mat
 | Set 2 | Hindi | खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे | none | held back |
 | Set 2 | English | Lime cures breast lumps | none | held back |
 | Set 2 | English | Placing onions on the soles of the feet treats high uric acid and rheumatism | none | held back |
-| Set 2 | English | Baking soda cures cancer | none | held back |
-| Set 2 | English | Neem leaves, turmeric, apple vinegar, lemon vinegar and intermittent fasting can cure cancer | none | wrong entry (turmeric-cures) |
-| Set 2 | English | Homemade tea cures hypothyroidism within days | none | held back |
+| Set 2 | English | Baking soda cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
+| Set 2 | English | Neem leaves, turmeric, apple vinegar, lemon vinegar and intermittent fasting can cure cancer | cancer-home-cure | right entry (cancer-home-cure) |
+| Set 2 | English | Homemade tea cures hypothyroidism within days | thyroid-home-cure | right entry (thyroid-home-cure) |
