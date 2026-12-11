@@ -1,25 +1,21 @@
 [HELD-OUT set "heldout2"] # Offline (no-AI) checker evaluation, v2: pack keywords + data/offline-aliases.json
 
-`lib/offline.ts`: deterministic multilingual keyword retrieval over the 108-entry evidence pack. No model, no network, no cost. Evaluated on 30 forwards (held-out: written after the aliases were frozen, in colloquial wording). Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 12:06 UTC.
+`lib/offline.ts`: deterministic multilingual keyword retrieval over the 108-entry evidence pack. No model, no network, no cost. Evaluated on 30 forwards (held-out: written after the aliases were frozen, in colloquial wording). Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 12:17 UTC.
 
 ## Matching the right entry (30 forwards)
 
 | Language | n | Top-1 entry correct % [95% CI] | Target in shown set % [95% CI] | Verdict correct % [95% CI] | Abstained % |
 |---|---:|---:|---:|---:|---:|
-| **All** | 30 | 93.3 [83.3, 100.0] | 96.7 [90.0, 100.0] | 96.7 [90.0, 100.0] | 3.3 |
-| Hindi | 10 | 90.0 [70.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
+| **All** | 30 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
+| Hindi | 10 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
 | Bengali | 10 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
-| Hinglish | 10 | 90.0 [70.0, 100.0] | 90.0 [70.0, 100.0] | 90.0 [70.0, 100.0] | 10.0 |
+| Hinglish | 10 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
 
-## Misses (2 of 30 forwards where the top entry is not the target)
+## Misses (0 of 30 forwards where the top entry is not the target)
 
 
-Of the misses, 1 abstained (UNVERIFIED, the safe failure) and 1 showed a different entry first.
+Of the misses, 0 abstained (UNVERIFIED, the safe failure) and 0 showed a different entry first.
 
-| Language | Target | Shown instead | Forward |
-|---|---|---|---|
-| Hindi | covid-steam | covid-hot-water, covid-steam | दिन में चार बार भाप ले लो, नाक में ही कोरोना मर जाता है |
-| Hinglish | conjunctivitis-eye-contact | (abstained) | Aankh aana sirf dekhne se phailta hai, unki aankhon mein mat dekhna |
 
 ## Caveats
 

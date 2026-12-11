@@ -108,12 +108,14 @@
    "lang": "Hinglish",
    "id": "cataract-home-cure",
    "gold": "FALSE",
-   "pred": "UNVERIFIED",
-   "top1": false,
-   "inSet": false,
-   "abstained": true,
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
    "text": "Motiyabind ke liye operation ki zarurat nahi, aankh mein pyaaz ka ras aur shahad daalo, 15 din mein saaf.",
-   "shown": []
+   "shown": [
+    "cataract-home-cure"
+   ]
   },
   {
    "lang": "Hindi",

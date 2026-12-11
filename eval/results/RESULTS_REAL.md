@@ -31,7 +31,7 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 1 | Hindi | नींबू पानी के साथ इसबगोल का सेवन करने से वजन कम होता है | weight-loss-fast-drink | held back |
 | Set 1 | Hindi | जामुन का पाउडर डायबिटीज को रिवर्स कर देता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | विजयसार की लकड़ी के गिलास में रखा पानी पीने से IBS नियंत्रित रहता है | none | held back |
-| Set 1 | Hindi | ब्लैक कॉफी पीने से लिवर डिटॉक्स होता है | liver-detox-drink | right entry (liver-detox-drink) |
+| Set 1 | Hindi | ब्लैक कॉफी पीने से लिवर डिटॉक्स होता है | liver-detox-drink | held back |
 | Set 1 | Hindi | नाभि में तेल डालने से मधुमेह कम हो जाता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | लकवा होने पर मरीज़ को तुरंत एक चम्मच शहद में दो लहसुन मिलाकर खिलाने से वह ठीक हो जाता है | stroke-needle-prick | held back |
 | Set 1 | English | Papaya leaf extract tablets cure dengue in 48 hours | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
@@ -39,7 +39,7 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 1 | English | Wheat, barley and kalonji for diabetes: this will get them off insulin | diabetes-stop-insulin, diabetes-methi-cure | right entry (diabetes-stop-insulin) |
 | Set 1 | English | A mixture of papaya leaf juice and honey can boost platelet counts in just 12 hours | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
 | Set 1 | English | Papaya leaf juice cures dengue | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
-| Set 1 | English | Goat's milk treats dengue | dengue-goat-milk | held back |
+| Set 1 | English | Goat's milk treats dengue | dengue-goat-milk | right entry (dengue-goat-milk) |
 | Set 1 | English | Fasting can cure diseases of all kinds | none | held back |
 | Set 1 | English | Drinking tamarind, ginger, lemon and turmeric water cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure, diabetes-stop-insulin) |
 | Set 1 | English | Drinking cinnamon, ginger, cumin and fenugreek water helps with weight loss | weight-loss-fast-drink | held back |
@@ -131,7 +131,7 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 5 | English | A tablespoon of powdered sugar and cumin dissolves kidney stones | kidney-stone-juice | right entry (kidney-stone-juice) |
 | Set 5 | English | Red wine tannins protect against heart disease and lower your risk of heart attacks | alcohol-small-peg-healthy | right entry (alcohol-small-peg-healthy) |
 | Set 5 | English | Applying an onion-mint mixture over the beard turns grey hair black within 3-4 applications | none | held back |
-| Set 5 | Hindi | हर दिन गर्म नींबू पानी, ऑर्गेनिक नारियल तेल पीने और चीनी बंद करने से कैंसर ठीक हो जाता है | cancer-home-cure, sugar-feeds-cancer | right entry (cancer-home-cure, sugar-feeds-cancer) |
+| Set 5 | Hindi | हर दिन गर्म नींबू पानी, ऑर्गेनिक नारियल तेल पीने और चीनी बंद करने से कैंसर ठीक हो जाता है | cancer-home-cure, sugar-feeds-cancer | right entry (sugar-feeds-cancer, cancer-home-cure) |
 | Set 5 | Hindi | टीकाकरण करवाने से लड़कियां कभी मां नहीं बन पाएंगी | hpv-vaccine-infertility, polio-drops-infertility, covid-vaccine-infertility | held back |
 | Set 5 | Hindi | दालचीनी और तेजपत्ते को पानी में उबालकर पीने से ब्लड शुगर कम होती है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 5 | Hindi | जीरा, अजवाइन, अदरक और गुड़ से तैयार मिश्रण पीने से रुके हुए पीरियड्स एक रात में शुरू हो जाते हैं | periods-regulate-drink, pcos-home-cure | right entry (periods-regulate-drink) |

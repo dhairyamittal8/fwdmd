@@ -1,24 +1,23 @@
 [HELD-OUT set "batch1"] # Offline (no-AI) checker evaluation, v2: pack keywords + data/offline-aliases.json
 
-`lib/offline.ts`: deterministic multilingual keyword retrieval over the 108-entry evidence pack. No model, no network, no cost. Evaluated on 60 forwards (held-out: written after the aliases were frozen, in colloquial wording). Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 12:06 UTC.
+`lib/offline.ts`: deterministic multilingual keyword retrieval over the 108-entry evidence pack. No model, no network, no cost. Evaluated on 60 forwards (held-out: written after the aliases were frozen, in colloquial wording). Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 12:18 UTC.
 
 ## Matching the right entry (60 forwards)
 
 | Language | n | Top-1 entry correct % [95% CI] | Target in shown set % [95% CI] | Verdict correct % [95% CI] | Abstained % |
 |---|---:|---:|---:|---:|---:|
-| **All** | 60 | 96.7 [91.7, 100.0] | 96.7 [91.7, 100.0] | 96.7 [91.7, 100.0] | 3.3 |
+| **All** | 60 | 98.3 [95.0, 100.0] | 98.3 [95.0, 100.0] | 98.3 [95.0, 100.0] | 1.7 |
 | Hindi | 20 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
 | Bengali | 20 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
-| Hinglish | 20 | 90.0 [75.0, 100.0] | 90.0 [75.0, 100.0] | 90.0 [75.0, 100.0] | 10.0 |
+| Hinglish | 20 | 95.0 [85.0, 100.0] | 95.0 [85.0, 100.0] | 95.0 [85.0, 100.0] | 5.0 |
 
-## Misses (2 of 60 forwards where the top entry is not the target)
+## Misses (1 of 60 forwards where the top entry is not the target)
 
 
-Of the misses, 2 abstained (UNVERIFIED, the safe failure) and 0 showed a different entry first.
+Of the misses, 1 abstained (UNVERIFIED, the safe failure) and 0 showed a different entry first.
 
 | Language | Target | Shown instead | Forward |
 |---|---|---|---|
-| Hinglish | cataract-home-cure | (abstained) | Motiyabind ke liye operation ki zarurat nahi, aankh mein pyaaz ka ras  |
 | Hinglish | infant-water-summer | (abstained) | Garmi mein 3 mahine ke baby ko bhi paani pilao, sirf maa ka doodh kaaf |
 
 ## Caveats

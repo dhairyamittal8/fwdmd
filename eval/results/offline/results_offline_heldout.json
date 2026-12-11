@@ -100,8 +100,7 @@
    "abstained": false,
    "text": "एचआईवी वाले के साथ खाना खाने या हाथ मिलाने से भी एड्स हो जाता है, उनसे दूर रहो",
    "shown": [
-    "hiv-casual-contact",
-    "hiv-herbal-cure"
+    "hiv-casual-contact"
    ]
   },
   {
@@ -172,12 +171,14 @@
    "lang": "Bengali",
    "id": "tb-incurable",
    "gold": "FALSE",
-   "pred": "UNVERIFIED",
-   "top1": false,
-   "inSet": false,
-   "abstained": true,
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
    "text": "টিবি বংশের রোগ, একবার হলে আর কখনও পুরোপুরি সারে না",
-   "shown": []
+   "shown": [
+    "tb-incurable"
+   ]
   },
   {
    "lang": "Bengali",
@@ -367,7 +368,8 @@
    "abstained": false,
    "text": "Gomutra ark roz piyo, cancer jad se khatam, chemo ki zaroorat nahi",
    "shown": [
-    "cow-urine-cancer"
+    "cow-urine-cancer",
+    "cancer-home-cure"
    ]
   },
   {
