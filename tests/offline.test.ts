@@ -212,6 +212,13 @@ test("batch 13: the methi skin entry needs methi and skin words, and the IBS ent
   assert.ok(!ids("Vijaysar ke glass ka paani peene se sugar control hota hai").includes("vijaysar-glass-ibs"));
 });
 
+test("batch 15: the papaya pregnancy entry needs a papaya word, and the fair-baby entry does not take a lemon fairness claim", () => {
+  // Pregnancy words sound alike (गर्भवती, गर्भपात, गर्भावस्था), so anchoring on them let a pregnancy diet claim reach the papaya entry.
+  assert.ok(!ids("गर्भवती महिला को दो लोगों का खाना खाना चाहिए").includes("papaya-pregnancy-miscarriage"));
+  assert.equal(check("ডেঙ্গুতে পেঁপে পাতার রস খেলে প্লেটলেট বাড়ে").claims[0].sources[0]?.id, "dengue-papaya-leaf");
+  assert.ok(!ids("रोज़ रात को चेहरे पर नींबू और कॉफी रगड़ो, 7 दिन में चेहरा गोरा").includes("pregnancy-food-fair-baby"));
+});
+
 test("batch 14: garlic claims about toothache or COVID keep their own entries, and onion alone does not cite the onion-honey entry", () => {
   assert.equal(check("दांत दर्द में लहसुन और नमक का पेस्ट लगाएं").claims[0].sources[0]?.id, "toothache-home-cure");
   assert.equal(check("लहसुन खाने से कोरोना नहीं होता").claims[0].sources[0]?.id, "covid-garlic");

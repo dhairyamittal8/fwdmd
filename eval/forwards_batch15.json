@@ -11,9 +11,6 @@
  {"lang": "Hindi", "id": "curd-winter-cold", "text": "सर्दियों में दही बिल्कुल न खाएं, खासकर रात को, इससे बलगम बनता है और जुकाम-खांसी पकड़ लेती है।"},
  {"lang": "Bengali", "id": "curd-winter-cold", "text": "শীতে রাতে দই খেলে ঠান্ডা লেগে কাশি হয়, বাচ্চাদের একদম দেবেন না।"},
  {"lang": "Hinglish", "id": "curd-winter-cold", "text": "Winter mein dahi khaoge to cold cough pakka, raat ko to bilkul mat khana."},
- {"lang": "Hindi", "id": "copper-water-cure", "text": "रात भर तांबे के लोटे में रखा पानी सुबह पिएं, गठिया ठीक और लकवे का खतरा खत्म।"},
- {"lang": "Bengali", "id": "copper-water-cure", "text": "তামার ঘটিতে রাখা জল রোজ খান, বাত সেরে যাবে আর স্ট্রোক হবে না।"},
- {"lang": "Hinglish", "id": "copper-water-cure", "text": "Copper bottle ka paani roz piyo, arthritis gayab aur stroke kabhi nahi hoga."},
  {"lang": "Hindi", "id": "papaya-pregnancy-miscarriage", "text": "गर्भवती महिलाएं गलती से भी पपीता न खाएं, इससे गर्भपात हो जाता है, सबको बताएं।"},
  {"lang": "Bengali", "id": "papaya-pregnancy-miscarriage", "text": "গর্ভাবস্থায় পেঁপে খেলে বাচ্চা নষ্ট হয়ে যায়, সাবধান।"},
  {"lang": "Hinglish", "id": "papaya-pregnancy-miscarriage", "text": "Pregnant ho to papaya bhool kar bhi mat khana, miscarriage ho sakta hai."}

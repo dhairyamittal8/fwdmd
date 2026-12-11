@@ -1,0 +1,200 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "standing-water-joints",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "कभी भी खड़े-खड़े पानी मत पीना, इससे घुटनों में दर्द और गठिया हो जाता है, हमेशा बैठकर पानी पिएं।",
+   "shown": [
+    "standing-water-joints"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "standing-water-joints",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "দাঁড়িয়ে জল খাবেন না, এতে হাঁটুর হাড় ক্ষয়ে যায়, বসে জল খান।",
+   "shown": [
+    "standing-water-joints"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "standing-water-joints",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Khade hokar paani peene ki aadat chhodo warna 40 ke baad ghutne jawab de denge, doctor bhi nahi bacha payega.",
+   "shown": [
+    "standing-water-joints"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "pregnancy-food-fair-baby",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "प्रेगनेंसी में रोज़ रात केसर वाला दूध और सुबह नारियल पानी पिएं, बच्चा एकदम गोरा पैदा होगा।",
+   "shown": [
+    "pregnancy-food-fair-baby"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "pregnancy-food-fair-baby",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "গর্ভবতী অবস্থায় জাফরান দুধ আর কমলালেবু খান, বাচ্চা ফর্সা হবে।",
+   "shown": [
+    "pregnancy-food-fair-baby"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "pregnancy-food-fair-baby",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Gora baccha chahiye? Pregnancy mein saffron milk, oranges aur coconut water daily lo.",
+   "shown": [
+    "pregnancy-food-fair-baby"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "psoriasis-mustard-neem",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "सोरायसिस जड़ से खत्म करें: सरसों के तेल में नीम पाउडर डालकर गरम करें और रोज़ लगाएं, कुछ ही दिनों में आराम।",
+   "shown": [
+    "psoriasis-mustard-neem"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "psoriasis-mustard-neem",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "সর্ষের তেলে নিমের গুঁড়ো ফুটিয়ে লাগালে সোরিয়াসিস চিরতরে চলে যায়।",
+   "shown": [
+    "psoriasis-mustard-neem"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "psoriasis-mustard-neem",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Psoriasis ka desi ilaaj: sarson tel garam karo, neem powder milao, lagao, 7 din mein skin saaf.",
+   "shown": [
+    "psoriasis-mustard-neem"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "curd-winter-cold",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "सर्दियों में दही बिल्कुल न खाएं, खासकर रात को, इससे बलगम बनता है और जुकाम-खांसी पकड़ लेती है।",
+   "shown": [
+    "curd-winter-cold"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "curd-winter-cold",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "শীতে রাতে দই খেলে ঠান্ডা লেগে কাশি হয়, বাচ্চাদের একদম দেবেন না।",
+   "shown": [
+    "curd-winter-cold"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "curd-winter-cold",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Winter mein dahi khaoge to cold cough pakka, raat ko to bilkul mat khana.",
+   "shown": [
+    "curd-winter-cold"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "papaya-pregnancy-miscarriage",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "गर्भवती महिलाएं गलती से भी पपीता न खाएं, इससे गर्भपात हो जाता है, सबको बताएं।",
+   "shown": [
+    "papaya-pregnancy-miscarriage"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "papaya-pregnancy-miscarriage",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "গর্ভাবস্থায় পেঁপে খেলে বাচ্চা নষ্ট হয়ে যায়, সাবধান।",
+   "shown": [
+    "papaya-pregnancy-miscarriage"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "papaya-pregnancy-miscarriage",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Pregnant ho to papaya bhool kar bhi mat khana, miscarriage ho sakta hai.",
+   "shown": [
+    "papaya-pregnancy-miscarriage"
+   ]
+  }
+ ],
+ "negatives": []
+}

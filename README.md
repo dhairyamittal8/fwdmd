@@ -323,6 +323,20 @@ ghee, it took a real claim about ghee, turmeric and pepper for PCOD. Its 3 test 
 four kept, every older test set, the real-claims sets (154 right, 4 wrong, 0 uncovered answered) and fresh set 2 are
 unchanged; the catch rate at the certified 5% risk is 93.5% (unchanged), 92.8% on held-out halves (was 92.7%).
 
+A fifteenth batch adds five more everyday beliefs, each from a page we read: drinking water while standing weakening the
+bones and knees (NewsMeter: no medical evidence), foods like saffron milk in pregnancy making the baby fair (THIP Media:
+skin colour comes from genes), mustard oil heated with neem curing psoriasis (Medical Dialogues: psoriasis has no
+permanent cure and mustard oil can irritate skin), curd in winter or at night causing a cold (The Week: colds come from
+viruses), and papaya in pregnancy causing a miscarriage (THIP Media: ripe papaya in moderation is considered safe;
+unripe papaya is best avoided), bringing the pack to 170. All 15 of its new test forwards find the right entry first and
+are answered; 1 of its 6 correct test statements is still flagged. The papaya entry needs a papaya word: pregnancy words
+sound alike to the matcher (गर्भवती, गर्भपात, गर्भावस्था), so an entry anchored on them also took a pregnancy diet
+claim. A sixth entry, copper-vessel water curing arthritis and preventing strokes (THIP Media), was dropped after the run
+because it took a real claim about copper water and curry leaves for anaemia; its 3 test forwards were removed. With the
+five kept, the extra calibration forwards lowered the Hindi cutoff from 1.52 to 1.39, so across the eight real-claims
+sets quick mode now answers 157 claims with the right fact (was 154), with 4 wrong answers (unchanged) and none for an
+uncovered claim. The catch rate at the certified 5% risk is 94.2% (was 93.5%); on held-out halves 93.4% (was 92.8%).
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and

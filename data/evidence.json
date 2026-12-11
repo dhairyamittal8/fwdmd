@@ -2028,18 +2028,6 @@
     "url_confidence": "high"
   },
   {
-    "id": "copper-water-cure",
-    "myth": "Drinking water kept in a copper bottle or vessel cures arthritis and prevents strokes.",
-    "keywords": ["copper", "copper bottle", "copper vessel", "copper glass", "tamba", "tambe", "taamba", "lota", "arthritis", "gathiya", "joint pain", "stroke", "lakwa", "paralysis", "cure", "prevent", "तांबा", "तांबे", "ताँबे", "लोटा", "गठिया", "जोड़ों का दर्द", "स्ट्रोक", "लकवा", "इलाज", "তামা", "তামার", "ঘটি", "বাত", "স্ট্রোক", "পক্ষাঘাত"],
-    "anchors": ["copper", "tamba", "tambe", "taamba", "taambe", "तांबा", "तांबे", "ताँबा", "ताँबे", "ताम्र", "তামা", "তামার"],
-    "verdict": "MISLEADING",
-    "fact": "Copper water can kill some bacteria, but there is no conclusive evidence that it treats arthritis, and it does not prevent or treat a stroke, which is a medical emergency, according to THIP Media (September 2022, updated August 2025). Too much copper can cause headache, nausea, vomiting and diarrhoea, and at higher doses can harm the kidneys or liver, so it is no replacement for treatment.",
-    "source_org": "THIP Media",
-    "source_title": "THIP Media fact check: Can drinking water from copper bottles cure diseases?",
-    "source_url": "https://www.thip.media/health-news-fact-check/fact-check-can-water-from-copper-bottles-cure-diseases/34988/",
-    "url_confidence": "high"
-  },
-  {
     "id": "papaya-pregnancy-miscarriage",
     "myth": "Eating papaya during pregnancy causes a miscarriage.",
     "keywords": ["papaya", "papita", "raw papaya", "kaccha papita", "unripe", "ripe", "pregnancy", "pregnant", "miscarriage", "abortion", "garbhpat", "baccha gir", "पपीता", "पपीते", "कच्चा पपीता", "पका पपीता", "गर्भावस्था", "गर्भवती", "गर्भपात", "पेपैन", "পেঁপে", "কাঁচা পেঁপে", "পাকা পেঁপে", "গর্ভাবস্থা", "গর্ভবতী", "গর্ভপাত"],

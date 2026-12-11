@@ -12,18 +12,18 @@ Matching, certified abstention and the direction checker run exactly as in the a
 | Set 2 (used to pick new entries) | no | 0 | n/a | 0 | 0 |
 | Set 3 (collected after the last change) | yes | 21 | 17 | 2 | 2 |
 | Set 3 (collected after the last change) | no | 2 | n/a | 2 | 0 |
-| Set 4 (Hindi, showed the gap fixed next) | yes | 11 | 6 | 5 | 0 |
+| Set 4 (Hindi, showed the gap fixed next) | yes | 11 | 7 | 4 | 0 |
 | Set 4 (Hindi, showed the gap fixed next) | no | 0 | n/a | 0 | 0 |
 | Set 5 (clean test before batch 2) | yes | 29 | 20 | 8 | 1 |
 | Set 5 (clean test before batch 2) | no | 0 | n/a | 0 | 0 |
-| Set 6 (clean test after the everyday words) | yes | 35 | 30 | 5 | 0 |
+| Set 6 (clean test after the everyday words) | yes | 35 | 31 | 4 | 0 |
 | Set 6 (clean test after the everyday words) | no | 0 | n/a | 0 | 0 |
-| Set 7 (clean test after batch 5) | yes | 21 | 16 | 4 | 1 |
+| Set 7 (clean test after batch 5) | yes | 21 | 17 | 3 | 1 |
 | Set 7 (clean test after batch 5) | no | 0 | n/a | 0 | 0 |
 | Set 8 (clean test after batch 6, then used to check keyword parity) | yes | 24 | 18 | 6 | 0 |
 | Set 8 (clean test after batch 6, then used to check keyword parity) | no | 0 | n/a | 0 | 0 |
 
-On real traffic most claims are outside the 165-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 170-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
@@ -106,7 +106,7 @@ On real traffic most claims are outside the 165-fact pack, so the number that ma
 | Set 3 | English | Fish prasadam cures asthma and other respiratory illnesses | fish-prasadam-asthma | right entry (fish-prasadam-asthma) |
 | Set 3 | English | The Vaidban kala gond kit relieves joint pain without surgery | arthritis-home-cure | held back |
 | Set 3 | English | Dandelion root tea kills cancer cells in 48 hours | cancer-home-cure | wrong entry (sugar-feeds-cancer) |
-| Set 4 | Hindi | नींबू पानी पीने से आंखों की हर समस्या ठीक हो जाती है, चश्मा भी उतर जाता है | glasses-removal-remedy | held back |
+| Set 4 | Hindi | नींबू पानी पीने से आंखों की हर समस्या ठीक हो जाती है, चश्मा भी उतर जाता है | glasses-removal-remedy | right entry (glasses-removal-remedy) |
 | Set 4 | Hindi | नींबू के रस में पपीते के बीज मिलाकर खाने से लीवर से जुड़ी सभी समस्याएं खत्म हो जाती हैं | liver-detox-drink, papaya-seed-cure | right entry (papaya-seed-cure) |
 | Set 4 | Hindi | पपीते के बीज खाने से पुरुषों की प्रजनन क्षमता बढ़ जाती है | papaya-seed-cure | right entry (papaya-seed-cure) |
 | Set 4 | Hindi | पेट या गले का दर्द पपीते के बीज खाने से ठीक हो जाता है | papaya-seed-cure | right entry (papaya-seed-cure) |
@@ -137,14 +137,14 @@ On real traffic most claims are outside the 165-fact pack, so the number that ma
 | Set 5 | English | A tablespoon of powdered sugar and cumin dissolves kidney stones | kidney-stone-juice | right entry (kidney-stone-juice) |
 | Set 5 | English | Red wine tannins protect against heart disease and lower your risk of heart attacks | alcohol-small-peg-healthy | right entry (alcohol-small-peg-healthy) |
 | Set 5 | English | Applying an onion-mint mixture over the beard turns grey hair black within 3-4 applications | grey-hair-reversal | right entry (grey-hair-reversal) |
-| Set 5 | Hindi | हर दिन गर्म नींबू पानी, ऑर्गेनिक नारियल तेल पीने और चीनी बंद करने से कैंसर ठीक हो जाता है | cancer-home-cure, sugar-feeds-cancer | right entry (sugar-feeds-cancer) |
+| Set 5 | Hindi | हर दिन गर्म नींबू पानी, ऑर्गेनिक नारियल तेल पीने और चीनी बंद करने से कैंसर ठीक हो जाता है | cancer-home-cure, sugar-feeds-cancer | right entry (sugar-feeds-cancer, cancer-home-cure) |
 | Set 5 | Hindi | टीकाकरण करवाने से लड़कियां कभी मां नहीं बन पाएंगी | hpv-vaccine-infertility, polio-drops-infertility, covid-vaccine-infertility | held back |
 | Set 5 | Hindi | दालचीनी और तेजपत्ते को पानी में उबालकर पीने से ब्लड शुगर कम होती है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 5 | Hindi | जीरा, अजवाइन, अदरक और गुड़ से तैयार मिश्रण पीने से रुके हुए पीरियड्स एक रात में शुरू हो जाते हैं | periods-regulate-drink, pcos-home-cure | right entry (periods-regulate-drink) |
 | Set 5 | Hindi | कचनार कैंसर को ठीक कर सकता है | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 5 | Hindi | हर्बल आई ड्रॉप्स का इस्तेमाल करके घर पर ही चश्मा हटाया जा सकता है | glasses-removal-remedy | held back |
 | Set 5 | Hindi | धनिया की पत्तियां लगाने से बालों का झड़ना पूरी तरह बंद हो सकता है | hair-regrowth-remedy | held back |
-| Set 5 | Hindi | पपीते के बीजों से बना नुस्खा किडनी की पथरी को घुला देता है | kidney-stone-juice | wrong entry (papaya-seed-cure, kidney-stone-juice) |
+| Set 5 | Hindi | पपीते के बीजों से बना नुस्खा किडनी की पथरी को घुला देता है | kidney-stone-juice | wrong entry (kidney-stone-juice, papaya-seed-cure) |
 | Set 5 | Hindi | दो हफ़्ते तक लौंग का पानी पीने से पेट के कीड़े खत्म हो जाते हैं | worms-home-remedy | right entry (worms-home-remedy) |
 | Set 6 | English | Coriander, fennel, black cardamom, fenugreek seeds and tulsi leaves cure thyroid disorders in just 21 days | thyroid-home-cure | right entry (thyroid-home-cure) |
 | Set 6 | English | Amla cures hormonal imbalances | amla-hormonal-imbalance | right entry (amla-hormonal-imbalance) |
@@ -176,13 +176,13 @@ On real traffic most claims are outside the 165-fact pack, so the number that ma
 | Set 6 | English | The aluminium in deodorants causes Alzheimer's disease | aluminium-dementia | right entry (aluminium-dementia) |
 | Set 6 | English | Deodorants cause breast cancer | antiperspirant-cancer | right entry (antiperspirant-cancer) |
 | Set 6 | Hindi | आयुर्वेदिक इलाज से बवासीर, फिस्टुला और फिशर बिना सर्जरी के 100% तक ठीक हो जाते हैं | piles-home-cure | held back |
-| Set 6 | Hindi | घरेलू इलाज से बवासीर 15 दिन में ठीक हो जाती है | piles-home-cure | held back |
+| Set 6 | Hindi | घरेलू इलाज से बवासीर 15 दिन में ठीक हो जाती है | piles-home-cure | right entry (piles-home-cure) |
 | Set 6 | Hindi | गाय का मूत्र (गोमूत्र) पीना इंसानों की सेहत के लिए फायदेमंद है | cow-urine-health | right entry (cow-urine-health) |
 | Set 6 | Hindi | जामुन की लकड़ी पानी को साफ करके पीने लायक बना देती है | jamun-wood-water | right entry (jamun-wood-water) |
 | Set 6 | Hindi | आंवले का जूस पीने से फैटी लिवर की बीमारी ठीक हो जाती है | liver-detox-drink | right entry (liver-detox-drink) |
 | Set 6 | Hindi | मेथी का पानी पीने से 7 दिन में त्वचा में निखार आ जाता है | methi-water-glowing-skin | right entry (methi-water-glowing-skin) |
 | Set 7 | English | Kali mirch and sonth cure thyroid within a month | thyroid-home-cure | right entry (thyroid-home-cure) |
-| Set 7 | English | Kali mirch, maghpeepal and sauth cure thyroid | thyroid-home-cure | held back |
+| Set 7 | English | Kali mirch, maghpeepal and sauth cure thyroid | thyroid-home-cure | right entry (thyroid-home-cure) |
 | Set 7 | English | Massaging with garlic, coconut oil, turmeric, black pepper and Vicks cures arthritis | arthritis-home-cure | right entry (arthritis-home-cure) |
 | Set 7 | English | A paste of natural ingredients fixes toothache and tooth decay in two days | toothache-home-cure | right entry (toothache-home-cure) |
 | Set 7 | English | A drink of saunf, tulsi, laung, elaichi and gud cures piles in a week | piles-home-cure | right entry (piles-home-cure) |

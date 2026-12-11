@@ -43,8 +43,8 @@
     {
       "set": "Set 4 (Hindi, showed the gap fixed next)",
       "covered": {
-        "right entry": 6,
-        "held back": 5,
+        "right entry": 7,
+        "held back": 4,
         "wrong entry": 0
       },
       "uncovered": {
@@ -69,8 +69,8 @@
     {
       "set": "Set 6 (clean test after the everyday words)",
       "covered": {
-        "right entry": 30,
-        "held back": 5,
+        "right entry": 31,
+        "held back": 4,
         "wrong entry": 0
       },
       "uncovered": {
@@ -82,8 +82,8 @@
     {
       "set": "Set 7 (clean test after batch 5)",
       "covered": {
-        "right entry": 16,
-        "held back": 4,
+        "right entry": 17,
+        "held back": 3,
         "wrong entry": 1
       },
       "uncovered": {
