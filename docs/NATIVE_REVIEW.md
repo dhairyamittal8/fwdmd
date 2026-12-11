@@ -18,4 +18,10 @@ The check page's own words (buttons, warnings, the held-back note and verdict la
 `lib/ui-strings.ts`, in Hindi and Bengali. They are short; check that each says the same as the English beside it and
 uses words an older relative would know. `tests/ui-strings.test.ts` checks that none is missing.
 
+The menu, the skip link, the footer warning and the whole privacy page are in `lib/site-strings.ts`. The privacy page
+matters most: someone who reads only Hindi or Bengali decides from it whether to paste a family message, so check that
+each line promises exactly what the English does, no more. `tests/site-strings.test.ts` checks that nothing is missing
+and the numbers (6 hours, 60 days) match. How it works, Myth radar and Evaluation are still English only; they say so in
+the chosen language at the top.
+
 Reviews so far: none.

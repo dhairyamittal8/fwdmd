@@ -1,8 +1,11 @@
+import { EnglishOnlyNote } from "@/components/site-chrome";
+
 export const metadata = { title: "How it works · FwdMD" };
 
 export default function HowItWorks() {
   return (
-    <article className="space-y-6">
+    <article lang="en" className="space-y-6">
+      <EnglishOnlyNote />
       <h1 className="text-2xl font-bold">How FwdMD works</h1>
 
       <section className="space-y-2">

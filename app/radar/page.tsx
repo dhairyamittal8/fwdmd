@@ -1,5 +1,6 @@
 import EVIDENCE from "@/data/evidence.json";
 import { SHOW_MIN, radarSnapshot } from "@/lib/radar";
+import { EnglishOnlyNote } from "@/components/site-chrome";
 
 export const metadata = { title: "Myth radar · FwdMD" };
 export const revalidate = 600;
@@ -11,7 +12,8 @@ export default async function Radar() {
   const rows = await radarSnapshot();
   const live = (rows ?? []).filter((r) => r.counts.some((c) => c >= SHOW_MIN)).slice(0, 25);
   return (
-    <article className="space-y-6">
+    <article lang="en" className="space-y-6">
+      <EnglishOnlyNote />
       <header className="space-y-2">
         <h1 className="text-2xl font-bold">Myth radar</h1>
         <p className="text-muted-foreground">
