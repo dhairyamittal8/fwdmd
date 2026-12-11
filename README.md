@@ -117,6 +117,11 @@ myth and gives the fact instead of saying "this message is false". On a fresh se
 8 of the 14 correct-advice forwards quick mode flagged got the softer reply, and 1 of 14 myths did (its reply is still
 correct, just less direct). Details: [`eval/polarity/`](eval/polarity/).
 
+Each evidence entry also lists what its myth is about (dengue, diabetes, hookah, and so on), and quick mode only uses an
+entry when the forward names one of those. On 22 real viral claims taken from published fact-checks after this change,
+quick mode answered 1 with a fact that didn't fit (4 without it), answered all 5 that the pack covers correctly, and held
+back on 16 of the 17 it doesn't cover. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and

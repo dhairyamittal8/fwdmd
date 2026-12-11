@@ -2,7 +2,7 @@
   "generated_by": "eval/conformal/certify.R",
   "method": "conformal risk control, harmful-answer loss, per language",
   "offline": {
-    "0.05": { "All": 8.4206, "Hindi": 10.5409, "Bengali": 16.4435, "Hinglish": 8.4206, "English": null },
+    "0.05": { "All": 8.4206, "Hindi": 10.5409, "Bengali": 16.4435, "Hinglish": 8.2217, "English": null },
     "0.10": { "All": 5.2260, "Hindi": 6.8355, "Bengali": 8.6437, "Hinglish": 0.0000, "English": null }
   },
   "claude": {
