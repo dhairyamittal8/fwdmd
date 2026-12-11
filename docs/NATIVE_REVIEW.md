@@ -21,7 +21,11 @@ uses words an older relative would know. `tests/ui-strings.test.ts` checks that 
 The menu, the skip link, the footer warning and the whole privacy page are in `lib/site-strings.ts`. The privacy page
 matters most: someone who reads only Hindi or Bengali decides from it whether to paste a family message, so check that
 each line promises exactly what the English does, no more. `tests/site-strings.test.ts` checks that nothing is missing
-and the numbers (6 hours, 60 days) match. How it works, Myth radar and Evaluation are still English only; they say so in
-the chosen language at the top.
+and the numbers (6 hours, 60 days) match.
+
+How it works is in `lib/how-strings.ts`. It explains the two modes, the safety design and certified abstention, so check
+that the Hindi and Bengali promise no more than the English (for example that nothing is stored, or that the 5% limit
+is a guarantee on any forward). `tests/how-strings.test.ts` checks the shape, the script and the numbers. Myth radar and
+Evaluation are still English only; they say so in the chosen language at the top.
 
 Reviews so far: none.
