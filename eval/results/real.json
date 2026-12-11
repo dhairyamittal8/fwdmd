@@ -4,8 +4,8 @@
     {
       "set": "Set 1 (used while tuning)",
       "covered": {
-        "right entry": 26,
-        "held back": 8,
+        "right entry": 27,
+        "held back": 7,
         "wrong entry": 0
       },
       "uncovered": {
@@ -17,8 +17,8 @@
     {
       "set": "Set 2 (used to pick new entries)",
       "covered": {
-        "right entry": 19,
-        "held back": 3,
+        "right entry": 20,
+        "held back": 2,
         "wrong entry": 0
       },
       "uncovered": {
@@ -56,8 +56,8 @@
     {
       "set": "Set 5 (clean test before batch 2)",
       "covered": {
-        "right entry": 19,
-        "held back": 9,
+        "right entry": 20,
+        "held back": 8,
         "wrong entry": 1
       },
       "uncovered": {

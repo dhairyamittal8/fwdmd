@@ -55,7 +55,12 @@ function matcherFor(keyword: string): Matcher | null {
   // Devanagari / Bengali: inflection changes the final vowel sign (papita / papite), so match on a stem.
   const stem = k.replace(SCRIPT_TRAILING, "");
   const needle = stem.length >= 2 ? stem : k;
-  return { key: needle, test: (t) => t.includes(needle) };
+  // The stem must start a word, and must not be followed by a virama (Hindi ्, Bengali ্): a virama joins the stem's
+  // last consonant to the next one, so the forward has a different word. Without this, जल (burn) matched जल्दी
+  // (quickly), which is in many forwards ("जल्दी शेयर करें"), and any stem matched inside a longer word.
+  const body = needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const re = new RegExp(`(?<![\\u0900-\\u097F\\u0980-\\u09FFa-z0-9])${body}(?![\\u094D\\u09CD])`, "u");
+  return { key: needle, test: (t) => re.test(t) };
 }
 
 export function detectLanguage(text: string): Lang {

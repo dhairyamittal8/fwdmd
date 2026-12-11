@@ -290,6 +290,17 @@ needs an IBS word rather than "vijaysar", which also appears in diabetes remedie
 answers 151 claims with the right fact (was 149), with 4 wrong answers (unchanged) and none for an uncovered claim. The
 catch rate at the certified 5% risk is 93.3% (was 93.1%); on held-out halves 92.3% (was 92.2%).
 
+Hindi and Bengali keywords are matched on a stem, so that पपीता and पपीते are one word. That stem used to match
+anywhere, even inside a longer word: the burns entry's जल (burn) matched जल्दी (quickly), which is in many forwards, and
+a correct statement about getting a lump or mouth ulcer checked "जल्दी" for cancer was flagged as the burns myth (found
+through batch 13's test statements). A stem now has to start a word and cannot run into a conjunct (a virama after it).
+Nothing else changed. Across the eight real-claims sets quick mode now answers 154 claims with the right fact (was 151;
+a Hindi black pepper and COVID claim, a kachnar and cancer claim and the roasted ajwain painkiller claim are no longer
+held back), with
+4 wrong answers (unchanged) and none for an uncovered claim. On fresh set 2, 3 of 20 correct statements are flagged
+(was 4). The catch rate at the certified 5% risk is 93.5% (was 93.3%); on held-out halves 92.7% (was 92.3%); the Hindi
+cutoff fell from 1.75 to 1.52. Every batch's top-1 result is unchanged.
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and
