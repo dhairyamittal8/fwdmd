@@ -17,8 +17,8 @@
     {
       "set": "Set 2 (used to pick new entries)",
       "covered": {
-        "right entry": 13,
-        "held back": 4,
+        "right entry": 12,
+        "held back": 5,
         "wrong entry": 0
       },
       "uncovered": {
@@ -30,21 +30,21 @@
     {
       "set": "Set 3 (collected after the last change)",
       "covered": {
-        "right entry": 9,
+        "right entry": 10,
         "held back": 2,
         "wrong entry": 2
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 10,
+        "held back": 9,
         "wrong entry": 0
       }
     },
     {
       "set": "Set 4 (Hindi, showed the gap fixed next)",
       "covered": {
-        "right entry": 5,
-        "held back": 3,
+        "right entry": 4,
+        "held back": 4,
         "wrong entry": 0
       },
       "uncovered": {
@@ -69,13 +69,13 @@
     {
       "set": "Set 6 (clean test after the everyday words)",
       "covered": {
-        "right entry": 12,
+        "right entry": 18,
         "held back": 6,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 17,
+        "held back": 11,
         "wrong entry": 0
       }
     }

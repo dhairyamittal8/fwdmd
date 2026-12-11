@@ -1330,5 +1330,77 @@
     "source_title": "NHS: Common cold",
     "source_url": "https://www.nhs.uk/conditions/common-cold/",
     "url_confidence": "high"
+  },
+  {
+    "id": "autism-cure",
+    "myth": "Autism can be cured or outgrown with a remedy, diet or therapy.",
+    "keywords": ["autism", "autistic", "cure", "cured", "outgrow", "outgrown", "theek", "ilaj", "ilaaj", "diet", "therapy", "remedy", "child", "bachcha", "ऑटिज़्म", "ऑटिज्म", "ऑटिस्टिक", "इलाज", "ठीक", "बच्चा", "बच्चे", "थेरेपी", "डाइट", "অটিজম", "অটিস্টিক", "চিকিৎসা", "সেরে", "সারে", "শিশু", "বাচ্চা", "থেরাপি"],
+    "anchors": ["autism", "autistic", "ऑटिज़्म", "ऑटिज्म", "ऑटिस्टिक", "অটিজম", "অটিস্টিক"],
+    "verdict": "FALSE",
+    "fact": "The NHS says autism is not an illness. It is something you are born with, and there is no treatment or cure, but there are ways of managing it and getting support, so ask a doctor about them.",
+    "source_org": "NHS",
+    "source_title": "NHS: What is autism?",
+    "source_url": "https://www.nhs.uk/conditions/autism/what-is-autism/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "thalassemia-contagious",
+    "myth": "Thalassaemia is contagious and can be caught from someone who has it.",
+    "keywords": ["thalassemia", "thalassaemia", "contagious", "infectious", "spread", "spreads", "catch", "touch", "failta", "chhoot", "blood", "थैलेसीमिया", "छूत", "छूने", "फैलता", "फैलती", "संक्रामक", "खून", "থ্যালাসেমিয়া", "ছোঁয়াচে", "ছড়ায়", "সংক্রামক", "রক্ত"],
+    "anchors": ["thalassemia", "thalassaemia", "थैलेसीमिया", "थैलीसीमिया", "থ্যালাসেমিয়া", "থ্যালাসিমিয়া"],
+    "verdict": "FALSE",
+    "fact": "The NHS says thalassaemia is caused by faulty genes that affect haemoglobin, and a child can only be born with it if they inherit these genes from both parents. It is inherited, not caught from other people. A carrier has a faulty gene but not the condition. Treatment includes regular blood transfusions and medicine to remove the extra iron that builds up in the body.",
+    "source_org": "NHS",
+    "source_title": "NHS: Thalassaemia",
+    "source_url": "https://www.nhs.uk/conditions/thalassaemia/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "charcoal-toothpaste-whitening",
+    "myth": "Charcoal or purple toothpaste whitens yellow teeth instantly and is good for your teeth.",
+    "keywords": ["charcoal", "activated charcoal", "koyla", "toothpaste", "purple", "whiten", "whitens", "whitening", "white", "yellow", "teeth", "daant", "safed", "peele", "चारकोल", "कोयला", "टूथपेस्ट", "दांत", "दाँत", "सफेद", "सफ़ेद", "पीले", "बैंगनी", "চারকোল", "কয়লা", "টুথপেস্ট", "দাঁত", "সাদা", "হলুদ দাঁত", "বেগুনি"],
+    "anchors": ["charcoal", "koyla", "toothpaste", "tooth paste", "whitening", "चारकोल", "कोयला", "कोयले", "टूथपेस्ट", "চারকোল", "কয়লা", "টুথপেস্ট"],
+    "verdict": "MISLEADING",
+    "fact": "The Oral Health Foundation says whitening toothpastes only remove surface stains, and there is no robust evidence for the whitening claims of charcoal toothpaste. Many charcoal toothpastes have far less fluoride than the 1350 to 1500 ppm needed to protect teeth from decay, and some are so abrasive that, used too often, they wear away enamel and cause sensitivity. Lasting whitening is done by a dental professional.",
+    "source_org": "Oral Health Foundation",
+    "source_title": "Oral Health Foundation: the facts and myths of charcoal toothpaste",
+    "source_url": "https://www.dentalhealth.org/News/health-charity-explores-the-facts-and-myths-of-charcoal-toothpaste",
+    "url_confidence": "high"
+  },
+  {
+    "id": "toothache-home-cure",
+    "myth": "A home paste (garlic and salt, clove, alum) cures toothache, so there is no need to see a dentist.",
+    "keywords": ["toothache", "tooth pain", "daant dard", "dant dard", "garlic", "lehsun", "salt", "namak", "clove", "laung", "alum", "phitkari", "paste", "cure", "dentist", "दांत दर्द", "दाँत दर्द", "दांत का दर्द", "लहसुन", "नमक", "लौंग", "फिटकरी", "पेस्ट", "डेंटिस्ट", "দাঁতের ব্যথা", "দাঁত ব্যথা", "রসুন", "নুন", "লবণ", "লবঙ্গ", "ফিটকিরি", "পেস্ট", "ডেন্টিস্ট"],
+    "anchors": ["toothache", "tooth ache", "tooth pain", "teeth pain", "daant dard", "dant dard", "daant ka dard", "दांत दर्द", "दाँत दर्द", "दांत का दर्द", "दांतों का दर्द", "দাঁতের ব্যথা", "দাঁত ব্যথা", "দাঁতে ব্যথা"],
+    "verdict": "MISLEADING",
+    "fact": "The NHS says to see a dentist if toothache lasts more than 2 days or painkillers don't help. Until then, paracetamol or ibuprofen (no aspirin for children under 16), a pain-relieving mouth gel, salt-water rinses for adults and soft food can ease it. A paste of garlic or salt is not on that list. Go to an emergency department if swelling around the eye or neck makes it hard to breathe, swallow or speak.",
+    "source_org": "NHS",
+    "source_title": "NHS: Toothache",
+    "source_url": "https://www.nhs.uk/symptoms/toothache/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "alcohol-keeps-warm",
+    "myth": "Drinking alcohol (rum, brandy or whisky) keeps you warm in cold weather.",
+    "keywords": ["alcohol", "sharab", "daaru", "drink", "rum", "brandy", "whisky", "peg", "warm", "garam", "garmi", "winter", "cold weather", "thand", "body", "शराब", "दारू", "रम", "ब्रांडी", "व्हिस्की", "पेग", "गर्म", "गरम", "ठंड", "सर्दियों", "शरीर", "মদ", "অ্যালকোহল", "রাম", "ব্র্যান্ডি", "হুইস্কি", "পেগ", "গরম", "ঠান্ডা", "শীতে", "শরীর"],
+    "anchors": ["warm", "warmth", "keeps you warm", "garam rakhta", "garmi deta", "thand", "thand mein", "cold weather", "winter", "hypothermia", "गर्म रखता", "गरम रखता", "गर्मी देता", "ठंड", "ठंड में", "सर्दियों में", "গরম রাখে", "ঠান্ডায়", "শীতে", "শীতকালে"],
+    "verdict": "FALSE",
+    "fact": "Drinkaware says alcohol only makes you feel warm. It widens the blood vessels near the skin, which draws blood away from your vital organs, so your core temperature can drop, and it dulls your sense of cold and your shivering. That raises the risk of hypothermia in cold weather.",
+    "source_org": "Drinkaware",
+    "source_title": "Drinkaware: Alcohol and cold weather",
+    "source_url": "https://www.drinkaware.co.uk/facts/health-effects-of-alcohol/lifestyle-effects/alcohol-and-cold-weather",
+    "url_confidence": "high"
+  },
+  {
+    "id": "aluminium-dementia",
+    "myth": "Aluminium in deodorants, cooking pots or foil causes Alzheimer's disease or dementia.",
+    "keywords": ["aluminium", "aluminum", "deodorant", "antiperspirant", "foil", "pot", "pots", "utensils", "bartan", "alzheimer", "alzheimers", "dementia", "memory", "bhoolne", "एल्युमिनियम", "एल्यूमीनियम", "डियोड्रेंट", "फॉयल", "बर्तन", "अल्ज़ाइमर", "अल्जाइमर", "डिमेंशिया", "याददाश्त", "भूलने", "অ্যালুমিনিয়াম", "ডিওডোরেন্ট", "ফয়েল", "বাসন", "অ্যালঝাইমার", "অ্যালজাইমার", "ডিমেনশিয়া", "স্মৃতি", "ভুলে"],
+    "anchors": ["alzheimer", "alzheimers", "alzheimer's", "dementia", "memory loss", "bhoolne ki bimari", "अल्ज़ाइमर", "अल्जाइमर", "डिमेंशिया", "भूलने की बीमारी", "याददाश्त", "অ্যালঝাইমার", "অ্যালজাইমার", "ডিমেনশিয়া", "স্মৃতিভ্রংশ", "ভুলে যাওয়ার রোগ"],
+    "verdict": "FALSE",
+    "fact": "Dementia Australia says there is no evidence that aluminium causes dementia, and the scientific consensus is that aluminium plays no specific role in causing Alzheimer's disease.",
+    "source_org": "Dementia Australia",
+    "source_title": "Dementia Australia: Dementia myth vs fact",
+    "source_url": "https://www.dementia.org.au/about-dementia/dementia-myth-vs-fact",
+    "url_confidence": "high"
   }
 ]

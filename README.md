@@ -128,9 +128,9 @@ Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cu
 small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
 and retrained in CI). Certified abstention uses it too: quick mode's confidence is its word support times the checker's
 probability that the forward pushes a myth, certified at the same 5% limit as the AI path. On held-out halves of the
-calibration forwards this keeps 92% of myth catches at 5%, against 80% for word support alone. The checker is trained on
-one myth and one correct-advice forward for every pack entry, in Hindi, Bengali, Hinglish and English. On a fresh set of 20
-correct-advice forwards written after an earlier version of the model was frozen, quick mode flags 8 and gives 3 of them the
+calibration forwards this keeps 88% of myth catches at 5%, against 77% for word support alone. The checker is trained on
+one myth and one correct-advice forward for each of the first 111 pack entries, in Hindi, Bengali, Hinglish and English. On a fresh set of 20
+correct-advice forwards written after an earlier version of the model was frozen, quick mode flags 7 and gives 2 of them the
 softer reply, and it still answers 16 of 20 fresh myths. On fresh set 2 (40 myths and 20 correct statements, written after
 the December retrain and committed before it ran), it first answered 16 myths with the right fact and 2 with a wrong one,
 held back on 22, and told 2 correct statements they are false. Most of the 22 were matching gaps: the forwards used
@@ -171,7 +171,15 @@ batch adds those three (WHO's dengue fact sheet, WHO's COVID-19 mythbusters, the
 Quick mode now answers all 11 of those earlier real claims with the right fact, the dengue entry is only used when the forward
 mentions dengue or mosquitoes (so a coconut-oil cancer claim doesn't pull it in), and across the six real sets no uncovered
 claim gets an answer any more. Because these entries were chosen from the real sets, those 11 claims are tuned results, not
-clean ones.
+clean ones. A fifth batch adds six more myths the real sets kept showing: autism being curable or outgrown (NHS), thalassaemia
+being contagious (NHS), charcoal or purple toothpaste whitening teeth (Oral Health Foundation), garlic-salt pastes curing
+toothache (NHS), alcohol keeping you warm (Drinkaware) and aluminium causing Alzheimer's (Dementia Australia), bringing the
+pack to 117. Quick mode answers all 7 real claims these cover with the right fact. Its new test forwards include 4 correct
+statements on the same topics (such as getting a thalassaemia carrier test before marriage), and quick mode wrongly flags 2
+of them. Those raise the certified cutoffs a little, so 2 Hindi claims it used to answer (black pepper against COVID-19,
+papaya seeds for the liver) are now held back. Across the six real sets it now answers 80 claims with the right fact, up
+from 75, and still answers no uncovered claim. Adding batch-5 rows to the direction checker's training data made every
+measure worse (cross-validation picked a different penalty), so the checker was left as it was.
 Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp

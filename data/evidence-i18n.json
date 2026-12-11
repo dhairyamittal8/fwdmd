@@ -1554,6 +1554,90 @@
     "myth": "Adrak, haldi, ek peg rum ya brandy, ya koi kadha sardi-khansi ko raat bhar mein ya ek hi baar mein theek kar deta hai.",
     "fact": "NHS ke mutabik sardi-zukam mein lagbhag 1 se 2 hafte mein aaram aane lagta hai. Aaram karein, khoob paani aur liquid lein, aur garam nimbu-shahad ka drink, namak ke paani ke garare ya bhaap lakshanon mein rahat de sakte hain. Antibiotic sardi mein kaam nahi karte, aur 1 saal se chhote bachche ko shahad na dein. Doctor ko dikhayein agar tez bukhar 3 din se zyada rahe, 10 din baad bhi lakshan na sudhrein, khansi 3 hafte se zyada chale, ya saans phoole ya seene mein dard ho."
    }
+  },
+  "autism-cure": {
+   "Hindi": {
+    "myth": "ऑटिज़्म किसी नुस्खे, डाइट या थेरेपी से ठीक हो जाता है, या बच्चा बड़ा होकर उससे बाहर निकल आता है।",
+    "fact": "NHS कहता है कि ऑटिज़्म कोई बीमारी नहीं है। इंसान इसके साथ पैदा होता है, और इसका कोई इलाज नहीं है, लेकिन इसे संभालने और मदद पाने के तरीके हैं, इसलिए उनके बारे में डॉक्टर से पूछें।"
+   },
+   "Bengali": {
+    "myth": "অটিজম কোনো টোটকা, ডায়েট বা থেরাপিতে সেরে যায়, বা বাচ্চা বড় হলে তা থেকে বেরিয়ে আসে।",
+    "fact": "NHS বলছে অটিজম কোনো অসুখ নয়। মানুষ এটা নিয়েই জন্মায়, আর এর কোনো চিকিৎসা বা নিরাময় নেই, তবে এটা সামলানো ও সাহায্য পাওয়ার উপায় আছে, তাই সেগুলো নিয়ে ডাক্তারকে জিজ্ঞেস করুন।"
+   },
+   "Hinglish": {
+    "myth": "Autism kisi nuskhe, diet ya therapy se theek ho jata hai, ya bachcha bada hokar usse bahar nikal aata hai.",
+    "fact": "NHS kehta hai ki autism koi bimari nahi hai. Insaan iske saath paida hota hai, aur iska koi ilaj nahi hai, lekin ise sambhalne aur madad paane ke tareeke hain, isliye unke baare mein doctor se poochhein."
+   }
+  },
+  "thalassemia-contagious": {
+   "Hindi": {
+    "myth": "थैलेसीमिया छूत की बीमारी है और जिसे यह है उससे दूसरों को लग सकती है।",
+    "fact": "NHS के मुताबिक थैलेसीमिया उन खराब जीनों से होता है जो हीमोग्लोबिन पर असर डालते हैं, और बच्चा इसके साथ तभी पैदा होता है जब उसे ये जीन माँ और पिता दोनों से मिलें। यह विरासत में मिलता है, किसी से लगता नहीं। कैरियर में एक खराब जीन होता है, पर उसे यह बीमारी नहीं होती। इलाज में नियमित खून चढ़ाना और शरीर में जमा होने वाले ज़्यादा आयरन को निकालने की दवा शामिल है।"
+   },
+   "Bengali": {
+    "myth": "থ্যালাসেমিয়া ছোঁয়াচে, যার আছে তার থেকে অন্যদের হতে পারে।",
+    "fact": "NHS বলছে থ্যালাসেমিয়া হয় এমন ত্রুটিপূর্ণ জিনের জন্য যা হিমোগ্লোবিনের উপর প্রভাব ফেলে, আর শিশু এটা নিয়ে জন্মায় শুধু তখনই যখন বাবা ও মা দুজনের থেকেই এই জিন পায়। এটা বংশগত, কারও থেকে ছড়ায় না। বাহকের একটা ত্রুটিপূর্ণ জিন থাকে, কিন্তু তার এই অসুখ থাকে না। চিকিৎসায় নিয়মিত রক্ত দেওয়া আর শরীরে জমে যাওয়া বাড়তি আয়রন বের করার ওষুধ থাকে।"
+   },
+   "Hinglish": {
+    "myth": "Thalassemia chhoot ki bimari hai aur jise yeh hai usse doosron ko lag sakti hai.",
+    "fact": "NHS ke mutabik thalassemia un kharab genes se hota hai jo haemoglobin par asar daalte hain, aur bachcha iske saath tabhi paida hota hai jab use yeh genes maa aur pita dono se milein. Yeh virasat mein milta hai, kisi se lagta nahi. Carrier mein ek kharab gene hota hai, par use yeh bimari nahi hoti. Ilaj mein niyamit khoon chadhana aur sharir mein jama hone wale zyada iron ko nikalne ki dawa shaamil hai."
+   }
+  },
+  "charcoal-toothpaste-whitening": {
+   "Hindi": {
+    "myth": "चारकोल या बैंगनी टूथपेस्ट पीले दांतों को तुरंत सफेद कर देता है और दांतों के लिए अच्छा है।",
+    "fact": "Oral Health Foundation कहता है कि सफेद करने वाले टूथपेस्ट सिर्फ ऊपरी दाग हटाते हैं, और चारकोल टूथपेस्ट के सफेद करने के दावों का कोई ठोस सबूत नहीं है। कई चारकोल टूथपेस्ट में फ्लोराइड सड़न से बचाने के लिए ज़रूरी 1350 से 1500 ppm से बहुत कम होता है, और कुछ इतने खुरदुरे होते हैं कि बार-बार इस्तेमाल से इनेमल घिस जाता है और दांतों में झनझनाहट होती है। लंबे समय तक सफेदी डेंटल प्रोफेशनल से ही मिलती है।"
+   },
+   "Bengali": {
+    "myth": "চারকোল বা বেগুনি টুথপেস্ট হলুদ দাঁত সঙ্গে সঙ্গে সাদা করে দেয় আর দাঁতের জন্য ভালো।",
+    "fact": "Oral Health Foundation বলছে সাদা করার টুথপেস্ট শুধু উপরের দাগ তোলে, আর চারকোল টুথপেস্টের সাদা করার দাবির কোনো জোরালো প্রমাণ নেই। অনেক চারকোল টুথপেস্টে ফ্লোরাইড দাঁতের ক্ষয় আটকাতে দরকারি 1350 থেকে 1500 ppm-এর চেয়ে অনেক কম থাকে, আর কয়েকটা এত খসখসে যে বারবার ব্যবহারে এনামেল ক্ষয়ে যায় আর দাঁত শিরশির করে। দীর্ঘস্থায়ী সাদা ভাব আসে ডেন্টাল প্রফেশনালের কাছ থেকেই।"
+   },
+   "Hinglish": {
+    "myth": "Charcoal ya purple toothpaste peele daanton ko turant safed kar deta hai aur daanton ke liye accha hai.",
+    "fact": "Oral Health Foundation kehta hai ki safed karne wale toothpaste sirf upar ke daag hatate hain, aur charcoal toothpaste ke safed karne ke daavon ka koi thos saboot nahi hai. Kai charcoal toothpaste mein fluoride sadan se bachane ke liye zaroori 1350 se 1500 ppm se bahut kam hota hai, aur kuch itne khurdure hote hain ki baar-baar istemal se enamel ghis jata hai aur daanton mein jhanjhanahat hoti hai. Lambe samay tak safedi dental professional se hi milti hai."
+   }
+  },
+  "toothache-home-cure": {
+   "Hindi": {
+    "myth": "लहसुन-नमक, लौंग या फिटकरी का घरेलू पेस्ट दांत दर्द ठीक कर देता है, इसलिए डेंटिस्ट के पास जाने की ज़रूरत नहीं।",
+    "fact": "NHS कहता है कि दांत दर्द 2 दिन से ज़्यादा रहे या दर्द की दवा से आराम न मिले तो डेंटिस्ट को दिखाएँ। तब तक पैरासिटामोल या आइबुप्रोफेन (16 साल से कम उम्र वालों को एस्पिरिन नहीं), दर्द कम करने वाला माउथ जेल, बड़ों के लिए नमक के पानी से कुल्ला और नरम खाना आराम दे सकते हैं। लहसुन या नमक का पेस्ट इस सूची में नहीं है। अगर आँख या गर्दन के आसपास सूजन से सांस लेने, निगलने या बोलने में दिक्कत हो तो इमरजेंसी विभाग जाएँ।"
+   },
+   "Bengali": {
+    "myth": "রসুন-নুন, লবঙ্গ বা ফিটকিরির ঘরোয়া পেস্ট দাঁতের ব্যথা সারিয়ে দেয়, তাই ডেন্টিস্টের কাছে যাওয়ার দরকার নেই।",
+    "fact": "NHS বলছে দাঁতের ব্যথা 2 দিনের বেশি থাকলে বা ব্যথার ওষুধে না কমলে ডেন্টিস্ট দেখান। ততক্ষণ প্যারাসিটামল বা আইবুপ্রোফেন (16 বছরের কম বয়সীদের অ্যাসপিরিন নয়), ব্যথা কমানোর মাউথ জেল, বড়দের জন্য নুন জলে কুলকুচি আর নরম খাবার আরাম দিতে পারে। রসুন বা নুনের পেস্ট সেই তালিকায় নেই। চোখ বা গলার চারপাশে ফোলার জন্য শ্বাস নিতে, গিলতে বা কথা বলতে কষ্ট হলে ইমার্জেন্সি বিভাগে যান।"
+   },
+   "Hinglish": {
+    "myth": "Lehsun-namak, laung ya phitkari ka gharelu paste daant dard theek kar deta hai, isliye dentist ke paas jaane ki zaroorat nahi.",
+    "fact": "NHS kehta hai ki daant dard 2 din se zyada rahe ya dard ki dawa se aaram na mile toh dentist ko dikhayein. Tab tak paracetamol ya ibuprofen (16 saal se kam umar walon ko aspirin nahi), dard kam karne wala mouth gel, badon ke liye namak ke paani se kulla aur naram khana aaram de sakte hain. Lehsun ya namak ka paste is list mein nahi hai. Agar aankh ya gardan ke aaspaas soojan se saans lene, nigalne ya bolne mein dikkat ho toh emergency department jaayein."
+   }
+  },
+  "alcohol-keeps-warm": {
+   "Hindi": {
+    "myth": "ठंड में शराब (रम, ब्रांडी या व्हिस्की) पीने से शरीर गर्म रहता है।",
+    "fact": "Drinkaware कहता है कि शराब से सिर्फ गर्मी महसूस होती है। यह त्वचा के पास की खून की नलियों को चौड़ा कर देती है, जिससे खून ज़रूरी अंगों से दूर चला जाता है, इसलिए शरीर का अंदरूनी तापमान गिर सकता है, और यह ठंड का एहसास और कंपकंपी कम कर देती है। इससे ठंड में हाइपोथर्मिया का खतरा बढ़ता है।"
+   },
+   "Bengali": {
+    "myth": "ঠান্ডায় মদ (রাম, ব্র্যান্ডি বা হুইস্কি) খেলে শরীর গরম থাকে।",
+    "fact": "Drinkaware বলছে মদ শুধু গরম লাগার অনুভূতি দেয়। এটা চামড়ার কাছের রক্তনালী চওড়া করে দেয়, তাতে রক্ত জরুরি অঙ্গগুলো থেকে সরে যায়, ফলে শরীরের ভেতরের তাপমাত্রা কমে যেতে পারে, আর এটা ঠান্ডার অনুভূতি ও কাঁপুনি কমিয়ে দেয়। এতে ঠান্ডায় হাইপোথার্মিয়ার ঝুঁকি বাড়ে।"
+   },
+   "Hinglish": {
+    "myth": "Thand mein sharab (rum, brandy ya whisky) peene se sharir garam rehta hai.",
+    "fact": "Drinkaware kehta hai ki sharab se sirf garmi mehsoos hoti hai. Yeh twacha ke paas ki khoon ki naliyon ko chauda kar deti hai, jisse khoon zaroori angon se door chala jata hai, isliye sharir ka andaruni tapman gir sakta hai, aur yeh thand ka ehsaas aur kampkampi kam kar deti hai. Isse thand mein hypothermia ka khatra badhta hai."
+   }
+  },
+  "aluminium-dementia": {
+   "Hindi": {
+    "myth": "डियोड्रेंट, बर्तनों या फॉयल में मौजूद एल्युमिनियम से अल्ज़ाइमर या डिमेंशिया होता है।",
+    "fact": "Dementia Australia कहता है कि इस बात का कोई सबूत नहीं है कि एल्युमिनियम से डिमेंशिया होता है, और वैज्ञानिक सहमति यह है कि अल्ज़ाइमर रोग होने में एल्युमिनियम की कोई खास भूमिका नहीं है।"
+   },
+   "Bengali": {
+    "myth": "ডিওডোরেন্ট, বাসন বা ফয়েলের অ্যালুমিনিয়াম থেকে অ্যালঝাইমার বা ডিমেনশিয়া হয়।",
+    "fact": "Dementia Australia বলছে অ্যালুমিনিয়াম থেকে ডিমেনশিয়া হয় এমন কোনো প্রমাণ নেই, আর বিজ্ঞানীদের সর্বসম্মত মত হলো অ্যালঝাইমার রোগ হওয়ায় অ্যালুমিনিয়ামের কোনো নির্দিষ্ট ভূমিকা নেই।"
+   },
+   "Hinglish": {
+    "myth": "Deodorant, bartan ya foil mein maujood aluminium se Alzheimer ya dementia hota hai.",
+    "fact": "Dementia Australia kehta hai ki is baat ka koi saboot nahi hai ki aluminium se dementia hota hai, aur vaigyanik sahmati yeh hai ki Alzheimer rog hone mein aluminium ki koi khaas bhumika nahi hai."
+   }
   }
  }
 }

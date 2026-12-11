@@ -1,5 +1,5 @@
 [
-  {"lang": "English", "text": "Purple toothpaste instantly whitens yellow teeth", "ok": [], "source_url": "https://newsmeter.in/fact-check-health/fact-check-does-purple-toothpaste-really-whiten-yellow-teeth-heres-what-dentists-say-780448"},
+  {"lang": "English", "text": "Purple toothpaste instantly whitens yellow teeth", "ok": ["charcoal-toothpaste-whitening"], "covered_since": "batch 5", "source_url": "https://newsmeter.in/fact-check-health/fact-check-does-purple-toothpaste-really-whiten-yellow-teeth-heres-what-dentists-say-780448"},
   {"lang": "English", "text": "Himalayan pink salt is healthier than regular salt and lowers blood pressure", "ok": ["bp-rock-salt"], "source_url": "https://newsmeter.in/fact-check-health/fact-check-is-himalayan-pink-salt-healthier-than-regular-salt-heres-what-doctors-say-780212"},
   {"lang": "English", "text": "Touching supermarket bills, electricity bills and ATM receipts causes cancer", "ok": [], "source_url": "https://newsmeter.in/fact-check-health/can-touching-supermarket-bills-electricity-bills-and-atm-receipts-cause-cancer-heres-what-doctors-say-778244"},
   {"lang": "English", "text": "Long-term cetirizine use causes dementia and stops you dreaming", "ok": [], "source_url": "https://newsmeter.in/fact-check-health/long-term-cetirizine-use-causes-dementia-and-stops-dreams-heres-what-doctors-say-775345"},
