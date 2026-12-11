@@ -44,7 +44,7 @@ export const SITE: Record<UiLang, Site> = {
     },
     skip: "Skip to content",
     footer: "Not medical advice. In an emergency, see a doctor.",
-    englishOnly: "This page is in English for now.",
+    englishOnly: "The detailed results below are in English for now.",
     privacy: {
       title: "Privacy",
       intro: "FwdMD is a student project. It is not medical advice, and it is not a substitute for a doctor.",
@@ -83,7 +83,7 @@ export const SITE: Record<UiLang, Site> = {
     },
     skip: "मुख्य हिस्से पर जाएँ",
     footer: "यह चिकित्सा सलाह नहीं है। आपात स्थिति में डॉक्टर को दिखाएँ।",
-    englishOnly: "यह पेज अभी सिर्फ़ अंग्रेज़ी में है।",
+    englishOnly: "नीचे के विस्तृत नतीजे अभी सिर्फ़ अंग्रेज़ी में हैं।",
     privacy: {
       title: "गोपनीयता",
       intro: "FwdMD एक छात्र प्रोजेक्ट है। यह चिकित्सा सलाह नहीं है, और डॉक्टर की जगह नहीं ले सकता।",
@@ -122,7 +122,7 @@ export const SITE: Record<UiLang, Site> = {
     },
     skip: "মূল অংশে যান",
     footer: "এটি চিকিৎসা-পরামর্শ নয়। জরুরি অবস্থায় ডাক্তার দেখান।",
-    englishOnly: "এই পাতাটি এখন শুধু ইংরেজিতে আছে।",
+    englishOnly: "নিচের বিস্তারিত ফলাফল এখন শুধু ইংরেজিতে আছে।",
     privacy: {
       title: "গোপনীয়তা",
       intro: "FwdMD একটি ছাত্র প্রকল্প। এটি চিকিৎসা-পরামর্শ নয়, এবং ডাক্তারের বিকল্প নয়।",
