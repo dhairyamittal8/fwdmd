@@ -1,0 +1,42 @@
+# Evaluation
+
+Every number FwdMD reports comes from a script in this folder. This page says which result answers which question, and how far to trust it.
+
+## Which number to look at
+
+| Question | Result | Where | How much to trust it |
+|---|---|---|---|
+| Does the no-AI quick mode find the right fact on forwards it never saw? | 83.3% and 90.0% top-1 on two held-out sets of 30 | [results/offline/RESULTS_OFFLINE_HELDOUT.md](results/offline/RESULTS_OFFLINE_HELDOUT.md), [results/offline/RESULTS_OFFLINE_HELDOUT2.md](results/offline/RESULTS_OFFLINE_HELDOUT2.md) | The most honest offline numbers. Small n, AI-written forwards. |
+| Does the AI path pick the right verdict in Hindi, Bengali and Hinglish? | 60/60 (Claude via Claude Code, and Gemini free tier) | [claude_cli/RESULTS_MULTILINGUAL_CLAUDE_CLI.md](claude_cli/RESULTS_MULTILINGUAL_CLAUDE_CLI.md), [gemini/RESULTS_MULTILINGUAL_GEMINI.md](gemini/RESULTS_MULTILINGUAL_GEMINI.md) | A pipeline sanity check: every forward matches a pack entry. |
+| Does it stay quiet on claims the pack doesn't cover? | 0/36 false alarms (Claude), 1/36 (Gemini) | [claude_cli/stress.json](claude_cli/stress.json), [gemini/RESULTS_STRESS_GEMINI.md](gemini/RESULTS_STRESS_GEMINI.md) | The abstention test. 36 forwards is small. |
+| How does the model do on a public health fact-check benchmark? | 81.0% accuracy, 67.7 macro-F1 on 200 PUBHEALTH claims | [RESULTS.md](RESULTS.md), intervals in [RESULTS_INTERVALS.md](RESULTS_INTERVALS.md) | English only, not WhatsApp forwards. |
+
+## Layout
+
+```
+eval/
+  README.md                  this page
+  RESULTS.md, RESULTS_INTERVALS.md, results.json   PUBHEALTH benchmark (the /evaluation page reads results.json)
+  forwards_*.json            test forwards: multilingual (60), heldout (30), heldout2 (30), stress (36)
+  results/offline/           quick-mode results on the main and held-out sets
+  results/offline/ablations/ the same runs without aliases (v1) or without the phonetic key (nophon)
+  claude_cli/                Claude runs through Claude Code (no API credit)
+  gemini/                    Gemini free-tier stand-in runs
+  run_*.py, run_offline.ts   the scripts that produce all of the above
+```
+
+## Reproduce
+
+```bash
+node eval/run_offline.ts                    # quick mode on the 60-forward set, no key, no network
+node eval/run_offline.ts --set heldout2     # a held-out set (CI runs this on every push)
+node eval/run_offline.ts --no-aliases       # ablation, written to results/offline/ablations/
+python eval/run_multilingual_gemini.py      # AI path on Gemini's free tier, needs GEMINI_API_KEY
+python eval/run_multilingual_cli.py --smoke # AI path on Claude through the claude CLI
+```
+
+## Known limits
+
+- All test forwards were written by an AI assistant to match pack entries. None are real WhatsApp forwards yet, and native-speaker review is still open ([../docs/NATIVE_REVIEW.md](../docs/NATIVE_REVIEW.md)).
+- The pack holds only FALSE and MISLEADING entries, so TRUE verdicts are barely tested.
+- Sample sizes are small. Intervals are shown wherever there is room for them.

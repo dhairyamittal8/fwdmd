@@ -9,6 +9,35 @@ fact-check gets ignored and a correction from a stranger is worse.
 
 Not medical advice.
 
+**[Try it live](https://fwdmd-brown.vercel.app)** · [2-minute demo video](https://youtu.be/bs4H5ZtRZgM) · [One-pager](docs/one_pager.pdf) · [Evaluation](eval/README.md)
+
+![CI](https://github.com/dhairyamittal8/fwdmd/actions/workflows/ci.yml/badge.svg)
+
+## At a glance
+
+| | |
+|---|---|
+| **Languages** | English, Hindi, Bengali, Hinglish, answered in the same language and script |
+| **Channels** | Web app, Android share menu (PWA), Telegram bot, WhatsApp webhook |
+| **Grounding** | 42 health facts from WHO, ICMR, MoHFW, NCDC and PIB Fact Check; anything else is "unverified" |
+| **Accuracy** | 60/60 verdicts on Hindi, Bengali and Hinglish forwards; 0/36 false alarms on claims outside the pack; 83 to 90% on held-out forwards with no AI at all ([details and caveats](eval/README.md)) |
+| **Cost to run** | Free: Vercel Hobby, Gemini free tier, or no AI key at all |
+| **Stack** | Next.js 15, React 19, TypeScript, Tailwind, zod; Python for evaluation |
+
+## How a forward is checked
+
+```mermaid
+flowchart LR
+  A[Forward from web, share menu, Telegram or WhatsApp] --> B["/api/check"]
+  B --> C{AI available?}
+  C -- yes --> D[Claude, then Gemini free tier<br/>forward + 42-fact evidence pack<br/>structured JSON]
+  C -- no --> E[Offline matcher<br/>keywords + cross-script phonetic key]
+  D --> F[Server checks<br/>source must be in the pack<br/>source must match the claim<br/>verdict direction guard]
+  E --> F
+  F --> G[Verdict per claim, or UNVERIFIED]
+  G --> H[Kind reply in the same language and script]
+```
+
 ## What makes it different
 
 - **It cannot make up a fact.** The model may only rate a claim using entries in a curated evidence pack. Every cited
@@ -35,7 +64,7 @@ Not medical advice.
 npm install
 cp .env.example .env.local   # then pick one option below
 npm run dev                  # http://localhost:3000
-npm test                     # 33 tests, no network
+npm test                     # 50 tests, no network
 ```
 
 Pick how answers are produced. The app tries each configured provider in order (Claude, then Gemini), skips one that just failed for a few minutes, and finally falls back to quick mode, so a bad key or an empty balance never takes the site down:
@@ -78,7 +107,7 @@ second entry first with the correct entry listed beside it. All 12 plain and 6 h
 (claims that share one word with an entry, or touch nothing) abstain. The phonetic key is a small gain (about +3 points on
 set 2, one forward, inside the noise); the aliases do most of the work. The aliases were written while looking at the
 60-forward main set, so its 98.3% is optimistic and only the held-out rows are trustworthy. Forwards are AI-written and not
-native-reviewed. Tables, misses and caveats: `eval/RESULTS_OFFLINE*.md`. This says nothing about how Claude or any other
+native-reviewed. Tables, misses and caveats: [`eval/results/offline/`](eval/results/offline/), with ablations in its `ablations/` folder. This says nothing about how Claude or any other
 model scores on the same forwards; that comparison needs API credit (`eval/run_multilingual.py`).
 
 ## WhatsApp
@@ -135,7 +164,7 @@ Evidence URLs marked `"url_confidence": "check"` are listed in [docs/evidence_to
 
 - Live app: https://fwdmd-brown.vercel.app
 - Demo video: https://youtu.be/bs4H5ZtRZgM
-- One-pager: [docs/one_pager.pdf](docs/one_pager.pdf) · Evaluation: [eval/RESULTS.md](eval/RESULTS.md)
+- One-pager: [docs/one_pager.pdf](docs/one_pager.pdf) · Evaluation guide: [eval/README.md](eval/README.md) · PUBHEALTH benchmark: [eval/RESULTS.md](eval/RESULTS.md)
 
 ## Timeline, credits and AI assistance
 
