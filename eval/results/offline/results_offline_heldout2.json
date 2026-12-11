@@ -10,7 +10,8 @@
    "abstained": false,
    "text": "डेंगू में कीवी और अनार खाओ, बुखार दो दिन में उतर जाएगा, दवा मत लेना",
    "shown": [
-    "dengue-kiwi"
+    "dengue-kiwi",
+    "dengue-fever-gone-safe"
    ]
   },
   {
@@ -89,7 +90,8 @@
    "abstained": false,
    "text": "टीबी की गोली दो महीने खा ली और खाँसी रुक गई तो दवा बंद कर दो",
    "shown": [
-    "tb-stop-early"
+    "tb-stop-early",
+    "tb-lungs-only"
    ]
   },
   {
@@ -141,8 +143,7 @@
    "abstained": false,
    "text": "ডেঙ্গু হলে পেঁপে পাতার রস খান, প্লেটলেট দ্রুত বাড়বে, হাসপাতালে যেতে হবে না",
    "shown": [
-    "dengue-papaya-leaf",
-    "dengue-lemon-hot-water"
+    "dengue-papaya-leaf"
    ]
   },
   {

@@ -166,8 +166,7 @@
    "abstained": false,
    "text": "हल्दी वाला दूध रोज़ पिएं तो कैंसर और कोरोना दोनों ठीक हो जाते हैं। कच्ची हल्दी चबाने से भी वही असर। जनहित में जारी।",
    "shown": [
-    "turmeric-cures",
-    "cancer-home-cure"
+    "turmeric-cures"
    ]
   },
   {
@@ -285,7 +284,8 @@
    "abstained": false,
    "text": "ডেঙ্গু হলে কিউই আর ডালিম খান, দু’দিনেই জ্বর সেরে যাবে। হাসপাতালে গিয়ে টাকা নষ্ট করার দরকার নেই।",
    "shown": [
-    "dengue-kiwi"
+    "dengue-kiwi",
+    "dengue-fever-gone-safe"
    ]
   },
   {
@@ -494,7 +494,8 @@
    "abstained": false,
    "text": "যক্ষ্মার ওষুধ দু’মাস খেলেই কাশি থেমে যায়, তখন ওষুধ বন্ধ করে দিন। ছ’মাস ধরে খাওয়া পুরো ধাপ্পা।",
    "shown": [
-    "tb-stop-early"
+    "tb-stop-early",
+    "tb-lungs-only"
    ]
   },
   {

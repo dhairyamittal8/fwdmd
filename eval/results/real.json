@@ -4,8 +4,8 @@
     {
       "set": "Set 1 (used while tuning)",
       "covered": {
-        "right entry": 16,
-        "held back": 10,
+        "right entry": 15,
+        "held back": 11,
         "wrong entry": 0
       },
       "uncovered": {
@@ -43,8 +43,8 @@
     {
       "set": "Set 4 (Hindi, showed the gap fixed next)",
       "covered": {
-        "right entry": 2,
-        "held back": 4,
+        "right entry": 1,
+        "held back": 5,
         "wrong entry": 0
       },
       "uncovered": {
@@ -54,15 +54,15 @@
       }
     },
     {
-      "set": "Set 5 (collected after batch 1: the clean test)",
+      "set": "Set 5 (clean test before batch 2)",
       "covered": {
-        "right entry": 8,
-        "held back": 10,
+        "right entry": 16,
+        "held back": 11,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 11,
+        "held back": 2,
         "wrong entry": 0
       }
     }
