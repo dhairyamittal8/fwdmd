@@ -147,7 +147,9 @@ test("Hindi and Bengali forwards match the same generic words as English ones (c
 test("one word matched in two spellings counts once for the two-word rule (milk-adulteration cancer claim)", () => {
   // Real set 7: "cancer" matched both the English and the Hindi spelling key, so one word passed the
   // two-word rule and the claim was answered with the cow-urine and turmeric cancer entries.
-  assert.deepEqual(ids("The WHO warned that 87 per cent of Indians will get cancer from milk adulteration"), []);
+  // Batch 11 added an entry for this claim; what matters here is that the cancer-cure entries stay out.
+  const milk = ids("The WHO warned that 87 per cent of Indians will get cancer from milk adulteration");
+  assert.ok(!milk.includes("cow-urine-cancer") && !milk.includes("turmeric-cures"), milk.join(","));
   assert.equal(ids("Gaumutra peene se cancer theek ho jaata hai")[0], "cow-urine-cancer");
 });
 

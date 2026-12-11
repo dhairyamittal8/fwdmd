@@ -1738,5 +1738,77 @@
     "source_title": "Medical Dialogues fact check: Can black pepper be used for cholera and syphilis?",
     "source_url": "https://medicaldialogues.in/fact-check/fact-check-can-black-pepper-be-used-for-cholera-and-syphilis-137090",
     "url_confidence": "high"
+  },
+  {
+    "id": "who-milk-cancer-hoax",
+    "myth": "The WHO has warned that 87% of Indians will get cancer because of adulterated milk.",
+    "keywords": ["who", "world health organization", "milk", "doodh", "adulteration", "adulterated", "milawat", "milawati", "cancer", "87", "87%", "warning", "advisory", "chetavani", "india", "indians", "दूध", "मिलावट", "मिलावटी", "कैंसर", "डब्ल्यूएचओ", "विश्व स्वास्थ्य संगठन", "चेतावनी", "भारतीयों", "दुग्ध", "দুধ", "ভেজাল", "ক্যান্সার", "বিশ্ব স্বাস্থ্য সংস্থা", "সতর্ক", "ভারতীয়"],
+    "anchors": ["adulteration", "adulterated", "milawat", "milawati", "मिलावट", "मिलावटी", "ভেজাল", "87%", "87"],
+    "verdict": "FALSE",
+    "fact": "The WHO has not issued any advisory to India on milk adulteration, and PIB Fact Check called the viral post fake and manipulated: it shares an edited article, and the cancer forecast attributed to the WHO is false (PIB Fact Check, 3 August 2026, reported by Organiser).",
+    "source_org": "PIB Fact Check (via Organiser)",
+    "source_title": "Organiser: PIB debunks fake post claiming WHO warned 87 per cent of Indians will get cancer from milk adulteration",
+    "source_url": "https://organiser.org/2026/08/05/373579/bharat/fact-check-pib-debunks-fake-post-claiming-who-warned-87-per-cent-of-indians-will-get-cancer-from-milk-adulteration/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "blood-on-call-hoax",
+    "myth": "Call 104 for the government's Blood on Call service and blood will be delivered to your door within hours.",
+    "keywords": ["104", "blood on call", "blood", "khoon", "delivery", "deliver", "delivered", "home", "ghar", "door", "call", "helpline", "government", "sarkar", "scheme", "yojana", "450", "hours", "ghante", "unit", "खून", "रक्त", "ब्लड", "ब्लड ऑन कॉल", "घर", "डिलीवरी", "कॉल", "हेल्पलाइन", "सरकार", "सरकारी", "योजना", "घंटे", "यूनिट", "রক্ত", "ব্লাড অন কল", "বাড়িতে", "ডেলিভারি", "ফোন", "হেল্পলাইন", "সরকার", "সরকারি", "প্রকল্প", "ঘণ্টা", "ইউনিট"],
+    "anchors": ["104", "blood on call", "ब्लड ऑन कॉल", "ব্লাড অন কল"],
+    "verdict": "FALSE",
+    "fact": "The Government of India is not running any Blood on Call scheme, PIB Fact Check said; the message has circulated since 2022. 104 is a real helpline in several states, but for health questions and telemedicine, not blood delivery (Lokmat Times, 19 May 2025).",
+    "source_org": "PIB Fact Check (via Lokmat Times)",
+    "source_title": "Lokmat Times: Fake alert, Centre debunks viral claim about 104 for Blood on Call service",
+    "source_url": "https://www.lokmattimes.com/health/fake-alert-centre-debunks-viral-claim-about-104-for-blood-on-call-service-1/amp/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "magnesium-bp-cause",
+    "myth": "Magnesium deficiency is the number one cause of high blood pressure.",
+    "keywords": ["magnesium", "bp", "blood pressure", "high bp", "hypertension", "deficiency", "kami", "cause", "karan", "number one", "main cause", "sabse bada", "मैग्नीशियम", "बीपी", "रक्तचाप", "हाई बीपी", "कमी", "कारण", "सबसे बड़ा", "ম্যাগনেসিয়াম", "রক্তচাপ", "উচ্চ রক্তচাপ", "প্রেশার", "অভাব", "ঘাটতি", "কারণ", "প্রধান"],
+    "anchors": ["magnesium", "मैग्नीशियम", "मैग्नेशियम", "ম্যাগনেসিয়াম"],
+    "verdict": "MISLEADING",
+    "fact": "Low magnesium may contribute to high blood pressure, but it is not the number one cause. High blood pressure has many causes, including too much salt, extra body weight, too little activity, stress, family history, kidney disease, smoking and alcohol (Medical Dialogues, 1 March 2025).",
+    "source_org": "Medical Dialogues",
+    "source_title": "Medical Dialogues fact check: Is magnesium deficiency the number one cause of high blood pressure?",
+    "source_url": "https://medicaldialogues.in/fact-check/fact-check-is-magnesium-deficiency-the-number-one-cause-of-high-blood-pressure-144029",
+    "url_confidence": "high"
+  },
+  {
+    "id": "soleus-pushup-sugar",
+    "myth": "The soleus push-up (lifting your heels while sitting) lowers blood sugar by 30 mg/dL in an hour.",
+    "keywords": ["soleus", "soleus push-up", "calf raise", "heel", "heels", "sitting", "exercise", "sugar", "blood sugar", "diabetes", "30", "mg", "hour", "ghante", "pindli", "edi", "tailor", "darzi", "सोलियस", "पिंडली", "एड़ी", "एड़ियाँ", "बैठे", "कसरत", "व्यायाम", "शुगर", "डायबिटीज", "घंटे", "दर्जी", "সোলিয়াস", "গোড়ালি", "বসে", "ব্যায়াম", "সুগার", "ডায়াবেটিস", "ঘণ্টা", "দর্জি"],
+    "anchors": ["soleus", "calf raise", "सोलियस", "पिंडली", "সোলিয়াস"],
+    "verdict": "MISLEADING",
+    "fact": "There is no scientific evidence that the soleus push-up lowers blood sugar by 30 mg/dL in one hour. Studies suggest it can help the body handle sugar, but the effect is gradual, and doctors called a 30-point drop in an hour unrealistic (Medical Dialogues, 14 September 2026).",
+    "source_org": "Medical Dialogues",
+    "source_title": "Medical Dialogues fact check: Can the soleus push-up reduce blood sugar by 30 mg/dL in an hour?",
+    "source_url": "https://medicaldialogues.in/fact-check/fact-check-can-soleus-push-up-reduce-blood-sugar-by-30-mgdl-in-an-hour-167107",
+    "url_confidence": "high"
+  },
+  {
+    "id": "airway-clearing-foods",
+    "myth": "Onion, garlic, ginger and lemon clear blocked airways and clean the lungs.",
+    "keywords": ["airway", "airways", "lungs", "lung", "onion", "pyaz", "garlic", "lahsun", "ginger", "adrak", "lemon", "nimbu", "clear", "clean", "saaf", "mucus", "balgam", "congestion", "breath", "saans", "phephde", "सांस की नली", "श्वास नली", "श्वासनली", "फेफड़े", "फेफड़ों", "प्याज", "लहसुन", "अदरक", "नींबू", "साफ", "बलगम", "सांस", "শ্বাসনালী", "ফুসফুস", "পেঁয়াজ", "রসুন", "আদা", "লেবু", "পরিষ্কার", "কফ", "শ্বাস"],
+    "anchors": ["airway", "airways", "saans ki nali", "सांस की नली", "श्वास नली", "श्वासनली", "শ্বাসনালী", "শ্বাসনালি"],
+    "verdict": "FALSE",
+    "fact": "Onion, garlic, ginger and lemon cannot clear blocked airways or treat infections, asthma or long-term lung disease, pulmonologists told Medical Dialogues (3 November 2025). They are safe to eat in moderation, but anyone with a cough that lasts, breathlessness or chest congestion should see a doctor.",
+    "source_org": "Medical Dialogues",
+    "source_title": "Medical Dialogues fact check: Can onion, garlic, ginger and lemon clear the respiratory airways?",
+    "source_url": "https://medicaldialogues.in/amp/fact-check/fact-check-can-onion-garlic-ginger-and-lemon-clear-the-respiratory-airways-157977",
+    "url_confidence": "high"
+  },
+  {
+    "id": "jamun-wood-water",
+    "myth": "A piece of jamun wood in a water tank or pot makes the water clean and safe to drink.",
+    "keywords": ["jamun", "jamun wood", "wood", "lakdi", "stick", "water", "paani", "tank", "tanki", "matka", "purify", "purifies", "clean", "saaf", "shuddh", "drinking", "peene", "filter", "जामुन", "जामुन की लकड़ी", "लकड़ी", "पानी", "टंकी", "मटका", "शुद्ध", "साफ", "पीने लायक", "पीने योग्य", "फ़िल्टर", "फिल्टर", "জাম", "জাম কাঠ", "কাঠ", "জল", "পানি", "ট্যাঙ্ক", "বিশুদ্ধ", "পরিষ্কার", "পানের যোগ্য", "ফিল্টার"],
+    "anchors": ["purify", "purifies", "purified", "purification", "shuddh", "शुद्ध", "पीने लायक", "पीने योग्य", "বিশুদ্ধ", "পরিশুদ্ধ", "পানের যোগ্য", "filter", "फ़िल्टर", "फिल्टर", "ফিল্টার"],
+    "verdict": "FALSE",
+    "fact": "Putting jamun wood in water does not make it clean or safe to drink, and relying on a home remedy alone for contaminated water can be dangerous. Boiling, a proper water filter, chlorine or UV treatment make water safe (THIP Media, 29 November 2026).",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Can a jamun stick purify water to make it safe for drinking?",
+    "source_url": "https://www.thip.media/hi/hindi-health-fact-check/fact-check-can-jamun-stick-purify-water-to-make-it-safe-for-drinking/155665/",
+    "url_confidence": "high"
   }
 ]
