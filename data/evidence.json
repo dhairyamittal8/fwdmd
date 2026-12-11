@@ -1882,5 +1882,53 @@
     "source_title": "THIP Media fact check: Can nutmeg (jaiphal) cure dark spots?",
     "source_url": "https://www.thip.media/health-news-fact-check/fact-check-can-nutmeg-jaiphal-cure-dark-spots/54359/",
     "url_confidence": "high"
+  },
+  {
+    "id": "spice-mix-painkiller",
+    "myth": "A powder of roasted ajwain, jeera and elaichi relieves body pain and can replace painkillers.",
+    "keywords": ["ajwain", "jeera", "cumin", "elaichi", "cardamom", "carom", "roasted", "powder", "churan", "body pain", "badan dard", "pain", "dard", "painkiller", "painkillers", "pain killer", "replace", "instead of medicine", "अजवाइन", "जीरा", "इलायची", "भुनी", "चूर्ण", "पाउडर", "बदन दर्द", "शरीर का दर्द", "दर्द", "दर्द निवारक", "पेनकिलर", "दवा की जगह", "জোয়ান", "জিরে", "জিরা", "এলাচ", "ভাজা", "গুঁড়ো", "গা ব্যথা", "শরীরের ব্যথা", "ব্যথা", "ব্যথানাশক", "পেইনকিলার"],
+    "anchors": ["painkiller", "painkillers", "pain killer", "pain killers", "pain-killer", "body pain", "body ache", "body aches", "badan dard", "dard niwarak", "दर्द निवारक", "दर्दनिवारक", "पेनकिलर", "पेन किलर", "बदन दर्द", "शरीर का दर्द", "शरीर के दर्द", "ব্যথানাশক", "পেইনকিলার", "পেন কিলার", "গা ব্যথা", "শরীরের ব্যথা", "গায়ে ব্যথা"],
+    "verdict": "MISLEADING",
+    "fact": "No good human study shows that roasted ajwain, jeera and elaichi work like painkillers; lab and animal findings and a trial of an ajwain skin cream do not show that eating the spices relieves pain, according to THIP Media (9 December 2026). Relief from gas can feel like less body pain without treating it. See a doctor if pain is severe, keeps coming back, has no clear cause, or comes with swelling, fever or weakness.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Can roasted ajwain, jeera and elaichi work as natural painkillers for body aches?",
+    "source_url": "https://www.thip.media/hi/hindi-health-fact-check/fact-check-can-roasted-ajwain-jeera-and-elaichi-work-as-natural-painkillers-for-body-aches/156224/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "vijaysar-glass-ibs",
+    "myth": "Drinking water kept overnight in a vijaysar wood glass controls IBS and heals the gut.",
+    "keywords": ["vijaysar", "vijaysaar", "bijasal", "wooden glass", "wood glass", "glass", "tumbler", "overnight", "raat bhar", "water", "paani", "ibs", "irritable bowel", "gut", "pet", "stomach", "digestion", "विजयसार", "लकड़ी का गिलास", "गिलास", "रात भर", "पानी", "आईबीएस", "इरिटेबल बाउल", "पेट", "पाचन", "আইবিএস", "বিজয়সার", "কাঠের গ্লাস", "গ্লাস", "সারারাত", "জল", "পেট", "হজম"],
+    "anchors": ["ibs", "i.b.s.", "irritable bowel", "irritable bowel syndrome", "आईबीएस", "इरिटेबल बाउल", "इर्रिटेबल बाउल", "আইবিএস", "ইরিটেবল বাওয়েল", "ইরিটেবল বাউল"],
+    "verdict": "FALSE",
+    "fact": "There is no medical evidence that water from a vijaysar wood glass treats IBS; human studies of vijaysar are about blood sugar, and nobody knows how much of the wood reaches the water, according to THIP Media (30 November 2026). Drinking more water can ease constipation, but that is the water, not the wood. Diet changes guided by a dietitian, such as a low-FODMAP plan, soluble fibre and a doctor's treatment are the approaches with evidence.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Does drinking water from a vijaysar wooden glass help manage IBS?",
+    "source_url": "https://www.thip.media/hi/hindi-health-fact-check/fact-check-does-drinking-water-from-a-vijaysar-wooden-glass-help-manage-ibs/155781/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "methi-water-glowing-skin",
+    "myth": "Drinking methi (fenugreek) water every morning makes skin clear and glowing within 7 days.",
+    "keywords": ["methi", "fenugreek", "skin", "glow", "glowing", "glowing skin", "clear skin", "nikhar", "chamak", "7 days", "saat din", "मेथी", "त्वचा", "स्किन", "निखार", "चमक", "चमकदार", "ग्लो", "7 दिन", "सात दिन", "মেথি", "ত্বক", "উজ্জ্বল", "জেল্লা", "চকচকে", "গ্লো", "৭ দিনে", "সাত দিনে"],
+    "anchors": ["methi", "fenugreek", "मेथी", "মেথি"],
+    "verdict": "FALSE",
+    "fact": "There is no reliable evidence that drinking methi water makes skin glow, and no study has tested it for seven days, dermatologists told THIP Media (25 November 2026). Large amounts can upset the stomach and lower blood sugar, so people on diabetes medicine should ask a doctor first. Water, a balanced diet, a gentle cleanser, moisturiser, daily sunscreen and good sleep are what keep skin healthy.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Can drinking methi water give you glowing skin in just 7 days?",
+    "source_url": "https://www.thip.media/hi/hindi-health-fact-check/fact-check-can-drinking-methi-water-give-you-glowing-skin-in-just-7-days/155487/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "hingoli-cancer-screening",
+    "myth": "A survey found that 14,000 women in Hingoli, Maharashtra, have cancer.",
+    "keywords": ["hingoli", "maharashtra", "14000", "14,000", "14 thousand", "14 hazar", "14500", "women", "mahilayen", "cancer", "survey", "screening", "sanjeevani", "symptoms", "हिंगोली", "महाराष्ट्र", "14 हजार", "14 हज़ार", "महिलाएं", "महिलाओं", "कैंसर", "सर्वे", "जांच", "संजीवनी", "लक्षण", "হিঙ্গোলি", "মহারাষ্ট্র", "১৪ হাজার", "মহিলা", "ক্যান্সার", "সমীক্ষা", "স্ক্রিনিং", "সঞ্জীবনী", "উপসর্গ"],
+    "anchors": ["hingoli", "हिंगोली", "হিঙ্গোলি", "হিংগোলি", "sanjeevani", "संजीवनी", "সঞ্জীবনী"],
+    "verdict": "MISLEADING",
+    "fact": "In Hingoli, about 14,500 women showed cancer-like symptoms in screening under Maharashtra's Sanjeevani scheme, not confirmed cancer; the state health minister said 12 cancers were confirmed (1 breast, 8 oral, 3 uterine), The Quint reported (15 July 2025). Symptoms like these often have other causes, but anyone who has them should get checked by a doctor.",
+    "source_org": "The Quint",
+    "source_title": "The Quint WebQoof fact check: Viral claim about cancer among 14,000 women in Maharashtra's Hingoli is misleading",
+    "source_url": "https://www.thequint.com/hindi/webqoof/viral-claim-about-cancer-among-14000-women-in-maharashtras-hingoli-is-misleading",
+    "url_confidence": "high"
   }
 ]
