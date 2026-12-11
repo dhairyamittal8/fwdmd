@@ -20,6 +20,11 @@ export default function Privacy() {
             that myth, language and day, for the public <Link className="underline" href="/radar">myth radar</Link>. The counter holds no
             text, hash, phone number or IP address, is deleted after 60 days, and is only ever shown with random noise added.
           </li>
+          <li>
+            &quot;Speak instead&quot; and &quot;Read aloud&quot; use your browser&apos;s own speech features. FwdMD never receives
+            audio. Some browsers (for example Chrome) send what you say to their maker&apos;s speech service to turn it into text,
+            under that company&apos;s terms.
+          </li>
           <li>We do not ask for your name, phone number or account. We do not use ads or tracking cookies.</li>
           <li>
             In AI mode, your text or screenshot is sent to Anthropic&apos;s Claude API to read and check it. Anthropic&apos;s own
