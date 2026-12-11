@@ -7,6 +7,8 @@ import { ModelOutput, StrictOutput, type CheckResult } from "@/lib/schema";
 import { groundClaims, fixTrueDisplay } from "@/lib/sanitize";
 import { offlineCheck, scoreAll, MIN_SCORE } from "@/lib/offline";
 import { certify, type Thresholds } from "@/lib/certify";
+import { wordByDirection, type PolarityModel } from "@/lib/polarity";
+import POLARITY from "@/data/polarity-model.json";
 import CERTIFIED from "@/data/certified-thresholds.json";
 import aliases from "@/data/offline-aliases.json";
 import { trustedRequests } from "@/lib/internal";
@@ -84,7 +86,8 @@ const THRESHOLDS = CERTIFIED as unknown as Thresholds;
 
 function offlineResponse(text: string) {
   const t = text.trim();
-  return Response.json(certify(offlineCheck(t, EVIDENCE, aliases), t, "offline", THRESHOLDS, EVIDENCE, aliases));
+  const certified = certify(offlineCheck(t, EVIDENCE, aliases), t, "offline", THRESHOLDS, EVIDENCE, aliases);
+  return Response.json(wordByDirection(certified, t, POLARITY as PolarityModel, EVIDENCE));
 }
 
 // Free AI path: Google Gemini (set GEMINI_API_KEY; optional GEMINI_MODEL). Used when no Anthropic key is set.

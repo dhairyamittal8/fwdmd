@@ -265,6 +265,27 @@ export function unverifiedReply(lang: Lang): string {
   return replyFor(lang, "UNVERIFIED", null);
 }
 
+/**
+ * Reply that is true whichever way the forward leans: it names the myth the forward touches on and gives the fact,
+ * without calling the forward itself false. Used when the direction checker (lib/polarity.ts) thinks the forward
+ * already gives correct advice.
+ */
+export function aboutMythReply(lang: Lang, e: OfflineEvidence): string {
+  const head = {
+    English: `Thanks for sharing. This message touches on a common health myth. Per ${e.source_org}:`,
+    Hinglish: `Share karne ke liye shukriya. Yeh message ek aam health myth se juda hai. ${e.source_org} ke mutabik:`,
+    Hindi: `साझा करने के लिए शुक्रिया। यह संदेश एक आम स्वास्थ्य भ्रम से जुड़ा है। ${e.source_org} के अनुसार:`,
+    Bengali: `শেয়ার করার জন্য ধন্যবাদ। এই বার্তাটি একটি প্রচলিত স্বাস্থ্য-ভ্রান্তির সঙ্গে জড়িত। ${e.source_org}-এর মতে:`,
+  }[lang];
+  const tail = {
+    English: "If someone is unwell, please see a doctor.",
+    Hinglish: "Agar koi bimaar hai toh doctor ko zaroor dikhayein.",
+    Hindi: "यदि कोई बीमार है तो कृपया डॉक्टर को दिखाएँ।",
+    Bengali: "কেউ অসুস্থ হলে অনুগ্রহ করে ডাক্তার দেখান।",
+  }[lang];
+  return `${head}\n\n${e.fact}\n\n${tail}`;
+}
+
 function replyFor(lang: Lang, verdict: Verdict, e: OfflineEvidence | null): string {
   if (verdict === "UNVERIFIED" || !e) {
     return {

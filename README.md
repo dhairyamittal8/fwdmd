@@ -110,6 +110,13 @@ set 2, one forward, inside the noise); the aliases do most of the work. The alia
 native-reviewed. Tables, misses and caveats: [`eval/results/offline/`](eval/results/offline/), with ablations in its `ablations/` folder. This says nothing about how Claude or any other
 model scores on the same forwards; that comparison needs API credit (`eval/run_multilingual.py`).
 
+Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cure dengue", so quick mode also runs a
+small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
+and retrained in CI). When a matched forward reads like correct advice, the claims stay the same but the reply names the
+myth and gives the fact instead of saying "this message is false". On a fresh set written after the model was frozen,
+8 of the 14 correct-advice forwards quick mode flagged got the softer reply, and 1 of 14 myths did (its reply is still
+correct, just less direct). Details: [`eval/polarity/`](eval/polarity/).
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and
