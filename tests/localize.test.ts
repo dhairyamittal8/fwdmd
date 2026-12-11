@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { offlineCheck, type OfflineEvidence } from "../lib/offline.ts";
-import { localize, type EvidenceI18n } from "../lib/localize.ts";
+import { localize, localizeAiCard, type EvidenceI18n } from "../lib/localize.ts";
 import { certify, type Thresholds } from "../lib/certify.ts";
 import { wordByDirection, type PolarityModel } from "../lib/polarity.ts";
 
@@ -114,4 +114,36 @@ test("a softened reply in Hindi gives the Hindi fact and does not call the forwa
 test("AI answers are left alone", () => {
   const r = { ...offlineCheck("डेंगू में बकरी का दूध पिलाओ", evidence, aliases), mode: "ai" as const };
   assert.equal(localize(r, evidence, i18n), r);
+});
+
+test("an AI answer to a Hindi forward shows the cited entry's Hindi myth and fact on the card", () => {
+  const base = offlineCheck("डेंगू में बकरी का दूध पिलाओ, प्लेटलेट बढ़ेंगे", evidence, aliases);
+  const id = base.claims[0].sources[0].id;
+  const r = {
+    ...base,
+    mode: "ai" as const,
+    detected_language: "Hindi",
+    reply: "model reply",
+    claims: [
+      { ...base.claims[0], verdict: "FALSE" as const, claim: "Goat milk raises platelets", explanation: "English" },
+      { ...base.claims[0], verdict: "TRUE" as const, claim: "See a doctor for dengue", explanation: "English" },
+      { ...base.claims[0], verdict: "UNVERIFIED" as const, claim: "Something else", explanation: "English", sources: [] },
+    ],
+  };
+  const out = localizeAiCard(r, i18n);
+  assert.equal(out.claims[0].claim, i18n.entries[id].Hindi!.myth);
+  assert.equal(out.claims[0].explanation, i18n.entries[id].Hindi!.fact);
+  assert.equal(out.claims[1].claim, "See a doctor for dengue");
+  assert.equal(out.claims[1].explanation, i18n.entries[id].Hindi!.fact);
+  assert.deepEqual(out.claims[2], r.claims[2]);
+  assert.equal(out.reply, "model reply");
+  assert.deepEqual(out.claims.map((c) => c.verdict), ["FALSE", "TRUE", "UNVERIFIED"]);
+});
+
+test("an AI answer to an English or other-language forward is left alone", () => {
+  const base = { ...offlineCheck("Goat milk cures dengue", evidence, aliases), mode: "ai" as const };
+  assert.equal(localizeAiCard({ ...base, detected_language: "English" }, i18n).claims, base.claims);
+  assert.equal(localizeAiCard({ ...base, detected_language: "Tamil" }, i18n).claims, base.claims);
+  const off = offlineCheck("डेंगू में बकरी का दूध पिलाओ", evidence, aliases);
+  assert.equal(localizeAiCard(off, i18n), off);
 });

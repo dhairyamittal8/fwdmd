@@ -35,3 +35,26 @@ export function localize(result: CheckResult, evidence: OfflineEvidence[], i18n:
   const reply = result.direction?.softened ? aboutMythReply(lang, e, t) : mythReply(lang, top.verdict as Verdict, e, t);
   return { ...result, claims, reply };
 }
+
+/**
+ * The AI path writes each claim and its explanation in English (the prompt asks for that, so the grounding and
+ * certification checks can compare them with the English pack). For a Hindi, Bengali or Hinglish forward, show the
+ * cited entry's own translated text instead, so the person who forwarded it can read the card, not only the reply.
+ * A FALSE or MISLEADING claim already passed grounding (it shares vocabulary with the entry and was not correct
+ * advice), so it takes the entry's translated myth and fact, as quick mode does. A TRUE claim keeps its own wording,
+ * because the forward said the opposite of the myth; only its explanation becomes the translated fact.
+ * Verdicts, sources, certification and the reply stay as the model and the checks left them.
+ */
+export function localizeAiCard(result: CheckResult, i18n: EvidenceI18n): CheckResult {
+  if (result.mode !== "ai") return result;
+  const lang = result.detected_language as Lang;
+  if (lang !== "Hindi" && lang !== "Bengali" && lang !== "Hinglish") return result;
+  const claims = result.claims.map((c) => {
+    const t = c.sources[0] && i18n.entries[c.sources[0].id]?.[lang];
+    if (!t) return c;
+    if (c.verdict === "FALSE" || c.verdict === "MISLEADING") return { ...c, claim: t.myth, explanation: t.fact };
+    if (c.verdict === "TRUE") return { ...c, explanation: t.fact };
+    return c;
+  });
+  return { ...result, claims };
+}
