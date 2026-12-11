@@ -70,14 +70,12 @@
    "lang": "Hinglish",
    "id": "thalassemia-contagious",
    "gold": "FALSE",
-   "pred": "FALSE",
-   "top1": true,
-   "inSet": true,
-   "abstained": false,
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
    "text": "Thalassemia wale ka jhootha mat khao, yeh failne wali bimari hai.",
-   "shown": [
-    "thalassemia-contagious"
-   ]
+   "shown": []
   },
   {
    "lang": "Hindi",

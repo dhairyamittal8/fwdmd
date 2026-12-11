@@ -1,11 +1,11 @@
 {
-  "total": 154,
+  "total": 175,
   "sets": [
     {
       "set": "Set 1 (used while tuning)",
       "covered": {
-        "right entry": 19,
-        "held back": 10,
+        "right entry": 18,
+        "held back": 11,
         "wrong entry": 0
       },
       "uncovered": {
@@ -72,6 +72,19 @@
         "right entry": 18,
         "held back": 6,
         "wrong entry": 0
+      },
+      "uncovered": {
+        "right entry": 0,
+        "held back": 11,
+        "wrong entry": 0
+      }
+    },
+    {
+      "set": "Set 7 (clean test after batch 5)",
+      "covered": {
+        "right entry": 5,
+        "held back": 4,
+        "wrong entry": 1
       },
       "uncovered": {
         "right entry": 0,

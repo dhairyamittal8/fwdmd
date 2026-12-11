@@ -143,3 +143,10 @@ test("Hindi and Bengali forwards match the same generic words as English ones (c
   const bn = check("গিলয় খেলে ক্যান্সার সেরে যায়, হাসপাতালে যাওয়ার দরকার নেই");
   assert.equal(bn.claims[0].sources[0]?.id, "cancer-home-cure");
 });
+
+test("one word matched in two spellings counts once for the two-word rule (milk-adulteration cancer claim)", () => {
+  // Real set 7: "cancer" matched both the English and the Hindi spelling key, so one word passed the
+  // two-word rule and the claim was answered with the cow-urine and turmeric cancer entries.
+  assert.deepEqual(ids("The WHO warned that 87 per cent of Indians will get cancer from milk adulteration"), []);
+  assert.equal(ids("Gaumutra peene se cancer theek ho jaata hai")[0], "cow-urine-cancer");
+});

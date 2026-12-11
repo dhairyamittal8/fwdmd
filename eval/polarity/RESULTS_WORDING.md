@@ -18,7 +18,7 @@ Rated = quick mode still gives a FALSE or MISLEADING verdict after certified abs
 | batch3_near | not a pack myth | 12 | 2 | 1 |
 | batch4 | myth | 9 | 9 | 0 |
 | batch4_near | not a pack myth | 3 | 0 | 0 |
-| batch5 | myth | 18 | 17 | 1 |
+| batch5 | myth | 18 | 16 | 1 |
 | batch5_near | not a pack myth | 4 | 2 | 0 |
 | negatives | not a pack myth | 12 | 0 | 0 |
 | fresh myths | myth | 20 | 16 | 1 |

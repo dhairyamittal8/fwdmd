@@ -1,24 +1,25 @@
 [HELD-OUT set "batch5"] # Offline (no-AI) checker evaluation, v2: pack keywords + data/offline-aliases.json
 
-`lib/offline.ts`: deterministic multilingual keyword retrieval over the 117-entry evidence pack. No model, no network, no cost. Evaluated on 18 forwards (held-out: written after the aliases were frozen, in colloquial wording). Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 13:19 UTC.
+`lib/offline.ts`: deterministic multilingual keyword retrieval over the 117-entry evidence pack. No model, no network, no cost. Evaluated on 18 forwards (held-out: written after the aliases were frozen, in colloquial wording). Bootstrap over forwards, 10,000 resamples, seed 42. Generated 2026-12-11 13:30 UTC.
 
 ## Matching the right entry (18 forwards)
 
 | Language | n | Top-1 entry correct % [95% CI] | Target in shown set % [95% CI] | Verdict correct % [95% CI] | Abstained % |
 |---|---:|---:|---:|---:|---:|
-| **All** | 18 | 94.4 [83.3, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
+| **All** | 18 | 88.9 [72.2, 100.0] | 94.4 [83.3, 100.0] | 94.4 [83.3, 100.0] | 5.6 |
 | Hindi | 6 | 83.3 [50.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
 | Bengali | 6 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
-| Hinglish | 6 | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 100.0 [100.0, 100.0] | 0.0 |
+| Hinglish | 6 | 83.3 [50.0, 100.0] | 83.3 [50.0, 100.0] | 83.3 [50.0, 100.0] | 16.7 |
 
-## Misses (1 of 18 forwards where the top entry is not the target)
+## Misses (2 of 18 forwards where the top entry is not the target)
 
 
-Of the misses, 0 abstained (UNVERIFIED, the safe failure) and 1 showed a different entry first.
+Of the misses, 1 abstained (UNVERIFIED, the safe failure) and 1 showed a different entry first.
 
 | Language | Target | Shown instead | Forward |
 |---|---|---|---|
 | Hindi | autism-cure | infant-water-summer, autism-cure | यह आयुर्वेदिक चूर्ण छह महीने दीजिए, बच्चे का ऑटिज़्म पूरी तरह ठीक हो ज |
+| Hinglish | thalassemia-contagious | (abstained) | Thalassemia wale ka jhootha mat khao, yeh failne wali bimari hai. |
 
 ## Caveats
 

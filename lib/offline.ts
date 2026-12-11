@@ -178,7 +178,8 @@ function within1(a: string, b: string): boolean {
   return long.slice(i + 1) === short.slice(i); // one insertion
 }
 
-type PhoneticMatcher = { key: string; test: (queryTokens: string[]) => boolean };
+/** exactAt / slipAt: forward-token positions the keyword matches exactly, or only through the one-slip rule. */
+type PhoneticMatcher = { key: string; test: (queryTokens: string[]) => boolean; exactAt: (queryTokens: string[]) => number[]; slipAt: (queryTokens: string[]) => number[] };
 
 /** Skeleton matcher for one keyword (any script); null when the skeleton is too short to be a safe key. */
 function phoneticMatcher(normalizedKeyword: string): PhoneticMatcher | null {
@@ -186,25 +187,33 @@ function phoneticMatcher(normalizedKeyword: string): PhoneticMatcher | null {
   if (toks.length === 0 || toks.join("").length < MIN_SKELETON) return null;
   const key = toks.join(" ");
   const fuzzy = toks.length === 1 && toks[0].length >= 5; // allow one slip only on longer single words
+  const at = (q: string[], allowSlip: boolean) => {
+    const hits: number[] = [];
+    for (let i = 0; i + toks.length <= q.length; i++) {
+      let ok = true;
+      for (let j = 0; j < toks.length; j++) {
+        const a = q[i + j];
+        if (!(a === toks[j] || (allowSlip && fuzzy && within1(a, toks[j])))) { ok = false; break; }
+      }
+      if (ok) hits.push(i);
+    }
+    return hits;
+  };
   return {
     key,
-    test: (q) => {
-      for (let i = 0; i + toks.length <= q.length; i++) {
-        let ok = true;
-        for (let j = 0; j < toks.length; j++) {
-          const a = q[i + j];
-          if (!(a === toks[j] || (fuzzy && within1(a, toks[j])))) { ok = false; break; }
-        }
-        if (ok) return true;
-      }
-      return false;
+    test: (q) => at(q, true).length > 0,
+    exactAt: (q) => at(q, false),
+    slipAt: (q) => {
+      const exact = new Set(at(q, false));
+      return at(q, true).filter((i) => !exact.has(i));
     },
   };
 }
 
 // ---------------------------------------------------------------------------------------------- scoring
 
-export type Scored = { id: string; score: number; matched: string[] };
+/** words: how many different forward words the matched concepts rest on (MIN_MATCHES counts these). */
+export type Scored = { id: string; score: number; matched: string[]; words?: number };
 
 export type Aliases = Record<string, string[]>;
 export type Options = { phonetic?: boolean };
@@ -249,14 +258,21 @@ export function scoreAll(text: string, evidence: OfflineEvidence[], aliases: Ali
       if (!anchored) return { id: p.id, score: 0, matched: [] as string[] };
       const matched = p.concepts.filter((c) => c.direct.some((m) => m.test(t)) || (c.phon?.test(qTokens) ?? false));
       const score = matched.reduce((sum, c) => sum + Math.log(n / (df.get(c.key) ?? 1)), 0);
-      return { id: p.id, score, matched: matched.map((c) => c.key) };
+      // MIN_MATCHES means two different forward words. A concept that only matches through the one-slip rule, on a
+      // word another matched concept already matches exactly ("cancer" is p:knsr, "कैंसर" is p:kjnsr), is the same word.
+      const claimed = new Set<number>();
+      for (const c of matched) if (c.phon && !c.phon.key.includes(" ")) for (const i of c.phon.exactAt(qTokens)) claimed.add(i);
+      const sameWord = (c: Concept) =>
+        !c.direct.some((m) => m.test(t)) && !!c.phon && c.phon.exactAt(qTokens).length === 0 && c.phon.slipAt(qTokens).every((i) => claimed.has(i));
+      const words = matched.filter((c) => !sameWord(c)).length;
+      return { id: p.id, score, matched: matched.map((c) => c.key), words };
     })
     .sort((a, b) => b.score - a.score);
 }
 
 export function pickEntries(scored: Scored[]): Scored[] {
   const [top, second] = scored;
-  const ok = (x?: Scored) => !!x && x.score >= MIN_SCORE && x.matched.length >= MIN_MATCHES;
+  const ok = (x?: Scored) => !!x && x.score >= MIN_SCORE && (x.words ?? x.matched.length) >= MIN_MATCHES;
   if (!top || !ok(top)) return [];
   const out = [top];
   if (second && ok(second) && (top.score - second.score < MIN_MARGIN || second.score >= SECOND_RATIO * top.score)) {
