@@ -7,7 +7,7 @@ Matching, certified abstention and the direction checker run exactly as in the a
 | Set | Pack covers it? | n | Answered with a right entry | Held back | Answered with a wrong entry |
 |---|---|---:|---:|---:|---:|
 | Set 1 (used while tuning) | yes | 22 | 15 | 7 | 0 |
-| Set 1 (used while tuning) | no | 12 | n/a | 11 | 1 |
+| Set 1 (used while tuning) | no | 12 | n/a | 12 | 0 |
 | Set 2 (used to pick new entries) | yes | 11 | 11 | 0 | 0 |
 | Set 2 (used to pick new entries) | no | 11 | n/a | 11 | 0 |
 | Set 3 (collected after the last change) | yes | 8 | 6 | 1 | 1 |
@@ -15,7 +15,7 @@ Matching, certified abstention and the direction checker run exactly as in the a
 | Set 4 (Hindi, showed the gap fixed next) | yes | 5 | 2 | 3 | 0 |
 | Set 4 (Hindi, showed the gap fixed next) | no | 6 | n/a | 6 | 0 |
 
-On real traffic most claims are outside the 61-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 66-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
@@ -33,7 +33,7 @@ On real traffic most claims are outside the 61-fact pack, so the number that mat
 | Set 1 | Hindi | नाभि में तेल डालने से मधुमेह कम हो जाता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | लकवा होने पर मरीज़ को तुरंत एक चम्मच शहद में दो लहसुन मिलाकर खिलाने से वह ठीक हो जाता है | stroke-needle-prick | held back |
 | Set 1 | English | Papaya leaf extract tablets cure dengue in 48 hours | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
-| Set 1 | English | Apply coconut oil below the knees, dengue mosquitoes cannot fly above a person's knees | none | wrong entry (dengue-dirty-water) |
+| Set 1 | English | Apply coconut oil below the knees, dengue mosquitoes cannot fly above a person's knees | none | held back |
 | Set 1 | English | Wheat, barley and kalonji for diabetes: this will get them off insulin | diabetes-stop-insulin, diabetes-methi-cure | right entry (diabetes-stop-insulin) |
 | Set 1 | English | A mixture of papaya leaf juice and honey can boost platelet counts in just 12 hours | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
 | Set 1 | English | Papaya leaf juice cures dengue | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |

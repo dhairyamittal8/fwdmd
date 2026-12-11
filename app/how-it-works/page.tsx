@@ -48,8 +48,9 @@ export default function HowItWorks() {
           taking the weakest one. FwdMD gives a verdict only when that confidence clears a cutoff set separately for
           Hindi, Bengali and Hinglish. Each cutoff is chosen from tested forwards with a statistical method called
           conformal risk control, so that on forwards like the tested ones the expected share of harmful answers (correct
-          advice called false, a myth called true, or the wrong myth cited) stays at or below a fixed limit: 5% for the AI
-          checker and 10% for quick mode.
+          advice called false, a myth called true, or the wrong myth cited) stays at or below 5%. Quick mode first checks
+          whether the forward reads like a myth or like correct advice and uses a separate cutoff for each, because correct
+          advice shares words with the myth it corrects.
         </p>
         <p>
           The guarantee is only as good as the tested forwards. Today they are AI-written and not yet reviewed by native

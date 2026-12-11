@@ -35,7 +35,7 @@ for (const [name, rows] of SETS) {
   total += rows.length;
   const tally = { covered: { "right entry": 0, "held back": 0, "wrong entry": 0 }, uncovered: { "right entry": 0, "held back": 0, "wrong entry": 0 } };
   for (const r of rows) {
-    const out = wordByDirection(certify(offlineCheck(r.text, evidence, aliases), r.text, "offline", th, evidence, aliases), r.text, model, evidence);
+    const out = wordByDirection(certify(offlineCheck(r.text, evidence, aliases), r.text, "offline", th, evidence, aliases, model), r.text, model, evidence);
     const cited = out.claims.filter((c) => c.verdict !== "UNVERIFIED").flatMap((c) => c.sources.map((s) => s.id));
     const o: Outcome = cited.length === 0 ? "held back" : cited.every((id) => r.ok.includes(id)) ? "right entry" : "wrong entry";
     tally[r.ok.length ? "covered" : "uncovered"][o]++;
@@ -60,7 +60,7 @@ const L = [
   "|---|---|---:|---:|---:|---:|",
   ...summary,
   "",
-  "On real traffic most claims are outside the 61-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.",
+  `On real traffic most claims are outside the ${evidence.length}-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.`,
   "",
   "| Set | Lang | Claim | Entries that fit | Quick mode |",
   "|---|---|---|---|---|",
