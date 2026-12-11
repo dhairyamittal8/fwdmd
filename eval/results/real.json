@@ -17,13 +17,13 @@
     {
       "set": "Set 2 (used to pick new entries)",
       "covered": {
-        "right entry": 13,
+        "right entry": 15,
         "held back": 5,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 4,
+        "held back": 2,
         "wrong entry": 0
       }
     },
@@ -56,26 +56,26 @@
     {
       "set": "Set 5 (clean test before batch 2)",
       "covered": {
-        "right entry": 18,
+        "right entry": 19,
         "held back": 10,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 1,
+        "held back": 0,
         "wrong entry": 0
       }
     },
     {
       "set": "Set 6 (clean test after the everyday words)",
       "covered": {
-        "right entry": 19,
+        "right entry": 20,
         "held back": 7,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 9,
+        "held back": 8,
         "wrong entry": 0
       }
     },
@@ -83,25 +83,25 @@
       "set": "Set 7 (clean test after batch 5)",
       "covered": {
         "right entry": 11,
-        "held back": 4,
+        "held back": 5,
         "wrong entry": 1
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 5,
+        "held back": 4,
         "wrong entry": 0
       }
     },
     {
       "set": "Set 8 (clean test after batch 6, then used to check keyword parity)",
       "covered": {
-        "right entry": 11,
+        "right entry": 12,
         "held back": 7,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 6,
+        "held back": 5,
         "wrong entry": 0
       }
     }

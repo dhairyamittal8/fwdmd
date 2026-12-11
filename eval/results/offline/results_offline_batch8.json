@@ -1,0 +1,239 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "wifi-radiation-harm",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "रात को सोने से पहले वाई-फाई राउटर ज़रूर बंद करें, इसका रेडिएशन दिमाग को नुकसान पहुँचाता है और बच्चों के लिए बहुत खतरनाक है।",
+   "shown": [
+    "wifi-radiation-harm"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "wifi-radiation-harm",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "স্কুলে ওয়াই-ফাই বসানো বন্ধ করুন, রাউটারের রেডিয়েশন বাচ্চাদের মস্তিষ্কের মারাত্মক ক্ষতি করছে।",
+   "shown": [
+    "wifi-radiation-harm"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "wifi-radiation-harm",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Bedroom mein WiFi router mat rakho, uska radiation 24 ghante body ko nuksaan karta hai, raat ko band karke so.",
+   "shown": [
+    "wifi-radiation-harm"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "magnetic-earrings-weight-loss",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "चुंबक वाली बालियाँ पहनिए, कान का पॉइंट दबता है और बिना कसरत के महीने भर में 5 किलो वज़न कम हो जाता है।",
+   "shown": [
+    "magnetic-earrings-weight-loss"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "magnetic-earrings-weight-loss",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ম্যাগনেটিক কানের দুল পরলেই খিদে কমে যায় আর ওজন ঝরে, ডায়েটের দরকার নেই।",
+   "shown": [
+    "magnetic-earrings-weight-loss"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "magnetic-earrings-weight-loss",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Ye magnetic earrings pehno, acupressure se bhookh kam hoti hai aur motapa apne aap ghatta hai, sirf 299 mein.",
+   "shown": [
+    "magnetic-earrings-weight-loss"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "ebola-cold-drink-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "सावधान! अगले कुछ हफ्तों तक कोई भी कोल्ड ड्रिंक मत पीना, एक कर्मचारी ने इबोला वायरस वाला खून मिला दिया है, पुलिस ने अलर्ट जारी किया है।",
+   "shown": [
+    "ebola-cold-drink-hoax"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "ebola-cold-drink-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "জরুরি: সরকার জানিয়েছে মাজা, সেভেন আপ, কোকে ইবোলা ভাইরাস মেশানো হয়েছে, কেউ কোল্ড ড্রিংক খাবেন না।",
+   "shown": [
+    "ebola-cold-drink-hoax"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "ebola-cold-drink-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Hyderabad police ka message: Maaza, 7up aur Coca Cola mein Ebola virus wala khoon mila hai, ghar mein kisi ko cold drink mat pine dena.",
+   "shown": [
+    "ebola-cold-drink-hoax"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "colour-blind-black-white",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "क्या आप जानते हैं? कलर ब्लाइंड लोगों को कोई रंग नहीं दिखता, उनके लिए पूरी दुनिया पुरानी फ़िल्म जैसी काली-सफ़ेद है।",
+   "shown": [
+    "colour-blind-black-white"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "colour-blind-black-white",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "বর্ণান্ধ মানুষরা কোনো রং দেখতে পান না, তাঁদের চোখে সবকিছু শুধু সাদা আর কালো।",
+   "shown": [
+    "colour-blind-black-white"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "colour-blind-black-white",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Colour blind logon ko duniya bas black and white dikhti hai, isliye unhe traffic light ka rang bhi nahi pata chalta.",
+   "shown": [
+    "colour-blind-black-white"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "mango-cold-drink-death",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ज़रूरी सूचना: आम खाने के बाद कोल्ड ड्रिंक पीने से एक लड़की की मौत हो गई, आम के साथ ठंडा पीना ज़हर बन जाता है, सबको बताएं।",
+   "shown": [
+    "mango-cold-drink-death"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "mango-cold-drink-death",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "আম খেয়ে সঙ্গে সঙ্গে কোল্ড ড্রিংক খেলে শরীরে বিষ তৈরি হয় আর মৃত্যু হতে পারে, সাবধান।",
+   "shown": [
+    "mango-cold-drink-death"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "mango-cold-drink-death",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Aam khane ke baad cold drink kabhi mat peena, Chandigarh mein ek ladki ki isi se maut ho gayi.",
+   "shown": [
+    "mango-cold-drink-death"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "bcg-lifelong-protection",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "जिनको बचपन में बीसीजी का टीका लगा है उन्हें ज़िंदगी में कभी टीबी नहीं हो सकती, बाँह पर निशान ही सबूत है।",
+   "shown": [
+    "bcg-lifelong-protection"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "bcg-lifelong-protection",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ছোটবেলায় বিসিজি টিকা নেওয়া থাকলে সারাজীবন আর টিবি হবে না, চিন্তার কিছু নেই।",
+   "shown": [
+    "bcg-lifelong-protection"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "bcg-lifelong-protection",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "BCG ka teeka janam par laga tha na? Toh TB kabhi nahi hoga, wo lifelong protection deta hai.",
+   "shown": [
+    "bcg-lifelong-protection"
+   ]
+  }
+ ],
+ "negatives": []
+}

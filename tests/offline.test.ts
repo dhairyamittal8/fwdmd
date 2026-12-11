@@ -185,3 +185,10 @@ test("the lemon-on-skin entry needs a lemon word: a nutmeg skin claim does not c
   assert.ok(!ids("Nutmeg cures dark spots and makes your skin look younger").includes("lemon-skin-remedy"));
   assert.deepEqual(ids("Nimbu ka ras chehre par ragdo, skin gori aur glowing ho jaayegi"), ["lemon-skin-remedy"]);
 });
+
+test("batch 8 entries need their topic word: Hindi aam in 'aam aadmi' or a TB claim without BCG does not cite them", () => {
+  assert.ok(!ids("आम आदमी को ठंडा पानी नहीं पीना चाहिए").includes("mango-cold-drink-death"));
+  assert.ok(!ids("TB only affects the lungs").includes("bcg-lifelong-protection"));
+  assert.deepEqual(ids("आम खाने के बाद कोल्ड ड्रिंक पीने से मौत हो जाती है"), ["mango-cold-drink-death"]);
+  assert.deepEqual(ids("BCG ka teeka laga hai to TB kabhi nahi hoga"), ["bcg-lifelong-protection"]);
+});
