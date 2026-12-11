@@ -227,6 +227,22 @@ answered with the papaya-seed entry first), and still no uncovered claim is answ
 still flagged after certified abstention go from 304 to 331 of 356, and correct statements still flagged go from 23 to
 20 of 145.
 
+A tenth batch adds six more uncovered myths, each from a page we read: iron tablets treating thalassemia (NewsMeter, with a
+haematologist: iron supplements help only iron-deficiency anaemia), long-term cetirizine causing dementia and stopping
+dreams (NewsMeter: misleading, it has almost no anticholinergic effect), sweet fruits on an empty stomach preventing sugar
+spikes in diabetes (Medical Dialogues: no evidence, and they can raise sugar faster), lauki replacing blood thinners
+(Medical Dialogues: stopping them can cause clots, heart attacks or strokes), honey with rock salt ending alcohol
+addiction (NewsMeter: the study shared was about hangovers in mice) and black pepper for cholera and syphilis (Medical
+Dialogues), bringing the pack to 145. Quick mode answers all 6 real claims these cover with the right fact, and its 18
+new test forwards all find the right entry first and are all answered after certified abstention. 1 of its 6 correct
+test statements is still flagged. The first version of the black pepper entry needed a pepper word, and because black
+pepper appears in many home remedies it made 5 real claims about diabetes, thyroid, arthritis and PCOD cite it (wrong
+answers 4 to 9). It now needs a cholera or syphilis word, as the other home-cure entries need their illness, and those 5
+are back to the right entry. That fix was made after seeing the real-claims results, so sets 2, 5, 7 and 8 have now been
+used to shape the pack too. Across the eight sets quick mode now answers 137 claims with the right fact (was 132), with
+4 wrong answers (unchanged) and none for an uncovered claim. The catch rate at the certified 5% risk is 93.8% (was
+94.0%); on held-out halves 91.4% (was 92.7%).
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and

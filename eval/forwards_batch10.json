@@ -1,0 +1,92 @@
+[
+ {
+  "lang": "Hindi",
+  "id": "thalassemia-iron",
+  "text": "थैलेसीमिया वाले बच्चे को रोज़ आयरन की गोली खिलाइए, खून बढ़ेगा और बार-बार खून चढ़ाने की ज़रूरत नहीं पड़ेगी।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "thalassemia-iron",
+  "text": "থ্যালাসেমিয়া হলে ভয় নেই, রোজ আয়রন টনিক খাওয়ান, রক্ত বাড়বে, আর রক্ত দিতে হবে না।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "thalassemia-iron",
+  "text": "Thalassemia ho ya koi bhi khoon ki kami, iron tablet lo, sab theek ho jayega, doctor ke chakkar mat lagao."
+ },
+ {
+  "lang": "Hindi",
+  "id": "cetirizine-dementia",
+  "text": "सावधान! सिट्रीज़ीन रोज़ लेने से दिमाग़ कमज़ोर होता है, सपने आना बंद हो जाते हैं और बुढ़ापे में भूलने की बीमारी हो जाती है।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "cetirizine-dementia",
+  "text": "রোজ সেটিরিজিন খান? সাবধান, এতে স্মৃতিশক্তি নষ্ট হয়, স্বপ্ন দেখা বন্ধ হয়ে যায়, পরে ডিমেনশিয়া হয়।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "cetirizine-dementia",
+  "text": "Allergy ke liye cetirizine roz lete ho? Band karo, isse dementia hota hai aur sapne aana band ho jaata hai, neurologist ne bataya."
+ },
+ {
+  "lang": "Hindi",
+  "id": "fruit-empty-stomach-diabetes",
+  "text": "डायबिटीज़ वालों के लिए राज़: सुबह खाली पेट आम या केला खाइए, शुगर बिल्कुल नहीं बढ़ेगी, खाने के बाद फल मत खाइए।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "fruit-empty-stomach-diabetes",
+  "text": "সুগারের রোগীরা খালি পেটে আঙুর আর সবেদা খান, তাতে সুগার বাড়ে না, ভরা পেটে ফল খেলেই বিপদ।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "fruit-empty-stomach-diabetes",
+  "text": "Sugar patient khali pet chikoo aur angoor kha sakte hain, spike nahi hota, bas khaane ke baad phal mat khao."
+ },
+ {
+  "lang": "Hindi",
+  "id": "lauki-blood-thinner",
+  "text": "रोज़ एक गिलास लौकी का जूस पीजिए, खून अपने आप पतला रहेगा, इकोस्प्रिन जैसी गोलियों की ज़रूरत ही नहीं।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "lauki-blood-thinner",
+  "text": "লাউয়ের রস খেলে রক্ত পাতলা থাকে, হার্টের রোগীরা রক্ত পাতলা করার ওষুধ বন্ধ করে দিন।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "lauki-blood-thinner",
+  "text": "Blood thinner ki goli chhodo, ghiya ka juice piyo, khoon natural tareeke se patla rahega, clot nahi banega."
+ },
+ {
+  "lang": "Hindi",
+  "id": "alcohol-addiction-honey-salt",
+  "text": "शराब की लत छुड़ाने का घरेलू नुस्खा: एक चम्मच शहद में चुटकी भर सेंधा नमक, रोज़ सुबह दें, एक महीने में दारू छूट जाएगी।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "alcohol-addiction-honey-salt",
+  "text": "বাড়ির লোকের মদের নেশা ছাড়াতে চান? মধুতে একটু সৈন্ধব লবণ মিশিয়ে খাওয়ান, কদিনেই নেশা চলে যাবে।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "alcohol-addiction-honey-salt",
+  "text": "Daaru ki lat chhudani hai? Shahad aur sendha namak mila ke pilao, scientists ne bhi prove kiya hai, nasha khatam."
+ },
+ {
+  "lang": "Hindi",
+  "id": "black-pepper-cholera",
+  "text": "हैजा हो जाए तो घबराइए मत, काली मिर्च पीसकर पानी के साथ दीजिए, दस्त तुरंत रुक जाएंगे।"
+ },
+ {
+  "lang": "Bengali",
+  "id": "black-pepper-cholera",
+  "text": "গোলমরিচ গুঁড়ো মধুর সঙ্গে খেলে কলেরা আর সিফিলিস দুটোই সেরে যায়, ওষুধ লাগে না।"
+ },
+ {
+  "lang": "Hinglish",
+  "id": "black-pepper-cholera",
+  "text": "Purane vaidya ka nuskha: kali mirch roz khao, syphilis aur cholera jaisi bimariyan jad se khatam."
+ }
+]

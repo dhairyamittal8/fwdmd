@@ -50,7 +50,10 @@
  {
   "lang": "English",
   "text": "Black pepper can be used for cholera and syphilis",
-  "ok": [],
+  "ok": [
+   "black-pepper-cholera"
+  ],
+  "covered_since": "batch 10",
   "source_url": "https://medicaldialogues.in/fact-check/fact-check-can-black-pepper-be-used-for-cholera-and-syphilis-137090"
  },
  {
@@ -97,7 +100,10 @@
  {
   "lang": "English",
   "text": "Lauki thins the blood so you will never need blood-thinning medicines again",
-  "ok": [],
+  "ok": [
+   "lauki-blood-thinner"
+  ],
+  "covered_since": "batch 10",
   "source_url": "https://medicaldialogues.in/fact-check/fact-check-can-lauki-replace-blood-thinners-149231"
  },
  {

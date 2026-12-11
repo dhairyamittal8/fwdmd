@@ -1666,5 +1666,77 @@
     "source_title": "NewsMeter: Autism Awareness Month, debunking common myths about autism",
     "source_url": "https://newsmeter.in/fact-check-health/autism-awareness-month-debunking-common-myths-about-autism-746647",
     "url_confidence": "high"
+  },
+  {
+    "id": "thalassemia-iron",
+    "myth": "Iron tablets or iron tonics treat every kind of anaemia, including thalassemia.",
+    "keywords": ["thalassemia", "thalassaemia", "iron", "iron tablet", "iron tablets", "iron tonic", "supplement", "supplements", "anaemia", "anemia", "khoon ki kami", "iron ki goli", "goli", "tonic", "थैलेसीमिया", "थैलीसीमिया", "आयरन", "आयरन की गोली", "आयरन टॉनिक", "गोली", "खून की कमी", "एनीमिया", "টনিক", "থ্যালাসেমিয়া", "থ্যালাসিমিয়া", "আয়রন", "আয়রন ট্যাবলেট", "ট্যাবলেট", "রক্তাল্পতা", "অ্যানিমিয়া", "রক্তশূন্যতা"],
+    "anchors": ["thalassemia", "thalassaemia", "थैलेसीमिया", "थैलीसीमिया", "থ্যালাসেমিয়া", "থ্যালাসিমিয়া"],
+    "verdict": "FALSE",
+    "fact": "Iron supplements help only in iron-deficiency anaemia and are not suitable for thalassemia, NewsMeter reported with a consultant haematologist (10 May 2025). Thalassemia needs lifelong care from doctors, such as blood transfusions, medicine to remove extra iron (chelation) and regular check-ups.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter: Myth vs facts, clearing common misconceptions about thalassemia",
+    "source_url": "https://newsmeter.in/fact-check/myth-vs-facts-clearing-common-misconceptions-about-thalassemia-748195",
+    "url_confidence": "high"
+  },
+  {
+    "id": "cetirizine-dementia",
+    "myth": "Taking cetirizine for a long time causes dementia and stops you dreaming.",
+    "keywords": ["cetirizine", "cetrizine", "cetzine", "okacet", "antihistamine", "allergy", "allergy medicine", "allergy tablet", "dementia", "memory", "memory loss", "dream", "dreams", "dreaming", "sapne", "yaaddasht", "bhoolne", "daily", "सेटिरिज़िन", "सेटिरिजिन", "सिट्रीज़ीन", "सिट्रिज़ीन", "एलर्जी", "एलर्जी की दवा", "डिमेंशिया", "याददाश्त", "भूलने", "सपने", "सपना", "रोज़", "রোজ", "সেটিরিজিন", "সিট্রিজিন", "অ্যালার্জি", "অ্যালার্জির ওষুধ", "ডিমেনশিয়া", "স্মৃতিশক্তি", "ভুলে", "স্বপ্ন"],
+    "anchors": ["cetirizine", "cetrizine", "cetzine", "okacet", "सेटिरिज़िन", "सेटिरिजिन", "सिट्रीज़ीन", "सिट्रिज़ीन", "সেটিরিজিন", "সিট্রিজিন"],
+    "verdict": "MISLEADING",
+    "fact": "Cetirizine is a newer allergy medicine with almost no anticholinergic effect, and there is no good evidence that it stops dreaming or causes dementia, a senior neurologist told NewsMeter (11 September 2026). Some older allergy medicines work differently, and research on them is still unsettled. Do not stop a medicine your doctor prescribed because of a video.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter: Long-term cetirizine use causes dementia and stops dreams? Here's what doctors say",
+    "source_url": "https://newsmeter.in/fact-check-health/long-term-cetirizine-use-causes-dementia-and-stops-dreams-heres-what-doctors-say-775345",
+    "url_confidence": "high"
+  },
+  {
+    "id": "fruit-empty-stomach-diabetes",
+    "myth": "Diabetics who eat mango, chikoo, banana or grapes on an empty stomach avoid blood sugar spikes.",
+    "keywords": ["diabetes", "diabetic", "sugar", "empty stomach", "khali pet", "mango", "aam", "banana", "kela", "chikoo", "cheeku", "sapota", "grapes", "angoor", "fruit", "fruits", "phal", "spike", "sugar spike", "मधुमेह", "डायबिटीज", "डायबिटीज़", "शुगर", "खाली पेट", "आम", "केला", "चीकू", "अंगूर", "फल", "ডায়াবেটিস", "সুগার", "খালি পেটে", "আম", "কলা", "সবেদা", "আঙুর", "ফল"],
+    "anchors": ["empty stomach", "khali pet", "खाली पेट", "খালি পেটে", "খালি পেট"],
+    "verdict": "FALSE",
+    "fact": "There is no scientific evidence that eating sweet fruits such as mango, chikoo, banana or grapes on an empty stomach prevents sugar spikes in diabetes. Eating these fruits on their own can make blood sugar rise faster, endocrinologists told Medical Dialogues (25 March 2025).",
+    "source_org": "Medical Dialogues",
+    "source_title": "Medical Dialogues fact check: Does eating mango, cheeku, banana, grapes on empty stomach prevent blood sugar spikes in diabetics?",
+    "source_url": "https://health.medicaldialogues.in/fact-check/diabetes-and-metabolic-health-fact-check/fact-check-does-eating-mango-cheeku-banana-grapes-on-empty-stomach-prevent-blood-sugar-spikes-in-diabetics-145492",
+    "url_confidence": "high"
+  },
+  {
+    "id": "lauki-blood-thinner",
+    "myth": "Lauki (bottle gourd) thins the blood, so you can stop blood-thinning medicines.",
+    "keywords": ["lauki", "ghiya", "bottle gourd", "lauki juice", "blood thinner", "blood thinners", "blood thinning", "khoon patla", "patla", "clot", "clots", "aspirin", "ecosprin", "warfarin", "stop", "band", "लौकी", "घीया", "लौकी का जूस", "खून पतला", "पतला", "ब्लड थिनर", "थक्का", "थक्के", "दवा बंद", "दवा", "लाउ", "লাউ", "লাউয়ের রস", "রক্ত পাতলা", "পাতলা", "জমাট", "ওষুধ", "বন্ধ"],
+    "anchors": ["lauki", "ghiya", "bottle gourd", "लौकी", "घीया", "লাউ", "লাউয়ের"],
+    "verdict": "FALSE",
+    "fact": "Lauki cannot replace prescribed blood thinners. Doctors told Medical Dialogues (5 June 2025) that stopping these medicines without medical supervision can lead to clots, heart attacks or strokes, which can be fatal. Some foods can also change how blood thinners such as warfarin work, so ask your doctor before changing your diet.",
+    "source_org": "Medical Dialogues",
+    "source_title": "Medical Dialogues fact check: Can lauki replace blood thinners?",
+    "source_url": "https://medicaldialogues.in/fact-check/fact-check-can-lauki-replace-blood-thinners-149231",
+    "url_confidence": "high"
+  },
+  {
+    "id": "alcohol-addiction-honey-salt",
+    "myth": "Drinking honey mixed with rock salt gets rid of alcohol addiction.",
+    "keywords": ["alcohol", "sharab", "daaru", "addiction", "addicted", "nasha", "lat", "ki lat", "honey", "shahad", "rock salt", "sendha namak", "namak", "quit", "chhudaye", "chhut", "शराब", "दारू", "लत", "नशा", "नशे", "शहद", "सेंधा नमक", "नमक", "छुड़ाए", "छूट", "छुड़ाने", "মদ", "নেশা", "আসক্তি", "মধু", "সৈন্ধব লবণ", "বিট লবণ", "লবণ", "ছাড়ানো", "ছাড়বে"],
+    "anchors": ["addiction", "addicted", "nasha", "ki lat", "लत", "नशा", "नशे", "নেশা", "আসক্তি"],
+    "verdict": "FALSE",
+    "fact": "There is no scientific evidence that honey and rock salt stop alcohol addiction. The mouse study shared with this claim was about hangovers, not addiction, NewsMeter found (15 September 2023), and a senior physician called the remedy unconfirmed and unscientific.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter fact check: Can drinking a mixture of honey and rock salt prevent alcohol addiction?",
+    "source_url": "https://newsmeter.in/fact-check/can-drinking-a-mixture-of-honey-and-rock-salt-prevent-alcohol-addiction-717957",
+    "url_confidence": "high"
+  },
+  {
+    "id": "black-pepper-cholera",
+    "myth": "Black pepper can treat cholera and syphilis.",
+    "keywords": ["black pepper", "kali mirch", "gol mirch", "pepper", "cholera", "haiza", "syphilis", "काली मिर्च", "गोल मिर्च", "हैजा", "हैज़ा", "कॉलरा", "सिफलिस", "सिफ़लिस", "उपदंश", "গোলমরিচ", "গোল মরিচ", "কলেরা", "সিফিলিস", "উপদংশ"],
+    "anchors": ["cholera", "haiza", "syphilis", "हैजा", "हैज़ा", "कॉलरा", "सिफलिस", "सिफ़लिस", "उपदंश", "কলেরা", "সিফিলিস", "উপদংশ"],
+    "verdict": "FALSE",
+    "fact": "There is no credible scientific evidence that black pepper treats cholera or syphilis, doctors told Medical Dialogues (27 October 2024). Cholera needs fast rehydration and antibiotics, and syphilis needs a course of antibiotics prescribed by a doctor.",
+    "source_org": "Medical Dialogues",
+    "source_title": "Medical Dialogues fact check: Can black pepper be used for cholera and syphilis?",
+    "source_url": "https://medicaldialogues.in/fact-check/fact-check-can-black-pepper-be-used-for-cholera-and-syphilis-137090",
+    "url_confidence": "high"
   }
 ]

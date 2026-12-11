@@ -1946,6 +1946,90 @@
     "myth": "Autism sirf ladkon ko hota hai, ladkiyon ko nahi.",
     "fact": "Autism har gender ke logon ko hota hai. Ladkiyan fit in karne ke liye apne autism ke traits chhupa sakti hain, jisse unka diagnosis kam ho paata hai, ek paediatric neurologist ne NewsMeter ko bataya (10 April 2025)."
    }
+  },
+  "thalassemia-iron": {
+   "Hindi": {
+    "myth": "आयरन की गोली या आयरन टॉनिक हर तरह की खून की कमी ठीक करते हैं, थैलेसीमिया भी।",
+    "fact": "आयरन सप्लीमेंट सिर्फ़ आयरन की कमी वाले एनीमिया में मदद करते हैं और थैलेसीमिया के लिए सही नहीं हैं, NewsMeter ने एक कंसल्टेंट हीमैटोलॉजिस्ट के साथ बताया (10 मई 2025)। थैलेसीमिया में डॉक्टरों की देखरेख में उम्र भर इलाज चाहिए, जैसे खून चढ़ाना, शरीर से ज़्यादा आयरन निकालने की दवा (कीलेशन) और नियमित जाँच।"
+   },
+   "Bengali": {
+    "myth": "আয়রন ট্যাবলেট বা আয়রন টনিক সব রকমের রক্তাল্পতা সারায়, থ্যালাসেমিয়াও।",
+    "fact": "আয়রন সাপ্লিমেন্ট শুধু আয়রনের অভাবজনিত রক্তাল্পতায় কাজে আসে, থ্যালাসেমিয়ায় উপযুক্ত নয়, একজন কনসালট্যান্ট হেমাটোলজিস্টের সঙ্গে কথা বলে NewsMeter জানিয়েছে (১০ মে ২০২৫)। থ্যালাসেমিয়ায় সারাজীবন ডাক্তারের তত্ত্বাবধানে চিকিৎসা লাগে, যেমন রক্ত দেওয়া, শরীরের বাড়তি আয়রন বের করার ওষুধ (কিলেশন) আর নিয়মিত পরীক্ষা।"
+   },
+   "Hinglish": {
+    "myth": "Iron ki goli ya iron tonic har tarah ki khoon ki kami theek karte hain, thalassemia bhi.",
+    "fact": "Iron supplements sirf iron ki kami wale anaemia mein madad karte hain aur thalassemia ke liye sahi nahi hain, NewsMeter ne ek consultant haematologist ke saath bataya (10 May 2025). Thalassemia mein doctors ki dekhrekh mein umar bhar ilaj chahiye, jaise khoon chadhana, extra iron nikalne ki dawa (chelation) aur regular check-up."
+   }
+  },
+  "cetirizine-dementia": {
+   "Hindi": {
+    "myth": "लंबे समय तक सेटिरिज़िन लेने से डिमेंशिया होता है और सपने आने बंद हो जाते हैं।",
+    "fact": "सेटिरिज़िन एलर्जी की एक नई दवा है जिसका एंटीकोलिनर्जिक असर लगभग नहीं के बराबर है, और इसका कोई अच्छा सबूत नहीं है कि इससे सपने बंद होते हैं या डिमेंशिया होता है, एक वरिष्ठ न्यूरोलॉजिस्ट ने NewsMeter को बताया (11 सितंबर 2026)। एलर्जी की कुछ पुरानी दवाएँ अलग तरह से काम करती हैं और उन पर शोध अभी पक्का नहीं है। किसी वीडियो की वजह से डॉक्टर की लिखी दवा बंद न करें।"
+   },
+   "Bengali": {
+    "myth": "দীর্ঘদিন সেটিরিজিন খেলে ডিমেনশিয়া হয় আর স্বপ্ন দেখা বন্ধ হয়ে যায়।",
+    "fact": "সেটিরিজিন অ্যালার্জির একটি নতুন ধরনের ওষুধ, এর অ্যান্টিকোলিনার্জিক প্রভাব প্রায় নেই, আর এটি স্বপ্ন দেখা বন্ধ করে বা ডিমেনশিয়া ঘটায় এমন কোনো ভালো প্রমাণ নেই, একজন সিনিয়র স্নায়ুরোগ বিশেষজ্ঞ NewsMeter-কে বলেছেন (১১ সেপ্টেম্বর ২০২৬)। অ্যালার্জির কিছু পুরোনো ওষুধ অন্যভাবে কাজ করে, আর সেগুলো নিয়ে গবেষণা এখনও নিশ্চিত নয়। কোনো ভিডিও দেখে ডাক্তারের দেওয়া ওষুধ বন্ধ করবেন না।"
+   },
+   "Hinglish": {
+    "myth": "Lambe samay tak cetirizine lene se dementia hota hai aur sapne aana band ho jaate hain.",
+    "fact": "Cetirizine allergy ki ek nayi dawa hai jiska anticholinergic asar lagbhag na ke barabar hai, aur iska koi achha saboot nahi hai ki isse sapne band hote hain ya dementia hota hai, ek senior neurologist ne NewsMeter ko bataya (11 September 2026). Allergy ki kuch purani dawaiyan alag tarah se kaam karti hain aur un par research abhi pakki nahi hai. Kisi video ki wajah se doctor ki likhi dawa band mat kijiye."
+   }
+  },
+  "fruit-empty-stomach-diabetes": {
+   "Hindi": {
+    "myth": "डायबिटीज़ के मरीज़ खाली पेट आम, चीकू, केला या अंगूर खाएँ तो शुगर नहीं बढ़ती।",
+    "fact": "इसका कोई वैज्ञानिक सबूत नहीं है कि आम, चीकू, केला या अंगूर जैसे मीठे फल खाली पेट खाने से डायबिटीज़ में शुगर का अचानक बढ़ना रुकता है। ये फल अकेले खाने से ब्लड शुगर और तेज़ी से बढ़ सकती है, एंडोक्राइनोलॉजिस्ट ने Medical Dialogues को बताया (25 मार्च 2025)।"
+   },
+   "Bengali": {
+    "myth": "ডায়াবেটিস রোগীরা খালি পেটে আম, সবেদা, কলা বা আঙুর খেলে সুগার বাড়ে না।",
+    "fact": "আম, সবেদা, কলা বা আঙুরের মতো মিষ্টি ফল খালি পেটে খেলে ডায়াবেটিসে সুগার হঠাৎ বাড়া আটকায়, এর কোনো বৈজ্ঞানিক প্রমাণ নেই। এই ফলগুলো শুধু একা খেলে রক্তে সুগার আরও দ্রুত বাড়তে পারে, এন্ডোক্রিনোলজিস্টরা Medical Dialogues-কে বলেছেন (২৫ মার্চ ২০২৫)।"
+   },
+   "Hinglish": {
+    "myth": "Diabetes ke mareez khali pet aam, chikoo, kela ya angoor khayein to sugar nahi badhti.",
+    "fact": "Iska koi scientific saboot nahi hai ki aam, chikoo, kela ya angoor jaise meethe phal khali pet khaane se diabetes mein sugar spike rukta hai. Ye phal akele khaane se blood sugar aur tezi se badh sakti hai, endocrinologists ne Medical Dialogues ko bataya (25 March 2025)."
+   }
+  },
+  "lauki-blood-thinner": {
+   "Hindi": {
+    "myth": "लौकी खून पतला करती है, इसलिए खून पतला करने की दवा बंद कर सकते हैं।",
+    "fact": "लौकी डॉक्टर की लिखी खून पतला करने की दवा की जगह नहीं ले सकती। डॉक्टरों ने Medical Dialogues को बताया (5 जून 2025) कि डॉक्टर की निगरानी के बिना ये दवाएँ बंद करने से खून के थक्के, हार्ट अटैक या स्ट्रोक हो सकते हैं, जो जानलेवा हो सकते हैं। कुछ खाने की चीज़ें वारफ़रिन जैसी दवाओं का असर भी बदल सकती हैं, इसलिए खान-पान बदलने से पहले डॉक्टर से पूछें।"
+   },
+   "Bengali": {
+    "myth": "লাউ রক্ত পাতলা করে, তাই রক্ত পাতলা করার ওষুধ বন্ধ করা যায়।",
+    "fact": "লাউ ডাক্তারের দেওয়া রক্ত পাতলা করার ওষুধের বিকল্প হতে পারে না। ডাক্তাররা Medical Dialogues-কে বলেছেন (৫ জুন ২০২৫) যে ডাক্তারের তত্ত্বাবধান ছাড়া এই ওষুধ বন্ধ করলে রক্ত জমাট বাঁধা, হার্ট অ্যাটাক বা স্ট্রোক হতে পারে, যা প্রাণঘাতী হতে পারে। কিছু খাবার ওয়ারফারিনের মতো ওষুধের কাজও বদলে দিতে পারে, তাই খাদ্যাভ্যাস বদলানোর আগে ডাক্তারকে জিজ্ঞেস করুন।"
+   },
+   "Hinglish": {
+    "myth": "Lauki khoon patla karti hai, isliye blood thinner ki dawa band kar sakte hain.",
+    "fact": "Lauki doctor ki likhi blood thinner dawa ki jagah nahi le sakti. Doctors ne Medical Dialogues ko bataya (5 June 2025) ki doctor ki nigrani ke bina ye dawaiyan band karne se khoon ke thakke, heart attack ya stroke ho sakte hain, jo jaanleva ho sakte hain. Kuch khaane ki cheezein warfarin jaisi dawaiyon ka asar bhi badal sakti hain, isliye khaana-peena badalne se pehle doctor se poochhiye."
+   }
+  },
+  "alcohol-addiction-honey-salt": {
+   "Hindi": {
+    "myth": "शहद में सेंधा नमक मिलाकर पीने से शराब की लत छूट जाती है।",
+    "fact": "इसका कोई वैज्ञानिक सबूत नहीं है कि शहद और सेंधा नमक से शराब की लत छूटती है। इस दावे के साथ शेयर की गई चूहों की स्टडी हैंगओवर के बारे में थी, लत के बारे में नहीं, NewsMeter ने पाया (15 सितंबर 2023), और एक वरिष्ठ फ़िज़िशियन ने इस नुस्खे को अपुष्ट और अवैज्ञानिक बताया।"
+   },
+   "Bengali": {
+    "myth": "মধুর সঙ্গে সৈন্ধব লবণ মিশিয়ে খেলে মদের নেশা ছেড়ে যায়।",
+    "fact": "মধু আর সৈন্ধব লবণ মদের আসক্তি ছাড়ায়, এর কোনো বৈজ্ঞানিক প্রমাণ নেই। এই দাবির সঙ্গে শেয়ার করা ইঁদুরের গবেষণাটি হ্যাংওভার নিয়ে ছিল, আসক্তি নিয়ে নয়, NewsMeter দেখেছে (১৫ সেপ্টেম্বর ২০২৩), আর একজন সিনিয়র চিকিৎসক এই টোটকাকে অপ্রমাণিত ও অবৈজ্ঞানিক বলেছেন।"
+   },
+   "Hinglish": {
+    "myth": "Shahad mein sendha namak milakar peene se sharab ki lat chhoot jaati hai.",
+    "fact": "Iska koi scientific saboot nahi hai ki shahad aur sendha namak se sharab ki lat chhootti hai. Is claim ke saath share ki gayi chuhon ki study hangover ke baare mein thi, lat ke baare mein nahi, NewsMeter ne paaya (15 September 2023), aur ek senior physician ne is nuskhe ko unconfirmed aur unscientific bataya."
+   }
+  },
+  "black-pepper-cholera": {
+   "Hindi": {
+    "myth": "काली मिर्च से हैजा और सिफलिस का इलाज हो सकता है।",
+    "fact": "इसका कोई भरोसेमंद वैज्ञानिक सबूत नहीं है कि काली मिर्च से हैजा या सिफलिस ठीक होता है, डॉक्टरों ने Medical Dialogues को बताया (27 अक्टूबर 2024)। हैजा में तुरंत शरीर में पानी की कमी पूरी करना और एंटीबायोटिक ज़रूरी हैं, और सिफलिस में डॉक्टर की लिखी एंटीबायोटिक का पूरा कोर्स चाहिए।"
+   },
+   "Bengali": {
+    "myth": "গোলমরিচ দিয়ে কলেরা আর সিফিলিসের চিকিৎসা করা যায়।",
+    "fact": "গোলমরিচ কলেরা বা সিফিলিস সারায়, এর কোনো বিশ্বাসযোগ্য বৈজ্ঞানিক প্রমাণ নেই, ডাক্তাররা Medical Dialogues-কে বলেছেন (২৭ অক্টোবর ২০২৪)। কলেরায় দ্রুত শরীরের জলের ঘাটতি পূরণ আর অ্যান্টিবায়োটিক লাগে, আর সিফিলিসে ডাক্তারের দেওয়া অ্যান্টিবায়োটিকের পুরো কোর্স লাগে।"
+   },
+   "Hinglish": {
+    "myth": "Kali mirch se haiza aur syphilis ka ilaj ho sakta hai.",
+    "fact": "Iska koi bharosemand scientific saboot nahi hai ki kali mirch se haiza ya syphilis theek hota hai, doctors ne Medical Dialogues ko bataya (27 October 2024). Haiza mein turant shareer mein paani ki kami poori karna aur antibiotics zaroori hain, aur syphilis mein doctor ki likhi antibiotics ka poora course chahiye."
+   }
   }
  }
 }
