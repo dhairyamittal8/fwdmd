@@ -1,0 +1,159 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "mouthwash-bad-breath",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "मुँह की बदबू से परेशान? एक गिलास गुनगुने पानी में बेकिंग सोडा, चुटकी भर नमक और आधा नींबू मिलाकर कुल्ला करें, एक दिन में बदबू हमेशा के लिए गायब।",
+   "shown": [
+    "mouthwash-bad-breath"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "mouthwash-bad-breath",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "মুখে দুর্গন্ধ হয়? গরম জলে বেকিং সোডা, নুন আর লেবুর রস মিশিয়ে কুলকুচি করুন, একদিনেই দুর্গন্ধ চলে যাবে, দামি মাউথওয়াশ লাগবে না।",
+   "shown": [
+    "mouthwash-bad-breath"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "mouthwash-bad-breath",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Bad breath ka 1 din ka ilaaj: garam paani + baking soda + namak + nimbu, isse gargle karo aur mouthwash kharidna band karo.",
+   "shown": [
+    "mouthwash-bad-breath"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "neem-guava-ash-fungal",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "उंगलियों के बीच फंगल इंफेक्शन हो तो नीम और अमरूद के पत्ते जलाकर राख बना लें, उसमें फिटकरी और नारियल तेल मिलाकर रात को लगाएं, सुबह तक ठीक।",
+   "shown": [
+    "neem-guava-ash-fungal"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "neem-guava-ash-fungal",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "আঙুলের ফাঁকে ছত্রাক হলে নিম আর পেয়ারা পাতা পুড়িয়ে সেই ছাই হলুদ আর অ্যালোভেরার সঙ্গে লাগান, এক রাতেই সেরে যাবে।",
+   "shown": [
+    "neem-guava-ash-fungal"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "neem-guava-ash-fungal",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Fungus wali khujli ungliyon mein? Neem aur amrood ke patton ki raakh mein phitkari milao, raat bhar lagao, subah fungal infection gayab.",
+   "shown": [
+    "neem-guava-ash-fungal"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "diabdex-diabetes-cure-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "खुशखबरी! भारत के वैज्ञानिक डॉ. राममनोहर ने हर्बल डायबडेक्स बनाई, अब शुगर हमेशा के लिए खत्म, इंसुलिन की ज़रूरत नहीं।",
+   "shown": [
+    "diabdex-diabetes-cure-hoax"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "diabdex-diabetes-cure-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "ডা. রামমনোহরের আবিষ্কার হার্বাল ডায়াবডেক্স খেলে ডায়াবেটিস চিরকালের মতো সেরে যায়, এখনই অর্ডার করুন।",
+   "shown": [
+    "diabdex-diabetes-cure-hoax"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "diabdex-diabetes-cure-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Indian scientist Dr Rammanohar ki Herbal Diabdex se 2025 mein diabetes ka permanent ilaaj mil gaya, sugar ki dawa chhod do.",
+   "shown": [
+    "diabdex-diabetes-cure-hoax"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "onion-honey-immunity",
+   "gold": "MISLEADING",
+   "pred": "UNVERIFIED",
+   "top1": false,
+   "inSet": false,
+   "abstained": true,
+   "text": "प्याज़ के रस में शहद मिलाकर पिएं, इम्यूनिटी 200 प्रतिशत बढ़ जाती है, और अदरक-शहद से फेफड़ों का सारा बलगम निकल जाता है।",
+   "shown": []
+  },
+  {
+   "lang": "Bengali",
+   "id": "onion-honey-immunity",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "পেঁয়াজ আর মধু একসাথে খেলে ইমিউনিটি দুশো গুণ বাড়ে, আদা আর মধু ফুসফুসের কফ বের করে দেয়।",
+   "shown": [
+    "onion-honey-immunity"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "onion-honey-immunity",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Pyaaz aur shahad ka combo immunity ko 200% boost karta hai, try karo, ginger honey se lungs ka mucus saaf.",
+   "shown": [
+    "onion-honey-immunity"
+   ]
+  }
+ ],
+ "negatives": []
+}

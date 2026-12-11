@@ -1930,5 +1930,53 @@
     "source_title": "The Quint WebQoof fact check: Viral claim about cancer among 14,000 women in Maharashtra's Hingoli is misleading",
     "source_url": "https://www.thequint.com/hindi/webqoof/viral-claim-about-cancer-among-14000-women-in-maharashtras-hingoli-is-misleading",
     "url_confidence": "high"
+  },
+  {
+    "id": "mouthwash-bad-breath",
+    "myth": "A homemade mouthwash of baking soda, salt, lemon and warm water gets rid of bad breath in a day.",
+    "keywords": ["mouthwash", "mouth wash", "homemade", "baking soda", "soda", "salt", "namak", "lemon", "nimbu", "warm water", "garam paani", "gunguna paani", "gargle", "kulla", "bad breath", "halitosis", "smell", "badbu", "one day", "ek din", "माउथवॉश", "माउथवाश", "बेकिंग सोडा", "सोडा", "नमक", "नींबू", "गुनगुना पानी", "गरारे", "कुल्ला", "मुंह की बदबू", "सांस की बदबू", "बदबू", "एक दिन", "মাউথওয়াশ", "বেকিং সোডা", "নুন", "লবণ", "লেবু", "গরম জল", "কুলকুচি", "মুখের দুর্গন্ধ", "দুর্গন্ধ", "একদিনে", "এক দিনে"],
+    "anchors": ["bad breath", "halitosis", "mouth smell", "mouth odour", "mouth odor", "oral malodour", "munh ki badbu", "muh ki badbu", "mooh ki badbu", "saans ki badbu", "मुंह की बदबू", "मुँह की बदबू", "मुंह से बदबू", "मुँह से बदबू", "सांस की बदबू", "साँस की बदबू", "মুখের দুর্গন্ধ", "মুখে দুর্গন্ধ", "মুখ থেকে দুর্গন্ধ", "নিঃশ্বাসে দুর্গন্ধ", "নিঃশ্বাসের দুর্গন্ধ", "মুখের গন্ধ"],
+    "verdict": "MISLEADING",
+    "fact": "A homemade rinse of baking soda, salt, lemon and warm water can only cover up bad breath for a short while; it does not remove the cause, and the acid in lemon can wear down tooth enamel, according to THIP Media (22 January 2026). Bad breath that keeps coming back needs a dentist's check. Brushing, cleaning between the teeth, scraping the tongue, treating gum disease and rinses with chlorhexidine, CPC or zinc are what the evidence supports.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Can homemade mouthwash eliminate oral malodour in a day?",
+    "source_url": "https://www.thip.media/health-news-fact-check/fact-check-can-homemade-mouthwash-eliminate-oral-malodour-in-a-day/136574/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "neem-guava-ash-fungal",
+    "myth": "Ash of burnt neem and guava leaves, mixed with alum, aloe vera, coconut oil or turmeric, cures a fungal infection between the fingers in one night.",
+    "keywords": ["neem", "guava", "amrood", "amrud", "leaves", "patte", "ash", "raakh", "rakh", "burnt", "burn", "jala", "alum", "phitkari", "aloe vera", "coconut oil", "nariyal tel", "haldi", "turmeric", "fungal", "fungus", "infection", "fingers", "ungli", "ungliyon", "one night", "ek raat", "नीम", "अमरूद", "पत्ते", "पत्तों", "राख", "जलाकर", "फिटकरी", "एलोवेरा", "नारियल तेल", "हल्दी", "फंगल", "फंगस", "इंफेक्शन", "इन्फेक्शन", "संक्रमण", "उंगलियों", "उंगली", "एक रात", "নিম", "পেয়ারা", "পাতা", "ছাই", "পুড়িয়ে", "ফিটকিরি", "অ্যালোভেরা", "নারকেল তেল", "হলুদ", "ফাঙ্গাল", "ছত্রাক", "সংক্রমণ", "আঙুল", "আঙুলের", "এক রাতে"],
+    "anchors": ["fungal", "fungus", "fungal infection", "antifungal", "फंगल", "फंगस", "फंगल इंफेक्शन", "फंगल इन्फेक्शन", "फ़ंगल", "ফাঙ্গাল", "ছত্রাক", "ছত্রাকের"],
+    "verdict": "FALSE",
+    "fact": "Burning neem and guava leaves destroys the plant compounds that might act against fungus, and there is no evidence that the ash cures a fungal infection, let alone overnight, according to THIP Media (August 2024, updated August 2025). Antifungal creams such as clotrimazole, miconazole, terbinafine or ketoconazole, used for about 4 to 6 weeks, treat it; a severe infection may need tablets, so see a doctor.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Can neem and guava leaves treat finger fungal infection?",
+    "source_url": "https://www.thip.media/health-news-fact-check/can-neem-and-guava-leaves-treat-finger-fungal-infection/76696/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "diabdex-diabetes-cure-hoax",
+    "myth": "An Indian scientist, Dr P. Rammanohar, invented a medicine called Herbal Diabdex that cures diabetes for good.",
+    "keywords": ["diabdex", "herbal", "rammanohar", "ram manohar", "scientist", "vaigyanik", "invented", "khoj", "cure", "ilaaj", "diabetes", "sugar", "madhumeh", "2025", "ayurveda", "amrita", "medicine", "dawa", "डायबडेक्स", "हर्बल", "वैज्ञानिक", "खोज", "इलाज", "डायबिटीज", "शुगर", "मधुमेह", "आयुर्वेद", "दवा", "রামমনোহর", "ডায়াবডেক্স", "হার্বাল", "বিজ্ঞানী", "আবিষ্কার", "ডায়াবেটিস", "সুগার", "আয়ুর্বেদ", "ওষুধ"],
+    "anchors": ["diabdex", "diab dex", "herbal diabdex", "rammanohar", "ram manohar", "डायबडेक्स", "डायाबडेक्स", "डायबडैक्स", "राममनोहर", "राम मनोहर", "ডায়াবডেক্স", "ডায়াবেডেক্স", "রামমনোহর", "রাম মনোহর"],
+    "verdict": "FALSE",
+    "fact": "The video is a deepfake: Dr P. Rammanohar of the Amrita Centre for Advanced Research in Ayurveda told THIP Media (27 December 2025) that it is completely fake. Diabetes has no cure. Type 1 needs insulin for life, and type 2 can go into remission, meaning an HbA1c below 6.5% for at least 3 months without medicines, mainly through sustained weight loss, as shown in the DiRECT trial.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Did an Indian scientist invent a cure for diabetes in 2025?",
+    "source_url": "https://www.thip.media/health-news-fact-check/fact-check-did-an-indian-scientist-invent-a-cure-for-diabetes-in-2025/134965/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "onion-honey-immunity",
+    "myth": "Eating onion with honey boosts immunity by 200%, and ginger with honey clears mucus from the lungs.",
+    "keywords": ["onion", "pyaz", "pyaaz", "honey", "shahad", "shehad", "immunity", "rog pratirodhak", "200%", "200 percent", "boost", "badhaye", "ginger", "adrak", "mucus", "balgam", "cough", "lungs", "phephde", "turmeric", "orange", "combo", "प्याज", "प्याज़", "शहद", "इम्युनिटी", "इम्यूनिटी", "रोग प्रतिरोधक", "200 प्रतिशत", "अदरक", "बलगम", "कफ", "फेफड़े", "फेफड़ों", "পেঁয়াজ", "মধু", "রোগ প্রতিরোধ", "ইমিউনিটি", "আদা", "কফ", "শ্লেষ্মা", "ফুসফুস"],
+    "anchors": ["onion and honey", "honey and onion", "onion with honey", "onion honey", "honey onion", "pyaz aur shahad", "pyaaz aur shahad", "shahad aur pyaz", "shahad aur pyaaz", "pyaz shahad", "pyaaz shahad", "प्याज और शहद", "प्याज़ और शहद", "शहद और प्याज", "शहद और प्याज़", "प्याज शहद", "प्याज़ शहद", "प्याज के साथ शहद", "शहद के साथ प्याज", "পেঁয়াজ আর মধু", "পেঁয়াজ ও মধু", "পেঁয়াজ এবং মধু", "মধু আর পেঁয়াজ", "মধু ও পেঁয়াজ", "পেঁয়াজের সঙ্গে মধু", "মধুর সঙ্গে পেঁয়াজ"],
+    "verdict": "MISLEADING",
+    "fact": "No evidence shows that onion with honey raises immunity by 200%, and onion's fructans can cause bloating in some people, a doctor told NewsMeter (27 September 2024). Ginger with honey can soothe the throat but does not clear mucus from the lungs, and no single fruit or vegetable pairing prevents chronic disease.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter fact check: Don't fall for health myths about fruit and vegetable combos",
+    "source_url": "https://newsmeter.in/science-health/fact-check-dont-fall-for-health-myths-about-fruit-vegetable-combos-736535",
+    "url_confidence": "high"
   }
 ]
