@@ -23,7 +23,7 @@ Matching, certified abstention and the direction checker run exactly as in the a
 | Set 8 (clean test after batch 6, then used to check keyword parity) | yes | 24 | 18 | 6 | 0 |
 | Set 8 (clean test after batch 6, then used to check keyword parity) | no | 0 | n/a | 0 | 0 |
 
-On real traffic most claims are outside the 170-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 173-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|

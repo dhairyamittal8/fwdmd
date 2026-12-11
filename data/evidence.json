@@ -2052,18 +2052,6 @@
     "url_confidence": "medium"
   },
   {
-    "id": "vicks-feet-cough",
-    "myth": "Rubbing Vicks and eucalyptus oil on the soles of the feet cures cough, cold and fever in three rubs.",
-    "keywords": ["vicks", "vaporub", "vapour rub", "vapor rub", "eucalyptus", "eucalyptus oil", "nilgiri", "feet", "foot", "pair", "pairon", "socks", "cough", "khansi", "cold", "sardi", "zukaam", "jukam", "fever", "bukhar", "three rubs", "3 rubs", "विक्स", "वेपोरब", "नीलगिरी", "यूकेलिप्टस", "पैर", "पैरों", "मोज़े", "खांसी", "सर्दी", "जुकाम", "ज़ुकाम", "बुखार", "ভিক্স", "ভেপোরাব", "ইউক্যালিপটাস", "পা", "পায়ে", "মোজা", "কাশি", "সর্দি", "জ্বর"],
-    "anchors": ["soles", "sole of the feet", "soles of the feet", "soles of your feet", "bottom of the feet", "talvon", "talvo", "talve", "talwe", "talwon", "paon ke talve", "pairon ke talvon", "तलवों", "तलवे", "तलुओं", "तलुए", "तलवा", "পায়ের তলায়", "পায়ের তলা", "পায়ের পাতায়", "পায়ের তালুতে"],
-    "verdict": "FALSE",
-    "fact": "No scientific evidence shows that Vicks and eucalyptus oil on the soles of the feet cure a cough, cold or fever, according to Medical Dialogues (16 January 2024). Colds are caused by viruses with no cure; treatment eases symptoms. Studies show Vicks may ease symptoms only when rubbed on the chest or near the nose, and it can cause a skin allergy in some people. See a doctor for a fever that lasts or a cough with breathing trouble.",
-    "source_org": "Medical Dialogues",
-    "source_title": "Medical Dialogues fact check: Can rubbing Vicks vapour rub and eucalyptus oil on the soles of feet cure cough and cold?",
-    "source_url": "https://medicaldialogues.in/amp/fact-check/fact-check-can-rubbing-vicks-vapour-rub-and-eucalyptus-oil-on-the-soles-of-feet-cure-coughs-and-colds-128190",
-    "url_confidence": "high"
-  },
-  {
     "id": "eggs-summer-heat",
     "myth": "Eggs raise body heat, so they are harmful in summer and should be avoided.",
     "keywords": ["egg", "eggs", "anda", "ande", "summer", "summers", "garmi", "garmiyon", "heat", "body heat", "sharir ki garmi", "garam taseer", "taseer", "heatstroke", "avoid", "अंडा", "अंडे", "गर्मी", "गर्मियों", "गरम तासीर", "तासीर", "शरीर की गर्मी", "लू", "ডিম", "গরমে", "গরমকালে", "গ্রীষ্মে", "শরীর গরম", "শরীরের তাপ", "গরম প্রকৃতি"],

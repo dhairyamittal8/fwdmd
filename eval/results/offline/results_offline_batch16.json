@@ -1,0 +1,122 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "cold-water-meal-cancer",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "खाना खाने के बाद भूलकर भी ठंडा पानी न पिएं, इससे खाने का तेल जमकर आंतों में चिपक जाता है और आगे चलकर कैंसर बनता है।",
+   "shown": [
+    "cold-water-meal-cancer"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "cold-water-meal-cancer",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "খাওয়ার পর ঠান্ডা জল খেলে খাবারের তেল জমে পেটে আটকে যায়, তা থেকেই ক্যান্সার হয়, তাই সবসময় গরম জল খান।",
+   "shown": [
+    "cold-water-meal-cancer"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "cold-water-meal-cancer",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Doctors ki warning: khane ke baad fridge ka thanda paani peene se charbi jam jaati hai aur cancer ka khatra badhta hai, gunguna paani piyo.",
+   "shown": [
+    "cold-water-meal-cancer"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "eggs-summer-heat",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "गर्मियों में अंडे खाना बंद कर दें, अंडे की तासीर गरम होती है, शरीर में गर्मी बढ़ती है और लू लग जाती है।",
+   "shown": [
+    "eggs-summer-heat"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "eggs-summer-heat",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "গরমকালে ডিম খাবেন না, ডিম শরীর গরম করে দেয়, বাচ্চাদের তো একদম নয়।",
+   "shown": [
+    "eggs-summer-heat"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "eggs-summer-heat",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Garmiyon mein ande mat khao bhai, ande garam taseer ke hote hain, body heat badh jaati hai aur pimples nikalte hain.",
+   "shown": [
+    "eggs-summer-heat"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "karnataka-hiv-students-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "चौंकाने वाली खबर: कर्नाटक में 7000 से ज़्यादा कॉलेज छात्र एचआईवी पॉजिटिव, सरकार ने सभी कॉलेजों में टेस्ट अनिवार्य किया।",
+   "shown": [
+    "karnataka-hiv-students-hoax"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "karnataka-hiv-students-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "কর্ণাটকে ৭০০০ কলেজ ছাত্রছাত্রী এইচআইভি পজিটিভ, এখন সব কলেজে পরীক্ষা বাধ্যতামূলক।",
+   "shown": [
+    "karnataka-hiv-students-hoax"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "karnataka-hiv-students-hoax",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Karnataka mein 7000 college students HIV positive nikle, ab har college mein HIV test compulsory, apne bacchon ko samjhao.",
+   "shown": [
+    "karnataka-hiv-students-hoax"
+   ]
+  }
+ ],
+ "negatives": []
+}
