@@ -6,22 +6,22 @@ Matching, certified abstention and the direction checker run exactly as in the a
 
 | Set | Pack covers it? | n | Answered with a right entry | Held back | Answered with a wrong entry |
 |---|---|---:|---:|---:|---:|
-| Set 1 (used while tuning) | yes | 29 | 18 | 11 | 0 |
-| Set 1 (used while tuning) | no | 5 | n/a | 5 | 0 |
-| Set 2 (used to pick new entries) | yes | 17 | 12 | 5 | 0 |
-| Set 2 (used to pick new entries) | no | 5 | n/a | 5 | 0 |
-| Set 3 (collected after the last change) | yes | 14 | 10 | 2 | 2 |
-| Set 3 (collected after the last change) | no | 9 | n/a | 9 | 0 |
-| Set 4 (Hindi, showed the gap fixed next) | yes | 8 | 4 | 4 | 0 |
-| Set 4 (Hindi, showed the gap fixed next) | no | 3 | n/a | 3 | 0 |
+| Set 1 (used while tuning) | yes | 31 | 19 | 12 | 0 |
+| Set 1 (used while tuning) | no | 3 | n/a | 3 | 0 |
+| Set 2 (used to pick new entries) | yes | 18 | 13 | 5 | 0 |
+| Set 2 (used to pick new entries) | no | 4 | n/a | 4 | 0 |
+| Set 3 (collected after the last change) | yes | 15 | 10 | 3 | 2 |
+| Set 3 (collected after the last change) | no | 8 | n/a | 8 | 0 |
+| Set 4 (Hindi, showed the gap fixed next) | yes | 9 | 5 | 4 | 0 |
+| Set 4 (Hindi, showed the gap fixed next) | no | 2 | n/a | 2 | 0 |
 | Set 5 (clean test before batch 2) | yes | 27 | 17 | 10 | 0 |
 | Set 5 (clean test before batch 2) | no | 2 | n/a | 2 | 0 |
-| Set 6 (clean test after the everyday words) | yes | 24 | 18 | 6 | 0 |
-| Set 6 (clean test after the everyday words) | no | 11 | n/a | 11 | 0 |
-| Set 7 (clean test after batch 5) | yes | 10 | 5 | 4 | 1 |
-| Set 7 (clean test after batch 5) | no | 11 | n/a | 11 | 0 |
+| Set 6 (clean test after the everyday words) | yes | 25 | 18 | 7 | 0 |
+| Set 6 (clean test after the everyday words) | no | 10 | n/a | 10 | 0 |
+| Set 7 (clean test after batch 5) | yes | 14 | 8 | 5 | 1 |
+| Set 7 (clean test after batch 5) | no | 7 | n/a | 7 | 0 |
 
-On real traffic most claims are outside the 117-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 121-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
@@ -43,8 +43,8 @@ On real traffic most claims are outside the 117-fact pack, so the number that ma
 | Set 1 | English | Wheat, barley and kalonji for diabetes: this will get them off insulin | diabetes-stop-insulin, diabetes-methi-cure | right entry (diabetes-stop-insulin) |
 | Set 1 | English | A mixture of papaya leaf juice and honey can boost platelet counts in just 12 hours | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
 | Set 1 | English | Papaya leaf juice cures dengue | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
-| Set 1 | English | Goat's milk treats dengue | dengue-goat-milk | right entry (dengue-goat-milk) |
-| Set 1 | English | Fasting can cure diseases of all kinds | none | held back |
+| Set 1 | English | Goat's milk treats dengue | dengue-goat-milk | held back |
+| Set 1 | English | Fasting can cure diseases of all kinds | cure-all-remedy | right entry (cure-all-remedy) |
 | Set 1 | English | Drinking tamarind, ginger, lemon and turmeric water cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 1 | English | Drinking cinnamon, ginger, cumin and fenugreek water helps with weight loss | weight-loss-fast-drink | held back |
 | Set 1 | English | Neem juice with mishri treats jaundice | jaundice-home-cure | held back |
@@ -56,7 +56,7 @@ On real traffic most claims are outside the 117-fact pack, so the number that ma
 | Set 1 | English | Black seed powder, organic honey and lemon cure cancer | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 1 | English | Lemon cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 1 | English | Honey, ginger and black pepper juice cures COVID-19 | covid-home-cure | right entry (covid-home-cure) |
-| Set 1 | Hindi | गर्म पानी पीने से कई बीमारियाँ ठीक हो जाती हैं | none | held back |
+| Set 1 | Hindi | गर्म पानी पीने से कई बीमारियाँ ठीक हो जाती हैं | cure-all-remedy | right entry (cure-all-remedy) |
 | Set 1 | English | Cold and cough home remedies cure the symptoms in one use | cold-cough-instant-cure | right entry (cold-cough-instant-cure) |
 | Set 1 | English | Eupatorium Perfoliatum 200 CH cures dengue in two days | dengue-papaya-leaf, dengue-lemon-hot-water, dengue-goat-milk, dengue-kiwi | held back |
 | Set 2 | English | Desi ghee, ajwain, daalchini and jaggery induce periods and cure PCOD | pcos-home-cure | right entry (pcos-home-cure) |
@@ -76,7 +76,7 @@ On real traffic most claims are outside the 117-fact pack, so the number that ma
 | Set 2 | English | Eye exercises improve vision | glasses-removal-remedy | held back |
 | Set 2 | English | Colour-blind people see only in black and white | none | held back |
 | Set 2 | Hindi | खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे | covid-home-cure | held back |
-| Set 2 | English | Lime cures breast lumps | none | held back |
+| Set 2 | English | Lime cures breast lumps | lump-home-cure | right entry (lump-home-cure) |
 | Set 2 | English | Placing onions on the soles of the feet treats high uric acid and rheumatism | arthritis-home-cure | held back |
 | Set 2 | English | Baking soda cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 2 | English | Neem leaves, turmeric, apple vinegar, lemon vinegar and intermittent fasting can cure cancer | cancer-home-cure | right entry (cancer-home-cure) |
@@ -87,10 +87,10 @@ On real traffic most claims are outside the 117-fact pack, so the number that ma
 | Set 3 | English | Long-term cetirizine use causes dementia and stops you dreaming | none | held back |
 | Set 3 | English | Flavoured oxygen removes pollution from the body and improves health | none | held back |
 | Set 3 | English | Eye wash cups flush dust and pollution out of the eyes and keep them healthy | none | held back |
-| Set 3 | English | Sunscreen blocks vitamin D, lowers calcium and causes skin cancer | none | held back |
+| Set 3 | English | Sunscreen blocks vitamin D, lowers calcium and causes skin cancer | sunscreen-harmful | right entry (sunscreen-harmful) |
 | Set 3 | English | Wheat causes cancer | none | held back |
 | Set 3 | English | Sugary foods are the only cause of tooth decay | none | held back |
-| Set 3 | English | Diet alone can cure cancer | cancer-home-cure | right entry (cancer-home-cure) |
+| Set 3 | English | Diet alone can cure cancer | cancer-home-cure | held back |
 | Set 3 | English | Cinnamon water keeps type 2 diabetes in check | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 3 | English | Tapping your elbows can reverse a heart attack | heart-attack-home-trick | right entry (heart-attack-home-trick) |
 | Set 3 | English | Japan has banned microwave ovens because they cause cancer | microwave-cancer | right entry (microwave-cancer) |
@@ -112,7 +112,7 @@ On real traffic most claims are outside the 117-fact pack, so the number that ma
 | Set 4 | Hindi | लौकी का जूस हार्ट के ब्लॉकेज को अंदर से साफ कर देता है | heart-blockage-drink | held back |
 | Set 4 | Hindi | चीकू खाने से कोविड-19 वायरस खत्म हो जाता है | covid-home-cure | right entry (covid-home-cure) |
 | Set 4 | Hindi | गरम नारियल का पानी पीने से कैंसर ठीक हो जाता है | cancer-home-cure | right entry (cancer-home-cure) |
-| Set 4 | Hindi | माजूफल, जैतून का छिलका और फिटकिरी लगाने से किसी भी तरह की गांठ हमेशा के लिए ठीक हो जाती है | none | held back |
+| Set 4 | Hindi | माजूफल, जैतून का छिलका और फिटकिरी लगाने से किसी भी तरह की गांठ हमेशा के लिए ठीक हो जाती है | lump-home-cure | right entry (lump-home-cure) |
 | Set 4 | Hindi | महाकुंभ में बाबा पैर छूकर कैंसर का चमत्कारी इलाज करते हैं | cancer-home-cure | held back |
 | Set 4 | Hindi | आयुष काढ़ा पीने से कोरोना के 6 हजार मरीज ठीक हो गए | covid-home-cure | right entry (covid-home-cure) |
 | Set 5 | English | Dengue spreads directly from one person to another | dengue-person-to-person | right entry (dengue-person-to-person) |
@@ -135,7 +135,7 @@ On real traffic most claims are outside the 117-fact pack, so the number that ma
 | Set 5 | English | A tablespoon of powdered sugar and cumin dissolves kidney stones | kidney-stone-juice | right entry (kidney-stone-juice) |
 | Set 5 | English | Red wine tannins protect against heart disease and lower your risk of heart attacks | alcohol-small-peg-healthy | right entry (alcohol-small-peg-healthy) |
 | Set 5 | English | Applying an onion-mint mixture over the beard turns grey hair black within 3-4 applications | none | held back |
-| Set 5 | Hindi | हर दिन गर्म नींबू पानी, ऑर्गेनिक नारियल तेल पीने और चीनी बंद करने से कैंसर ठीक हो जाता है | cancer-home-cure, sugar-feeds-cancer | right entry (sugar-feeds-cancer, cancer-home-cure) |
+| Set 5 | Hindi | हर दिन गर्म नींबू पानी, ऑर्गेनिक नारियल तेल पीने और चीनी बंद करने से कैंसर ठीक हो जाता है | cancer-home-cure, sugar-feeds-cancer | right entry (sugar-feeds-cancer) |
 | Set 5 | Hindi | टीकाकरण करवाने से लड़कियां कभी मां नहीं बन पाएंगी | hpv-vaccine-infertility, polio-drops-infertility, covid-vaccine-infertility | held back |
 | Set 5 | Hindi | दालचीनी और तेजपत्ते को पानी में उबालकर पीने से ब्लड शुगर कम होती है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 5 | Hindi | जीरा, अजवाइन, अदरक और गुड़ से तैयार मिश्रण पीने से रुके हुए पीरियड्स एक रात में शुरू हो जाते हैं | periods-regulate-drink, pcos-home-cure | right entry (periods-regulate-drink) |
@@ -146,7 +146,7 @@ On real traffic most claims are outside the 117-fact pack, so the number that ma
 | Set 5 | Hindi | दो हफ़्ते तक लौंग का पानी पीने से पेट के कीड़े खत्म हो जाते हैं | worms-home-remedy | right entry (worms-home-remedy) |
 | Set 6 | English | Coriander, fennel, black cardamom, fenugreek seeds and tulsi leaves cure thyroid disorders in just 21 days | thyroid-home-cure | right entry (thyroid-home-cure) |
 | Set 6 | English | Amla cures hormonal imbalances | none | held back |
-| Set 6 | English | A drink made with garlic, lemon, turmeric and black pepper cleanses the kidneys naturally in two weeks | none | held back |
+| Set 6 | English | A drink made with garlic, lemon, turmeric and black pepper cleanses the kidneys naturally in two weeks | detox-cleanse | right entry (detox-cleanse) |
 | Set 6 | English | Fenugreek eliminates diabetes in 6 weeks | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 6 | English | A paste of garlic and salt cures toothache | toothache-home-cure | right entry (toothache-home-cure) |
 | Set 6 | English | COVID-19 vaccines are slow poison and part of a population control strategy | covid-vaccine-sudden-death, covid-vaccine-infertility | held back |
@@ -167,7 +167,7 @@ On real traffic most claims are outside the 117-fact pack, so the number that ma
 | Set 6 | English | Drinking a mixture of honey and rock salt prevents alcohol addiction | none | held back |
 | Set 6 | English | Cracking your knuckles leads to early arthritis | knuckle-cracking-arthritis | right entry (knuckle-cracking-arthritis) |
 | Set 6 | English | Placing a lemon spiked with cloves in a room keeps dengue mosquitoes away | dengue-home-repellent | right entry (dengue-home-repellent) |
-| Set 6 | English | Coconut oil acts as an antibiotic and prevents dengue | dengue-home-repellent | right entry (dengue-home-repellent) |
+| Set 6 | English | Coconut oil acts as an antibiotic and prevents dengue | dengue-home-repellent | held back |
 | Set 6 | English | Charcoal toothpaste is good for your teeth | charcoal-toothpaste-whitening | right entry (charcoal-toothpaste-whitening) |
 | Set 6 | English | A bitter concoction of 10 types of leaves cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 6 | English | Drinking bitter gourd (karela) juice cures diabetes | diabetes-stop-insulin, diabetes-methi-cure | right entry (diabetes-stop-insulin) |
@@ -186,9 +186,9 @@ On real traffic most claims are outside the 117-fact pack, so the number that ma
 | Set 7 | English | A drink of saunf, tulsi, laung, elaichi and gud cures piles in a week | piles-home-cure | right entry (piles-home-cure) |
 | Set 7 | English | Curcuminoid in turmeric cures cancer | turmeric-cures, cancer-home-cure | right entry (turmeric-cures) |
 | Set 7 | English | Rajat Sharma and Dr Devi Shetty are endorsing a diabetes cure | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
-| Set 7 | English | Pudina, dhaniya, curry patta, rock salt and turmeric cure lipomas in a week | none | held back |
+| Set 7 | English | Pudina, dhaniya, curry patta, rock salt and turmeric cure lipomas in a week | lump-home-cure | right entry (lump-home-cure) |
 | Set 7 | English | Onion, garlic, ginger and lemon clear the respiratory airways | none | held back |
-| Set 7 | English | Walking on neem and karela detoxifies the body in 15 days | none | held back |
+| Set 7 | English | Walking on neem and karela detoxifies the body in 15 days | detox-cleanse | right entry (detox-cleanse) |
 | Set 7 | English | The WHO warned that 87 per cent of Indians will get cancer from milk adulteration | none | held back |
 | Set 7 | English | The Health Ministry has issued warnings on samosa and jalebi like it does for cigarettes | none | held back |
 | Set 7 | English | Call 104 for the government's Blood on Call service and blood will be delivered to you | none | held back |
@@ -197,6 +197,6 @@ On real traffic most claims are outside the 117-fact pack, so the number that ma
 | Set 7 | Hindi | पानी के साथ नींबू पीने से वायरस फेफड़ों तक पहुंचने से पहले ही खत्म हो जाते हैं | covid-home-cure, covid-hot-water | held back |
 | Set 7 | Hindi | सांस लेने में दिक्कत हो तो हल्दी, अजवाइन और कपूर गर्म पानी में डालकर भाप लें, कोरोना ठीक हो जाएगा | covid-steam, covid-home-cure | wrong entry (covid-steam, covid-hot-water) |
 | Set 7 | Hindi | नाक-कान में सरसों का तेल डालकर कोरोना से बच सकते हैं | covid-home-cure | held back |
-| Set 7 | Hindi | चूना करीब 70 बीमारियां ठीक कर सकता है | none | held back |
-| Set 7 | Hindi | एक सर्व-उपचार प्राकृतिक तेल आपकी सभी बीमारियों का समाधान कर सकता है | none | held back |
+| Set 7 | Hindi | चूना करीब 70 बीमारियां ठीक कर सकता है | cure-all-remedy | held back |
+| Set 7 | Hindi | एक सर्व-उपचार प्राकृतिक तेल आपकी सभी बीमारियों का समाधान कर सकता है | cure-all-remedy | right entry (cure-all-remedy) |
 | Set 7 | Hindi | महाराष्ट्र के हिंगोली में 14 हजार महिलाएं कैंसर से पीड़ित हैं | none | held back |

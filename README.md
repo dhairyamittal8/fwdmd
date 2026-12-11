@@ -187,6 +187,17 @@ milk-adulteration cancer claim, with two cancer entries that don't fit. That cam
 English and Hindi spelling keys and passing the two-word rule on its own. A word now counts once for that rule: the claim
 is held back, and no uncovered claim in the seven sets gets an answer. One earlier claim answered only through that double
 count (onion tea for diabetes, set 1) is now held back too, so the seven sets give 84 right answers.
+A sixth batch adds four myths the seven real sets kept showing, each from a page we read: one remedy curing every disease
+(US FDA's health-fraud warning signs), home pastes dissolving lumps and lipomas (NHS), detox drinks and cleanses (Queensland
+Health) and sunscreen being harmful (Cancer Research UK), bringing the pack to 121. Quick mode answers 9 of the 10 real
+claims these cover with the right fact; the tenth (lime curing "70 diseases") is held back. Its new test forwards include 4
+correct statements on the same topics, and quick mode wrongly flags 2 of them (a warning about cure-all claims, and advice
+to use SPF 30 sunscreen); a correct statement in the stress set ("sunscreen lowers skin cancer risk") is flagged too. Those
+raise the certified cutoffs, so 3 claims it used to answer are now held back (goat's milk for dengue, diet curing cancer,
+coconut oil against dengue). Across the seven sets it now answers 90 claims with the right fact, up from 84, with no new
+wrong answers and still none for an uncovered claim. Adding the batch also exposed a matching bug: an anchor with a number
+in it ("70 बीमारियाँ") lost the number in its sound-alike form and matched any बीमारियों, so a thyroid claim also cited
+the cure-all entry. Such anchors now need the number.
 Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp

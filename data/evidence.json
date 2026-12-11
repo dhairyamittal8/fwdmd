@@ -1402,5 +1402,53 @@
     "source_title": "Dementia Australia: Dementia myth vs fact",
     "source_url": "https://www.dementia.org.au/about-dementia/dementia-myth-vs-fact",
     "url_confidence": "high"
+  },
+  {
+    "id": "cure-all-remedy",
+    "myth": "One food, drink, oil, fast or home remedy (like chuna or hot water) cures dozens of diseases, or all of them.",
+    "keywords": ["all diseases", "every disease", "many diseases", "diseases", "cure", "cures", "miracle", "panacea", "cure-all", "rambaan", "chamatkari", "fasting", "upvas", "chuna", "oil", "tel", "sabhi bimari", "har bimari", "bimariyan", "natural", "बीमारियां", "बीमारियाँ", "बीमारियों", "बीमारी", "रामबाण", "चमत्कारी", "चूना", "तेल", "उपवास", "ठीक", "इलाज", "समाधान", "सर्व-उपचार", "प्राकृतिक", "রোগ", "অসুখ", "সব রোগ", "রামবাণ", "অলৌকিক", "চুন", "তেল", "উপবাস", "সারে", "সারিয়ে", "প্রাকৃতিক"],
+    "anchors": ["all diseases", "all kinds of diseases", "diseases of all kinds", "every disease", "many diseases", "70 diseases", "100 diseases", "cure-all", "cure all", "panacea", "har bimari", "sabhi bimari", "sab bimari", "saari bimari", "rambaan", "सभी बीमारियों", "सभी बीमारियां", "सभी बीमारियाँ", "सारी बीमारियां", "सारी बीमारियाँ", "हर बीमारी", "70 बीमारियां", "70 बीमारियाँ", "कई बीमारियां", "कई बीमारियाँ", "सर्व-उपचार", "रामबाण", "সব রোগ", "সমস্ত রোগ", "সব অসুখ", "নানা রোগ", "অনেক রোগ", "সব রোগের", "রামবাণ"],
+    "verdict": "FALSE",
+    "fact": "The US FDA says to be suspicious of any product that claims to cure a wide range of diseases: such miracle cures don't exist, and \"all-natural\" does not mean safe. Success stories like \"it cured my diabetes\" are easy to make up and are not scientific evidence. Check with a doctor before trying an unproven remedy.",
+    "source_org": "US FDA",
+    "source_title": "FDA: 6 tip-offs to rip-offs, don't fall for health fraud scams",
+    "source_url": "https://www.fda.gov/consumers/consumer-updates/6-tip-offs-rip-offs-dont-fall-health-fraud-scams",
+    "url_confidence": "high"
+  },
+  {
+    "id": "lump-home-cure",
+    "myth": "A home paste or herb dissolves lumps such as lipomas, breast lumps or any other lump, so a doctor isn't needed.",
+    "keywords": ["lump", "lumps", "lipoma", "lipomas", "breast lump", "gaanth", "ganth", "dissolve", "dissolves", "melt", "ghul", "paste", "lep", "herb", "turmeric", "haldi", "surgery", "operation", "week", "cure", "cures", "गांठ", "गाँठ", "गांठें", "लिपोमा", "घुल", "पिघल", "लेप", "पेस्ट", "हल्दी", "ऑपरेशन", "सर्जरी", "ठीक", "লাইপোমা", "পিণ্ড", "দলা", "চাকা", "গলে", "প্রলেপ", "পেস্ট", "হলুদ", "অপারেশন", "সারে"],
+    "anchors": ["lump", "lumps", "lipoma", "lipomas", "breast lump", "gaanth", "ganth", "fatty lump", "गांठ", "गाँठ", "गांठें", "गाँठें", "लिपोमा", "चर्बी की गांठ", "লাইপোমা", "পিণ্ড", "দলা", "চাকা", "চর্বির দলা", "স্তনে চাকা"],
+    "verdict": "FALSE",
+    "fact": "The NHS says lipomas are soft, fatty lumps under the skin that grow slowly and do not usually need treatment; they are only removed if one is growing or causing symptoms. See a GP if you get a lump anywhere on your body, or a lump is painful, red or hot, hard and does not move, or getting bigger, because in rare cases a lump under the skin can be a sign of something more serious. A home paste is not part of the NHS advice.",
+    "source_org": "NHS",
+    "source_title": "NHS: Lipoma",
+    "source_url": "https://www.nhs.uk/conditions/lipoma",
+    "url_confidence": "high"
+  },
+  {
+    "id": "detox-cleanse",
+    "myth": "A drink, herb or ritual detoxes or cleanses your body, blood or kidneys of toxins.",
+    "keywords": ["detox", "detoxes", "detoxify", "detoxifies", "detoxification", "cleanse", "cleanses", "cleansing", "flush", "toxins", "toxin", "blood purifier", "kidney", "kidneys", "blood", "body", "khoon saaf", "zeher", "drink", "juice", "neem", "karela", "garlic", "lemon", "days", "naturally", "डिटॉक्स", "टॉक्सिन", "विषैले", "ज़हर", "जहर", "खून साफ", "सफाई", "साफ", "शरीर", "किडनी", "नीम", "करेला", "लहसुन", "नींबू", "ডিটক্স", "টক্সিন", "বিষাক্ত", "বিষ", "রক্ত পরিষ্কার", "পরিষ্কার", "শরীর", "কিডনি", "নিম", "করলা", "রসুন", "লেবু"],
+    "anchors": ["detox", "detoxes", "detoxify", "detoxifies", "detoxifying", "detoxification", "cleanse", "cleanses", "cleansing", "toxins", "flush out toxins", "blood purifier", "khoon saaf", "zeher nikal", "डिटॉक्स", "टॉक्सिन", "विषैले पदार्थ", "खून साफ", "ज़हर बाहर", "जहर बाहर", "शरीर की सफाई", "ডিটক্স", "টক্সিন", "বিষাক্ত পদার্থ", "রক্ত পরিষ্কার", "শরীর পরিষ্কার", "বিষ বের"],
+    "verdict": "FALSE",
+    "fact": "Queensland Health says detox diets and drinks don't detox or cleanse any part of your body, and there is no credible research that shows detoxes improve health conditions. The liver converts toxins into waste products and the kidneys remove them. Rigid detoxes can leave you short of essential nutrients and can be dangerous for people with medical conditions, particularly diabetes.",
+    "source_org": "Queensland Health",
+    "source_title": "Queensland Health: Detox and cleansing diets, more harm than good?",
+    "source_url": "https://health.qld.gov.au/news-events/news/detox-and-cleansing-diets-more-harm-than-good",
+    "url_confidence": "high"
+  },
+  {
+    "id": "sunscreen-harmful",
+    "myth": "Sunscreen causes skin cancer or stops you getting vitamin D, so it is better not to use it.",
+    "keywords": ["sunscreen", "sun cream", "suncream", "sunblock", "spf", "chemicals", "toxic", "cancer", "skin cancer", "vitamin d", "calcium", "sun", "dhoop", "सनस्क्रीन", "सन क्रीम", "केमिकल", "कैंसर", "त्वचा", "विटामिन डी", "विटामिन D", "धूप", "कैल्शियम", "সানস্ক্রিন", "সান ক্রিম", "রাসায়নিক", "ক্যান্সার", "ত্বক", "ভিটামিন ডি", "রোদ", "ক্যালসিয়াম"],
+    "anchors": ["sunscreen", "sun cream", "suncream", "sunblock", "sun block", "spf", "सनस्क्रीन", "सन स्क्रीन", "सन क्रीम", "সানস্ক্রিন", "সান স্ক্রিন", "সান ক্রিম"],
+    "verdict": "FALSE",
+    "fact": "Cancer Research UK says there is currently no evidence that ingredients in sunscreen cause cancer, and damage to the skin from the sun is the number one cause of melanoma skin cancer. Sunscreen of at least SPF 30 works best together with shade and covering up. There's no need to sunbathe or risk sunburn to get vitamin D, and you can also get it from your diet or supplements.",
+    "source_org": "Cancer Research UK",
+    "source_title": "Cancer Research UK: 15 myths about sun safety debunked",
+    "source_url": "https://news.cancerresearchuk.org/2026/07/20/15-myths-about-sun-safety-debunked/",
+    "url_confidence": "high"
   }
 ]
