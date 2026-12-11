@@ -2,6 +2,7 @@ import { after } from "next/server";
 import { POST as check } from "../check/route";
 import type { CheckResult } from "@/lib/schema";
 import { trustedRequests } from "@/lib/internal";
+import { VOICE_OFF, VOICE_UNCLEAR, heardLine, transcribe, whatsappVoice } from "@/lib/transcribe";
 import {
   BUSY,
   UNSUPPORTED,
@@ -53,8 +54,21 @@ async function send(to: string, body: string) {
 async function handle(m: Incoming) {
   if (!fresh(m.id)) return; // Meta retries deliveries; reply once
   if (m.kind === "unsupported") return send(m.from, UNSUPPORTED);
-  if (GREETING.test(m.text)) return send(m.from, WELCOME);
-  if (!allow(m.from)) return send(m.from, BUSY);
+  let heard = "";
+  if (m.kind === "voice") {
+    const key = process.env.GEMINI_API_KEY;
+    const token = process.env.WHATSAPP_ACCESS_TOKEN;
+    if (!key || !token) return send(m.from, VOICE_OFF);
+    if (!allow(m.from)) return send(m.from, BUSY);
+    const audio = await whatsappVoice(GRAPH, token, m.mediaId!);
+    const words = audio && (await transcribe(audio.bytes, audio.mime, key, process.env.GEMINI_MODEL));
+    if (!words) return send(m.from, VOICE_UNCLEAR);
+    heard = heardLine(words) + "\n\n";
+    m = { ...m, kind: "text", text: words };
+  } else {
+    if (GREETING.test(m.text)) return send(m.from, WELCOME);
+    if (!allow(m.from)) return send(m.from, BUSY);
+  }
   const internal = new Request("http://internal/api/check", {
     method: "POST",
     headers: { "content-type": "application/json" },
@@ -63,8 +77,8 @@ async function handle(m: Incoming) {
   trustedRequests.add(internal); // per-sender limit already applied above
   const res = await check(internal);
   const data = (await res.json().catch(() => ({}))) as Partial<CheckResult> & { error?: string };
-  if (!res.ok || !data.claims) return send(m.from, data.error ?? "Sorry, I couldn't check that. Please try again.");
-  return send(m.from, formatReply(data as CheckResult));
+  if (!res.ok || !data.claims) return send(m.from, heard + (data.error ?? "Sorry, I couldn't check that. Please try again."));
+  return send(m.from, heard + formatReply(data as CheckResult));
 }
 
 export async function POST(req: Request) {

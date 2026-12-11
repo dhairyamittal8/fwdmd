@@ -36,3 +36,7 @@ node scripts/simulate-telegram.mjs
 ```
 The simulator posts a signed update (and a wrong-secret one that must be rejected). The reply send fails harmlessly
 because the token is a dummy.
+
+## Voice notes
+
+With `GEMINI_API_KEY` set, the bot also checks voice notes (up to 2 minutes). It downloads the clip, asks Gemini to write down the words in the language spoken, replies with "I heard: …" above the usual check, and keeps nothing. Without a Gemini key it asks the person to type the message instead.

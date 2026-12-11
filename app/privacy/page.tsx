@@ -25,6 +25,10 @@ export default function Privacy() {
             audio. Some browsers (for example Chrome) send what you say to their maker&apos;s speech service to turn it into text,
             under that company&apos;s terms.
           </li>
+          <li>
+            Voice notes sent to the Telegram or WhatsApp bot are only understood if the operator has set up Google&apos;s Gemini
+            API. The audio is downloaded once, sent to Gemini to turn it into text, and not kept. Google&apos;s terms, described below, apply.
+          </li>
           <li>We do not ask for your name, phone number or account. We do not use ads or tracking cookies.</li>
           <li>
             In AI mode, your text or screenshot is sent to Anthropic&apos;s Claude API to read and check it. Anthropic&apos;s own

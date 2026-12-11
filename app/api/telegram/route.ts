@@ -4,6 +4,7 @@ import type { CheckResult } from "@/lib/schema";
 import { trustedRequests } from "@/lib/internal";
 import { BUSY, UNSUPPORTED, WELCOME, formatReply, makeDedupe, makeLimiter } from "@/lib/whatsapp";
 import { isCommand, parseUpdate, toPlain, verifySecret, type TgIncoming } from "@/lib/telegram";
+import { MAX_VOICE_SECONDS, VOICE_OFF, VOICE_TOO_LONG, VOICE_UNCLEAR, heardLine, telegramVoice, transcribe } from "@/lib/transcribe";
 
 // Telegram bot webhook. Free: no business verification, no per-message fees. Setup is in docs/TELEGRAM.md.
 // Env (all required): TELEGRAM_BOT_TOKEN (from @BotFather) and TELEGRAM_WEBHOOK_SECRET (any random string you
@@ -33,8 +34,21 @@ async function send(chatId: number, text: string) {
 async function handle(m: TgIncoming) {
   if (!fresh(m.updateId)) return; // Telegram retries on slow replies; answer once
   if (m.kind === "unsupported") return send(m.chatId, UNSUPPORTED);
-  if (isCommand(m.text) || GREETING.test(m.text)) return send(m.chatId, WELCOME);
-  if (!allow(String(m.chatId))) return send(m.chatId, BUSY);
+  let heard = "";
+  if (m.kind === "voice") {
+    const key = process.env.GEMINI_API_KEY;
+    if (!key) return send(m.chatId, VOICE_OFF);
+    if ((m.seconds ?? 0) > MAX_VOICE_SECONDS) return send(m.chatId, VOICE_TOO_LONG);
+    if (!allow(String(m.chatId))) return send(m.chatId, BUSY);
+    const audio = await telegramVoice(process.env.TELEGRAM_BOT_TOKEN!, m.fileId!);
+    const words = audio && (await transcribe(audio.bytes, audio.mime, key, process.env.GEMINI_MODEL));
+    if (!words) return send(m.chatId, VOICE_UNCLEAR);
+    heard = heardLine(words) + "\n\n";
+    m = { ...m, kind: "text", text: words };
+  } else {
+    if (isCommand(m.text) || GREETING.test(m.text)) return send(m.chatId, WELCOME);
+    if (!allow(String(m.chatId))) return send(m.chatId, BUSY);
+  }
   const internal = new Request("http://internal/api/check", {
     method: "POST",
     headers: { "content-type": "application/json" },
@@ -43,8 +57,8 @@ async function handle(m: TgIncoming) {
   trustedRequests.add(internal); // per-chat limit already applied above
   const res = await check(internal);
   const data = (await res.json().catch(() => ({}))) as Partial<CheckResult> & { error?: string };
-  if (!res.ok || !data.claims) return send(m.chatId, data.error ?? "Sorry, I couldn't check that. Please try again.");
-  return send(m.chatId, formatReply(data as CheckResult));
+  if (!res.ok || !data.claims) return send(m.chatId, heard + (data.error ?? "Sorry, I couldn't check that. Please try again."));
+  return send(m.chatId, heard + formatReply(data as CheckResult));
 }
 
 export async function POST(req: Request) {
