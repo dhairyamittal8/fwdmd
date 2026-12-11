@@ -1,5 +1,5 @@
 {
- "_note": "AI-written Hindi and Bengali versions of each entry's myth and fact, faithful to the English and its source. Pending native-speaker review (docs/NATIVE_REVIEW.md). The English in evidence.json stays the source of truth.",
+ "_note": "AI-written Hindi, Bengali and Hinglish (Roman Hindi) versions of each entry's myth and fact, faithful to the English and its source. Pending native-speaker review (docs/NATIVE_REVIEW.md). The English in evidence.json stays the source of truth.",
  "entries": {
   "dengue-papaya-leaf": {
    "Hindi": {
@@ -9,6 +9,10 @@
    "Bengali": {
     "myth": "পেঁপে পাতার রস ডেঙ্গু সারিয়ে দেয় এবং প্লেটলেট বাড়াতে শুধু এটাই যথেষ্ট।",
     "fact": "ডেঙ্গু সারানোর কোনো নির্দিষ্ট চিকিৎসা নেই। যত্ন বলতে বিশ্রাম, প্রচুর তরল আর জ্বরের জন্য প্যারাসিটামল, সঙ্গে ডাক্তারের নজরদারি। পেটে তীব্র ব্যথা, বারবার বমি, মাড়ি বা নাক থেকে রক্ত, বমি বা মলে রক্ত, অস্থিরতা বা খুব ক্লান্তি হলে সঙ্গে সঙ্গে হাসপাতালে যান। ঘরোয়া টোটকা ডাক্তারের নজরদারির বিকল্প নয়।"
+   },
+   "Hinglish": {
+    "myth": "Papite ke patte ka juice dengue theek kar deta hai aur platelets badhane ke liye bas wahi kaafi hai.",
+    "fact": "Dengue ko theek karne wala koi khaas ilaaj nahi hai. Dekhbhaal hi ilaaj hai: aaram, khoob paani aur bukhar ke liye paracetamol, aur doctor ki nigrani. Khatre ke lakshan (pet mein tez dard, baar-baar ulti, masoodon ya naak se khoon, ulti ya potty mein khoon, bechaini, thakaan) mein turant ilaaj chahiye. Gharelu nuskhe doctor ki nigrani ki jagah nahi le sakte."
    }
   },
   "dengue-lemon-hot-water": {
@@ -19,6 +23,10 @@
    "Bengali": {
     "myth": "লেবু দেওয়া গরম জল ডেঙ্গু সারায় বা প্লেটলেট বাড়ায়, তাই হাসপাতালে যাওয়ার দরকার নেই।",
     "fact": "কোনো পানীয় ডেঙ্গু সারায় না বা নিশ্চিতভাবে প্লেটলেট বাড়ায় না। ডেঙ্গুর কোনো নির্দিষ্ট চিকিৎসা নেই; তাড়াতাড়ি ধরা পড়া আর ঠিক চিকিৎসা পেলে গুরুতর ডেঙ্গুতে মৃত্যুর ঝুঁকি কমে। পেটে তীব্র ব্যথা, বারবার বমি, রক্তপাত বা অস্থিরতার মতো বিপদ-সংকেত দেখা দিলে সঙ্গে সঙ্গে ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Garam paani mein nimbu peene se dengue theek hota hai ya platelets badhte hain, isliye hospital jaane ki zarurat nahi.",
+    "fact": "Koi bhi drink dengue theek nahi karti, na platelets pakka badhati hai. Dengue ka koi khaas ilaaj nahi hai; jaldi pakadna aur sahi ilaaj milna gambhir dengue se maut ka khatra kam karta hai. Khatre ke lakshan (pet mein tez dard, baar-baar ulti, khoon aana, bechaini) ho toh turant doctor ke paas jaayein."
    }
   },
   "dengue-goat-milk": {
@@ -29,6 +37,10 @@
    "Bengali": {
     "myth": "ছাগলের দুধ প্লেটলেট বাড়ায় এবং ডেঙ্গু সারিয়ে দেয়।",
     "fact": "ডেঙ্গু সারানোর কোনো নির্দিষ্ট চিকিৎসা বা খাবার নেই। যত্ন বলতে তরল, বিশ্রাম আর প্যারাসিটামল, এবং বিপদ-সংকেত দেখা দিলে ডাক্তারের চিকিৎসা দরকার।"
+   },
+   "Hinglish": {
+    "myth": "Bakri ka doodh platelets badhata hai aur dengue theek karta hai.",
+    "fact": "Dengue ko theek karne wala koi khaas ilaaj ya khana nahi hai. Dekhbhaal mein paani, aaram aur paracetamol hote hain, aur khatre ke lakshan wale mareez ko doctor ka ilaaj chahiye."
    }
   },
   "dengue-kiwi": {
@@ -39,6 +51,10 @@
    "Bengali": {
     "myth": "কিউই বা ডালিম খেলে ডেঙ্গু সেরে যায়।",
     "fact": "কোনো ফল ডেঙ্গু সারায় না। এর কোনো নির্দিষ্ট চিকিৎসা নেই; যত্ন আর ডাক্তারের নজরদারি দরকার, বিশেষ করে বিপদ-সংকেত দেখা দিলে।"
+   },
+   "Hinglish": {
+    "myth": "Kiwi ya anaar khaane se dengue theek ho jaata hai.",
+    "fact": "Koi bhi phal dengue theek nahi karta. Iska koi khaas ilaaj nahi hai; dekhbhaal hi ilaaj hai aur doctor ki nigrani zaruri hai, khaas kar jab khatre ke lakshan dikhein."
    }
   },
   "dengue-dirty-water": {
@@ -49,6 +65,10 @@
    "Bengali": {
     "myth": "ডেঙ্গুর মশা শুধু নোংরা, জমে থাকা নর্দমার জলে জন্মায়।",
     "fact": "ডেঙ্গু ছড়ায় এডিস মশা, যা বাড়ির আশেপাশে পাত্রে জমা জলে জন্মায়, যেমন বালতি, কুলার, ফুলের টব আর টায়ার। বাড়ির আশেপাশে জমা জল সরিয়ে ফেললে ডেঙ্গু প্রতিরোধে সাহায্য হয়।"
+   },
+   "Hinglish": {
+    "myth": "Dengue ke machchhar sirf gande naale ke ruke paani mein paida hote hain.",
+    "fact": "Dengue Aedes machchhar se phailta hai, jo ghar ke aas-paas bartanon mein jama paani mein paida hote hain, jaise balti, cooler, gamle aur tyre. Ghar ke aas-paas jama aur ruka paani hatana dengue se bachaata hai."
    }
   },
   "dengue-painkillers": {
@@ -59,6 +79,10 @@
    "Bengali": {
     "myth": "ডেঙ্গুর জ্বর আর গা-ব্যথায় অ্যাসপিরিন বা আইবুপ্রোফেনের মতো যেকোনো ব্যথার ওষুধ খাওয়া যায়।",
     "fact": "ডেঙ্গুতে ব্যথা আর জ্বরের জন্য প্যারাসিটামল দেওয়া হয়। আইবুপ্রোফেন আর অ্যাসপিরিনের মতো ওষুধ এড়িয়ে চলা উচিত, কারণ এগুলো রক্তপাতের ঝুঁকি বাড়াতে পারে।"
+   },
+   "Hinglish": {
+    "myth": "Dengue ke bukhar aur badan dard mein aspirin ya ibuprofen jaisi koi bhi dard ki dawa le sakte hain.",
+    "fact": "Dengue mein dard aur bukhar ke liye paracetamol di jaati hai. Ibuprofen aur aspirin jaisi NSAID dawaon se bachna chahiye kyunki inse khoon behne ka khatra badh sakta hai."
    }
   },
   "covid-hot-water": {
@@ -69,6 +93,10 @@
    "Bengali": {
     "myth": "গরম জল খেলে, গরম জলে স্নান করলে বা গার্গল করলে করোনাভাইরাস মরে যায়।",
     "fact": "গরম জলে স্নান বা গরম জল খেলে কোভিড-১৯ আটকায় না বা সারে না। সবচেয়ে ভালো সুরক্ষা হলো টিকা, হাত পরিষ্কার রাখা, আর সংক্রমণ ছড়ানোর সময় ভিড় ও বদ্ধ জায়গা এড়িয়ে চলা।"
+   },
+   "Hinglish": {
+    "myth": "Garam paani peene, garam paani se nahaane ya gargle karne se coronavirus mar jaata hai.",
+    "fact": "Garam paani se nahaane ya garam paani peene se COVID-19 na rukta hai na theek hota hai. Sabse achhi suraksha hai vaccine, haathon ki safai, aur jab infection phail raha ho tab bheed wali, band jagahon se bachna."
    }
   },
   "covid-garlic": {
@@ -79,6 +107,10 @@
    "Bengali": {
     "myth": "রসুন খেলে করোনাভাইরাস থেকে বাঁচা যায়।",
     "fact": "রসুন স্বাস্থ্যকর খাবার, কিন্তু রসুন খেলে কোভিড-১৯ থেকে বাঁচা যায় এমন কোনো প্রমাণ নেই।"
+   },
+   "Hinglish": {
+    "myth": "Lehsun khaane se coronavirus se bachav hota hai.",
+    "fact": "Lehsun sehat ke liye achha khana hai, lekin iska koi saboot nahi ki lehsun khaane se COVID-19 se bachav hota hai."
    }
   },
   "covid-cow-urine": {
@@ -89,6 +121,10 @@
    "Bengali": {
     "myth": "গোমূত্র খেলে বা গোবর লাগালে কোভিড-১৯ আটকায় বা সেরে যায়।",
     "fact": "গোমূত্র বা গোবর কোভিড-১৯ আটকায় বা সারায় এমন কোনো বৈজ্ঞানিক প্রমাণ নেই। অনুমোদিত টিকা আর সঠিক চিকিৎসাই প্রমাণিত সুরক্ষা।"
+   },
+   "Hinglish": {
+    "myth": "Gaumutra peene ya gobar lagane se COVID-19 rukta hai ya theek hota hai.",
+    "fact": "Iska koi vaigyanik saboot nahi ki gaumutra ya gobar COVID-19 rokta ya theek karta hai. Manjoor vaccines aur sahi ilaaj hi saabit suraksha hain."
    }
   },
   "covid-steam": {
@@ -99,6 +135,10 @@
    "Bengali": {
     "myth": "ভাপ নিলে নাক আর ফুসফুসে করোনাভাইরাস মরে যায়।",
     "fact": "ভাপ নিলে কোভিড-১৯-এর ভাইরাস মরে এমন কোনো বৈজ্ঞানিক প্রমাণ নেই। অসাবধানে ভাপ নিলে পুড়ে যাওয়ার ঝুঁকিও আছে।"
+   },
+   "Hinglish": {
+    "myth": "Bhaap lene se naak aur phephdon mein coronavirus mar jaata hai.",
+    "fact": "Iska koi vaigyanik saboot nahi ki bhaap lene se COVID-19 wala virus marta hai. Laaparwahi se karne par isse jal bhi sakte hain."
    }
   },
   "covid-5g": {
@@ -109,6 +149,10 @@
    "Bengali": {
     "myth": "5G মোবাইল নেটওয়ার্ক থেকে করোনাভাইরাস ছড়ায়।",
     "fact": "ভাইরাস রেডিও তরঙ্গ বা মোবাইল নেটওয়ার্কে ছড়াতে পারে না। যেসব দেশে 5G নেটওয়ার্ক নেই, সেখানেও কোভিড-১৯ ছড়িয়েছে।"
+   },
+   "Hinglish": {
+    "myth": "5G mobile network coronavirus phailata hai.",
+    "fact": "Virus radio waves ya mobile network par safar nahi kar sakte. COVID-19 kai aise deshon mein bhi phaila jahan 5G network hai hi nahi."
    }
   },
   "covid-alcohol": {
@@ -119,6 +163,10 @@
    "Bengali": {
     "myth": "মদ খেলে করোনাভাইরাস মরে যায় বা তার থেকে বাঁচা যায়।",
     "fact": "মদ খেলে কোভিড-১৯ থেকে বাঁচা যায় না এবং এটা বিপজ্জনক হতে পারে। ক্ষতিকর মাত্রায় মদ খেলে স্বাস্থ্য সমস্যার ঝুঁকি বাড়ে।"
+   },
+   "Hinglish": {
+    "myth": "Sharaab peene se coronavirus mar jaata hai ya usse bachav hota hai.",
+    "fact": "Sharaab peene se COVID-19 se bachav nahi hota aur yeh khatarnaak ho sakta hai. Zyada sharaab peene se sehat ki dikkaton ka khatra badhta hai."
    }
   },
   "covid-hot-weather": {
@@ -129,6 +177,10 @@
    "Bengali": {
     "myth": "ভারতের গরমকালের মতো গরম ও আর্দ্র আবহাওয়ায় করোনাভাইরাস ছড়াতে পারে না।",
     "fact": "কোভিড-১৯ সব জায়গায় ছড়াতে পারে, গরম ও আর্দ্র জায়গাতেও। রোদ বা বেশি তাপমাত্রা কোভিড-১৯ আটকায় না।"
+   },
+   "Hinglish": {
+    "myth": "Bharat ki garmi jaise garam aur umas bhare mausam mein coronavirus nahi phail sakta.",
+    "fact": "COVID-19 har jagah phail sakta hai, garam aur umas bhare mausam wali jagahon par bhi. Dhoop ya zyada taapmaan se COVID-19 nahi rukta."
    }
   },
   "covid-vaccine-infertility": {
@@ -139,6 +191,10 @@
    "Bengali": {
     "myth": "কোভিড-১৯-এর টিকা থেকে বন্ধ্যাত্ব বা পুরুষত্বহীনতা হয়।",
     "fact": "কোভিড-১৯ সহ কোনো টিকা নারী বা পুরুষের প্রজনন সমস্যা তৈরি করে এমন কোনো প্রমাণ নেই। অনুমোদিত কোভিড-১৯ টিকার নিরাপত্তা পরীক্ষা হয়েছে এবং নিয়মিত নজর রাখা হয়।"
+   },
+   "Hinglish": {
+    "myth": "COVID-19 vaccine se baanjhpan ya napunsakta hoti hai.",
+    "fact": "Iska koi saboot nahi ki koi bhi vaccine, COVID-19 vaccine samet, auraton ya mardon mein bachcha paida karne ki dikkat karti hai. Manjoor COVID-19 vaccines ki suraksha jaanch hui hai aur unpar nazar rakhi ja rahi hai."
    }
   },
   "covid-vaccine-microchip": {
@@ -149,6 +205,10 @@
    "Bengali": {
     "myth": "কোভিড-১৯ টিকায় মাইক্রোচিপ থাকে বা টিকা নিলে হাত চুম্বক হয়ে যায়।",
     "fact": "টিকায় মাইক্রোচিপ বা শরীরকে চুম্বক বানানোর মতো ধাতু থাকে না। এর উপাদানের তালিকা থাকে এবং নিয়ন্ত্রক সংস্থা তা পরীক্ষা করে।"
+   },
+   "Hinglish": {
+    "myth": "COVID-19 vaccine mein microchip hai ya isse baanh magnet ban jaati hai.",
+    "fact": "Vaccines mein na microchip hoti hai na aisi dhaatu jo shareer ko magnet bana de. Unke ingredients likhe hote hain aur regulators unki jaanch karte hain."
    }
   },
   "vaccine-autism": {
@@ -159,6 +219,10 @@
    "Bengali": {
     "myth": "MMR-এর মতো শিশুদের টিকা থেকে অটিজম হয়।",
     "fact": "হাম, মাম্পস ও রুবেলা (MMR) টিকার সঙ্গে অটিজমের কোনো সম্পর্কের প্রমাণ বৈজ্ঞানিক তথ্যে পাওয়া যায়নি। যেসব পুরনো গবেষণায় সম্পর্কের কথা বলা হয়েছিল, সেগুলোতে গুরুতর ত্রুটি পাওয়া গেছে।"
+   },
+   "Hinglish": {
+    "myth": "MMR jaise bachpan ke teeke autism karte hain.",
+    "fact": "Uplabdh vaigyanik data mein measles, mumps aur rubella (MMR) vaccine aur autism ke beech koi sambandh nahi mila. Jin purane studies ne sambandh bataya tha, unmein gambhir galtiyaan paayi gayin."
    }
   },
   "polio-drops-infertility": {
@@ -169,6 +233,10 @@
    "Bengali": {
     "myth": "পোলিও ড্রপ বাচ্চাদের বন্ধ্যা করার ষড়যন্ত্র।",
     "fact": "পোলিও টিকা নিরাপদ ও কার্যকর এবং কোটি কোটি শিশুকে দেওয়া হয়েছে। পোলিও সারাজীবনের পক্ষাঘাত ঘটাতে পারে, আর তা থেকে বাচ্চাদের বাঁচানোর একমাত্র উপায় টিকা। পোলিও ড্রপ থেকে বন্ধ্যাত্ব হয় এমন কোনো প্রমাণ নেই।"
+   },
+   "Hinglish": {
+    "myth": "Polio drops bachchon ko baanjh banane ki saazish hai.",
+    "fact": "Polio vaccine surakshit aur asardaar hai aur arabon bachchon ko di ja chuki hai. Bachchon ko polio se bachaane ka ek hi tareeka vaccine hai, aur polio umar bhar ka lakwa kar sakta hai. Iska koi saboot nahi ki polio drops se baanjhpan hota hai."
    }
   },
   "measles-harmless": {
@@ -179,6 +247,10 @@
    "Bengali": {
     "myth": "হাম (মা) শিশুদের সাধারণ নিরীহ অসুখ, তাই টিকার দরকার নেই।",
     "fact": "হাম খুব দ্রুত ছড়ায় এবং নিউমোনিয়া, অন্ধত্ব, মস্তিষ্কে প্রদাহ ও মৃত্যুর মতো গুরুতর জটিলতা ঘটাতে পারে, বিশেষ করে ছোট বাচ্চাদের। হামের টিকার দুটি ডোজ নিরাপদ এবং প্রতিরোধে কার্যকর।"
+   },
+   "Hinglish": {
+    "myth": "Khasra (mata) bachpan ki ek maamooli bimaari hai, isliye bachchon ko vaccine ki zarurat nahi.",
+    "fact": "Khasra bahut tezi se phailta hai aur isse pneumonia, andhapan, dimaag mein sujan aur maut jaise gambhir nuksaan ho sakte hain, khaas kar chhote bachchon mein. Khasre ki vaccine ki do doses surakshit hain aur isse bachati hain."
    }
   },
   "hpv-vaccine-infertility": {
@@ -189,6 +261,10 @@
    "Bengali": {
     "myth": "HPV (জরায়ুমুখ ক্যান্সার) টিকা মেয়েদের বন্ধ্যা করে দেয়।",
     "fact": "HPV টিকা নিরাপদ ও কার্যকর এবং যে HPV ধরনগুলো বেশিরভাগ জরায়ুমুখ ক্যান্সার ঘটায় সেগুলো থেকে রক্ষা করে। HPV-র সংস্পর্শে আসার আগে মেয়েদের টিকা দেওয়া জরায়ুমুখ ক্যান্সার প্রতিরোধের প্রধান উপায়।"
+   },
+   "Hinglish": {
+    "myth": "HPV (cervical cancer) vaccine se ladkiyan baanjh ho jaati hain.",
+    "fact": "HPV vaccines surakshit aur asardaar hain aur un HPV types ke infection se bachati hain jo zyadatar cervical cancer karte hain. Ladkiyon ko HPV ke sampark mein aane se pehle vaccine lagwana cervical cancer se bachne ka ek mukhya tareeka hai."
    }
   },
   "cow-urine-cancer": {
@@ -199,6 +275,10 @@
    "Bengali": {
     "myth": "গোমূত্র খেলে ক্যান্সার সেরে যায়।",
     "fact": "গোমূত্র ক্যান্সার সারায় এমন কোনো বৈজ্ঞানিক প্রমাণ নেই। অনেক ক্যান্সার তাড়াতাড়ি ধরা পড়লে অস্ত্রোপচার, রেডিওথেরাপি আর ওষুধের মতো প্রমাণিত চিকিৎসায় সেরে যেতে পারে। সঠিক চিকিৎসায় দেরি করলে সেরে ওঠার সম্ভাবনা কমে।"
+   },
+   "Hinglish": {
+    "myth": "Gaumutra peene se cancer theek ho jaata hai.",
+    "fact": "Iska koi vaigyanik saboot nahi ki gaumutra cancer theek karta hai. Kai cancer jaldi pakad mein aane aur surgery, radiotherapy aur dawaon jaise saabit ilaaj se theek ho sakte hain. Sahi ilaaj mein deri theek hone ki sambhavna kam karti hai."
    }
   },
   "turmeric-cures": {
@@ -209,6 +289,10 @@
    "Bengali": {
     "myth": "হলুদ দুধ বা কাঁচা হলুদ ক্যান্সার বা কোভিড-১৯ সারিয়ে দেয়।",
     "fact": "হলুদ সাধারণ এবং সাধারণত নিরাপদ মশলা, কিন্তু এটা ক্যান্সার বা কোভিড-১৯ সারায় এমন কোনো প্রমাণ নেই। অনেক ক্যান্সার তাড়াতাড়ি ধরা পড়লে আর প্রমাণিত চিকিৎসায় সারতে পারে; ঘরোয়া টোটকার জন্য চিকিৎসায় দেরি করা বিপজ্জনক।"
+   },
+   "Hinglish": {
+    "myth": "Haldi wala doodh ya kachchi haldi cancer ya COVID-19 theek kar deti hai.",
+    "fact": "Haldi ek aam aur aam taur par surakshit masala hai, lekin iska koi saboot nahi ki yeh cancer ya COVID-19 theek karti hai. Kai cancer jaldi pakad aur saabit ilaaj se theek ho sakte hain; gharelu nuskhon ke chakkar mein woh ilaaj taalna khatarnaak hai."
    }
   },
   "diabetes-stop-insulin": {
@@ -219,6 +303,10 @@
    "Bengali": {
     "myth": "উচ্ছের রস ডায়াবেটিস সারিয়ে দেয়, তাই ইনসুলিন বা ডায়াবেটিসের ওষুধ বন্ধ করা যায়।",
     "fact": "কোনো খাবার বা রস ডায়াবেটিস সারায় না। টাইপ ১ ডায়াবেটিসে বেঁচে থাকার জন্য ইনসুলিন লাগে, আর টাইপ ২-এর অনেকের সুগার নিয়ন্ত্রণে ওষুধ লাগে। খাওয়াদাওয়া আর ব্যায়াম সাহায্য করে, কিন্তু ডাক্তারের দেওয়া ওষুধের বিকল্প নয়। ডাক্তারের সঙ্গে কথা না বলে কখনো ইনসুলিন বা ওষুধ বন্ধ করবেন না।"
+   },
+   "Hinglish": {
+    "myth": "Karele ka juice diabetes theek kar deta hai, isliye insulin ya diabetes ki goliyan band kar sakte ho.",
+    "fact": "Koi bhi khana ya juice diabetes theek nahi karta. Type 1 diabetes walon ko zinda rehne ke liye insulin chahiye, aur type 2 diabetes wale kai logon ko blood sugar control karne ke liye dawa chahiye. Khaan-paan aur exercise madad karte hain, par doctor ki di hui dawa ki jagah nahi lete. Doctor se baat kiye bina insulin ya goliyan kabhi band na karein."
    }
   },
   "diabetes-methi-cure": {
@@ -229,6 +317,10 @@
    "Bengali": {
     "myth": "ভেজানো মেথি বা দারচিনি ডায়াবেটিস চিরতরে সারিয়ে দেয়।",
     "fact": "স্বাস্থ্যকর খাবার, নিয়মিত শরীরচর্চা আর সঠিক ওজন টাইপ ২ ডায়াবেটিস সামলাতে সাহায্য করে, কিন্তু কোনো একটি খাবার এটা সারায় না। হার্ট অ্যাটাক, কিডনি বিকল আর অন্ধত্বের মতো জটিলতা এড়াতে চিকিৎসা, নিয়মিত পরীক্ষা আর ডাক্তারের দেওয়া ওষুধ দরকার।"
+   },
+   "Hinglish": {
+    "myth": "Bhigoye hue methi ke daane ya dalchini diabetes hamesha ke liye theek kar dete hain.",
+    "fact": "Sehatmand khaana, roz ki exercise aur sahi vazan type 2 diabetes sambhalne mein madad karte hain, lekin koi ek khana ise theek nahi karta. Heart attack, kidney fail hona aur andhapan jaisi dikkaton se bachne ke liye ilaaj, baar-baar jaanch aur doctor ki di hui dawa zaruri hai."
    }
   },
   "diabetes-sugar-cause": {
@@ -239,6 +331,10 @@
    "Bengali": {
     "myth": "ডায়াবেটিস শুধু বেশি চিনি বা মিষ্টি খাওয়ার জন্যই হয়।",
     "fact": "টাইপ ২ ডায়াবেটিস মূলত বাড়তি ওজন, কম শারীরিক পরিশ্রম আর বংশগত কারণের সঙ্গে যুক্ত; টাইপ ১ ডায়াবেটিস খাবারের কারণে হয় না। মিষ্টি খাবার ওজন বাড়িয়ে ভূমিকা রাখতে পারে, কিন্তু সেটাই একমাত্র কারণ নয়।"
+   },
+   "Hinglish": {
+    "myth": "Diabetes sirf zyada cheeni ya mithai khaane se hota hai.",
+    "fact": "Type 2 diabetes mukhya roop se zyada vazan aur kam chalne-phirne se juda hai, saath mein genes bhi; type 1 diabetes khaane se nahi hota. Meethi cheezein aur drinks vazan badha kar isme yogdaan de sakti hain, par akela kaaran nahi hain."
    }
   },
   "bp-stop-medicine": {
@@ -249,6 +345,10 @@
    "Bengali": {
     "myth": "প্রেশার স্বাভাবিক হলে, বা রসুন খেলে বা লাউয়ের রস খেলে প্রেশারের ওষুধ বন্ধ করা যায়।",
     "fact": "উচ্চ রক্তচাপ সাধারণত দীর্ঘমেয়াদি অসুখ। ওষুধ এটাকে নিয়ন্ত্রণে রাখে, আর ডাক্তারের পরামর্শ ছাড়া বন্ধ করলে প্রেশার আবার বাড়তে পারে, তাতে হার্ট অ্যাটাক, স্ট্রোক আর কিডনির ক্ষতির ঝুঁকি বাড়ে। জীবনযাত্রার বদল সাহায্য করে, কিন্তু তা ওষুধের সঙ্গে, ওষুধের বদলে নয়।"
+   },
+   "Hinglish": {
+    "myth": "BP normal ho jaaye, ya lehsun khao ya lauki ka juice piyo, toh BP ki goliyan band kar sakte ho.",
+    "fact": "High blood pressure aam taur par lambi chalne wali bimaari hai. Dawaiyan ise control mein rakhti hain, aur doctor ki salah ke bina unhe band karne se BP phir badh sakta hai, jisse heart attack, stroke aur kidney ke nuksaan ka khatra badhta hai. Lifestyle badlav madad karte hain, par dawa ke saath, uski jagah nahi."
    }
   },
   "bp-rock-salt": {
@@ -259,6 +359,10 @@
    "Bengali": {
     "myth": "উচ্চ রক্তচাপের রোগীর জন্য সৈন্ধব লবণ বা পিংক সল্ট যত খুশি খাওয়া নিরাপদ।",
     "fact": "সব ধরনের লবণেই সোডিয়াম থাকে। বেশি সোডিয়াম খেলে রক্তচাপ বাড়ে। WHO-র পরামর্শ, প্রাপ্তবয়স্করা দিনে ৫ গ্রামের কম লবণ খাবেন।"
+   },
+   "Hinglish": {
+    "myth": "High BP walon ke liye sendha namak ya pink salt kitna bhi khao, surakshit hai.",
+    "fact": "Har tarah ke namak mein sodium hota hai. Zyada sodium khaane se blood pressure badhta hai. WHO kehta hai ki bade log din mein 5 g se kam namak khayein."
    }
   },
   "onion-fever": {
@@ -269,6 +373,10 @@
    "Bengali": {
     "myth": "মোজার মধ্যে বা পায়ের নিচে পেঁয়াজের টুকরো রাখলে জ্বর টেনে নেয়।",
     "fact": "শরীরে পেঁয়াজ রাখলে জ্বর কমে এমন কোনো বৈজ্ঞানিক প্রমাণ নেই। জ্বর ডেঙ্গু, ম্যালেরিয়া বা টাইফয়েডের মতো সংক্রমণের লক্ষণ হতে পারে; বেশি বা দীর্ঘ জ্বর হলে ডাক্তার দেখানো উচিত।"
+   },
+   "Hinglish": {
+    "myth": "Mozon mein ya pairon ke neeche pyaaz ke tukde rakhne se bukhar kheench leta hai.",
+    "fact": "Iska koi vaigyanik saboot nahi ki shareer par pyaaz rakhne se bukhar utarta hai. Bukhar dengue, malaria ya typhoid jaise infection ka sanket ho sakta hai; tez ya lamba chalne wala bukhar doctor ko dikhayein."
    }
   },
   "onion-heatstroke": {
@@ -279,6 +387,10 @@
    "Bengali": {
     "myth": "পকেটে পেঁয়াজ রাখলে হিটস্ট্রোক হয় না।",
     "fact": "পেঁয়াজ সঙ্গে রাখলে হিটস্ট্রোক আটকায় এমন কোনো প্রমাণ নেই। যথেষ্ট জল খাওয়া, সবচেয়ে গরম সময়ে রোদ এড়ানো আর হালকা পোশাক পরা গরমজনিত অসুস্থতা প্রতিরোধে সাহায্য করে। হিটস্ট্রোক জরুরি অবস্থা, তখনই চিকিৎসা দরকার।"
+   },
+   "Hinglish": {
+    "myth": "Jeb mein pyaaz rakhne se loo nahi lagti.",
+    "fact": "Iska koi saboot nahi ki pyaaz saath rakhne se heatstroke se bachav hota hai. Kaafi paani peena, sabse garam ghanton mein dhoop se bachna aur halke kapde pehenna garmi ki bimaari se bachata hai. Heatstroke emergency hai jisme turant ilaaj chahiye."
    }
   },
   "antibiotics-viral": {
@@ -289,6 +401,10 @@
    "Bengali": {
     "myth": "অ্যান্টিবায়োটিক সর্দি, ফ্লু আর ভাইরাল জ্বর সারিয়ে দেয়।",
     "fact": "অ্যান্টিবায়োটিক ব্যাকটেরিয়ার বিরুদ্ধে কাজ করে, সর্দি-ফ্লুর ভাইরাসের বিরুদ্ধে নয়। অ্যান্টিবায়োটিকের ভুল ব্যবহারে ওষুধ অকেজো হতে থাকে (রেজিস্ট্যান্স), ফলে সংক্রমণের চিকিৎসা কঠিন হয়। ডাক্তার লিখলে তবেই অ্যান্টিবায়োটিক খান।"
+   },
+   "Hinglish": {
+    "myth": "Antibiotics se sardi-zukaam, flu aur viral bukhar theek hota hai.",
+    "fact": "Antibiotics bacteria par kaam karti hain, sardi aur flu jaise virus par nahi. Antibiotics ka galat istemaal antimicrobial resistance badhata hai, jisse infection ka ilaaj mushkil ho jaata hai. Antibiotics sirf doctor ke likhne par hi lein."
    }
   },
   "tb-incurable": {
@@ -299,6 +415,10 @@
    "Bengali": {
     "myth": "যক্ষ্মা (টিবি) বংশগত বা এর কোনো চিকিৎসা নেই।",
     "fact": "যক্ষ্মা হয় ব্যাকটেরিয়া থেকে, যা যক্ষ্মা রোগীর কাশির মাধ্যমে বাতাসে ছড়ায়। এটা প্রতিরোধ করা যায় এবং ওষুধের পুরো কোর্স করলে সেরে যায়।"
+   },
+   "Hinglish": {
+    "myth": "TB khaandani bimaari hai ya iska ilaaj nahi hai.",
+    "fact": "TB bacteria se hoti hai jo TB wale vyakti ke khaansne par hawa se phailte hain. Isse bacha ja sakta hai aur dawaon ka poora course lene se yeh theek ho jaati hai."
    }
   },
   "tb-stop-early": {
@@ -309,6 +429,10 @@
    "Bengali": {
     "myth": "ভালো লাগতে শুরু করলেই যক্ষ্মার ওষুধ বন্ধ করা যায়।",
     "fact": "যক্ষ্মা সারে ওষুধের পুরো কোর্সে, যা সাধারণত কয়েক মাস চলে। মাঝপথে বন্ধ করলে অসুখ ফিরে আসতে পারে এবং ওষুধ-প্রতিরোধী যক্ষ্মা হতে পারে, যার চিকিৎসা অনেক কঠিন।"
+   },
+   "Hinglish": {
+    "myth": "Achha mehsoos hone par TB ki dawa band kar sakte ho.",
+    "fact": "TB dawaon ke poore course se theek hoti hai, jo aam taur par kai mahine chalta hai. Jaldi band karne se bimaari laut sakti hai aur drug-resistant TB ho sakti hai, jiska ilaaj bahut mushkil hai."
    }
   },
   "rabies-home-remedy": {
@@ -319,6 +443,10 @@
    "Bengali": {
     "myth": "কুকুর কামড়ালে ক্ষতে লঙ্কা, হলুদ বা তেল লাগালেই যথেষ্ট; ইনজেকশনের দরকার নেই।",
     "fact": "লক্ষণ দেখা দেওয়ার পর জলাতঙ্ক প্রায় সবসময় মারাত্মক, কিন্তু এটা প্রতিরোধ করা যায়। কামড়ানোর পর সঙ্গে সঙ্গে ক্ষত সাবান-জলে প্রায় ১৫ মিনিট ধুয়ে ফেলুন এবং যত তাড়াতাড়ি সম্ভব হাসপাতালে জলাতঙ্কের টিকা নিন (পরামর্শ দিলে ইমিউনোগ্লোবুলিনও)।"
+   },
+   "Hinglish": {
+    "myth": "Kutte ke kaatne par ghaav par mirch, haldi ya tel lagana kaafi hai; injection ki zarurat nahi.",
+    "fact": "Lakshan aane ke baad rabies lagbhag hamesha jaanleva hota hai, par isse bacha ja sakta hai. Kaatne ke turant baad ghaav ko sabun aur paani se lagbhag 15 minute dhoyein aur jaldi se jaldi hospital mein vaccine (aur salah ho toh immunoglobulin) lagwayein."
    }
   },
   "snakebite-first-aid": {
@@ -329,6 +457,10 @@
    "Bengali": {
     "myth": "সাপে কামড়ালে বিষ চুষে বের করুন, কামড়ের ওপরে শক্ত করে দড়ি বাঁধুন, বা ওঝার কাছে নিয়ে যান।",
     "fact": "সাপের কামড় জরুরি অবস্থা। মানুষটিকে শান্ত ও স্থির রাখুন এবং তাড়াতাড়ি হাসপাতালে নিয়ে যান; অ্যান্টিভেনমই কার্যকর চিকিৎসা। কাটা, চোষা বা শক্ত বাঁধনের মতো পুরনো পদ্ধতি ক্ষতি করতে পারে আর মূল্যবান সময় নষ্ট করে।"
+   },
+   "Hinglish": {
+    "myth": "Saanp kaatne par zeher choos lo, kaate ke upar kas ke rassi baandh do, ya jhaad-phoonk wale ke paas le jao.",
+    "fact": "Saanp ka kaatna medical emergency hai. Vyakti ko shaant aur bina hilaye rakhein aur jaldi hospital le jayein; antivenom hi asardaar ilaaj hai. Kaatna, choosna ya kas ke baandhna jaise purane tareeke nuksaan karte hain aur samay barbaad karte hain."
    }
   },
   "hiv-casual-contact": {
@@ -339,6 +471,10 @@
    "Bengali": {
     "myth": "HIV ছোঁয়া, জড়িয়ে ধরা, খাবার ভাগ করা বা মশার কামড়ে ছড়ায়।",
     "fact": "HIV ছড়ায় শরীরের কিছু নির্দিষ্ট তরল দিয়ে, যেমন রক্ত, মায়ের দুধ, বীর্য আর যোনিরস। জড়িয়ে ধরা, হাত মেলানো বা খাবার ভাগ করার মতো রোজকার সংস্পর্শে এটা ছড়ায় না। সঠিক চিকিৎসায় HIV আক্রান্ত মানুষ দীর্ঘ ও সুস্থ জীবন কাটাতে পারেন।"
+   },
+   "Hinglish": {
+    "myth": "HIV chhoone, gale milne, khaana baantne ya machchhar ke kaatne se phailta hai.",
+    "fact": "HIV kuch khaas body fluids se phailta hai jaise khoon, maa ka doodh, semen aur vaginal fluid. Yeh gale milne, haath milane ya khaana baantne jaise rozmarra ke sampark se nahi phailta. Asardaar ilaaj se HIV wale log lamba, sehatmand jeevan jee sakte hain."
    }
   },
   "malaria-home-cure": {
@@ -349,6 +485,10 @@
    "Bengali": {
     "myth": "নিমপাতার ধোঁয়া বা শুধু গুলঞ্চ ম্যালেরিয়া সারিয়ে দেয়; পরীক্ষা বা ওষুধের দরকার নেই।",
     "fact": "ম্যালেরিয়া প্রতিরোধ করা যায় এবং সারে, কিন্তু পরীক্ষা করে নিশ্চিত হতে হয় এবং কার্যকর ম্যালেরিয়ার ওষুধে চিকিৎসা দরকার। চিকিৎসায় দেরি হলে ম্যালেরিয়া গুরুতর ও প্রাণঘাতী হতে পারে।"
+   },
+   "Hinglish": {
+    "myth": "Neem ke patton ka dhuan ya sirf giloy se malaria theek ho jaata hai; test ya dawa ki zarurat nahi.",
+    "fact": "Malaria se bacha ja sakta hai aur yeh theek ho jaata hai, par test se pakka karna aur asardaar malaria ki dawaon se ilaaj zaruri hai. Ilaaj mein deri se malaria gambhir aur jaanleva ho sakta hai."
    }
   },
   "diarrhoea-stop-fluids": {
@@ -359,6 +499,10 @@
    "Bengali": {
     "myth": "পাতলা পায়খানা হলে বাচ্চাকে কম জল আর খাবার দিতে হয়, যাতে পায়খানা থামে।",
     "fact": "ডায়রিয়া বিপজ্জনক মূলত শরীরে জলের অভাবের (ডিহাইড্রেশন) জন্য। ডায়রিয়া হলে বাচ্চাকে ORS আর জিঙ্ক দিতে হবে এবং খাওয়ানো চালিয়ে যেতে হবে। বাচ্চা খেতে না পারলে, মলে রক্ত থাকলে বা খুব অসুস্থ মনে হলে ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Dast wale bachche ko kam paani aur kam khaana do taaki dast ruk jaayein.",
+    "fact": "Dast mein sabse bada khatra shareer mein paani ki kami hai. Dast wale bachchon ko ORS aur zinc dein aur khaana khilate rahein. Agar bachcha pee na paaye, potty mein khoon ho ya bahut beemar lage toh doctor ke paas jaayein."
    }
   },
   "colostrum-discard": {
@@ -369,6 +513,10 @@
    "Bengali": {
     "myth": "মায়ের প্রথম হলুদ দুধ (শালদুধ) খারাপ, ফেলে দিতে হয়; নবজাতককে মধু বা ঘুট্টি দিন।",
     "fact": "প্রথম দুধ (শালদুধ) নবজাতকের জন্য সবচেয়ে ভালো খাবার। WHO-র পরামর্শ, জন্মের প্রথম ঘণ্টার মধ্যে বুকের দুধ খাওয়ানো শুরু করুন এবং প্রথম ছয় মাস শুধু বুকের দুধ দিন, অন্য কোনো খাবার বা পানীয় নয়।"
+   },
+   "Hinglish": {
+    "myth": "Maa ka pehla peela doodh kharaab hota hai, use phenk do; navjaat ko shahad ya ghutti do.",
+    "fact": "Pehla doodh (colostrum) navjaat ke liye sabse achha khana hai. WHO kehta hai ki janm ke pehle ghante mein hi stanpaan shuru karein aur pehle chhe mahine sirf maa ka doodh dein, koi aur khana ya peene ki cheez nahi."
    }
   },
   "epilepsy-shoe-smell": {
@@ -379,6 +527,10 @@
    "Bengali": {
     "myth": "জুতো বা পেঁয়াজ শোঁকালে মৃগীর খিঁচুনি থামে; মৃগী ভূতপ্রেতের কারণে হয়।",
     "fact": "মৃগী মস্তিষ্কের একটি অসুখ, যা ছোঁয়াচে নয় এবং ভূতপ্রেতের কারণে হয় না। মৃগী রোগীদের ৭০% পর্যন্ত সঠিক ওষুধে খিঁচুনি ছাড়া বাঁচতে পারেন। জুতো বা পেঁয়াজ শোঁকালে খিঁচুনি থামে না।"
+   },
+   "Hinglish": {
+    "myth": "Mirgi ke daure mein joota ya pyaaz sunghane se daura ruk jaata hai; mirgi bhoot-pret se hoti hai.",
+    "fact": "Mirgi dimaag ki ek bimaari hai jo chhoot se nahi phailti, aur bhoot-pret se nahi hoti. Mirgi wale 70% tak log sahi dawaon se bina daure ke jee sakte hain. Joota ya pyaaz sunghane se daura nahi rukta."
    }
   },
   "depression-weakness": {
@@ -389,6 +541,10 @@
    "Bengali": {
     "myth": "ডিপ্রেশন শুধু দুর্বলতা বা আলস্য, আসল অসুখ নয়।",
     "fact": "ডিপ্রেশন একটি সাধারণ মানসিক অসুখ, দুর্বলতা নয়। এর কার্যকর চিকিৎসা আছে, যার মধ্যে মনস্তাত্ত্বিক চিকিৎসা এবং কিছু ক্ষেত্রে ওষুধ রয়েছে।"
+   },
+   "Hinglish": {
+    "myth": "Depression sirf kamzori ya aalas hai, asli bimaari nahi.",
+    "fact": "Depression ek aam maansik bimaari hai, kamzori nahi. Iske asardaar ilaaj hain, jaise counselling aur kuch maamlon mein dawaiyan."
    }
   },
   "hepb-sharing-food": {
@@ -399,6 +555,10 @@
    "Bengali": {
     "myth": "হেপাটাইটিস বি একসঙ্গে খাওয়া বা বাসন ভাগ করলে ছড়ায়।",
     "fact": "হেপাটাইটিস বি ছড়ায় রক্ত আর শরীরের তরল দিয়ে, যেমন জন্মের সময় মা থেকে শিশুতে, অনিরাপদ ইনজেকশন আর অরক্ষিত যৌন সম্পর্কে। খাবার বা বাসন ভাগ করলে এটা ছড়ায় না। একটি নিরাপদ ও কার্যকর টিকা এটা প্রতিরোধ করে।"
+   },
+   "Hinglish": {
+    "myth": "Hepatitis B saath khaane ya bartan baantne se phailta hai.",
+    "fact": "Hepatitis B khoon aur body fluids se phailta hai, jaise janm ke samay maa se bachche mein, asurakshit injection aur bina suraksha ke sex se. Yeh khaana ya bartan baantne se nahi phailta. Ek surakshit aur asardaar vaccine isse bachati hai."
    }
   },
   "tobacco-digestion": {
@@ -409,6 +569,10 @@
    "Bengali": {
     "myth": "খাওয়ার পর তামাক, গুটখা চিবোলে বা ধূমপান করলে হজম ভালো হয় আর চাপ কমে।",
     "fact": "তামাকের সব রূপই ক্ষতিকর। যারা তামাক ছাড়েন না, তাদের অর্ধেক পর্যন্ত মানুষের মৃত্যু ঘটায়, আর ধোঁয়াহীন তামাক মুখ ও গলার ক্যান্সার ঘটায়।"
+   },
+   "Hinglish": {
+    "myth": "Khaane ke baad tambaakoo, gutka chabaana ya cigarette peena hazme mein madad karta hai aur tension door karta hai.",
+    "fact": "Tambaakoo ke saare roop nuksaandeh hain. Jo log tambaakoo nahi chhodte, unmein se aadhe tak ki jaan isse jaati hai, aur chabaane wala tambaakoo munh aur gale ka cancer karta hai."
    }
   },
   "conjunctivitis-eye-contact": {
@@ -419,6 +583,10 @@
    "Bengali": {
     "myth": "চোখ ওঠা (কনজাংটিভাইটিস) আক্রান্তের চোখের দিকে তাকালেই ছড়ায়।",
     "fact": "কারো চোখের দিকে তাকালে কনজাংটিভাইটিস ছড়ায় না। এটা ছড়ায় চোখের পিচুটি বা জলের সংস্পর্শে, যেমন হাত, তোয়ালে বা ভাগ করা জিনিস দিয়ে। হাত ধোয়া আর তোয়ালে ভাগ না করা এটা প্রতিরোধে সাহায্য করে।"
+   },
+   "Hinglish": {
+    "myth": "Aankh aana (eye flu) sirf infected vyakti ki aankhon mein dekhne se phailta hai.",
+    "fact": "Conjunctivitis kisi ki aankhon mein dekhne se nahi phailta. Yeh aankh ke kichad ke sampark se phailta hai, jaise haath, towel ya saanjhi cheezon se. Haath dhona aur towel na baantna isse bachata hai."
    }
   },
   "burns-home-paste": {
@@ -429,6 +597,10 @@
    "Bengali": {
     "myth": "পুড়ে গেলে টুথপেস্ট, ঘি, মাখন, হলুদবাটা বা বরফ লাগালে তাড়াতাড়ি সারে।",
     "fact": "পোড়া জায়গা সঙ্গে সঙ্গে ঠান্ডা চলমান জলের নিচে রাখুন, ছোট পোড়ার জন্য প্রায় ২০ মিনিট। তাতে বরফ, তেল, মাখন, টুথপেস্ট, বাটা বা ঘরের অন্য কিছু লাগাবেন না, আর ফোস্কা ফাটাবেন না। এমন পরিষ্কার কাপড়ে ঢাকুন যা লেগে যায় না, আর বড়, গভীর বা মুখের পোড়ায় ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Jalne par toothpaste, ghee, makkhan, haldi ka lep ya barf lagao, jaldi theek hoga.",
+    "fact": "Jale hue hisse ko turant thande behte paani ke neeche rakhein, chhote jale ke liye lagbhag 20 minute. Barf, tel, makkhan, toothpaste, gharelu lep ya doosri cheezein na lagayein, aur chhaale na phodein. Saaf, na chipakne wale kapde se dhakein, aur bade, gehre ya chehre ke jale ke liye doctor ke paas jaayein."
    }
   },
   "leprosy-touch-incurable": {
@@ -439,6 +611,10 @@
    "Bengali": {
     "myth": "কুষ্ঠ রোগীকে ছুঁলেই ছড়ায় এবং সারে না, তাই রোগীদের দূরে রাখতে হয়।",
     "fact": "কুষ্ঠ মাল্টিড্রাগ থেরাপিতে সেরে যায়, যা WHO বিনামূল্যে দেয়, এবং তাড়াতাড়ি চিকিৎসা হলে প্রতিবন্ধকতা আটকানো যায়। সাধারণ সংস্পর্শে এটা ছড়ায় না; এর জন্য দীর্ঘ ঘনিষ্ঠ সংস্পর্শ লাগে, আর চিকিৎসা শুরু হলেই ছড়ানো থেমে যায়। কুষ্ঠ রোগীদের প্রতি বৈষম্য করা উচিত নয়।"
+   },
+   "Hinglish": {
+    "myth": "Kusht rog mareez ko chhoone se phailta hai aur iska ilaaj nahi, isliye mareezon ko door rakho.",
+    "fact": "Kusht rog multidrug therapy se theek ho jaata hai, jo WHO muft deta hai, aur jaldi ilaaj vikalangta se bachata hai. Yeh aam sampark se nahi phailta; iske liye lamba, nazdeeki sampark chahiye, aur ilaaj shuru hote hi phailna ruk jaata hai. Kusht rog walon ke saath bhed-bhaav nahi hona chahiye."
    }
   },
   "nipah-chicken": {
@@ -449,6 +625,10 @@
    "Bengali": {
     "myth": "নিপা ভাইরাস মুরগি থেকে ছড়ায়, তাই মুরগি আর ডিম খাওয়া বন্ধ করুন।",
     "fact": "WHO বলছে নিপা ভাইরাসের প্রাকৃতিক বাহক ফলখেকো বাদুড়, এবং বাদুড়, শূকর ও ঘোড়া মানুষের মধ্যে এটা ছড়াতে পারে; মুরগির নাম নেই। বাদুড়ে দূষিত ফল বা কাঁচা খেজুরের রস থেকে, এবং অসুস্থ মানুষের ঘনিষ্ঠ সংস্পর্শেও এটা হতে পারে। ফল ধুয়ে খান, বাদুড়ে খাওয়া ফল আর কাঁচা খেজুরের রস এড়িয়ে চলুন।"
+   },
+   "Hinglish": {
+    "myth": "Nipah virus chicken se phailta hai, isliye chicken aur ande khaana band karo.",
+    "fact": "WHO fruit bats (chamgadad) ko Nipah virus ka asli ghar batata hai aur chamgadad, suar aur ghodon ko woh jaanwar batata hai jo ise insaanon tak pahuncha sakte hain; chicken ka naam nahi leta. Log chamgadad se gande hue phal ya kachche khajoor ke ras se bhi, aur beemar vyakti ke nazdeeki sampark se bhi ise pakad sakte hain. Phal dhoyein aur chamgadad ke kaate phal aur kachcha khajoor ka ras na lein."
    }
   },
   "chikungunya-home-cure": {
@@ -459,6 +639,10 @@
    "Bengali": {
     "myth": "গুলঞ্চ বা পেঁপে পাতার মতো ঘরোয়া টোটকা চিকুনগুনিয়া সারায়, আর গাঁটের ব্যথায় যেকোনো ব্যথার ওষুধ চলে।",
     "fact": "চিকুনগুনিয়া সারানোর কোনো নির্দিষ্ট ওষুধ নেই। যত্ন বলতে বিশ্রাম, প্রচুর তরল আর জ্বর-ব্যথার জন্য প্যারাসিটামল, যতক্ষণ না ডেঙ্গু বাদ দেওয়া যায়, কারণ অন্য কিছু ব্যথার ওষুধ রক্তপাতের ঝুঁকি বাড়াতে পারে। এটা ছড়ায় এডিস মশার কামড়ে, যারা বেশিরভাগ দিনের বেলা কামড়ায়।"
+   },
+   "Hinglish": {
+    "myth": "Giloy ya papite ke patte jaisa gharelu nuskha chikungunya theek karta hai, aur jodon ke dard ke liye koi bhi dard ki dawa le sakte ho.",
+    "fact": "Chikungunya ko theek karne wali koi khaas dawa nahi hai. Ilaaj hai aaram, khoob paani aur bukhar aur dard ke liye paracetamol, jab tak dengue na hone ki pushti na ho jaaye, kyunki kuch doosri dard ki dawaiyan khoon behne ka khatra badha sakti hain. Yeh Aedes machchhar ke kaatne se phailta hai, jo zyadatar din mein kaatte hain."
    }
   },
   "heart-attack-cough-cpr": {
@@ -469,6 +653,10 @@
    "Bengali": {
     "myth": "একা থাকার সময় হার্ট অ্যাটাক হলে নিজেকে বাঁচাতে জোরে জোরে বারবার কাশুন।",
     "fact": "আমেরিকান হার্ট অ্যাসোসিয়েশন 'কাশি CPR' সমর্থন করে না এবং বলে এটা সাধারণ মানুষকে শেখানো উচিত নয়। কারো হার্ট অ্যাটাক হয়েছে মনে হলে বা কেউ পড়ে গেলে সঙ্গে সঙ্গে জরুরি নম্বরে (ভারতে ১১২) ফোন করুন; সাড়া না দিলে আর স্বাভাবিকভাবে শ্বাস না নিলে CPR শুরু করুন এবং AED থাকলে ব্যবহার করুন।"
+   },
+   "Hinglish": {
+    "myth": "Akele mein heart attack aaye toh zor-zor se baar-baar khaanso, bach jaoge.",
+    "fact": "American Heart Association 'cough CPR' ko sahi nahi maanti aur kehti hai ki ise logon ko sikhaya nahi jaana chahiye. Agar lage ki kisi ko heart attack aa raha hai ya woh gir pade, toh turant emergency services ko call karein (Bharat mein 112); agar woh jawab na de aur theek se saans na le raha ho, toh CPR shuru karein aur AED ho toh use karein."
    }
   },
   "sugar-feeds-cancer": {
@@ -479,6 +667,10 @@
    "Bengali": {
     "myth": "চিনি ক্যান্সারকে খাবার জোগায়, তাই চিনি পুরো বাদ দিলে ক্যান্সার সারবে বা না খেয়ে মরবে।",
     "fact": "ক্যান্সার রিসার্চ UK এটাকে মিথ বলে: শরীরের সব সুস্থ কোষেরও গ্লুকোজ দরকার, তাই চিনি বাদ দিয়ে শুধু ক্যান্সার কোষকে না খাইয়ে রাখা যায় না, আর চিনিহীন খাবার ক্যান্সার সারায় না। সম্পর্কটা পরোক্ষ: বেশি চিনিতে ওজন বাড়তে পারে, আর বাড়তি ওজন ১৩ রকম ক্যান্সারের ঝুঁকি বাড়ায়। খুব কড়া ডায়েট চিকিৎসার সময় ক্ষতি করতে পারে।"
+   },
+   "Hinglish": {
+    "myth": "Cheeni cancer ko khilaati hai, isliye cheeni bilkul band karne se cancer theek ho jaayega ya bhookha mar jaayega.",
+    "fact": "Cancer Research UK ise myth kehta hai: sabhi sehatmand cells ko bhi glucose chahiye, isliye cheeni band karke sirf cancer cells ko bhookha nahi maara ja sakta, aur bina cheeni ka khaana cancer theek nahi karta. Rishta seedha nahi hai: zyada cheeni se vazan badh sakta hai, aur zyada vazan 13 tarah ke cancer ka khatra badhata hai. Bahut sakht diet ilaaj ke dauraan nuksaan kar sakti hai."
    }
   },
   "alcohol-small-peg-healthy": {
@@ -489,6 +681,10 @@
    "Bengali": {
     "myth": "রোজ এক ছোট পেগ মদ স্বাস্থ্যের জন্য ভালো এবং হৃদয় সুস্থ রাখে।",
     "fact": "WHO বলছে ক্যান্সারের ক্ষেত্রে মদের কোনো নিরাপদ মাত্রা নেই: অল্প মদও মদ-সংক্রান্ত বেশিরভাগ ক্যান্সারের ঝুঁকি বাড়ায়। মদ স্বাস্থ্যের টনিক নয়, আর যত কম খাবেন ঝুঁকি তত কম।"
+   },
+   "Hinglish": {
+    "myth": "Roz ek chhota peg sharaab sehat ke liye achha hai aur dil ko theek rakhta hai.",
+    "fact": "WHO kehta hai ki cancer ke maamle mein sharaab ki koi surakshit maatra nahi hai: thodi si sharaab bhi sharaab se jude zyadatar cancer ka khatra badhati hai. Sharaab koi sehat ka tonic nahi hai, aur jitna kam piyein utna kam khatra."
    }
   },
   "mpox-covid-vaccine": {
@@ -499,6 +695,10 @@
    "Bengali": {
     "myth": "এমপক্স (মাঙ্কিপক্স) কোভিড টিকার পার্শ্বপ্রতিক্রিয়া এবং শুধু সমকামী পুরুষদের হয়।",
     "fact": "এমপক্স হয় মাঙ্কিপক্স ভাইরাস থেকে, কোভিড টিকা থেকে নয়। এটা ছড়ায় আক্রান্ত মানুষের ঘনিষ্ঠ সংস্পর্শে, ত্বকের সঙ্গে ত্বকের ছোঁয়া সহ, আর দূষিত কাপড় বা বিছানা থেকেও, তাই ঘনিষ্ঠ সংস্পর্শে আসা যে কারো হতে পারে। প্রাদুর্ভাবের সময় বেশি ঝুঁকির মানুষদের টিকার পরামর্শ দেওয়া হয়।"
+   },
+   "Hinglish": {
+    "myth": "Mpox (monkeypox) COVID vaccine ka side effect hai aur sirf gay mardon ko hota hai.",
+    "fact": "Mpox monkeypox virus se hota hai, COVID vaccine se nahi. Yeh infected vyakti ke nazdeeki sampark se phailta hai, jaise twacha se twacha ka sampark, aur gande kapdon ya bistar se, isliye nazdeeki sampark mein koi bhi ise pakad sakta hai. Outbreak ke dauraan zyada khatre wale logon ko vaccine ki salah di jaati hai."
    }
   },
   "birdflu-cooked-chicken": {
@@ -509,6 +709,10 @@
    "Bengali": {
     "myth": "বার্ড ফ্লুর সময় মুরগি বা ডিম একদম খাওয়া চলবে না, ভালো করে রান্না করা হলেও না।",
     "fact": "WHO বলছে মাংস আর ডিম ঠিকভাবে তৈরি করে ভালো করে রান্না করলে নিরাপদে খাওয়া যায়। প্রাদুর্ভাবের এলাকায় কাঁচা বা আধসেদ্ধ মুরগি আর ডিম এড়িয়ে চলতে হবে। কাঁচা মুরগি ধরার পর হাত ধুয়ে নিন।"
+   },
+   "Hinglish": {
+    "myth": "Bird flu ke dauraan chicken ya ande bilkul nahi khaane chahiye, achhe se pake hon tab bhi.",
+    "fact": "WHO kehta hai ki meat aur ande theek se taiyaar karke poori tarah pakaye jaayein toh surakshit khaaye ja sakte hain. Outbreak wale ilaakon mein kachcha ya adhpaka murga aur ande nahi khaane chahiye. Kachcha murga chhoone ke baad haath dhoyein."
    }
   },
   "jaundice-home-cure": {
@@ -519,6 +723,10 @@
    "Bengali": {
     "myth": "জন্ডিস ঝাড়ফুঁক, জড়িবুটির মালা বা আখের রসে সারে; ডাক্তারের দরকার নেই।",
     "fact": "জন্ডিস লিভারের অসুখের লক্ষণ, প্রায়ই হেপাটাইটিস A বা E, যা দূষিত পানীয় জলে ছড়ায়। হেপাটাইটিস E সারানোর কোনো বিশেষ টোটকা নেই; বেশিরভাগ মানুষ নিজে থেকেই সেরে ওঠেন, কিন্তু ডাক্তার দেখানো উচিত এবং ডাক্তারের পরামর্শ ছাড়া লিভারের ক্ষতি করতে পারে এমন ওষুধ এড়ানো উচিত। জন্ডিসে আক্রান্ত গর্ভবতী মহিলাদের জরুরি চিকিৎসা দরকার, কারণ গর্ভাবস্থায় হেপাটাইটিস E-তে লিভার বিকল হতে পারে।"
+   },
+   "Hinglish": {
+    "myth": "Piliya jhaad-phoonk, jadi-booti ki maala ya ganne ke ras se theek hota hai; doctor ki zarurat nahi.",
+    "fact": "Piliya liver ki bimaari ka lakshan hai, aksar hepatitis A ya E, jo gande peene ke paani se phailta hai. Hepatitis E ko theek karne wala koi khaas nuskha nahi hai; zyadatar log khud theek ho jaate hain, par unhe doctor ko dikhana chahiye aur doctor ki salah ke bina liver ko nuksaan karne wali dawaon se bachna chahiye. Piliya wali garbhvati mahilaon ko turant ilaaj chahiye kyunki garbhavastha mein hepatitis E se liver fail ho sakta hai."
    }
   },
   "ecig-harmless": {
@@ -529,6 +737,10 @@
    "Bengali": {
     "myth": "ই-সিগারেট আর ভেপ একদম ক্ষতিকর নয় এবং ধূমপান ছাড়ার সবচেয়ে ভালো উপায়।",
     "fact": "WHO বলছে ই-সিগারেট ক্ষতিকর এবং নিরাপদ নয়: এর বাষ্পে বিষাক্ত পদার্থ থাকে যা ক্যান্সার এবং হৃদ্‌রোগ ও ফুসফুসের রোগের সঙ্গে যুক্ত, আর নিকোটিন আসক্তি তৈরি করে। এগুলো ধূমপান ছাড়তে সাহায্য করে বলে প্রমাণিত নয়; প্রমাণিত সাহায্য হলো স্বাস্থ্যকর্মীর পরামর্শ, কুইট-লাইন আর নিকোটিন রিপ্লেসমেন্ট। ভারতে ই-সিগারেট বিক্রিও নিষিদ্ধ।"
+   },
+   "Hinglish": {
+    "myth": "E-cigarette aur vape bilkul nuksaan nahi karte aur cigarette chhodne ka sabse achha tareeka hain.",
+    "fact": "WHO kehta hai ki e-cigarette nuksaandeh hain aur surakshit nahi: unke dhuen mein zehreele padarth hain jo cancer aur dil aur phephdon ki bimaari se jude hain, aur nicotine ki lat lagti hai. Bazaar ke saamaan ke roop mein yeh saabit nahi hua ki yeh cigarette chhudwate hain; saabit madad hai health worker ki salah, quit lines aur nicotine replacement. Bharat mein e-cigarette bechna bhi band hai."
    }
   },
   "hookah-safer": {
@@ -539,6 +751,10 @@
    "Bengali": {
     "myth": "হুক্কা সিগারেটের চেয়ে নিরাপদ, কারণ জল ক্ষতিকর ধোঁয়া ছেঁকে নেয়।",
     "fact": "WHO বলছে জল হুক্কার ধোঁয়া পরিষ্কার করে, এটা ভাবা ভুল: জলের মধ্য দিয়ে যাওয়ার পরও ধোঁয়ায় প্রচুর বিষাক্ত পদার্থ থাকে। হুক্কা সিগারেটের নিরাপদ বিকল্প নয়, এতে বেশি নিকোটিন থাকতে পারে এবং একইভাবে স্বাস্থ্যের ক্ষতি করে।"
+   },
+   "Hinglish": {
+    "myth": "Hookah cigarette se surakshit hai kyunki paani nuksaandeh dhuan chhaan deta hai.",
+    "fact": "WHO kehta hai ki yeh sochna galat hai ki paani hookah ke dhuen ko saaf karta hai: paani se guzarne ke baad bhi dhuen mein bahut zehreele padarth rehte hain. Hookah ka tambaakoo cigarette ka surakshit vikalp nahi hai, isme zyada nicotine ho sakta hai, aur yeh sehat ko waise hi nuksaan karta hai."
    }
   },
   "stroke-needle-prick": {
@@ -549,6 +765,10 @@
    "Bengali": {
     "myth": "স্ট্রোকের সময় আঙুলের ডগায় সুচ ফুটিয়ে রক্ত বের করুন, আর হাসপাতালে যাওয়ার আগে অপেক্ষা করুন।",
     "fact": "স্ট্রোকে ঘরোয়া প্রাথমিক চিকিৎসায় সময় নষ্ট করবেন না। FAST মনে রাখুন: মুখ বেঁকে যাওয়া (Face), হাতে দুর্বলতা (Arm), কথা জড়িয়ে যাওয়া (Speech), আর সঙ্গে সঙ্গে জরুরি নম্বরে (ভারতে ১১২) ফোন করার সময় (Time), লক্ষণ চলে গেলেও। নিজে গাড়ি চালিয়ে হাসপাতালে যাবেন না; প্রতিটি মিনিট জরুরি।"
+   },
+   "Hinglish": {
+    "myth": "Stroke mein ungliyon ke siron mein sui chubho taaki khoon nikle, aur hospital jaane se pehle intezaar karo.",
+    "fact": "Stroke mein gharelu upchaar par samay barbaad na karein. FAST yaad rakhein: chehra latakna (Face), baanh mein kamzori (Arm), bolne mein ladkhadaahat (Speech), aur Time, yaani turant emergency services ko call karein (Bharat mein 112), chahe lakshan chale jaayein. Khud gaadi chala kar hospital na jaayein; har minute keemti hai."
    }
   },
   "ivermectin-covid": {
@@ -559,6 +779,10 @@
    "Bengali": {
     "myth": "আইভারমেকটিন ট্যাবলেট কোভিড-১৯ আটকায় এবং সারায়।",
     "fact": "WHO-র পরামর্শ, কোভিড-১৯-এ আইভারমেকটিন শুধু ক্লিনিক্যাল ট্রায়ালে ব্যবহার হোক, কারণ এর উপকারিতার প্রমাণ খুব দুর্বল। কোভিড-১৯ আটকাতে বা সারাতে নিজে থেকে এটা খাবেন না।"
+   },
+   "Hinglish": {
+    "myth": "Ivermectin ki goliyan COVID-19 se bachati hain aur use theek karti hain.",
+    "fact": "WHO ivermectin ko COVID-19 ke liye sirf clinical trials mein istemaal karne ki salah deta hai, kyunki iske faayde ka saboot bahut kamzor hai. COVID-19 se bachne ya uske ilaaj ke liye ise khud se na lein."
    }
   },
   "nosebleed-head-back": {
@@ -569,6 +793,10 @@
    "Bengali": {
     "myth": "নাক দিয়ে রক্ত পড়লে মাথা পেছনে হেলিয়ে দিন বা সোজা শুয়ে পড়ুন।",
     "fact": "বসে পড়ুন এবং মাথা সামনে ঝুঁকিয়ে সামনের দিকে ঝুঁকুন, তারপর নাকের নরম অংশ ১০ থেকে ১৫ মিনিট চেপে ধরে মুখ দিয়ে শ্বাস নিন। সোজা শোবেন না। ১০ থেকে ১৫ মিনিটের বেশি চললে, মাথায় আঘাতের পর হলে, বা দুর্বল বা মাথা ঘোরা লাগলে তাড়াতাড়ি ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Naak se khoon rokne ke liye sir peeche jhukao ya seedhe let jao.",
+    "fact": "Baith jaayein aur sir aage jhuka kar aage ki taraf jhukein, phir munh se saans lete hue naak ke naram hisse ko 10 se 15 minute dabaayein. Seedhe na letein. Agar khoon 10 se 15 minute se zyada chale, sir ki chot ke baad aaye, ya kamzori ya chakkar aaye toh turant doctor ke paas jaayein."
    }
   },
   "breastfeeding-sick-mother": {
@@ -579,6 +807,10 @@
    "Bengali": {
     "myth": "জ্বর, সর্দি বা কোভিড হলে মায়ের বুকের দুধ খাওয়ানো বন্ধ করা উচিত, নইলে বাচ্চা অসুস্থ হবে।",
     "fact": "সর্দি, ফ্লু বা কোভিড-১৯ হলেও মায়েরা পরিচ্ছন্নতা মেনে বুকের দুধ খাওয়ানো চালিয়ে যেতে পারেন: বাচ্চাকে ছোঁয়ার আগে হাত ধোবেন আর কোভিড-১৯-এ মাস্ক পরবেন। বুকের দুধের অ্যান্টিবডি বাচ্চাকে রক্ষা করে, আর বুকের দুধ দিয়ে কোভিড-১৯ ছড়ানোর প্রমাণ পাওয়া যায়নি।"
+   },
+   "Hinglish": {
+    "myth": "Bukhar, sardi ya COVID wali maa ko doodh pilana band karna chahiye warna bachcha beemar ho jaayega.",
+    "fact": "Sardi, flu ya COVID-19 wali maa safai rakh kar doodh pilana jaari rakh sakti hai: bachche ko chhoone se pehle haath dhoyein aur COVID-19 mein mask pehnein. Maa ke doodh ki antibodies bachche ko bachaane mein madad karti hain, aur maa ke doodh se COVID-19 jaate hue nahi paaya gaya."
    }
   },
   "heart-blockage-drink": {
@@ -589,6 +821,10 @@
    "Bengali": {
     "myth": "লেবু, আদা, রসুন, অ্যাপল সাইডার ভিনেগার আর মধুর পানীয় হার্টের ব্লকেজ খুলে দেয়, তাই অ্যাঞ্জিওপ্লাস্টি বা বাইপাস লাগে না।",
     "fact": "অ্যাপল সাইডার ভিনেগার বা এরকম ঘরোয়া মিশ্রণ বন্ধ ধমনী খুলে দেয় এমন কোনো প্রমাণ নেই; হার্ভার্ড হেলথ এভাবে ধমনীর জমাট গলানোর ধারণাকে অলীক কল্পনা বলে। হার্টের বন্ধ ধমনীর জন্য ডাক্তারের চিকিৎসা, প্রমাণিত ওষুধ বা পদ্ধতি দরকার। বুকে ব্যথা বা শ্বাসকষ্ট জরুরি অবস্থা।"
+   },
+   "Hinglish": {
+    "myth": "Nimbu, adrak, lehsun, apple cider vinegar aur shahad ka drink dil ki blockage khol deta hai, isliye angioplasty ya bypass ki zarurat nahi.",
+    "fact": "Iska koi saboot nahi ki apple cider vinegar ya aise gharelu mishran band naadiyan kholte hain; Harvard Health is tarah plaque ghulane ke khayal ko sirf khwaabi soch kehta hai. Dil ki band naadiyon ke liye doctor ka ilaaj chahiye, saabit dawaon ya procedures se. Seene mein dard ya saans phoolna emergency hai."
    }
   },
   "microwave-cancer": {
@@ -599,6 +835,10 @@
    "Bengali": {
     "myth": "মাইক্রোওয়েভে গরম করা খাবার ক্যান্সার ঘটায় এবং তেজস্ক্রিয় হয়ে যায়।",
     "fact": "মাইক্রোওয়েভ ওভেন নন-আয়োনাইজিং বিকিরণ ব্যবহার করে, যা খাবারের জলকে কাঁপিয়ে গরম করে; খাবার তেজস্ক্রিয় হয় না, আর মাইক্রোওয়েভে রান্না করলে ক্যান্সার হয় না। মাইক্রোওয়েভ-নিরাপদ পাত্র ব্যবহার করুন।"
+   },
+   "Hinglish": {
+    "myth": "Microwave mein garam kiya khaana cancer karta hai aur radioactive ho jaata hai.",
+    "fact": "Microwave non-ionising radiation use karta hai jo khaane ke andar ke paani ko hila kar garam karta hai; khaana radioactive nahi hota, aur microwave mein pakane se cancer nahi hota. Microwave-safe bartan use karein."
    }
   },
   "mental-illness-black-magic": {
@@ -609,6 +849,10 @@
    "Bengali": {
     "myth": "মানসিক অসুখ কালো জাদু বা ভূতপ্রেতের কারণে হয়, এর জন্য ঝাড়ফুঁক দরকার, ডাক্তার নয়।",
     "fact": "মানসিক অসুখ হয় জৈবিক, মনস্তাত্ত্বিক আর সামাজিক কারণের মিশ্রণে, এবং এর কার্যকর চিকিৎসা আছে, যেমন কথা বলার থেরাপি আর ওষুধ। মানসিক অসুখে আক্রান্তদের প্রশিক্ষিত স্বাস্থ্যকর্মীর কাছে চিকিৎসা পাওয়া উচিত, আর তাদের প্রতি বৈষম্য বা দুর্ব্যবহার করা উচিত নয়।"
+   },
+   "Hinglish": {
+    "myth": "Maansik bimaari kaala jaadu ya bhoot-pret se hoti hai aur iske liye jhaad-phoonk chahiye, doctor nahi.",
+    "fact": "Maansik bimaariyan shareer, mann aur samaaj se jude kai kaaranon ke mel se hoti hain, aur inke asardaar ilaaj hain, jaise counselling aur dawaiyan. Maansik bimaari wale logon ko trained health workers se ilaaj milna chahiye, aur unke saath bhed-bhaav ya durvyavahaar nahi hona chahiye."
    }
   },
   "thyroid-home-cure": {
@@ -619,6 +863,10 @@
    "Bengali": {
     "myth": "কোনো ঘরোয়া পানীয় বা টোটকা (ধনে-জল, কাঞ্চন চা, আদা, দারচিনি, বিশেষ চা বা ব্যায়াম) থাইরয়েড সারিয়ে দেয়, তাই থাইরয়েডের ওষুধ বন্ধ করা যায়।",
     "fact": "কোনো পানীয়, চা বা ব্যায়াম থাইরয়েডের অসুখ সারায় না। NHS বলছে কম কাজ করা থাইরয়েডের চিকিৎসা হয় ট্যাবলেটে (লেভোথাইরক্সিন), যা ঘাটতি হরমোনের জায়গা নেয়, সাধারণত সারাজীবন, কারণ বন্ধ করলে লক্ষণ ফিরে আসে। ডাক্তার ছাড়া থাইরয়েডের ওষুধ বন্ধ করবেন না।"
+   },
+   "Hinglish": {
+    "myth": "Dhaniye ka paani, kachnar ki chai, adrak, dalchini, koi khaas chai ya exercise thyroid theek kar deti hai, isliye thyroid ki goliyan band kar sakte ho.",
+    "fact": "Koi drink, chai ya exercise thyroid ki bimaari theek nahi karti. NHS kehta hai ki kam kaam karne wale thyroid ka ilaaj goliyon (levothyroxine) se hota hai jo kami wale hormone ki jagah lete hain, aam taur par umar bhar, kyunki band karne se lakshan laut aate hain. Doctor ke bina thyroid ki goliyan band na karein."
    }
   },
   "kidney-stone-juice": {
@@ -629,6 +877,10 @@
    "Bengali": {
     "myth": "কোনো রস (টমেটো, চিনি দিয়ে পেঁয়াজ, বা ভেষজ পানীয়) কয়েক দিনে কিডনির পাথর গলিয়ে দেয়, তাই ডাক্তারের দরকার নেই।",
     "fact": "কোনো রস কয়েক দিনে কিডনির পাথর গলায় না। NHS বলছে বেশিরভাগ ছোট পাথর প্রচুর জল আর ব্যথার ওষুধের সঙ্গে কয়েক সপ্তাহে প্রস্রাবের সঙ্গে বেরিয়ে যায়, আর খুব বড় পাথর শক ওয়েভ লিথোট্রিপসি বা ইউরেটেরোস্কোপির মতো পদ্ধতিতে বের করা হয়। তীব্র ব্যথা, জ্বর বা প্রস্রাবে রক্ত হলে ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Koi juice (tamatar, pyaaz cheeni ke saath, ya herbal drink) kuch dinon mein pathri ghula deta hai, isliye doctor ki zarurat nahi.",
+    "fact": "Koi juice kuch dinon mein pathri nahi ghulata. NHS kehta hai ki zyadatar chhoti pathri khoob paani aur dard ki dawa ke saath kuch hafton mein peshaab se nikal jaati hai, aur jo pathri badi ho use shock wave lithotripsy ya ureteroscopy jaise procedure se nikala jaata hai. Tez dard, bukhar ya peshaab mein khoon ho toh doctor ko dikhayein."
    }
   },
   "pcos-home-cure": {
@@ -639,6 +891,10 @@
    "Bengali": {
     "myth": "কোনো ঘরোয়া পানীয় (জোয়ান, মেথি, গুড়, ঘি, দারচিনি) এক দিনে পিরিয়ড এনে দেয় এবং PCOD বা PCOS সারিয়ে দেয়।",
     "fact": "PCOS (এখন PMOS নামেও পরিচিত) সারিয়ে ফেলার কোনো চিকিৎসা নেই, আর কোনো ঘরোয়া পানীয় এটা ঠিক করে না। NHS বলছে লক্ষণ সামলানো হয় জীবনযাত্রার বদলে, যেমন বাড়তি ওজন থাকলে কমানো, আর ডাক্তারের দেওয়া ওষুধে, যেমন অনিয়মিত পিরিয়ডের জন্য পিল বা মেটফরমিন। পিরিয়ড বন্ধ হলে বা খুব অনিয়মিত হলে ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Ajwain, methi, gud, ghee ya dalchini ka drink ek din mein period le aata hai aur PCOD ya PCOS theek kar deta hai.",
+    "fact": "PCOS (ab PMOS bhi kaha jaata hai) ka koi pakka ilaaj nahi hai, aur koi gharelu drink ise theek nahi karta. NHS kehta hai ki lakshan lifestyle badlav se sambhale jaate hain, jaise zyada vazan ho toh vazan kam karna, aur doctor ki di hui dawaon se, jaise aniyamit periods ke liye pill ya metformin. Periods ruk jaayein ya bahut aniyamit hon toh doctor ko dikhayein."
    }
   },
   "liver-detox-drink": {
@@ -649,6 +905,10 @@
    "Bengali": {
     "myth": "কোনো পানীয় (লেবু, রসুন, হলুদ, মধু, ব্ল্যাক কফি বা পুদিনার রস) লিভার ডিটক্স করে এবং কয়েক দিনে ফ্যাটি লিভার সারিয়ে দেয়।",
     "fact": "কোনো পানীয় লিভার ডিটক্স করে না বা কয়েক দিনে ফ্যাটি লিভার সারায় না। NHS বলছে ফ্যাটি লিভারের উন্নতি হয় দীর্ঘস্থায়ী জীবনযাত্রার বদলে: সুষম খাবার, নিয়মিত ব্যায়াম, বাড়তি ওজন থাকলে কমানো, মদ কমানো আর ধূমপান না করা। লিভারের সমস্যা ডাক্তারকে দেখানো উচিত।"
+   },
+   "Hinglish": {
+    "myth": "Nimbu, lehsun, haldi, shahad, black coffee ya pudine ka drink liver detox karta hai aur kuch dinon mein fatty liver theek kar deta hai.",
+    "fact": "Koi drink liver detox nahi karta, na kuch dinon mein fatty liver theek karta hai. NHS kehta hai ki fatty liver lambe samay ke lifestyle badlav se sudharta hai: santulit khaana, roz exercise, zyada vazan ho toh kam karna, sharaab kam karna aur cigarette na peena. Liver ki dikkat doctor ko dikhani chahiye."
    }
   },
   "cancer-home-cure": {
@@ -659,6 +919,10 @@
    "Bengali": {
     "myth": "কোনো ঘরোয়া টোটকা (লেবু, বেকিং সোডা, কালোজিরা, নিম, মধু বা উপবাস) ক্যান্সার সারায়, তাই হাসপাতালের চিকিৎসা লাগে না।",
     "fact": "ক্যান্সার রিসার্চ UK বলছে কোনো বিকল্প চিকিৎসা ক্যান্সার সারায় এমন প্রমাণ নেই, আর কিছু ক্ষতি করতে পারে বা আসল চিকিৎসার কার্যকারিতা কমাতে পারে। ক্যান্সারের চিকিৎসা ডাক্তাররা করেন অস্ত্রোপচার, রেডিওথেরাপি, কেমোথেরাপি বা অন্য প্রমাণিত পদ্ধতিতে; তাড়াতাড়ি চিকিৎসা জীবন বাঁচায়।"
+   },
+   "Hinglish": {
+    "myth": "Koi gharelu nuskha (nimbu, baking soda, kalonji, neem, shahad ya upvaas) cancer theek kar deta hai, isliye hospital ke ilaaj ki zarurat nahi.",
+    "fact": "Cancer Research UK kehta hai ki iska koi saboot nahi ki koi complementary ya alternative therapy cancer theek karti hai, aur kuch nuksaan kar sakti hain ya asli ilaaj ka asar kam kar sakti hain. Cancer ka ilaaj doctor surgery, radiotherapy, chemotherapy ya doosre saabit ilaaj se karte hain; jaldi ilaaj jaan bachata hai."
    }
   },
   "kidney-failure-home-cure": {
@@ -669,6 +933,10 @@
    "Bengali": {
     "myth": "কোনো ঘরোয়া পানীয় (নিম, অশ্বত্থ বা কোনো ভেষজ রস) কিডনি বিকল বা কিডনির অসুখ সারায়, তাই ডায়ালিসিস লাগে না।",
     "fact": "NHS বলছে দীর্ঘমেয়াদি কিডনি রোগ সারিয়ে ফেলার কোনো চিকিৎসা নেই, কিন্তু চিকিৎসা লক্ষণে আরাম দেয় এবং খারাপ হওয়া থামায়। কিডনি কাজ বন্ধ করলে ডায়ালিসিস বা কিডনি প্রতিস্থাপন লাগে, আর প্রতিস্থাপন ছাড়া ডায়ালিসিস সাধারণত সারাজীবন চলে। কোনো ভেষজ পানীয় ডায়ালিসিসের বিকল্প নয়, তাই ডায়ালিসিস বা ডাক্তারের ওষুধ বাদ দেবেন না।"
+   },
+   "Hinglish": {
+    "myth": "Neem, peepal ya koi herbal juice kidney fail hona ya kidney ki bimaari theek karta hai, isliye dialysis ki zarurat nahi.",
+    "fact": "NHS kehta hai ki chronic kidney disease ka koi pakka ilaaj nahi hai, lekin ilaaj se lakshan kam hote hain aur bimaari badhne se rukti hai. Kidney kaam karna band kar de toh dialysis ya kidney transplant chahiye, aur transplant ke bina dialysis aam taur par umar bhar chalta hai. Koi herbal drink dialysis ki jagah nahi leta, isliye dialysis ya doctor ki dawa na chhodein."
    }
   },
   "arthritis-home-cure": {
@@ -679,6 +947,10 @@
    "Bengali": {
     "myth": "কোনো ঘরোয়া টোটকা (জোয়ান, বিট নুন, তিল, বাটা বা তেল) বাত বা গাঁটের ব্যথা চিরতরে সারিয়ে দেয়।",
     "fact": "NHS বলছে রিউমাটয়েড আর্থ্রাইটিস সারিয়ে ফেলার কোনো চিকিৎসা নেই, কিন্তু DMARDs নামের ওষুধে তাড়াতাড়ি চিকিৎসা শুরু করলে গাঁটের ক্ষতির ঝুঁকি কমে। নির্দিষ্ট খাবার এর চিকিৎসা করে এমন জোরালো প্রমাণ, আর সাপ্লিমেন্টের পক্ষে সামান্যই প্রমাণ পাওয়া গেছে। গাঁটের ব্যথার অনেক কারণ থাকে, তাই ঘরোয়া টোটকার ওপর ভরসা না করে ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Koi gharelu nuskha (ajwain, kaala namak, til, lep ya tel) gathiya ya jodon ka dard hamesha ke liye theek kar deta hai.",
+    "fact": "NHS kehta hai ki rheumatoid arthritis ka koi pakka ilaaj nahi hai, lekin DMARDs naam ki dawaon se jaldi ilaaj jodon ke nuksaan ka khatra kam karta hai. Use iska koi pakka saboot nahi milta ki khaas khaane, aur bahut kam saboot ki supplements, iska ilaaj karte hain. Jodon ke dard ke kai kaaran hote hain, isliye gharelu nuskhe ke bharose rehne ke bajaye doctor ko dikhayein."
    }
   },
   "cataract-home-cure": {
@@ -689,6 +961,10 @@
    "Bengali": {
     "myth": "রেড়ির তেল, পেঁয়াজের রস, মধু বা ভেষজ মিশ্রণের ফোঁটা ছানি পরিষ্কার করে দেয়, তাই অপারেশন লাগে না।",
     "fact": "NHS বলছে ছানি সময়ের সঙ্গে বাড়ে এবং চিকিৎসা না হলে শেষে দৃষ্টি চলে যায়। এর চিকিৎসা একটি ছোট অপারেশন, যা লোকাল অ্যানেস্থেসিয়ায় হয় এবং ঘোলা লেন্সের জায়গায় কৃত্রিম লেন্স বসায়। চোখে কোনো তেল, রস বা ঘরে তৈরি ফোঁটা দেওয়ার আগে চোখের ডাক্তারকে জিজ্ঞেস করুন।"
+   },
+   "Hinglish": {
+    "myth": "Arandi ka tel, pyaaz ka ras, shahad ya herbal mishran ki aankh mein boondein motiyabind saaf kar deti hain, isliye operation ki zarurat nahi.",
+    "fact": "NHS kehta hai ki motiyabind samay ke saath badhta hai aur ilaaj ke bina aakhir mein nazar chali jaati hai. Iska ilaaj ek chhota operation hai jo local anaesthesia mein dhundhle lens ki jagah naya lens laga deta hai. Aankhon mein koi tel, ras ya ghar ki bani boondein daalne se pehle aankh ke doctor se poochhein."
    }
   },
   "glasses-removal-remedy": {
@@ -699,6 +975,10 @@
    "Bengali": {
     "myth": "কোনো ঘরোয়া টোটকা (বাদাম, মৌরি, দুধের সঙ্গে মিছরি, বা চোখের ব্যায়াম) দৃষ্টি এত ভালো করে যে কয়েক সপ্তাহে চশমা ছেড়ে দেওয়া যায়।",
     "fact": "NHS বলছে দূরের জিনিস ঝাপসা দেখা (মায়োপিয়া) সাধারণত চশমা বা কন্টাক্ট লেন্সে ঠিক করা হয়, বা কিছু প্রাপ্তবয়স্কের ক্ষেত্রে লেজার বা লেন্স সার্জারিতে, এবং প্রায় ২০ বছর বয়স পর্যন্ত এটা বদলাতে পারে। কোনো খাবার বা পানীয় এটা সারায় বলে সেখানে বলা নেই, যদিও বাচ্চারা বাইরে বেশি সময় কাটালে এর গতি কমতে পারে। চশমা ছাড়ার বদলে চোখ পরীক্ষা করান।"
+   },
+   "Hinglish": {
+    "myth": "Koi gharelu nuskha (badaam, saunf, doodh ke saath mishri, ya aankhon ki exercise) nazar itni sudhaar deta hai ki kuch hafton mein chashma utar jaata hai.",
+    "fact": "NHS kehta hai ki door ki kamzor nazar aam taur par chashme ya contact lens se, aur kuch bade logon mein laser ya lens surgery se theek ki jaati hai, aur yeh lagbhag 20 saal ki umar tak badalti reh sakti hai. Woh koi khaana ya drink nahi batata jo ise theek kare, haalanki bachchon ka zyada samay bahar bitaana ise dheema karne mein madad kar sakta hai. Chashma utaarne ke bajaye aankhon ki jaanch karwayein."
    }
   },
   "migraine-quick-cure": {
@@ -709,6 +989,10 @@
    "Bengali": {
     "myth": "শ্বাসের কোনো ব্যায়াম, লবঙ্গ, কোনো ফল বা পানীয় কয়েক মিনিটে মাইগ্রেন চিরতরে সারিয়ে দেয়।",
     "fact": "NHS বলছে মাইগ্রেন পুরোপুরি সারে না, কিন্তু চিকিৎসায় উপকার হয়: মাথাব্যথা শুরু হলেই ব্যথার ওষুধ, ট্রিপটান, আর ঘনঘন হলে প্রতিরোধের ওষুধ। সপ্তাহে ২ দিনের বেশি ব্যথার ওষুধ খেলে মাথাব্যথা আরও বাড়তে পারে। হঠাৎ প্রচণ্ড মাথাব্যথা, এক পাশে দুর্বলতা, বিভ্রান্তি বা কথা বলতে অসুবিধা হলে সঙ্গে সঙ্গে সাহায্য নিন।"
+   },
+   "Hinglish": {
+    "myth": "Koi saans ki exercise, laung, phal ya drink migraine ko minton mein hamesha ke liye theek kar deta hai.",
+    "fact": "NHS kehta hai ki migraine ka pakka ilaaj nahi hai, par ilaaj madad karta hai: sir dard shuru hote hi dard ki dawa, triptans, aur baar-baar attack hon toh rokne wali dawaiyan. Hafte mein 2 din se zyada dard ki dawa lene se sir dard aur zyada baar ho sakta hai. Achanak bahut tez sir dard, ek taraf kamzori, uljhan ya bolne mein dikkat ho toh turant madad lein."
    }
   },
   "cholesterol-quick-cure": {
@@ -719,6 +1003,10 @@
    "Bengali": {
     "myth": "ধনে, মেথি, রসুন বা ভেষজ পানীয় কয়েক সপ্তাহে কোলেস্টেরল পরিষ্কার করে দেয়, তাই স্ট্যাটিন বন্ধ করা যায়।",
     "fact": "NHS বলছে কোলেস্টেরল কমে কম স্যাচুরেটেড ফ্যাট খেলে, সক্রিয় থাকলে, আর অনেকের ক্ষেত্রে স্ট্যাটিন খেলে, যা হার্ট অ্যাটাক আর স্ট্রোকের ঝুঁকি কম রাখতে সাধারণত দীর্ঘদিন খেতে হয়। স্ট্যাটিন বন্ধ করার আগে ডাক্তার বা ফার্মাসিস্টের সঙ্গে কথা বলুন। কোনো বীজ-ভেজানো জল বা ভেষজ পানীয় এর বিকল্প নয়।"
+   },
+   "Hinglish": {
+    "myth": "Dhaniya, methi, lehsun ya koi herbal drink kuch hafton mein cholesterol saaf kar deta hai, isliye statins band kar sakte ho.",
+    "fact": "NHS kehta hai ki cholesterol saturated fat kam khaane, active rehne aur kai logon ke liye statins lene se kam hota hai, aam taur par lambe samay tak, taaki heart attack aur stroke ka khatra kam rahe. Woh statins band karne se pehle doctor ya pharmacist se baat karne ki salah deta hai. Beejon ka paani ya herbal drink unki jagah nahi leta."
    }
   },
   "periods-regulate-drink": {
@@ -729,6 +1017,10 @@
    "Bengali": {
     "myth": "ধনে-জল, মেথি, জোয়ান বা অন্য কোনো পানীয় কয়েক দিনে অনিয়মিত পিরিয়ড নিয়মিত করে বা দেরি হওয়া পিরিয়ড এনে দেয়।",
     "fact": "NHS বলছে অনিয়মিত পিরিয়ডের অনেক কারণ থাকে, যেমন বয়ঃসন্ধি, মেনোপজের কাছাকাছি সময়, গর্ভাবস্থা, গর্ভনিরোধক, ওজনের বদল, মানসিক চাপ, আর PCOS বা থাইরয়েডের মতো সমস্যা। দরকার হলে চিকিৎসা কারণের ওপর নির্ভর করে, আর এটা ঠিক করার মতো কোনো পানীয়ের কথা সেখানে নেই। পিরিয়ড ৭ দিনের বেশি চললে, মাঝে রক্তপাত হলে বা গর্ভধারণে সমস্যা হলে ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Dhaniye ka paani, methi, ajwain ya koi aur drink kuch dinon mein aniyamit periods ko niyamit kar deta hai ya der se aane wala period le aata hai.",
+    "fact": "NHS kehta hai ki aniyamit periods ke kai kaaran hote hain, jaise jawaani, menopause ke paas aana, pregnancy, garbhnirodhak, vazan ka badalna, tension, aur PCOS ya thyroid jaisi bimaariyan. Ilaaj, agar zarurat ho, kaaran par nirbhar karta hai, aur woh koi drink nahi batata jo ise theek kare. Agar period 7 din se zyada chale, beech mein khoon aaye ya pregnant hone mein dikkat ho toh doctor ko dikhayein."
    }
   },
   "gallstone-home-cure": {
@@ -739,6 +1031,10 @@
    "Bengali": {
     "myth": "আপেলের রস, অলিভ অয়েল, লেবু বা ভেষজ বীজ কয়েক দিনে অপারেশন ছাড়াই পিত্তথলির পাথর বের করে দেয়।",
     "fact": "NHS বলছে সমস্যা করা পিত্তথলির পাথরের প্রধান চিকিৎসা পিত্তথলি বাদ দেওয়ার অপারেশন, আর পিত্তনালীর পাথর ERCP নামের পদ্ধতিতে বের করা যায়। পাথর বের করার মতো কোনো পানীয় বা 'ফ্লাশ'-এর কথা সেখানে নেই। পিত্তথলির পাথরের ব্যথা হলে ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Apple juice, olive oil, nimbu ya herbal beej kuch dinon mein pitte ki pathri bina operation ke bahar nikaal dete hain.",
+    "fact": "NHS kehta hai ki dikkat karne wali pitte ki pathri ka mukhya ilaaj pitte ki thaili nikaalne ka operation hai, aur bile duct ki pathri ERCP naam ke procedure se saaf ki ja sakti hai. Woh koi drink ya flush nahi batata jo inhe nikaale. Pitte ki pathri ka dard ho toh doctor ko dikhayein."
    }
   },
   "weight-loss-fast-drink": {
@@ -749,6 +1045,10 @@
    "Bengali": {
     "myth": "বীজ, লেবু বা ভেষজের একটা পানীয় এক সপ্তাহে ৫ কেজি বা তার বেশি চর্বি গলিয়ে দেয়।",
     "fact": "CDC বলছে যারা ধীরে ধীরে, সপ্তাহে প্রায় আধ থেকে এক কেজি (১ থেকে ২ পাউন্ড) ওজন কমান, তাদের কমানো ওজন ধরে রাখার সম্ভাবনা বেশি। এক সপ্তাহে ৫ কেজি বা তার বেশি কমার দাবি এই গতির অনেক বাইরে। টেকসই ওজন কমে খাওয়াদাওয়া আর শারীরিক কাজে নিয়মিত বদলে, কোনো একটা পানীয়ে নয়।"
+   },
+   "Hinglish": {
+    "myth": "Beej, nimbu ya jadi-bootiyon ka drink ek hafte mein 5 kg ya usse zyada charbi pighla deta hai.",
+    "fact": "CDC kehta hai ki jo log dheere-dheere, lagbhag aadha se ek kilo (1 se 2 pound) hafte ki raftaar se vazan ghataate hain, unka vazan kam rehne ki sambhavna zyada hoti hai. Ek hafte mein 5 kg ya usse zyada ka daava us raftaar se bahut aage hai. Tikaau vazan ghatana khaane aur chalne-phirne mein lagaataar badlav se aata hai, kisi ek drink se nahi."
    }
   },
   "vitiligo-fish-milk": {
@@ -759,6 +1059,10 @@
    "Bengali": {
     "myth": "মাছের সঙ্গে দুধ খেলে (বা দুধের পর টক খেলে) চামড়ায় সাদা দাগ (শ্বেতী) হয়।",
     "fact": "NHS বলছে শ্বেতী হয় যখন ত্বক তার রং হারায়, সাধারণত শরীরের রোগ-প্রতিরোধ ব্যবস্থা রং তৈরির কোষকে আক্রমণ করার জন্য। সেখানে মানসিক চাপ, ত্বকের আঘাত আর কিছু রাসায়নিকের মতো কারণের কথা বলা আছে, মাছের সঙ্গে দুধের মতো খাবারের মিশ্রণ নয়, আর শ্বেতী আক্রান্ত কারো কাছ থেকে এটা ছড়ায় না।"
+   },
+   "Hinglish": {
+    "myth": "Machhli ke saath doodh khaane (ya doodh ke baad khatta khaane) se twacha par safed daag (vitiligo) ho jaate hain.",
+    "fact": "NHS kehta hai ki vitiligo tab hota hai jab twacha apna rang kho deti hai, aam taur par isliye ki immune system rang banane wale cells par hamla karta hai. Woh jo trigger batata hai woh hain tension, twacha ki chot aur kuch chemicals, machhli aur doodh jaise khaane ke mel nahi, aur yeh kisi se chhoot ki tarah nahi lagta."
    }
   },
   "biopsy-spreads-cancer": {
@@ -769,6 +1073,10 @@
    "Bengali": {
     "myth": "বায়োপসি বা অপারেশন করলে ক্যান্সার ছড়িয়ে পড়ে, তাই এড়িয়ে চলা নিরাপদ।",
     "fact": "কানাডিয়ান ক্যান্সার সোসাইটি বলছে অস্ত্রোপচারে ক্যান্সার ছড়ায় না; সার্জন যখন প্রত্যাশার চেয়ে বেশি ক্যান্সার পান, সেটা আগে থেকেই ছিল। বায়োপসিতে ক্যান্সার ছড়ানোর সম্ভাবনা অত্যন্ত কম, আর যে অল্প কিছু টিউমারে এমন হতে পারে সেখানে ডাক্তাররা বায়োপসি এড়ান। এই ভয়ে ডাক্তারের দেওয়া বায়োপসি বা অস্ত্রোপচারে দেরি করবেন না।"
+   },
+   "Hinglish": {
+    "myth": "Biopsy ya operation se cancer phail jaata hai, isliye inse bachna hi surakshit hai.",
+    "fact": "Canadian Cancer Society kehti hai ki surgery se cancer nahi phailta; jab surgeon ko ummeed se zyada cancer milta hai, toh woh pehle se wahan tha. Biopsy se cancer phailne ki sambhavna bahut hi kam hai, aur jin kuch tumours mein aisa ho sakta hai unmein doctor biopsy nahi karte. Is darr se doctor ki batayi biopsy ya surgery mein deri na karein."
    }
   },
   "blood-donation-weakness": {
@@ -779,6 +1087,10 @@
    "Bengali": {
     "myth": "রক্তদান করলে সারাজীবনের দুর্বলতা আসে বা রক্ত চিরকালের জন্য কমে যায়।",
     "fact": "NHS ব্লাড অ্যান্ড ট্রান্সপ্ল্যান্ট বলছে রক্তদানের পর শরীর দ্রুত নতুন লোহিত রক্তকণিকা তৈরি করে এবং কয়েক সপ্তাহে তার মজুত আবার পূরণ করে, জমা আয়রন আর খাবারের আয়রন দিয়ে। তাই পুরুষরা প্রতি ১২ সপ্তাহে আর মহিলারা প্রতি ১৬ সপ্তাহে রক্ত দিতে পারেন। রক্তদানের পর প্রচুর জল খান।"
+   },
+   "Hinglish": {
+    "myth": "Khoon daan karne se umar bhar kamzori aa jaati hai ya khoon hamesha ke liye kam ho jaata hai.",
+    "fact": "NHS Blood and Transplant kehta hai ki khoon daan ke baad shareer jaldi naye red blood cells banata hai aur kuch hafton mein apna bhandaar phir bhar leta hai, jama iron aur khaane ke iron se. Isiliye mard har 12 hafte aur auratein har 16 hafte mein khoon de sakte hain. Khoon dene ke baad khoob paani piyein."
    }
   },
   "honey-newborn": {
@@ -789,6 +1101,10 @@
    "Bengali": {
     "myth": "নবজাতককে মধু বা মধু দেওয়া জন্ম-ঘুট্টি খাওয়ানো বাচ্চার জন্য ভালো।",
     "fact": "NHS বলছে ১ বছর বয়সের আগে বাচ্চাকে মধু দেবেন না। মধুতে কখনো কখনো এমন ব্যাকটেরিয়া থাকতে পারে যা বাচ্চার অন্ত্রে বিষ তৈরি করে এবং ইনফ্যান্ট বটুলিজম নামের খুব গুরুতর অসুখ ঘটায়।"
+   },
+   "Hinglish": {
+    "myth": "Navjaat bachche ko shahad ya shahad wali janam ghutti dena achha hai.",
+    "fact": "NHS kehta hai ki 1 saal se chhote bachche ko shahad na dein. Shahad mein kabhi-kabhi aise bacteria hote hain jo bachche ke pet mein zehar banakar infant botulism kar sakte hain, jo bahut gambhir bimaari hai."
    }
   },
   "infant-water-summer": {
@@ -799,6 +1115,10 @@
    "Bengali": {
     "myth": "৬ মাসের কম বয়সী বাচ্চার গরমে জল (বা গ্রাইপ ওয়াটার) দরকার, কারণ বুকের দুধ যথেষ্ট নয়।",
     "fact": "WHO আর UNICEF-এর পরামর্শ, প্রথম ৬ মাস বাচ্চা শুধু বুকের দুধ খাবে, অন্য কোনো খাবার বা তরল নয়, জলও নয়। বুকের দুধ ছোট বাচ্চাকে দরকারি সব জল দেয়।"
+   },
+   "Hinglish": {
+    "myth": "6 mahine se chhote bachchon ko garmi mein paani (ya gripe water) chahiye, kyunki maa ka doodh kaafi nahi hota.",
+    "fact": "WHO aur UNICEF kehte hain ki pehle 6 mahine bachche ko sirf maa ka doodh milna chahiye, koi aur khaana ya peene ki cheez nahi, paani bhi nahi. Maa ka doodh chhote bachche ko utna paani deta hai jitna use chahiye."
    }
   },
   "hair-regrowth-remedy": {
@@ -809,6 +1129,10 @@
    "Bengali": {
     "myth": "পেঁয়াজের রস, কোনো হেয়ার অয়েল বা ভেষজ প্যাক টাকে চুল গজায় এবং চুল পড়া চিরতরে বন্ধ করে।",
     "fact": "NHS বলছে টাক পড়ার প্রধান চিকিৎসা ফিনাস্টেরাইড আর মিনক্সিডিল, এগুলো সবার ক্ষেত্রে কাজ করে না এবং কোনো চিকিৎসা ১০০% কার্যকর নয়। বেশিরভাগ চুল পড়ায় চিকিৎসা লাগে না। হেয়ার ক্লিনিকে টাকা দেওয়ার আগে কারণ জানতে ডাক্তার দেখানোর পরামর্শ দেওয়া হয়।"
+   },
+   "Hinglish": {
+    "myth": "Pyaaz ka ras, koi hair oil ya herbal pack ganje hisson par baal uga deta hai aur baal jhadna hamesha ke liye band kar deta hai.",
+    "fact": "NHS kehta hai ki pattern baldness ke mukhya ilaaj finasteride aur minoxidil hain, ki yeh sab par kaam nahi karte aur koi bhi ilaaj 100% asardaar nahi hai. Zyadatar baal jhadne mein ilaaj ki zarurat nahi hoti. Hair clinic ko paise dene se pehle kaaran jaanne ke liye doctor ko dikhane ki salah deta hai."
    }
   },
   "heart-attack-home-trick": {
@@ -819,6 +1143,10 @@
    "Bengali": {
     "myth": "কনুই ঠুকলে, হাতের কোনো বিন্দু চাপলে বা লঙ্কা বা লেবু-জল খেলে হার্ট অ্যাটাক থেমে যায়।",
     "fact": "NHS বলছে বুকে চাপ বা আঁটসাঁট ব্যথা, বা শ্বাস নিতে খুব কষ্ট হলে সঙ্গে সঙ্গে অ্যাম্বুলেন্স ডাকুন (ভারতে ১১২)। কাছে ৩০০ mg অ্যাসপিরিন থাকলে আর অ্যালার্জি না থাকলে সেটা খাওয়ার পরামর্শ দেওয়া হয়। ঠোকা, বিন্দু চাপা বা কিছু খাওয়া এই পরামর্শের অংশ নয়।"
+   },
+   "Hinglish": {
+    "myth": "Kohni thapthapaana, haath par koi point dabaana ya laal mirch ya nimbu paani peena heart attack rok deta hai.",
+    "fact": "NHS kehta hai ki seene mein kasaav ya jakdan jaisa dard, ya saans lene mein bahut dikkat ho toh turant ambulance bulayein (Bharat mein 112 call karein). Woh salah deta hai ki agar aapke paas 300 mg aspirin ho aur allergy na ho toh le lein. Thapthapaana, point dabaana ya kuch peena us salah ka hissa nahi hai."
    }
   },
   "kajal-baby-eyes": {
@@ -829,6 +1157,10 @@
    "Bengali": {
     "myth": "বাচ্চার চোখে কাজল বা সুরমা লাগালে চোখ সুস্থ থাকে এবং বাচ্চা সুরক্ষিত থাকে।",
     "fact": "আমেরিকার FDA সতর্ক করে যে কাজল আর সুরমায় সিসা (লেড) থাকতে পারে, কখনো কখনো তার ওজনের অর্ধেকেরও বেশি, এবং এর থেকে সিসার বিষক্রিয়া হওয়া শিশুদের কথা তারা জানে। তারা বলে কিছু বাবা-মা শিশুর চোখে এটা লাগান এবং এই ঝুঁকি এড়ানো যায়: ব্যবহার বন্ধ করুন, আর বাচ্চা সংস্পর্শে এলে সিসা পরীক্ষার বিষয়ে ডাক্তারকে জিজ্ঞেস করুন।"
+   },
+   "Hinglish": {
+    "myth": "Bachche ki aankhon mein kajal ya surma lagane se aankhen sehatmand rehti hain aur bachcha surakshit rehta hai.",
+    "fact": "US FDA chetaavni deta hai ki kohl, kajal aur surma mein lead ho sakta hai, kabhi-kabhi unke vazan ke aadhe se bhi zyada, aur woh aise bachchon ke baare mein jaanta hai jinhe inse lead poisoning hui. Woh kehta hai ki kuch maa-baap ise shishuon ki aankhon mein lagate hain aur yeh khatra taala ja sakta hai: iska istemaal band karein, aur agar bachcha iske sampark mein aaya ho toh doctor se lead test ke baare mein poochhein."
    }
   },
   "warts-home-removal": {
@@ -839,6 +1171,10 @@
    "Bengali": {
     "myth": "চুন, বেকিং সোডা, রসুন বা সুতো বাঁধলে এক রাতে বাড়িতেই আঁচিল উঠে যায়।",
     "fact": "NHS বলছে আঁচিল সাধারণত নিজে থেকেই চলে যায়, যদিও মাস বা বছর লাগতে পারে। ওষুধের দোকানের ক্রিম, প্লাস্টার আর স্প্রে সাহায্য করতে পারে কিন্তু ৩ মাস পর্যন্ত লাগে এবং সবসময় কাজ করে না, আর ডাক্তার এগুলো ঠান্ডায় জমিয়ে তুলতে পারেন। তারা সতর্ক করে এসব চিকিৎসা মুখে লাগাবেন না, আর আঁচিল কাটবেন, আঁচড়াবেন বা খুঁটবেন না।"
+   },
+   "Hinglish": {
+    "myth": "Chuna, baking soda, lehsun ya dhaaga baandhne se masse raat bhar mein ghar par hi nikal jaate hain.",
+    "fact": "NHS kehta hai ki masse aam taur par khud chale jaate hain, haalanki isme mahine ya saal lag sakte hain. Pharmacy ki creams, plaster aur spray madad kar sakte hain par 3 mahine tak lete hain aur hamesha kaam nahi karte, aur doctor inhe freeze kar sakta hai. Woh chetaata hai ki yeh ilaaj chehre par na karein, aur masse ko na kaatein, na khurchein, na nochein."
    }
   },
   "mobile-phone-cancer": {
@@ -849,6 +1185,10 @@
    "Bengali": {
     "myth": "মোবাইল ফোন, বা মাথার কাছে বা বালিশের নিচে রাখলে মস্তিষ্কের ক্যান্সার হয়।",
     "fact": "আমেরিকান ক্যান্সার সোসাইটি বলছে মোবাইল ফোন ব্যবহারে মস্তিষ্কের টিউমারের ঝুঁকি বাড়ে এমন কোনো স্পষ্ট প্রমাণ নেই। INTERPHONE, মিলিয়ন উইমেন স্টাডি আর COSMOS-এর মতো বড় গবেষণায় কোনো সম্পর্ক পাওয়া যায়নি। WHO-র ক্যান্সার সংস্থা সীমিত প্রমাণের ভিত্তিতে রেডিওফ্রিকোয়েন্সি শক্তিকে 'সম্ভবত ক্যান্সার সৃষ্টিকারী' তালিকায় রেখেছে, এবং গবেষণা চলছে।"
+   },
+   "Hinglish": {
+    "myth": "Mobile phone, ya use sir ke paas ya takiye ke neeche rakhna, brain cancer karta hai.",
+    "fact": "American Cancer Society kehti hai ki iska koi saaf saboot nahi ki mobile phone ke istemaal se brain tumour ka khatra badhta hai. INTERPHONE, Million Women Study aur COSMOS jaise bade studies mein koi sambandh nahi mila. WHO ki cancer agency radiofrequency energy ko seemit saboot ke aadhaar par shayad cancer karne wala maanti hai, aur research jaari hai."
    }
   },
   "pregnancy-eat-for-two": {
@@ -859,6 +1199,10 @@
    "Bengali": {
     "myth": "গর্ভবতী মহিলাকে দুজনের জন্য খেতে হয়, দ্বিগুণ খাবার আর বেশি ঘি।",
     "fact": "NHS বলছে গর্ভাবস্থায় দুজনের জন্য খাওয়ার দরকার নেই, যমজ বা তিনটি বাচ্চা হলেও না। স্বাভাবিকের চেয়ে বেশি খিদে পেতে পারে, কিন্তু পরামর্শ দ্বিগুণ খাওয়ার নয়, বরং স্বাস্থ্যকর ও বৈচিত্র্যময় খাবারের।"
+   },
+   "Hinglish": {
+    "myth": "Garbhvati mahila ko do logon ke liye khaana chahiye, dugna khaana aur extra ghee.",
+    "fact": "NHS kehta hai ki pregnancy mein do logon ke liye khaane ki zarurat nahi, chahe judwa ya teen bachche hone wale hon. Aapko aam se zyada bhookh lag sakti hai, lekin salah hai sehatmand aur alag-alag tarah ka khaana, dugna khaana nahi."
    }
   },
   "dengue-person-to-person": {
@@ -869,6 +1213,10 @@
    "Bengali": {
     "myth": "ডেঙ্গু রোগীকে ছুঁলে, খাবার ভাগ করলে বা কাছে বসলে মানুষ থেকে মানুষে ছড়ায়।",
     "fact": "WHO বলছে ডেঙ্গু মানুষের মধ্যে ছড়ায় সংক্রমিত স্ত্রী মশার কামড়ে। রোগীকে ছোঁয়া, জড়িয়ে ধরা বা খাবার ভাগ করে ডেঙ্গু হওয়ার কথা সেখানে নেই; বিরল কিছু ক্ষেত্রে রক্ত দেওয়া আর অঙ্গদান থেকে হয়েছে, আর মা থেকে শিশুতে যেতে পারে। সবাইকে মশার কামড় থেকে বাঁচানোই এর ছড়ানো থামায়।"
+   },
+   "Hinglish": {
+    "myth": "Dengue mareez ko chhoone, khaana baantne ya uske paas baithne se ek insaan se doosre mein phailta hai.",
+    "fact": "WHO kehta hai ki dengue infected maada machchhar ke kaatne se insaanon mein aata hai. Woh mareez ko chhoone, gale milne ya khaana baantne se dengue hone ki baat nahi batata; kuch durlabh maamle khoon chadhane aur organ donation se hue hain, aur maa se bachche mein ja sakta hai. Sabko machchhar ke kaatne se bachana hi ise phailne se rokta hai."
    }
   },
   "dengue-fever-gone-safe": {
@@ -879,6 +1227,10 @@
    "Bengali": {
     "myth": "ডেঙ্গুর জ্বর নামলেই বিপদ কেটে যায় এবং রোগীর ওপর আর নজর রাখতে হয় না।",
     "fact": "WHO বলছে গুরুতর ডেঙ্গুর লক্ষণ প্রায়ই জ্বর চলে যাওয়ার পরে আসে। বিপদ-সংকেত হলো পেটে তীব্র ব্যথা, বারবার বমি, দ্রুত শ্বাস, মাড়ি বা নাক থেকে রক্ত, বমি বা মলে রক্ত, প্রচণ্ড তেষ্টা, ফ্যাকাশে ঠান্ডা ত্বক, ক্লান্তি, অস্থিরতা বা দুর্বলতা, এবং এর কোনোটা হলে সঙ্গে সঙ্গে চিকিৎসা দরকার।"
+   },
+   "Hinglish": {
+    "myth": "Dengue ka bukhar utarte hi khatra khatam ho jaata hai aur mareez par nazar rakhne ki zarurat nahi rehti.",
+    "fact": "WHO kehta hai ki gambhir dengue ke lakshan aksar bukhar utarne ke baad aate hain. Khatre ke lakshan hain pet mein tez dard, baar-baar ulti, tez saans, masoodon ya naak se khoon, ulti ya potty mein khoon, bahut pyaas, peeli thandi twacha, thakaan, bechaini ya kamzori, aur inmein se kuch bhi ho toh turant ilaaj chahiye."
    }
   },
   "dengue-fogging-enough": {
@@ -889,6 +1241,10 @@
    "Bengali": {
     "myth": "পাড়ায় ফগিং (ধোঁয়া) দিলেই ডেঙ্গু আটকানো যায়, তাই বাড়িতে জমা জল সরানোর দরকার নেই।",
     "fact": "ডেঙ্গু প্রতিরোধে WHO-র পরামর্শের মূল কথা মশার বংশবৃদ্ধি থামানো: বাড়ির আশেপাশে জল ধরে রাখতে পারে এমন সব কিছু সরান, মশা যেখানে ডিম পাড়ে সেখান থেকে দূরে রাখুন, আর বাইরে রাখা জলের পাত্রে উপযুক্ত কীটনাশক দিন। তাদের তথ্যপত্রে ফগিংয়ের উল্লেখ নেই, তাই পাড়ায় ফগিং হলেও কুলার, টব আর টায়ার খালি করুন।"
+   },
+   "Hinglish": {
+    "myth": "Colony mein fogging (dhuan) dengue rokne ke liye kaafi hai, isliye ghar mein jama paani hatane ki zarurat nahi.",
+    "fact": "Dengue se bachne ki WHO ki salah machchharon ko paida hone se rokne par tiki hai: ghar ke aas-paas paani jama karne wali har cheez hatayein, machchharon ko ande dene ki jagah tak na pahunchne dein, aur bahar ke paani ke bartanon mein sahi dawa daalein. Uski fact sheet mein fogging ka zikr nahi hai, isliye colony mein fogging ho tab bhi cooler, gamle aur tyre khaali karein."
    }
   },
   "tb-lungs-only": {
@@ -899,6 +1255,10 @@
    "Bengali": {
     "myth": "যক্ষ্মা শুধু ফুসফুসে হয়, তাই কাশি না থাকলে যক্ষ্মা হতে পারে না।",
     "fact": "WHO বলছে যক্ষ্মা সাধারণত ফুসফুসে হয়, কিন্তু কিডনি, মস্তিষ্ক আর মেরুদণ্ডেও হতে পারে। এটা প্রতিরোধ করা যায় এবং ওষুধে সারে, তাই শরীরের যে অংশেই লক্ষণ থাকুক, কাশি থাকুক বা না থাকুক, যক্ষ্মার পরীক্ষা করান।"
+   },
+   "Hinglish": {
+    "myth": "TB sirf phephdon ko hoti hai, isliye khaansi nahi hai toh TB nahi ho sakti.",
+    "fact": "WHO kehta hai ki TB aam taur par phephdon ko hoti hai lekin kidney, dimaag aur reedh ki haddi ko bhi ho sakti hai. Isse bacha ja sakta hai aur dawaon se yeh theek ho jaati hai, isliye shareer ke jis bhi hisse mein lakshan hon, TB ki jaanch karwayein, khaansi ho ya na ho."
    }
   },
   "asthma-inhaler-harmful": {
@@ -909,6 +1269,10 @@
    "Bengali": {
     "myth": "হাঁপানির ইনহেলারে আসক্তি হয় বা তা ফুসফুস দুর্বল করে, আর হাঁপানি থাকলে ব্যায়াম করা উচিত নয়।",
     "fact": "WHO বলছে হাঁপানি পুরোপুরি সারে না, কিন্তু ইনহেলারের ওষুধ লক্ষণ নিয়ন্ত্রণে রাখে এবং হাঁপানির রোগীরা স্বাভাবিক, সক্রিয় জীবন কাটাতে পারেন। রিলিভার ইনহেলার শ্বাসনালী খোলে আর স্টেরয়েড ইনহেলার তার ফোলা কমায়, এবং কারো কারো রোজ ইনহেলার লাগে। ব্যবহার বদলানোর আগে ডাক্তারকে জিজ্ঞেস করুন।"
+   },
+   "Hinglish": {
+    "myth": "Asthma ke inhaler ki lat lag jaati hai ya woh phephde kamzor karte hain, aur asthma walon ko exercise se bachna chahiye.",
+    "fact": "WHO kehta hai ki asthma ka pakka ilaaj nahi hai, lekin inhaler wali dawa lakshan control kar sakti hai aur asthma walon ko normal, active jeevan jeene deti hai. Reliever inhaler saans ki naliyan kholte hain aur steroid inhaler unki sujan kam karte hain, aur kuch logon ko roz zarurat hoti hai. Iska istemaal badalne se pehle doctor se poochhein."
    }
   },
   "vitiligo-home-cure": {
@@ -919,6 +1283,10 @@
    "Bengali": {
     "myth": "কোনো ঘরোয়া টোটকা (ডিমের কুসুমের তেল, বাকুচি, ভেষজ বাটা বা বিশেষ ডায়েট) শ্বেতী (সাদা দাগ) চিরতরে সারিয়ে দেয়।",
     "fact": "NHS বলছে শ্বেতীর সাদা দাগ সাধারণত স্থায়ী। স্টেরয়েড ক্রিম আর অন্য চিকিৎসায় কিছু রং ফিরতে পারে, যদিও প্রভাব সাধারণত টেকে না, আর ছোট দাগ ক্যামোফ্লাজ ক্রিমে ঢাকা যায়। শ্বেতী সংক্রমণ নয়, তাই আক্রান্ত কারো কাছ থেকে কেউ এটা পায় না।"
+   },
+   "Hinglish": {
+    "myth": "Koi gharelu nuskha (ande ki zardi ka tel, baavchi, herbal lep ya khaas diet) safed daag (vitiligo) hamesha ke liye theek kar deta hai.",
+    "fact": "NHS kehta hai ki vitiligo ke safed daag aam taur par sthaayi hote hain. Steroid creams aur doosre ilaaj thoda rang wapas la sakte hain, haalanki asar aam taur par tikta nahi, aur camouflage cream chhote daagon ko dhak sakti hai. Vitiligo infection nahi hai, isliye yeh kisi ko chhoot se nahi lagta."
    }
   },
   "anaemia-home-cure": {
@@ -929,6 +1297,10 @@
    "Bengali": {
     "myth": "বিটরুট, হলুদ-জল, গুড় বা ডালিমের রস একাই রক্তাল্পতা সারিয়ে দেয়, তাই আয়রনের ট্যাবলেট লাগে না।",
     "fact": "NHS বলছে আয়রনের অভাবজনিত রক্তাল্পতার চিকিৎসা হয় আয়রন ট্যাবলেটে, সাধারণত প্রায় ৬ মাস, আর আয়রন কমার কারণও খুঁজে চিকিৎসা করতে হয়, যেমন বেশি মাসিক বা অন্ত্রে রক্তপাত। তারা গাঢ় সবুজ শাক, ডাল আর শুকনো ফলের মতো আয়রন-সমৃদ্ধ খাবার বেশি খাওয়ারও পরামর্শ দেয়।"
+   },
+   "Hinglish": {
+    "myth": "Sirf chukandar, haldi ka paani, gud ya anaar ka juice khoon ki kami theek kar deta hai, isliye iron ki goliyon ki zarurat nahi.",
+    "fact": "NHS kehta hai ki iron ki kami wale anaemia ka ilaaj iron ki goliyon se hota hai, aam taur par lagbhag 6 mahine, aur iron kam hone ka kaaran bhi dhoondhna aur theek karna padta hai, jaise zyada periods ya pet mein khoon behna. Woh iron wale khaane bhi zyada khaane ki salah deta hai, jaise gehri hari pattedaar sabziyan, daalein aur sookhe mewe."
    }
   },
   "worms-home-remedy": {
@@ -939,6 +1311,10 @@
    "Bengali": {
     "myth": "লবঙ্গ-জল, নিম বা অন্য ঘরোয়া টোটকা পেটের কৃমি মেরে দেয়, তাই কৃমির ওষুধ লাগে না।",
     "fact": "WHO কৃমির সংক্রমণে অ্যালবেন্ডাজোল বা মেবেন্ডাজোলের এক ডোজের ট্যাবলেটের পরামর্শ দেয়, যাকে তারা কার্যকর, সস্তা আর সহজে দেওয়া যায় বলে, এবং স্কুলপড়ুয়া বাচ্চাদের নিয়মিত কৃমির ওষুধ দেওয়া সমর্থন করে। পরিষ্কার শৌচাগার আর খাওয়ার আগে হাত ধোয়া কৃমি ফিরে আসা আটকায়।"
+   },
+   "Hinglish": {
+    "myth": "Laung ka paani, neem ya koi aur gharelu nuskha pet ke keede maar deta hai, isliye keede ki goliyon ki zarurat nahi.",
+    "fact": "WHO keedon ke infection ke liye albendazole ya mebendazole ki ek dose wali goli ki salah deta hai, jise woh asardaar, sasta aur dene mein aasaan kehta hai, aur school jaane wale bachchon ko niyamit roop se keede ki dawa dene ka samarthan karta hai. Saaf toilet aur khaane se pehle haath dhona keedon ko wapas aane se rokta hai."
    }
   },
   "organ-donation-myths": {
@@ -949,6 +1325,10 @@
    "Bengali": {
     "myth": "অঙ্গদাতা হিসেবে নাম লেখালে ডাক্তাররা আপনার জীবন বাঁচানোর চেষ্টা করবেন না, আর ধর্মে অঙ্গদান নিষেধ।",
     "fact": "NHS বলছে জরুরি চিকিৎসা দরকার হলে আপনার জীবন বাঁচাতে সব চেষ্টা করা হয়, আর অঙ্গদান দল সেই চিকিৎসায় যুক্ত থাকে না। তারা বলে UK-র সব বড় ধর্ম ও বিশ্বাস অঙ্গদানের পক্ষে খোলা, আর অনেক অসুস্থ মানুষ, বা কর্নিয়ার ক্ষেত্রে দুর্বল দৃষ্টির মানুষও, দান করতে পারেন।"
+   },
+   "Hinglish": {
+    "myth": "Organ donor ke roop mein register karoge toh doctor tumhari jaan bachane ki koshish nahi karenge, aur dharm organ donation ki ijaazat nahi deta.",
+    "fact": "NHS kehta hai ki agar aapko emergency ilaaj chahiye toh aapki jaan bachane ki har koshish ki jaati hai, aur organ donation team us ilaaj mein shaamil nahi hoti. Woh kehta hai ki UK ke sabhi bade dharm aur vishwaas organ donation ke liye khule hain, aur kai bimaariyon wale log, ya cornea ke maamle mein kamzor nazar wale log, bhi daan kar sakte hain."
    }
   },
   "cancer-contagious": {
@@ -959,6 +1339,10 @@
    "Bengali": {
     "myth": "ক্যান্সার রোগীকে ছুঁলে, বাসন ভাগ করলে বা একসঙ্গে থাকলে ছড়ায়।",
     "fact": "আমেরিকার ন্যাশনাল ক্যান্সার ইনস্টিটিউট বলছে সাধারণভাবে ক্যান্সার এমন ছোঁয়াচে রোগ নয় যা সহজে মানুষ থেকে মানুষে ছড়ায়। ক্যান্সার রোগীকে ছোঁয়া, জড়িয়ে ধরা, একসঙ্গে খাওয়া বা দেখাশোনা করলে আপনার ক্যান্সার হয় না।"
+   },
+   "Hinglish": {
+    "myth": "Cancer mareez ko chhoone, bartan baantne ya saath rehne se phailta hai.",
+    "fact": "US National Cancer Institute kehta hai ki aam taur par cancer chhoot ki bimaari nahi hai jo aasaani se ek insaan se doosre mein phaile. Cancer wale vyakti ko chhoone, gale lagaane, saath khaane ya uski dekhbhaal karne se cancer nahi hota."
    }
   },
   "antiperspirant-cancer": {
@@ -969,6 +1353,10 @@
    "Bengali": {
     "myth": "ডিওডোরেন্ট আর অ্যান্টিপারস্পিরেন্ট থেকে স্তন ক্যান্সার হয়।",
     "fact": "আমেরিকার ন্যাশনাল ক্যান্সার ইনস্টিটিউট বলছে এখন পর্যন্ত সেরা গবেষণাগুলোতে অ্যান্টিপারস্পিরেন্ট আর ডিওডোরেন্টের সাধারণ রাসায়নিকের সঙ্গে স্তনের টিস্যুর পরিবর্তনের কোনো সম্পর্ক পাওয়া যায়নি। স্তনে নতুন যেকোনো গাঁট ডাক্তারকে দেখান, কারণ যা-ই মনে হোক।"
+   },
+   "Hinglish": {
+    "myth": "Deodorant aur antiperspirant se breast cancer hota hai.",
+    "fact": "US National Cancer Institute kehta hai ki ab tak ke sabse achhe studies mein antiperspirant aur deodorant ke aam chemicals aur breast tissue mein badlav ke beech koi sambandh nahi mila. Breast mein koi nayi gaanth ho toh doctor ko dikhayein, chahe aapko uska kaaran kuch bhi lage."
    }
   },
   "typhoid-home-cure": {
@@ -979,6 +1367,10 @@
    "Bengali": {
     "myth": "টাইফয়েড বাড়িতে ঘরোয়া টোটকা বা শুধু হালকা খাবারে সেরে যায়, অ্যান্টিবায়োটিক বা ডাক্তার ছাড়াই।",
     "fact": "WHO বলছে টাইফয়েড ব্যাকটেরিয়াজনিত সংক্রমণ, যা সাধারণত দূষিত খাবার বা জলে ছড়ায়, এবং এর চিকিৎসা হয় অ্যান্টিবায়োটিকে। অ্যান্টিবায়োটিকের বিরুদ্ধে বাড়তে থাকা প্রতিরোধ এর চিকিৎসা কঠিন করছে, তাই ওষুধ ডাক্তারকেই বাছতে হবে। নিরাপদ জল, পরিচ্ছন্নতা আর টাইফয়েডের টিকা এটা প্রতিরোধে সাহায্য করে, আর কনজুগেট টিকা ৬ মাস বয়স থেকে দেওয়ার পরামর্শ আছে।"
+   },
+   "Hinglish": {
+    "myth": "Typhoid ghar par kisi nuskhe ya sirf halke khaane se theek ho jaata hai, bina antibiotic ya doctor ke.",
+    "fact": "WHO kehta hai ki typhoid bacteria ka infection hai, jo aam taur par gande khaane ya paani se phailta hai, aur iska ilaaj antibiotics se hota hai. Antibiotics ke khilaaf badhti resistance ise ilaaj mein mushkil bana rahi hai, isliye dawa doctor ko chunni chahiye. Saaf paani, safai aur typhoid vaccine isse bachate hain, aur conjugate vaccine 6 mahine ki umar se lagane ki salah hai."
    }
   },
   "paracetamol-cold-drink": {
@@ -989,6 +1381,10 @@
    "Bengali": {
     "myth": "প্যারাসিটামল (ক্রোসিন, ডোলো) কোল্ড ড্রিংকের সঙ্গে বা খাওয়াদাওয়ার পর খেলে মৃত্যু হতে পারে।",
     "fact": "NHS বলছে প্যারাসিটামল খাওয়ার সময় স্বাভাবিকভাবে খাওয়াদাওয়া করা যায়, মদ সহ, যদিও মদে আসক্ত বা একবারে অনেক মদ খান এমন মানুষের জন্য এটা ঠিক নাও হতে পারে। আসল বিপদ বেশি মাত্রায়: প্রাপ্তবয়স্করা ২৪ ঘণ্টায় ৫০০ mg-এর ৮টির বেশি ট্যাবলেট খাবেন না।"
+   },
+   "Hinglish": {
+    "myth": "Paracetamol (Crocin, Dolo) cold drink ke saath ya khaane-peene ke baad lene se maut ho sakti hai.",
+    "fact": "NHS kehta hai ki paracetamol lete hue aap normal kha-pee sakte hain, sharaab bhi, haalanki yeh un logon ke liye theek na ho jo sharaab par nirbhar hain ya ek saath bahut peete hain. Asli khatra zyada dose hai: bade log 24 ghante mein 500 mg ki 8 goliyon se zyada na lein."
    }
   },
   "covid-vaccine-sudden-death": {
@@ -999,6 +1395,10 @@
    "Bengali": {
     "myth": "কোভিডের টিকার জন্য তরুণদের হার্ট অ্যাটাক আর হঠাৎ মৃত্যু হচ্ছে।",
     "fact": "ভারতের স্বাস্থ্য মন্ত্রক বলছে ICMR আর AIIMS-এর গবেষণায় কোভিড-১৯ টিকা আর তরুণদের হঠাৎ মৃত্যুর মধ্যে কোনো যোগ পাওয়া যায়নি; ১৮ থেকে ৪৫ বছর বয়সীদের নিয়ে ICMR-এর গবেষণায় দেখা গেছে টিকা অজানা কারণে হঠাৎ মৃত্যুর ঝুঁকি বাড়ায় না। মন্ত্রক যে কারণগুলোর কথা বলে তার মধ্যে আছে জিনগত কারণ, জীবনযাত্রা, আগের অসুখ আর কোভিড-পরবর্তী সমস্যা।"
+   },
+   "Hinglish": {
+    "myth": "COVID vaccine se jawaan logon ko heart attack aur achanak maut ho rahi hai.",
+    "fact": "Bharat ka Health Ministry kehta hai ki ICMR aur AIIMS ke studies mein COVID-19 vaccine aur jawaan logon ki achanak maut ke beech koi sambandh nahi mila; 18 se 45 saal ke logon par ICMR ke study mein paaya gaya ki vaccine se bina kaaran achanak maut ka khatra nahi badhta. Ministry jo kaaran batata hai unmein genes, lifestyle, pehle ki bimaari aur COVID ke baad ki dikkatein shaamil hain."
    }
   },
   "seizure-spoon-mouth": {
@@ -1009,6 +1409,10 @@
    "Bengali": {
     "myth": "খিঁচুনি (মৃগী) হলে মানুষটির মুখে চামচ, চাবি বা আঙুল ঢোকান যাতে জিভ গিলে না ফেলে, আর তাকে চেপে ধরে রাখুন।",
     "fact": "CDC-র খিঁচুনির প্রাথমিক চিকিৎসা বলছে মানুষটির মুখে কিছু ঢোকাবেন না আর তাকে চেপে ধরবেন না। তার পাশে থাকুন, খিঁচুনির সময় দেখুন, আস্তে করে পাশ ফিরিয়ে দিন, মাথার নিচে নরম কিছু রাখুন আর গলার কাছে আঁটো কিছু থাকলে আলগা করে দিন। পুরো জ্ঞান না ফেরা পর্যন্ত জল বা খাবার দেবেন না, আর খিঁচুনি ৫ মিনিটের বেশি চললে, পরপর আরেকটা হলে, বা মানুষটি আঘাত পেলে বা শ্বাস নিতে কষ্ট হলে জরুরি পরিষেবা ডাকুন।"
+   },
+   "Hinglish": {
+    "myth": "Daura (fit) padne par insaan ke munh mein chammach, chaabi ya ungli daal do taaki jeebh na nigle, aur use kas ke pakad lo.",
+    "fact": "CDC ki daure ki first aid kehti hai ki insaan ke munh mein kuch na daalein aur use daba kar na pakdein. Uske saath rahein, daure ka samay dekhein, use dheere se karwat dilayein, sir ke neeche kuch naram rakhein aur gale ke aas-paas jo kasa ho use dheela karein. Poora hosh aane tak paani ya khaana na dein, aur agar daura 5 minute se zyada chale, turant doosra daura aaye, ya woh ghayal ho ya saans lene mein dikkat ho toh emergency services ko call karein."
    }
   },
   "chickenpox-no-medicine": {
@@ -1019,6 +1423,10 @@
    "Bengali": {
     "myth": "জলবসন্তের (চিকেন পক্স) চিকিৎসা করা উচিত নয়: কোনো ওষুধ দেবেন না, বাচ্চাকে স্নান করাবেন না, এমনিই চলে যায়।",
     "fact": "NHS বলছে চিকেন পক্স সাধারণত ১ থেকে ২ সপ্তাহে নিজে থেকেই সেরে যায়, তবে যত্ন সাহায্য করে: প্রচুর তরল, ব্যথার জন্য প্যারাসিটামল, ঠান্ডা জলে স্নান আর চামড়া আলতো করে মুছে শুকানো, আর ঢিলেঢালা জামা। ডাক্তার না বললে আইবুপ্রোফেন দেবেন না, কারণ এতে চামড়ায় গুরুতর সংক্রমণ হতে পারে। ফোস্কার চারপাশের চামড়া লাল, গরম বা ব্যথাযুক্ত হলে বা বাচ্চার জলশূন্যতা মনে হলে সাহায্য নিন, আর বাচ্চাকে সদ্যোজাত শিশু ও গর্ভবতী মহিলাদের থেকে দূরে রাখুন। এর টিকা আছে।"
+   },
+   "Hinglish": {
+    "myth": "Chhoti mata (chickenpox) ka ilaaj nahi karna chahiye: koi dawa mat do, bachche ko mat nahlao, apne aap chali jaati hai.",
+    "fact": "NHS kehta hai ki chickenpox aam taur par 1 se 2 hafte mein khud theek ho jaata hai, par dekhbhaal madad karti hai: khoob paani, dard ke liye paracetamol, thande paani se nahaana aur twacha ko thapthapa kar sukhaana, aur dheele kapde. Doctor na kahe toh ibuprofen na dein, kyunki isse twacha mein gambhir infection ho sakta hai. Chhaalon ke aas-paas twacha laal, garam ya dard wali ho jaaye ya bachche mein paani ki kami lage toh madad lein, aur bachche ko navjaat shishuon aur garbhvati mahilaon se door rakhein. Iski vaccine hai."
    }
   },
   "piles-home-cure": {
@@ -1029,6 +1437,10 @@
    "Bengali": {
     "myth": "একটা ঘরোয়া টোটকা (মুলোর রস, কোনো ভেষজ চূর্ণ বা বিশেষ খাবার) ৩ দিনে অর্শ চিরকালের মতো সারিয়ে দেয়, তাই রক্ত পড়লেও ডাক্তার লাগে না।",
     "fact": "NHS বলছে অর্শ প্রায়ই কয়েক দিনে নিজে থেকেই ভালো হয়ে যায়। প্রচুর জল খাওয়া, আঁশযুক্ত খাবার খাওয়া আর মলত্যাগের সময় জোরে চাপ না দেওয়া সাহায্য করে, আর ফার্মাসিস্ট ক্রিম বলে দিতে পারেন। খারাপ হলে, না সারলে বা বারবার ফিরে এলে ডাক্তার দেখান। মলদ্বার থেকে রক্ত পড়লে তাড়াতাড়ি সাহায্য নিন, আর রক্ত না থামলে বা প্রচণ্ড ব্যথা হলে জরুরি বিভাগে যান। যে অর্শ সারে না তার চিকিৎসা হাসপাতালে করা যায়।"
+   },
+   "Hinglish": {
+    "myth": "Koi gharelu nuskha (mooli ka ras, herbal choorn ya khaas khaana) 3 din mein bawaseer hamesha ke liye theek kar deta hai, isliye khoon aane par bhi doctor ki zarurat nahi.",
+    "fact": "NHS kehta hai ki bawaseer aksar kuch dinon mein khud theek ho jaati hai. Khoob paani peena, fibre wala khaana khaana aur toilet mein zor na lagaana madad karta hai, aur pharmacist cream bata sakta hai. Bigde, theek na ho ya baar-baar laute toh doctor ko dikhayein. Peeche se khoon aaye toh jaldi madad lein, aur khoon na ruke ya tez dard ho toh emergency jaayein. Jo bawaseer theek na ho uska ilaaj hospital mein ho sakta hai."
    }
   },
   "hiv-herbal-cure": {
@@ -1039,6 +1451,10 @@
    "Bengali": {
     "myth": "কোনো ভেষজ বা আয়ুর্বেদিক ওষুধ (বা কোনো বাবার চিকিৎসা) এইচআইভি/এইডস পুরো সারিয়ে দেয়।",
     "fact": "WHO বলছে এইচআইভি সংক্রমণ সারিয়ে দেওয়ার কোনো চিকিৎসা নেই। অ্যান্টিরেট্রোভাইরাল চিকিৎসা (ART) উপসর্গ থামায় আর এইচআইভি আক্রান্তদের দীর্ঘ, সুস্থ জীবন দেয়, আর যাদের চিকিৎসায় ভাইরাস ধরা পড়ার মতো মাত্রায় থাকে না তারা যৌনসঙ্গীকে এইচআইভি দেয় না।"
+   },
+   "Hinglish": {
+    "myth": "Koi herbal ya ayurvedic dawa (ya kisi baba ka ilaaj) HIV/AIDS poori tarah theek kar deta hai.",
+    "fact": "WHO kehta hai ki HIV infection ka koi ilaaj nahi jo ise khatam kar de. Antiretroviral treatment (ART) lakshan rokta hai aur HIV wale logon ko lamba, sehatmand jeevan jeene deta hai, aur jinka ilaaj virus ko pakad mein na aane laayak rakhta hai woh apne sexual partners ko HIV nahi dete."
    }
   },
   "eyes-tv-dim-light": {
@@ -1049,6 +1465,10 @@
    "Bengali": {
     "myth": "টিভির কাছে বসলে, কম আলোয় পড়লে বা স্ক্রিন দেখলে বাচ্চাদের চোখ নষ্ট হয়ে যায়।",
     "fact": "আমেরিকান অ্যাকাডেমি অফ অফথ্যালমোলজি বলছে টিভির খুব কাছে বসলে চোখে চাপ বা মাথাব্যথা হতে পারে, কিন্তু তাতে বাচ্চা বা বড়দের দৃষ্টির ক্ষতি হয় না, আর কম আলোয় পড়লে চোখ খারাপ হয় না। বিরতি ছাড়া স্ক্রিন দেখলে চোখ ক্লান্ত হতে পারে, কিন্তু ক্ষতি হয় না।"
+   },
+   "Hinglish": {
+    "myth": "TV ke paas baithne, kam roshni mein padhne ya screen dekhne se bachchon ki nazar kharaab ho jaati hai.",
+    "fact": "American Academy of Ophthalmology kehti hai ki TV ke bahut paas baithne se aankhon par zor ya sir dard ho sakta hai, par isse bachchon ya badon ki nazar ko nuksaan nahi hota, aur kam roshni mein padhne se aankhen kharaab nahi hoti. Bina break ke screen dekhne se aankhen thak sakti hain, par unhe nuksaan nahi hota."
    }
   },
   "knuckle-cracking-arthritis": {
@@ -1059,6 +1479,10 @@
    "Bengali": {
     "myth": "আঙুল মটকালে বাত হয়।",
     "fact": "হার্ভার্ড হেলথ বলছে আঙুল মটকালে সম্ভবত বাতের ঝুঁকি বাড়ে না, যদিও খুব বেশি করলে হাতের মুঠোর জোর একটু কমতে পারে।"
+   },
+   "Hinglish": {
+    "myth": "Ungliyan chatkaane se gathiya ho jaata hai.",
+    "fact": "Harvard Health kehta hai ki ungliyan chatkaane se shayad gathiya ka khatra nahi badhta, haalanki bahut zyada aisa karne se pakad thodi kamzor ho sakti hai."
    }
   },
   "cough-syrup-babies": {
@@ -1069,6 +1493,10 @@
    "Bengali": {
     "myth": "কাশির সিরাপ শিশু আর ছোট বাচ্চাদের জন্য নিরাপদ, তাই প্রতিটা সর্দি-কাশিতে দিন।",
     "fact": "ভারতের স্বাস্থ্য মন্ত্রক অক্টোবর ২০২৫-এ পরামর্শ দিয়েছে যে ২ বছরের কম বয়সী বাচ্চাদের সর্দি-কাশির ওষুধ লেখা বা দেওয়া উচিত নয়, আর ৫ বছরের কম বয়সীদের জন্য সাধারণত এটা সুপারিশ করা হয় না; ৫ বছরের বেশি বয়সেও ডাক্তারের যত্ন নিয়ে পরীক্ষার পরেই ব্যবহার করা উচিত। সর্দি-কাশি হলে নিজে থেকে সিরাপ না দিয়ে বাচ্চাকে ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Cough syrup shishuon aur chhote bachchon ke liye surakshit hai, isliye har khaansi-zukaam mein de do.",
+    "fact": "Bharat ke Health Ministry ne October 2025 mein salah di ki 2 saal se chhote bachchon ko khaansi-zukaam ki dawa na likhi jaaye na di jaaye, aur 5 saal se chhote bachchon ke liye aam taur par iski salah nahi di jaati; 5 saal se bade bachchon mein bhi doctor ki dhyaan se jaanch ke baad hi istemaal ho. Khaansi-zukaam wale bachche ko khud syrup dene ke bajaye doctor ko dikhayein."
    }
   },
   "glasses-weaken-eyes": {
@@ -1079,6 +1507,10 @@
    "Bengali": {
     "myth": "চশমা পরলে চোখ আরও দুর্বল হয় আর পাওয়ার বাড়তেই থাকে, তাই না পরাই ভালো।",
     "fact": "আমেরিকান অ্যাকাডেমি অফ অফথ্যালমোলজি বলছে চশমা পরলে আপনার দৃষ্টি খারাপ হয় না। চোখের ডাক্তার যে চশমা দিয়েছেন, সেটাই পরুন।"
+   },
+   "Hinglish": {
+    "myth": "Chashma pehenne se aankhen aur kamzor hoti hain aur number badhta jaata hai, isliye na pehenna hi behtar hai.",
+    "fact": "American Academy of Ophthalmology kehti hai ki chashma pehenne se aapki nazar kharaab nahi hoti. Aankh ke doctor ka diya chashma pehnein."
    }
   }
  }

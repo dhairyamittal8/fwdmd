@@ -35,7 +35,7 @@ test("numbers in a translated fact match the English fact (doses, days, ages)", 
       .map(Number)
       .sort((a, b) => a - b);
   for (const e of evidence) {
-    for (const lang of ["Hindi", "Bengali"] as const) {
+    for (const lang of ["Hindi", "Bengali", "Hinglish"] as const) {
       assert.deepEqual(nums(i18n.entries[e.id][lang]!.fact), nums(e.fact), `${e.id} ${lang}`);
     }
   }
@@ -64,14 +64,32 @@ test("a Bengali forward gets a Bengali reply", () => {
   assert.match(out.claims[0].explanation, BEN);
 });
 
-test("English and Hinglish keep the English fact; the reply still leads with it", () => {
+test("English keeps the English fact; the reply still leads with it", () => {
   const raw = offlineCheck("Papaya leaf juice cures dengue in 2 days, share with everyone", evidence, aliases);
   const out = localize(raw, evidence, i18n);
   assert.equal(out.reply, raw.reply);
   assert.ok(out.reply.indexOf(raw.claims[0].explanation) < out.reply.indexOf("Myth:"));
-  const hing = offlineCheck("dengue mein papite ke patte ka juice piyo, platelets badh jayenge", evidence, aliases);
-  assert.equal(hing.detected_language, "Hinglish");
-  assert.equal(localize(hing, evidence, i18n).claims[0].explanation, hing.claims[0].explanation);
+});
+
+test("every entry has a Hinglish myth and fact in Roman letters", () => {
+  for (const e of evidence) {
+    const x = i18n.entries[e.id].Hinglish;
+    assert.ok(x && x.myth.length > 10 && x.fact.length > 20, `${e.id} Hinglish`);
+    assert.doesNotMatch(x.myth + x.fact, /[^\x00-\x7F]/, `${e.id} Hinglish should be plain Roman text`);
+    assert.notEqual(x.fact, e.fact, `${e.id} Hinglish fact is still English`);
+  }
+});
+
+test("a Hinglish forward gets the Roman Hindi fact first, then the myth once", () => {
+  const raw = offlineCheck("dengue mein papite ke patte ka juice piyo, platelets badh jayenge", evidence, aliases);
+  assert.equal(raw.detected_language, "Hinglish");
+  const out = localize(raw, evidence, i18n);
+  const t = i18n.entries[raw.claims[0].sources[0].id].Hinglish!;
+  assert.equal(out.claims[0].explanation, t.fact);
+  const fact = out.reply.indexOf(t.fact);
+  const myth = out.reply.indexOf(t.myth);
+  assert.ok(fact > 0 && myth > fact, out.reply);
+  assert.equal(out.reply.split(t.myth).length, 2);
 });
 
 test("a held-back forward keeps its 'couldn't confirm' reply", () => {
