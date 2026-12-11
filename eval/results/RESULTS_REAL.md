@@ -6,15 +6,15 @@ Matching, certified abstention and the direction checker run exactly as in the a
 
 | Set | Pack covers it? | n | Answered with a right entry | Held back | Answered with a wrong entry |
 |---|---|---:|---:|---:|---:|
-| Set 1 (used while tuning) | yes | 34 | 26 | 8 | 0 |
+| Set 1 (used while tuning) | yes | 34 | 27 | 7 | 0 |
 | Set 1 (used while tuning) | no | 0 | n/a | 0 | 0 |
-| Set 2 (used to pick new entries) | yes | 22 | 19 | 3 | 0 |
+| Set 2 (used to pick new entries) | yes | 22 | 20 | 2 | 0 |
 | Set 2 (used to pick new entries) | no | 0 | n/a | 0 | 0 |
 | Set 3 (collected after the last change) | yes | 21 | 17 | 2 | 2 |
 | Set 3 (collected after the last change) | no | 2 | n/a | 2 | 0 |
 | Set 4 (Hindi, showed the gap fixed next) | yes | 11 | 6 | 5 | 0 |
 | Set 4 (Hindi, showed the gap fixed next) | no | 0 | n/a | 0 | 0 |
-| Set 5 (clean test before batch 2) | yes | 29 | 19 | 9 | 1 |
+| Set 5 (clean test before batch 2) | yes | 29 | 20 | 8 | 1 |
 | Set 5 (clean test before batch 2) | no | 0 | n/a | 0 | 0 |
 | Set 6 (clean test after the everyday words) | yes | 35 | 30 | 5 | 0 |
 | Set 6 (clean test after the everyday words) | no | 0 | n/a | 0 | 0 |
@@ -30,7 +30,7 @@ On real traffic most claims are outside the 161-fact pack, so the number that ma
 | Set 1 | Hindi | घुटने पर आक के पत्ते लपेटने से जोड़ों के दर्द का इलाज या उसे ठीक किया जा सकता है। | arthritis-home-cure | held back |
 | Set 1 | Hindi | पुदीने का रस पीने या पुदीने से बने घरेलू उपचारों का सेवन करने से लिवर साफ हो जाता है | liver-detox-drink | right entry (liver-detox-drink) |
 | Set 1 | Hindi | त्वचा पर नींबू और कॉफी रगड़ने से त्वचा चमकदार और साफ हो जाती है | lemon-skin-remedy | right entry (lemon-skin-remedy) |
-| Set 1 | Hindi | भुनी हुई अजवाइन, जीरा और इलायची शरीर के लिए दर्द निवारक के रूप में काम करते हैं | spice-mix-painkiller | held back |
+| Set 1 | Hindi | भुनी हुई अजवाइन, जीरा और इलायची शरीर के लिए दर्द निवारक के रूप में काम करते हैं | spice-mix-painkiller | right entry (spice-mix-painkiller) |
 | Set 1 | Hindi | हर्बल फुट पील मास्क डायबिटीज को नियंत्रित करने में मदद करता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | कचनार की चाय पीने से थायरॉइड संबंधी बीमारियों का इलाज हो जाता है | thyroid-home-cure | right entry (thyroid-home-cure) |
 | Set 1 | Hindi | सेब के साथ लौंग खाने से माइग्रेन और एसिडिटी ठीक हो जाती है | migraine-quick-cure | right entry (migraine-quick-cure) |
@@ -77,7 +77,7 @@ On real traffic most claims are outside the 161-fact pack, so the number that ma
 | Set 2 | English | WiFi radiation harms humans | wifi-radiation-harm | right entry (wifi-radiation-harm) |
 | Set 2 | English | Eye exercises improve vision | glasses-removal-remedy | held back |
 | Set 2 | English | Colour-blind people see only in black and white | colour-blind-black-white | right entry (colour-blind-black-white) |
-| Set 2 | Hindi | खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे | covid-home-cure | held back |
+| Set 2 | Hindi | खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे | covid-home-cure | right entry (covid-home-cure) |
 | Set 2 | English | Lime cures breast lumps | lump-home-cure | right entry (lump-home-cure) |
 | Set 2 | English | Placing onions on the soles of the feet treats high uric acid and rheumatism | arthritis-home-cure | held back |
 | Set 2 | English | Baking soda cures cancer | cancer-home-cure | right entry (cancer-home-cure) |
@@ -141,7 +141,7 @@ On real traffic most claims are outside the 161-fact pack, so the number that ma
 | Set 5 | Hindi | टीकाकरण करवाने से लड़कियां कभी मां नहीं बन पाएंगी | hpv-vaccine-infertility, polio-drops-infertility, covid-vaccine-infertility | held back |
 | Set 5 | Hindi | दालचीनी और तेजपत्ते को पानी में उबालकर पीने से ब्लड शुगर कम होती है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 5 | Hindi | जीरा, अजवाइन, अदरक और गुड़ से तैयार मिश्रण पीने से रुके हुए पीरियड्स एक रात में शुरू हो जाते हैं | periods-regulate-drink, pcos-home-cure | right entry (periods-regulate-drink) |
-| Set 5 | Hindi | कचनार कैंसर को ठीक कर सकता है | cancer-home-cure | held back |
+| Set 5 | Hindi | कचनार कैंसर को ठीक कर सकता है | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 5 | Hindi | हर्बल आई ड्रॉप्स का इस्तेमाल करके घर पर ही चश्मा हटाया जा सकता है | glasses-removal-remedy | held back |
 | Set 5 | Hindi | धनिया की पत्तियां लगाने से बालों का झड़ना पूरी तरह बंद हो सकता है | hair-regrowth-remedy | held back |
 | Set 5 | Hindi | पपीते के बीजों से बना नुस्खा किडनी की पथरी को घुला देता है | kidney-stone-juice | wrong entry (papaya-seed-cure, kidney-stone-juice) |

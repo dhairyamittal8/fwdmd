@@ -192,6 +192,12 @@ test("the lemon-on-skin entry needs a lemon word: a nutmeg skin claim does not c
   assert.deepEqual(ids("Nimbu ka ras chehre par ragdo, skin gori aur glowing ho jaayegi"), ["lemon-skin-remedy"]);
 });
 
+test("a Hindi or Bengali keyword must start a word and not run into a conjunct: जल (burn) does not match जल्दी (quickly)", () => {
+  assert.ok(!ids("जल्दी से घी लगा दो").includes("burns-home-paste"));
+  assert.ok(!ids("स्तन में गांठ या मुंह में न भरने वाला छाला हो तो जल्दी कैंसर की जांच करवाइए।").includes("burns-home-paste"));
+  assert.deepEqual(ids("जलने पर टूथपेस्ट लगाओ"), ["burns-home-paste"]);
+});
+
 test("batch 13: the methi skin entry needs methi and skin words, and the IBS entry needs an IBS word", () => {
   // A lemon glow claim stays with the lemon entry, and a methi sugar claim stays with the diabetes entry.
   assert.ok(!ids("Nimbu ka ras chehre par ragdo, skin gori aur glowing ho jaayegi").includes("methi-water-glowing-skin"));
