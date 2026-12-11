@@ -125,9 +125,13 @@ Word overlap can't tell "papaya leaf cures dengue" from "papaya leaf does not cu
 small direction checker (`lib/polarity.ts`, a logistic regression trained in base R by `eval/polarity/train_polarity.R`
 and retrained in CI). Certified abstention uses it too: quick mode's confidence is its word support times the checker's
 probability that the forward pushes a myth, certified at the same 5% limit as the AI path. On held-out halves of the
-calibration forwards this keeps 83% of myth catches at 5%, against 65% for word support alone. On a fresh set of 20
-correct-advice forwards written after the model was frozen, quick mode flags 5 (14 with word support alone at 10%), and
-it still answers 14 of 20 fresh myths. When a flagged forward reads like correct advice, the reply names the
+calibration forwards this keeps 87% of myth catches at 5%, against 65% for word support alone. The checker is trained on
+one myth and one correct-advice forward for every pack entry, in Hindi, Bengali, Hinglish and English. On a fresh set of 20
+correct-advice forwards written after an earlier version of the model was frozen, quick mode flags 7 and gives 3 of them the
+softer reply, and it still answers 14 of 20 fresh myths. On fresh set 2 (40 myths and 20 correct statements, written after
+the December retrain and committed before it ran), it answers 16 myths with the right fact and 2 with a wrong one, holds back
+on 22, and tells 2 correct statements they are false (5 before the retrain). Most of those 22 are matching gaps, not the
+checker: [`eval/RESULTS_FRESH2.md`](eval/RESULTS_FRESH2.md). When a flagged forward reads like correct advice, the reply names the
 myth and gives the fact instead of saying "this message is false". Details: [`eval/polarity/`](eval/polarity/) and
 [`eval/conformal/`](eval/conformal/).
 
@@ -148,7 +152,8 @@ dengue fever, TB outside the lungs, asthma inhalers, vitiligo, anaemia, worms an
 and quick mode answers 17 of them, still with no wrong answers. Hindi stays the weak side. Holding back is safe because
 AI mode answers the rest. A third batch of nine (COVID vaccines and sudden deaths, a spoon in the mouth during a seizure,
 chickenpox, piles cures, HIV cures, TV and dim light, knuckle cracking, cough syrup for babies, glasses) brings the pack
-to 108; the extra entries make shared words like चश्मा weigh less, so one Hindi glasses claim in set 4 is now held back.
+to 108. Retraining the direction checker on every entry then brought two Hindi claims in set 4 back (cancer and glasses
+cures), while one English set-5 claim (asthma and exercise) is now held back and one (Aparajita tea for diabetes) answered.
 Earlier sets were used to tune the pack, so their scores are optimistic. Details: [`eval/results/RESULTS_REAL.md`](eval/results/RESULTS_REAL.md).
 
 ## WhatsApp
