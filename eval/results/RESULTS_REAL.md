@@ -16,14 +16,14 @@ Matching, certified abstention and the direction checker run exactly as in the a
 | Set 4 (Hindi, showed the gap fixed next) | no | 0 | n/a | 0 | 0 |
 | Set 5 (clean test before batch 2) | yes | 29 | 19 | 9 | 1 |
 | Set 5 (clean test before batch 2) | no | 0 | n/a | 0 | 0 |
-| Set 6 (clean test after the everyday words) | yes | 31 | 26 | 5 | 0 |
-| Set 6 (clean test after the everyday words) | no | 4 | n/a | 4 | 0 |
-| Set 7 (clean test after batch 5) | yes | 17 | 13 | 3 | 1 |
-| Set 7 (clean test after batch 5) | no | 4 | n/a | 4 | 0 |
-| Set 8 (clean test after batch 6, then used to check keyword parity) | yes | 21 | 15 | 6 | 0 |
-| Set 8 (clean test after batch 6, then used to check keyword parity) | no | 3 | n/a | 3 | 0 |
+| Set 6 (clean test after the everyday words) | yes | 32 | 27 | 5 | 0 |
+| Set 6 (clean test after the everyday words) | no | 3 | n/a | 3 | 0 |
+| Set 7 (clean test after batch 5) | yes | 20 | 16 | 3 | 1 |
+| Set 7 (clean test after batch 5) | no | 1 | n/a | 1 | 0 |
+| Set 8 (clean test after batch 6, then used to check keyword parity) | yes | 23 | 17 | 6 | 0 |
+| Set 8 (clean test after batch 6, then used to check keyword parity) | no | 1 | n/a | 1 | 0 |
 
-On real traffic most claims are outside the 145-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 151-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
@@ -178,7 +178,7 @@ On real traffic most claims are outside the 145-fact pack, so the number that ma
 | Set 6 | Hindi | आयुर्वेदिक इलाज से बवासीर, फिस्टुला और फिशर बिना सर्जरी के 100% तक ठीक हो जाते हैं | piles-home-cure | held back |
 | Set 6 | Hindi | घरेलू इलाज से बवासीर 15 दिन में ठीक हो जाती है | piles-home-cure | held back |
 | Set 6 | Hindi | गाय का मूत्र (गोमूत्र) पीना इंसानों की सेहत के लिए फायदेमंद है | cow-urine-health | right entry (cow-urine-health) |
-| Set 6 | Hindi | जामुन की लकड़ी पानी को साफ करके पीने लायक बना देती है | none | held back |
+| Set 6 | Hindi | जामुन की लकड़ी पानी को साफ करके पीने लायक बना देती है | jamun-wood-water | right entry (jamun-wood-water) |
 | Set 6 | Hindi | आंवले का जूस पीने से फैटी लिवर की बीमारी ठीक हो जाती है | liver-detox-drink | right entry (liver-detox-drink) |
 | Set 6 | Hindi | मेथी का पानी पीने से 7 दिन में त्वचा में निखार आ जाता है | none | held back |
 | Set 7 | English | Kali mirch and sonth cure thyroid within a month | thyroid-home-cure | right entry (thyroid-home-cure) |
@@ -189,11 +189,11 @@ On real traffic most claims are outside the 145-fact pack, so the number that ma
 | Set 7 | English | Curcuminoid in turmeric cures cancer | turmeric-cures, cancer-home-cure | right entry (turmeric-cures) |
 | Set 7 | English | Rajat Sharma and Dr Devi Shetty are endorsing a diabetes cure | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure) |
 | Set 7 | English | Pudina, dhaniya, curry patta, rock salt and turmeric cure lipomas in a week | lump-home-cure | right entry (lump-home-cure) |
-| Set 7 | English | Onion, garlic, ginger and lemon clear the respiratory airways | none | held back |
+| Set 7 | English | Onion, garlic, ginger and lemon clear the respiratory airways | airway-clearing-foods | right entry (airway-clearing-foods) |
 | Set 7 | English | Walking on neem and karela detoxifies the body in 15 days | detox-cleanse | right entry (detox-cleanse) |
-| Set 7 | English | The WHO warned that 87 per cent of Indians will get cancer from milk adulteration | none | held back |
+| Set 7 | English | The WHO warned that 87 per cent of Indians will get cancer from milk adulteration | who-milk-cancer-hoax | right entry (who-milk-cancer-hoax) |
 | Set 7 | English | The Health Ministry has issued warnings on samosa and jalebi like it does for cigarettes | samosa-warning-label | right entry (samosa-warning-label) |
-| Set 7 | English | Call 104 for the government's Blood on Call service and blood will be delivered to you | none | held back |
+| Set 7 | English | Call 104 for the government's Blood on Call service and blood will be delivered to you | blood-on-call-hoax | right entry (blood-on-call-hoax) |
 | Set 7 | English | P-500 tablets contain the Machupo virus | paracetamol-virus-hoax | right entry (paracetamol-virus-hoax) |
 | Set 7 | English | The government has advised citizens to avoid cold drinks because they are contaminated with the Ebola virus | ebola-cold-drink-hoax | right entry (ebola-cold-drink-hoax) |
 | Set 7 | Hindi | पानी के साथ नींबू पीने से वायरस फेफड़ों तक पहुंचने से पहले ही खत्म हो जाते हैं | covid-home-cure, covid-hot-water | held back |
@@ -203,7 +203,7 @@ On real traffic most claims are outside the 145-fact pack, so the number that ma
 | Set 7 | Hindi | एक सर्व-उपचार प्राकृतिक तेल आपकी सभी बीमारियों का समाधान कर सकता है | cure-all-remedy | right entry (cure-all-remedy) |
 | Set 7 | Hindi | महाराष्ट्र के हिंगोली में 14 हजार महिलाएं कैंसर से पीड़ित हैं | none | held back |
 | Set 8 | English | Green juice of mint, coriander, spinach, basil, neem, curry leaves and amla lets you stop BP medicine within seven days | bp-stop-medicine | held back |
-| Set 8 | English | The soleus push-up lowers blood sugar by 30 mg/dL in an hour | none | held back |
+| Set 8 | English | The soleus push-up lowers blood sugar by 30 mg/dL in an hour | soleus-pushup-sugar | right entry (soleus-pushup-sugar) |
 | Set 8 | English | Muskmelon peel water with sugar removes stones from the body within 30 minutes | kidney-stone-juice, gallstone-home-cure | held back |
 | Set 8 | English | Chicory seeds and leaves, melon seeds and dried black nightshade clear gallbladder stones naturally within 7 to 8 days | gallstone-home-cure | right entry (gallstone-home-cure) |
 | Set 8 | English | Drinking boiled coriander and fenugreek seeds daily for 21 days normalises high cholesterol | cholesterol-quick-cure | right entry (cholesterol-quick-cure) |
@@ -215,7 +215,7 @@ On real traffic most claims are outside the 145-fact pack, so the number that ma
 | Set 8 | English | A drink of ghee, turmeric and black pepper prevents or cures PCOD | pcos-home-cure | right entry (pcos-home-cure) |
 | Set 8 | English | A warm methi and ajwain drink at night regulates irregular periods within five days | periods-regulate-drink | right entry (periods-regulate-drink) |
 | Set 8 | English | Lauki thins the blood so you will never need blood-thinning medicines again | lauki-blood-thinner | right entry (lauki-blood-thinner) |
-| Set 8 | English | Magnesium deficiency is the number one cause of high blood pressure | none | held back |
+| Set 8 | English | Magnesium deficiency is the number one cause of high blood pressure | magnesium-bp-cause | right entry (magnesium-bp-cause) |
 | Set 8 | English | A paste of crushed pepper, cloves and mustard oil on the tooth relieves toothache faster than a painkiller | toothache-home-cure | right entry (toothache-home-cure) |
 | Set 8 | English | Neem and peepal leaf juice cures kidney failure within three months | kidney-failure-home-cure | right entry (kidney-failure-home-cure) |
 | Set 8 | English | A mixture of lemon juice and honey heals sore throat and cough instantly | cold-cough-instant-cure | right entry (cold-cough-instant-cure) |

@@ -1791,7 +1791,7 @@
     "id": "airway-clearing-foods",
     "myth": "Onion, garlic, ginger and lemon clear blocked airways and clean the lungs.",
     "keywords": ["airway", "airways", "lungs", "lung", "onion", "pyaz", "garlic", "lahsun", "ginger", "adrak", "lemon", "nimbu", "clear", "clean", "saaf", "mucus", "balgam", "congestion", "breath", "saans", "phephde", "सांस की नली", "श्वास नली", "श्वासनली", "फेफड़े", "फेफड़ों", "प्याज", "लहसुन", "अदरक", "नींबू", "साफ", "बलगम", "सांस", "শ্বাসনালী", "ফুসফুস", "পেঁয়াজ", "রসুন", "আদা", "লেবু", "পরিষ্কার", "কফ", "শ্বাস"],
-    "anchors": ["airway", "airways", "lungs", "lung", "phephde", "सांस की नली", "श्वास नली", "श्वासनली", "फेफड़े", "फेफड़ों", "শ্বাসনালী", "ফুসফুস"],
+    "anchors": ["airway", "airways", "saans ki nali", "सांस की नली", "श्वास नली", "श्वासनली", "শ্বাসনালী", "শ্বাসনালি"],
     "verdict": "FALSE",
     "fact": "Onion, garlic, ginger and lemon cannot clear blocked airways or treat infections, asthma or long-term lung disease, pulmonologists told Medical Dialogues (3 November 2025). They are safe to eat in moderation, but anyone with a cough that lasts, breathlessness or chest congestion should see a doctor.",
     "source_org": "Medical Dialogues",

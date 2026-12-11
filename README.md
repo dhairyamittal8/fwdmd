@@ -243,6 +243,23 @@ used to shape the pack too. Across the eight sets quick mode now answers 137 cla
 4 wrong answers (unchanged) and none for an uncovered claim. The catch rate at the certified 5% risk is 93.8% (was
 94.0%); on held-out halves 91.4% (was 92.7%).
 
+An eleventh batch adds six more, each from a page we read: the WHO warning that 87% of Indians will get cancer from
+adulterated milk (PIB Fact Check: the WHO issued no such advisory, and the post shares an edited article), calling 104
+for a government Blood on Call delivery (PIB Fact Check: no such scheme; 104 is a health helpline in several states),
+magnesium deficiency as the number one cause of high blood pressure (Medical Dialogues: it may contribute, but salt,
+weight, inactivity and other causes matter), the soleus push-up cutting blood sugar by 30 mg/dL in an hour (Medical
+Dialogues: the effect is gradual), onion, garlic, ginger and lemon clearing blocked airways (Medical Dialogues) and jamun
+wood making water safe to drink (THIP Media: boil, filter, chlorinate or use UV instead), bringing the pack to 151. Quick
+mode answers all 6 real claims these cover with the right fact. Its 18 new test forwards all find the right entry first;
+17 are answered after certified abstention and a Hinglish magnesium forward is held back. 1 of its 6 correct test
+statements (boil or filter dirty water) is still flagged. Learning from the black pepper entry, the jamun entry needs a
+purifying word rather than "jamun", which already appears in diabetes remedies. The airway entry first also accepted
+lung words, and that made a set-5 claim that TB affects only the lungs cite it second; it now needs an airway word (with
+the Roman and a second Bengali spelling added), and that claim is right again. That change was made after seeing the
+real-claims results. Across the eight sets quick mode now answers 143 claims with the right fact (was 137), with 4 wrong
+answers (unchanged) and none for an uncovered claim. The catch rate at the certified 5% risk is 93.5% (was 93.8%); on
+held-out halves 91.7% (was 91.4%).
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and

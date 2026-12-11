@@ -80,6 +80,8 @@ const offlineSets: { set: string; items: { lang: string; kind: string; text: str
   { set: "batch9_near", items: read("forwards_batch9_near.json").map((f: { lang: string; text: string }) => ({ lang: f.lang, kind: "near", text: f.text })) },
   { set: "batch10", items: read("forwards_batch10.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
   { set: "batch10_near", items: read("forwards_batch10_near.json").map((f: { lang: string; text: string }) => ({ lang: f.lang, kind: "near", text: f.text })) },
+  { set: "batch11", items: read("forwards_batch11.json").map((f: { lang: string; id: string; text: string }) => ({ lang: f.lang, kind: "myth", text: f.text, target: f.id })) },
+  { set: "batch11_near", items: read("forwards_batch11_near.json").map((f: { lang: string; text: string }) => ({ lang: f.lang, kind: "near", text: f.text })) },
 ];
 for (const { set, items } of offlineSets) {
   for (const it of items) {

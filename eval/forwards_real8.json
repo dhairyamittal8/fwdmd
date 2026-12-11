@@ -10,7 +10,10 @@
  {
   "lang": "English",
   "text": "The soleus push-up lowers blood sugar by 30 mg/dL in an hour",
-  "ok": [],
+  "ok": [
+   "soleus-pushup-sugar"
+  ],
+  "covered_since": "batch 11",
   "source_url": "https://medicaldialogues.in/fact-check/fact-check-can-soleus-push-up-reduce-blood-sugar-by-30-mgdl-in-an-hour-167107"
  },
  {
@@ -109,7 +112,10 @@
  {
   "lang": "English",
   "text": "Magnesium deficiency is the number one cause of high blood pressure",
-  "ok": [],
+  "ok": [
+   "magnesium-bp-cause"
+  ],
+  "covered_since": "batch 11",
   "source_url": "https://medicaldialogues.in/fact-check/fact-check-is-magnesium-deficiency-the-number-one-cause-of-high-blood-pressure-144029"
  },
  {
