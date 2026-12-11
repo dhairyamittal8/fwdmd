@@ -1479,7 +1479,7 @@
     "id": "lemon-skin-remedy",
     "myth": "Rubbing lemon juice, alone or with coffee, honey or besan, on the face makes skin fair, glowing and spot-free.",
     "keywords": ["lemon", "nimbu", "lime", "citrus", "coffee", "honey", "besan", "rub", "rubbing", "face pack", "skin", "face", "fair", "fairness", "glow", "glowing", "spots", "dark spots", "tan", "नींबू", "नीबू", "कॉफी", "शहद", "बेसन", "रगड़", "फेस पैक", "त्वचा", "चेहरा", "चेहरे", "गोरा", "गोरी", "निखार", "दाग", "टैनिंग", "লেবু", "কফি", "মধু", "বেসন", "ঘষ", "ফেস প্যাক", "ত্বক", "মুখ", "মুখে", "ফর্সা", "উজ্জ্বল", "দাগ", "ট্যান"],
-    "anchors": ["skin", "face", "chehra", "chehre", "twacha", "fair skin", "fairness", "gora", "gori", "glowing", "nikhar", "dark spots", "pigmentation", "tan", "त्वचा", "चेहरा", "चेहरे", "गोरा", "गोरी", "निखार", "दाग-धब्बे", "झाइयां", "টকটকে", "ত্বক", "মুখ", "মুখে", "মুখের", "ফর্সা", "উজ্জ্বল", "দাগ", "ট্যান"],
+    "anchors": ["lemon", "lemons", "lemon juice", "nimbu", "neembu", "lime juice", "citrus", "नींबू", "नीबू", "निम्बू", "লেবু", "পাতিলেবু"],
     "verdict": "MISLEADING",
     "fact": "Lemon, lime and other citrus juice on skin that then gets sun can cause a burn-like reaction called phytophotodermatitis: redness, blisters, itching and patches of darker skin, usually worst 2 to 3 days later. Wash citrus juice off the skin soon, avoid long sun exposure after handling it, and use sunscreen or cover up.",
     "source_org": "Sydney Children's Hospitals Network (NSW Health)",
