@@ -2310,6 +2310,90 @@
     "myth": "Pyaz ke saath shahad khaane se immunity 200% badh jaati hai, aur adrak ke saath shahad phephdon ka balgam saaf kar deta hai.",
     "fact": "Iska koi saboot nahi ki pyaz aur shahad immunity 200% badhate hain, aur pyaz ke fructans kuch logon mein pet phula sakte hain, ek doctor ne NewsMeter (27 September 2024) ko bataya. Adrak aur shahad gale ko aaram de sakte hain, par phephdon ka balgam saaf nahi karte, aur phal-sabzi ki koi ek jodi purani bimariyon se nahi bachati."
    }
+  },
+  "standing-water-joints": {
+   "Hindi": {
+    "myth": "खड़े होकर पानी पीने से हड्डियां कमज़ोर होती हैं और घुटनों के जोड़ खराब हो जाते हैं।",
+    "fact": "इसका कोई मेडिकल सबूत नहीं कि खड़े होकर पानी पीने से हड्डियों या जोड़ों को नुकसान होता है, एक हड्डी रोग सर्जन ने NewsMeter (9 जून 2023) को बताया। जोड़ों को गद्दी देने वाले तरल का बड़ा हिस्सा पानी ही है, और चिकित्सा विज्ञान ने खड़े होकर पानी पीने को कभी नुकसानदेह नहीं पाया।"
+   },
+   "Bengali": {
+    "myth": "দাঁড়িয়ে জল খেলে হাড় দুর্বল হয় আর হাঁটুর জয়েন্ট নষ্ট হয়ে যায়।",
+    "fact": "দাঁড়িয়ে জল খেলে হাড় বা জয়েন্টের ক্ষতি হয়, এর কোনো চিকিৎসাগত প্রমাণ নেই, একজন অর্থোপেডিক সার্জন NewsMeter-কে (৯ জুন ২০২৩) জানিয়েছেন। জয়েন্টকে কুশনের মতো রক্ষা করা তরলের বড় অংশই জল, আর চিকিৎসাবিজ্ঞান কখনও দাঁড়িয়ে জল খাওয়াকে ক্ষতিকর পায়নি।"
+   },
+   "Hinglish": {
+    "myth": "Khade hokar paani peene se haddiyan kamzor hoti hain aur ghutnon ke jod kharab ho jaate hain.",
+    "fact": "Iska koi medical saboot nahi ki khade hokar paani peene se haddiyon ya jodon ko nuksaan hota hai, ek orthopaedic surgeon ne NewsMeter (9 June 2023) ko bataya. Jodon ko cushion dene wale fluid ka bada hissa paani hi hai, aur medical science ne khade hokar paani peene ko kabhi nuksaandeh nahi paaya."
+   }
+  },
+  "pregnancy-food-fair-baby": {
+   "Hindi": {
+    "myth": "गर्भावस्था में केसर वाला दूध, नारियल पानी, संतरा या ऐसी चीज़ें खाने से बच्चा गोरा होता है।",
+    "fact": "बच्चे की त्वचा का रंग जीन से तय होता है, यानी त्वचा की कोशिकाओं में बनने वाले मेलानिन से, मां के खाने से नहीं, THIP Media (6 दिसंबर 2022 को अपडेट) के अनुसार; एक पोषण विशेषज्ञ ने इसे मिथक बताया। गर्भावस्था में पौष्टिक खाना बच्चे की बढ़त और सेहत में मदद करता है, उसके रंग में नहीं।"
+   },
+   "Bengali": {
+    "myth": "গর্ভাবস্থায় জাফরান দেওয়া দুধ, ডাবের জল, কমলা বা এমন খাবার খেলে বাচ্চা ফর্সা হয়।",
+    "fact": "বাচ্চার গায়ের রং ঠিক হয় জিন দিয়ে, অর্থাৎ ত্বকের কোষে তৈরি মেলানিন দিয়ে, মায়ের খাবার দিয়ে নয়, THIP Media (৬ ডিসেম্বর ২০২২-এ হালনাগাদ) অনুযায়ী; একজন পুষ্টিবিদ একে মিথ বলেছেন। গর্ভাবস্থায় পুষ্টিকর খাবার বাচ্চার বৃদ্ধি আর স্বাস্থ্যে সাহায্য করে, গায়ের রঙে নয়।"
+   },
+   "Hinglish": {
+    "myth": "Pregnancy mein kesar wala doodh, nariyal paani, santra ya aisi cheezein khaane se baccha gora hota hai.",
+    "fact": "Bacche ki skin ka rang genes se tay hota hai, yaani skin cells mein banne wale melanin se, maa ke khaane se nahi, THIP Media (6 December 2022 ko update) ke mutabik; ek nutritionist ne ise myth bataya. Pregnancy mein poshtik khaana bacche ki growth aur sehat mein madad karta hai, uske rang mein nahi."
+   }
+  },
+  "psoriasis-mustard-neem": {
+   "Hindi": {
+    "myth": "सरसों के तेल में नीम पाउडर गरम करके लगाने से कुछ ही दिनों में सोरायसिस जड़ से खत्म हो जाता है।",
+    "fact": "सोरायसिस लंबे समय तक चलने वाली प्रतिरक्षा (इम्यून) बीमारी है जिसका कोई स्थायी इलाज नहीं; इसे काबू में रखा जाता है, जड़ से खत्म नहीं किया जाता, और कोई सबूत नहीं कि सरसों तेल और नीम इसे ठीक करते हैं, Medical Dialogues (24 अक्टूबर 2024) के अनुसार। एक त्वचा रोग विशेषज्ञ ने चेताया कि सरसों का तेल चकत्ते, खुजली और रूखापन पैदा कर सकता है। त्वचा विशेषज्ञ का इलाज इसे काबू में रखता है: पहले कॉर्टिकोस्टेरॉयड या विटामिन D वाली क्रीम, और गंभीर मामलों में लाइट थेरेपी, गोलियां या बायोलॉजिक दवाएं।"
+   },
+   "Bengali": {
+    "myth": "সর্ষের তেলে নিমের গুঁড়ো গরম করে লাগালে কয়েক দিনেই সোরিয়াসিস চিরতরে সেরে যায়।",
+    "fact": "সোরিয়াসিস দীর্ঘমেয়াদি রোগ প্রতিরোধ ব্যবস্থার (ইমিউন) অসুখ, যার কোনো স্থায়ী নিরাময় নেই; একে নিয়ন্ত্রণে রাখা হয়, সারানো হয় না, আর সর্ষের তেল ও নিম একে সারায় এমন কোনো প্রমাণ নেই, Medical Dialogues (২৪ অক্টোবর ২০২৪) অনুযায়ী। একজন চর্মরোগ বিশেষজ্ঞ সতর্ক করেছেন যে সর্ষের তেলে র‍্যাশ, চুলকানি আর ত্বক শুকনো হতে পারে। চর্মরোগ বিশেষজ্ঞের চিকিৎসা একে নিয়ন্ত্রণে রাখে: প্রথমে কর্টিকোস্টেরয়েড বা ভিটামিন D-এর ক্রিম, আর গুরুতর হলে লাইট থেরাপি, বড়ি বা বায়োলজিক ওষুধ।"
+   },
+   "Hinglish": {
+    "myth": "Sarson ke tel mein neem powder garam karke lagane se kuch hi dinon mein psoriasis jad se khatam ho jaata hai.",
+    "fact": "Psoriasis lambe samay tak chalne wali immune bimari hai jiska koi permanent ilaaj nahi; ise control mein rakha jaata hai, jad se khatam nahi kiya jaata, aur koi saboot nahi ki sarson tel aur neem ise theek karte hain, Medical Dialogues (24 October 2024) ke mutabik. Ek dermatologist ne chetaya ki sarson ka tel rashes, khujli aur rookhapan kar sakta hai. Dermatologist ka ilaaj ise control mein rakhta hai: pehle corticosteroid ya vitamin D wali cream, aur gambhir case mein light therapy, goliyan ya biologic dawayein."
+   }
+  },
+  "curd-winter-cold": {
+   "Hindi": {
+    "myth": "सर्दियों में या रात को दही खाने से सर्दी-जुकाम और खांसी हो जाती है।",
+    "fact": "सर्दी-जुकाम और खांसी वायरस से होते हैं, खाने से नहीं, और इसका कोई पक्का वैज्ञानिक सबूत नहीं कि दही से सांस के संक्रमण बढ़ते या बिगड़ते हैं, एक बाल रोग विशेषज्ञ ने The Week (29 जनवरी 2026) को बताया; दही सर्दियों में और रात को भी खाया जा सकता है। कुछ लोगों को खाने के बाद थोड़ी देर बलगम ज़्यादा लगता है, पर यह बीमारी नहीं है। दही तभी छोड़ें जब डॉक्टर किसी खास बीमारी के कारण कहें।"
+   },
+   "Bengali": {
+    "myth": "শীতকালে বা রাতে দই খেলে সর্দি-কাশি হয়।",
+    "fact": "সর্দি-কাশি হয় ভাইরাসে, খাবারে নয়, আর দই শ্বাসনালির সংক্রমণ বাড়ায় বা বাড়িয়ে তোলে এমন কোনো জোরালো বৈজ্ঞানিক প্রমাণ নেই, একজন শিশুরোগ বিশেষজ্ঞ The Week-কে (২৯ জানুয়ারি ২০২৬) জানিয়েছেন; শীতে আর রাতেও দই খাওয়া যায়। কারও কারও খাওয়ার পর কিছুক্ষণ কফ বেশি মনে হয়, কিন্তু সেটা অসুখ নয়। শুধু ডাক্তার কোনো নির্দিষ্ট রোগের জন্য বারণ করলে দই বাদ দিন।"
+   },
+   "Hinglish": {
+    "myth": "Sardiyon mein ya raat ko dahi khaane se sardi-zukaam aur khansi ho jaati hai.",
+    "fact": "Sardi-zukaam aur khansi virus se hote hain, khaane se nahi, aur iska koi pakka scientific saboot nahi ki dahi se saans ke infection badhte ya bigadte hain, ek bachchon ke doctor ne The Week (29 January 2026) ko bataya; dahi sardiyon mein aur raat ko bhi khaya ja sakta hai. Kuch logon ko khaane ke baad thodi der balgam zyada lagta hai, par yeh bimari nahi hai. Dahi tabhi chhodein jab doctor kisi khaas bimari ki wajah se kahein."
+   }
+  },
+  "copper-water-cure": {
+   "Hindi": {
+    "myth": "तांबे की बोतल या लोटे में रखा पानी पीने से गठिया ठीक होता है और स्ट्रोक नहीं होता।",
+    "fact": "तांबे का पानी कुछ बैक्टीरिया मार सकता है, पर इसका कोई पक्का सबूत नहीं कि यह गठिया का इलाज करता है, और यह स्ट्रोक को न रोकता है न ठीक करता है, जो एक मेडिकल इमरजेंसी है, THIP Media (सितंबर 2022, अगस्त 2025 में अपडेट) के अनुसार। ज़्यादा तांबे से सिरदर्द, मतली, उल्टी और दस्त हो सकते हैं, और बड़ी मात्रा में यह गुर्दे या लिवर को नुकसान पहुंचा सकता है, इसलिए यह इलाज की जगह नहीं ले सकता।"
+   },
+   "Bengali": {
+    "myth": "তামার বোতল বা ঘটিতে রাখা জল খেলে বাত সারে আর স্ট্রোক হয় না।",
+    "fact": "তামার জল কিছু ব্যাকটেরিয়া মারতে পারে, কিন্তু এটি বাত সারায় এমন নিশ্চিত প্রমাণ নেই, আর এটি স্ট্রোক আটকায়ও না সারায়ও না, যা একটি জরুরি অবস্থা, THIP Media (সেপ্টেম্বর ২০২২, আগস্ট ২০২৫-এ হালনাগাদ) অনুযায়ী। বেশি তামায় মাথাব্যথা, বমিভাব, বমি আর ডায়রিয়া হতে পারে, আর বেশি মাত্রায় কিডনি বা লিভারের ক্ষতি হতে পারে, তাই এটি চিকিৎসার বিকল্প নয়।"
+   },
+   "Hinglish": {
+    "myth": "Tambe ki bottle ya lote mein rakha paani peene se gathiya theek hota hai aur stroke nahi hota.",
+    "fact": "Tambe ka paani kuch bacteria maar sakta hai, par iska koi pakka saboot nahi ki yeh gathiya ka ilaaj karta hai, aur yeh stroke ko na rokta hai na theek karta hai, jo ek medical emergency hai, THIP Media (September 2022, August 2025 mein update) ke mutabik. Zyada tambe se sirdard, matli, ulti aur dast ho sakte hain, aur badi matra mein yeh kidney ya liver ko nuksaan pahuncha sakta hai, isliye yeh ilaaj ki jagah nahi le sakta."
+   }
+  },
+  "papaya-pregnancy-miscarriage": {
+   "Hindi": {
+    "myth": "गर्भावस्था में पपीता खाने से गर्भपात हो जाता है।",
+    "fact": "पका पपीता गर्भपात नहीं करता और सीमित मात्रा में सुरक्षित माना जाता है, एक स्त्री रोग विशेषज्ञ ने THIP Media (25 अप्रैल 2023 को अपडेट) को बताया। कच्चे या अधपके पपीते में लेटेक्स होता है जो गर्भाशय में संकुचन कर सकता है, इसलिए गर्भावस्था में उससे बचना बेहतर है। खान-पान बदलने से पहले डॉक्टर से पूछें, और डॉक्टरी देखरेख के बिना कभी गर्भ गिराने की कोशिश न करें।"
+   },
+   "Bengali": {
+    "myth": "গর্ভাবস্থায় পেঁপে খেলে গর্ভপাত হয়।",
+    "fact": "পাকা পেঁপে গর্ভপাত ঘটায় না আর পরিমিত পরিমাণে নিরাপদ বলে ধরা হয়, একজন স্ত্রীরোগ বিশেষজ্ঞ THIP Media-কে (২৫ এপ্রিল ২০২৩-এ হালনাগাদ) জানিয়েছেন। কাঁচা বা আধপাকা পেঁপেতে ল্যাটেক্স থাকে যা জরায়ুর সংকোচন ঘটাতে পারে, তাই গর্ভাবস্থায় তা এড়িয়ে চলাই ভালো। খাদ্যাভ্যাস বদলানোর আগে ডাক্তারকে জিজ্ঞেস করুন, আর ডাক্তারের তত্ত্বাবধান ছাড়া কখনও গর্ভপাত ঘটানোর চেষ্টা করবেন না।"
+   },
+   "Hinglish": {
+    "myth": "Pregnancy mein papita khaane se miscarriage ho jaata hai.",
+    "fact": "Paka papita miscarriage nahi karta aur seemit matra mein surakshit maana jaata hai, ek gynaecologist ne THIP Media (25 April 2023 ko update) ko bataya. Kacche ya adhpake papite mein latex hota hai jo garbhashay mein contractions kar sakta hai, isliye pregnancy mein usse bachna behtar hai. Khaan-paan badalne se pehle doctor se poochein, aur doctor ki dekhrekh ke bina kabhi garbh girane ki koshish na karein."
+   }
   }
  }
 }

@@ -1978,5 +1978,77 @@
     "source_title": "NewsMeter fact check: Don't fall for health myths about fruit and vegetable combos",
     "source_url": "https://newsmeter.in/science-health/fact-check-dont-fall-for-health-myths-about-fruit-vegetable-combos-736535",
     "url_confidence": "high"
+  },
+  {
+    "id": "standing-water-joints",
+    "myth": "Drinking water while standing weakens your bones and damages your knee joints.",
+    "keywords": ["standing", "stand", "khade", "khade hokar", "water", "paani", "pani", "drink", "peena", "bones", "haddi", "haddiyan", "knee", "knees", "ghutna", "ghutne", "joints", "jod", "joint pain", "arthritis", "sitting", "baith kar", "baithkar", "खड़े", "खड़े होकर", "पानी", "पीना", "पीने", "हड्डी", "हड्डियां", "हड्डियों", "घुटने", "घुटना", "जोड़", "जोड़ों", "गठिया", "बैठकर", "बैठ कर", "দাঁড়িয়ে", "জল", "পানি", "হাড়", "হাঁটু", "জয়েন্ট", "গাঁট", "বাত", "বসে"],
+    "anchors": ["standing", "while standing", "stand and drink", "khade hokar", "khade ho kar", "khade khade", "khade-khade", "खड़े होकर", "खड़े हो कर", "खड़े-खड़े", "खड़े खड़े", "খাড়া হয়ে", "দাঁড়িয়ে", "দাঁড়িয়ে দাঁড়িয়ে"],
+    "verdict": "FALSE",
+    "fact": "No medical evidence shows that drinking water while standing harms the bones or joints, an orthopaedic surgeon told NewsMeter (9 June 2023). Water is a main part of the fluid that cushions the joints, and medical science has never found drinking it while standing to be harmful.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter fact check: Viral post falsely claims drinking water while standing weakens bones",
+    "source_url": "https://newsmeter.in/fact-check/drinking-water-while-standing-weakens-bones-713418",
+    "url_confidence": "high"
+  },
+  {
+    "id": "pregnancy-food-fair-baby",
+    "myth": "Eating saffron milk, coconut water, oranges or other foods during pregnancy makes the baby fair.",
+    "keywords": ["pregnancy", "pregnant", "garbhavastha", "saffron", "kesar", "kesar doodh", "saffron milk", "coconut water", "nariyal paani", "orange", "oranges", "santra", "fair", "gora", "gori", "baby", "baccha", "bachcha", "complexion", "rang", "skin colour", "skin color", "गर्भावस्था", "गर्भवती", "प्रेगनेंसी", "केसर", "केसर वाला दूध", "नारियल पानी", "संतरा", "गोरा", "गोरी", "बच्चा", "बच्चे", "रंग", "গর্ভাবস্থা", "গর্ভবতী", "প্রেগন্যান্সি", "জাফরান", "কেশর", "ডাবের জল", "কমলা", "ফর্সা", "বাচ্চা", "শিশু", "গায়ের রং"],
+    "anchors": ["fair baby", "fair skinned baby", "fair-skinned baby", "fair complexion", "complexion", "gora", "gori", "gora baccha", "gora bachcha", "गोरा", "गोरी", "ফর্সা", "ফরসা"],
+    "verdict": "FALSE",
+    "fact": "A baby's skin colour is decided by genetics, through the melanin that skin cells make, not by what the mother eats, according to THIP Media (updated 6 December 2022); a nutritionist told it the claim is a myth. A nutritious diet in pregnancy supports the baby's growth and health, but not its colour.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check on foods in pregnancy and a baby's skin colour",
+    "source_url": "https://www.thip.media/?p=37979",
+    "url_confidence": "medium"
+  },
+  {
+    "id": "psoriasis-mustard-neem",
+    "myth": "Heating mustard oil with neem powder and applying it cures psoriasis for good within a few days.",
+    "keywords": ["psoriasis", "mustard oil", "sarson ka tel", "sarson tel", "sarso", "neem", "neem powder", "heat", "garam", "apply", "lagao", "skin", "jad se", "permanently", "few days", "सरसों का तेल", "सरसों तेल", "सरसों", "नीम", "नीम पाउडर", "गरम", "लगाएं", "त्वचा", "जड़ से", "सोरायसिस", "সর্ষের তেল", "সরষের তেল", "নিম", "নিমের গুঁড়ো", "গরম", "লাগান", "ত্বক", "চিরতরে", "সোরিয়াসিস"],
+    "anchors": ["psoriasis", "soriasis", "सोरायसिस", "सोरियासिस", "सोराइसिस", "सोरिएसिस", "সোরিয়াসিস", "সোরায়োসিস"],
+    "verdict": "FALSE",
+    "fact": "Psoriasis is a long-term immune disease with no permanent cure; it is controlled, not cured, and no evidence shows that mustard oil with neem cures it, according to Medical Dialogues (24 October 2024). A dermatologist warned that mustard oil can cause rashes, itching and dryness. A dermatologist's treatment controls it: creams such as corticosteroids or vitamin D analogues first, then light therapy, tablets or biologic medicines for severe cases.",
+    "source_org": "Medical Dialogues",
+    "source_title": "Medical Dialogues fact check: Can mustard oil and neem powder completely cure psoriasis?",
+    "source_url": "https://medicaldialogues.in/fact-check/fact-check-can-mustard-oil-and-neem-powder-completely-cure-psoriasis-136949",
+    "url_confidence": "high"
+  },
+  {
+    "id": "curd-winter-cold",
+    "myth": "Eating curd in winter or at night causes a cold and cough.",
+    "keywords": ["curd", "dahi", "yogurt", "yoghurt", "winter", "winters", "sardi", "sardiyon", "thand", "night", "raat", "cold", "cough", "khansi", "zukaam", "jukam", "mucus", "balgam", "kaf", "दही", "सर्दी", "सर्दियों", "ठंड", "रात", "जुकाम", "ज़ुकाम", "खांसी", "बलगम", "कफ", "দই", "শীতে", "শীতকালে", "রাতে", "ঠান্ডা", "সর্দি", "কাশি", "কফ"],
+    "anchors": ["curd", "curds", "dahi", "yogurt", "yoghurt", "दही", "দই"],
+    "verdict": "FALSE",
+    "fact": "Colds and coughs are caused by viruses, not by food, and there is no strong scientific evidence that curd worsens or increases chest and throat infections, a paediatrician told The Week (29 January 2026); curd can be eaten in winter and at night. Some people notice more mucus for a while after eating it, but that is not an illness. Avoid it only if a doctor advises so for a specific condition.",
+    "source_org": "The Week",
+    "source_title": "The Week fact check: Can you fall ill if you have curd during the winter?",
+    "source_url": "https://www.theweek.in/news/health/2026/01/29/fact-check-can-you-fall-ill-if-you-have-curd-during-the-winter.html",
+    "url_confidence": "high"
+  },
+  {
+    "id": "copper-water-cure",
+    "myth": "Drinking water kept in a copper bottle or vessel cures arthritis and prevents strokes.",
+    "keywords": ["copper", "copper bottle", "copper vessel", "copper glass", "tamba", "tambe", "taamba", "lota", "arthritis", "gathiya", "joint pain", "stroke", "lakwa", "paralysis", "cure", "prevent", "तांबा", "तांबे", "ताँबे", "लोटा", "गठिया", "जोड़ों का दर्द", "स्ट्रोक", "लकवा", "इलाज", "তামা", "তামার", "ঘটি", "বাত", "স্ট্রোক", "পক্ষাঘাত"],
+    "anchors": ["copper", "tamba", "tambe", "taamba", "taambe", "तांबा", "तांबे", "ताँबा", "ताँबे", "ताम्र", "তামা", "তামার"],
+    "verdict": "MISLEADING",
+    "fact": "Copper water can kill some bacteria, but there is no conclusive evidence that it treats arthritis, and it does not prevent or treat a stroke, which is a medical emergency, according to THIP Media (September 2022, updated August 2025). Too much copper can cause headache, nausea, vomiting and diarrhoea, and at higher doses can harm the kidneys or liver, so it is no replacement for treatment.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check: Can drinking water from copper bottles cure diseases?",
+    "source_url": "https://www.thip.media/health-news-fact-check/fact-check-can-water-from-copper-bottles-cure-diseases/34988/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "papaya-pregnancy-miscarriage",
+    "myth": "Eating papaya during pregnancy causes a miscarriage.",
+    "keywords": ["papaya", "papita", "raw papaya", "kaccha papita", "unripe", "ripe", "pregnancy", "pregnant", "miscarriage", "abortion", "garbhpat", "baccha gir", "पपीता", "पपीते", "कच्चा पपीता", "पका पपीता", "गर्भावस्था", "गर्भवती", "गर्भपात", "पेपैन", "পেঁপে", "কাঁচা পেঁপে", "পাকা পেঁপে", "গর্ভাবস্থা", "গর্ভবতী", "গর্ভপাত"],
+    "anchors": ["papaya", "papita", "papeeta", "पपीता", "पपीते", "पपीतों", "পেঁপে"],
+    "verdict": "MISLEADING",
+    "fact": "Ripe papaya does not cause a miscarriage and is considered safe in moderation, a gynaecologist told THIP Media (updated 25 April 2023). Unripe or half-ripe papaya has latex that can cause contractions of the womb, so it is best avoided in pregnancy. Ask your doctor before changing your diet, and never try to end a pregnancy without medical care.",
+    "source_org": "THIP Media",
+    "source_title": "THIP Media fact check on papaya in pregnancy and miscarriage",
+    "source_url": "https://www.thip.media/?p=41603",
+    "url_confidence": "medium"
   }
 ]
