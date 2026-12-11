@@ -50,3 +50,7 @@ wrong signature gets `401`.
 - Have native speakers review the Hindi and Bengali output. The evidence pack's facts are English only, and quick mode
   does not translate them.
 - Not medical advice. Keep the disclaimer.
+
+## Voice notes
+
+With `GEMINI_API_KEY` set, the bot also checks voice notes (up to 2 minutes). It downloads the clip, asks Gemini to write down the words in the language spoken, replies with "I heard: …" above the usual check, and keeps nothing. Without a Gemini key it asks the person to type the message instead.

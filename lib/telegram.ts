@@ -2,7 +2,7 @@
 // Pure functions, no path aliases, so `node --test` can import them. Nothing here stores or logs message text.
 import { timingSafeEqual } from "node:crypto";
 
-export type TgIncoming = { updateId: string; chatId: number; kind: "text" | "unsupported"; text: string };
+export type TgIncoming = { updateId: string; chatId: number; kind: "text" | "voice" | "unsupported"; text: string; fileId?: string; seconds?: number };
 
 /** Telegram echoes the secret_token you gave setWebhook in X-Telegram-Bot-Api-Secret-Token. Constant-time compare. */
 export function verifySecret(header: string | null, secret: string): boolean {
@@ -22,6 +22,10 @@ export function parseUpdate(payload: unknown): TgIncoming | null {
   const updateId = String(u.update_id);
   const text = m.text;
   if (typeof text === "string" && text.trim()) return { updateId, chatId: chat.id, kind: "text", text: text.slice(0, 6000) };
+  const voice = (m.voice ?? m.audio) as { file_id?: unknown; duration?: unknown } | undefined;
+  if (voice && typeof voice.file_id === "string") {
+    return { updateId, chatId: chat.id, kind: "voice", text: "", fileId: voice.file_id, seconds: typeof voice.duration === "number" ? voice.duration : 0 };
+  }
   return { updateId, chatId: chat.id, kind: "unsupported", text: "" };
 }
 

@@ -3,7 +3,7 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import type { CheckResult } from "./schema";
 
-export type Incoming = { id: string; from: string; kind: "text" | "unsupported"; text: string };
+export type Incoming = { id: string; from: string; kind: "text" | "voice" | "unsupported"; text: string; mediaId?: string };
 
 /** Meta signs the raw body with the app secret: header is `sha256=<hex>`. Constant-time compare. */
 export function verifySignature(rawBody: string, header: string | null, appSecret: string): boolean {
@@ -31,6 +31,8 @@ export function parseIncoming(payload: unknown): Incoming[] {
         const body = (m.text as { body?: unknown } | undefined)?.body;
         if (m.type === "text" && typeof body === "string" && body.trim()) {
           out.push({ id, from, kind: "text", text: body.slice(0, 6000) });
+        } else if (m.type === "audio" && typeof (m.audio as { id?: unknown } | undefined)?.id === "string") {
+          out.push({ id, from, kind: "voice", text: "", mediaId: (m.audio as { id: string }).id });
         } else {
           out.push({ id, from, kind: "unsupported", text: "" });
         }
