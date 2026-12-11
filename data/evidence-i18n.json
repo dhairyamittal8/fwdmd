@@ -2030,6 +2030,90 @@
     "myth": "Kali mirch se haiza aur syphilis ka ilaj ho sakta hai.",
     "fact": "Iska koi bharosemand scientific saboot nahi hai ki kali mirch se haiza ya syphilis theek hota hai, doctors ne Medical Dialogues ko bataya (27 October 2024). Haiza mein turant shareer mein paani ki kami poori karna aur antibiotics zaroori hain, aur syphilis mein doctor ki likhi antibiotics ka poora course chahiye."
    }
+  },
+  "who-milk-cancer-hoax": {
+   "Hindi": {
+    "myth": "WHO ने चेतावनी दी है कि मिलावटी दूध की वजह से 87% भारतीयों को कैंसर हो जाएगा।",
+    "fact": "WHO ने दूध में मिलावट पर भारत को कोई सलाह जारी नहीं की है, और PIB फ़ैक्ट चेक ने वायरल पोस्ट को फ़र्ज़ी और छेड़छाड़ वाला बताया: इसमें एक एडिट किया हुआ लेख शेयर हो रहा है, और WHO के नाम से बताया गया कैंसर का अनुमान झूठा है (PIB फ़ैक्ट चेक, 3 अगस्त 2026, Organiser की रिपोर्ट)।"
+   },
+   "Bengali": {
+    "myth": "WHO সতর্ক করেছে যে ভেজাল দুধের কারণে 87% ভারতীয়ের ক্যান্সার হবে।",
+    "fact": "দুধে ভেজাল নিয়ে WHO ভারতকে কোনো পরামর্শ দেয়নি, আর PIB ফ্যাক্ট চেক ভাইরাল পোস্টটিকে ভুয়ো ও কারসাজি করা বলেছে: এতে একটি এডিট করা প্রতিবেদন শেয়ার হচ্ছে, আর WHO-র নামে বলা ক্যান্সারের পূর্বাভাস মিথ্যা (PIB ফ্যাক্ট চেক, 3 আগস্ট 2026, Organiser-এর প্রতিবেদন)।"
+   },
+   "Hinglish": {
+    "myth": "WHO ne warning di hai ki milawati doodh ki wajah se 87% Indians ko cancer ho jayega.",
+    "fact": "WHO ne doodh mein milawat par India ko koi advisory jaari nahi ki hai, aur PIB Fact Check ne viral post ko fake aur manipulated bataya: isme ek edit kiya hua article share ho raha hai, aur WHO ke naam se bataya gaya cancer ka anumaan jhootha hai (PIB Fact Check, 3 August 2026, Organiser ki report)."
+   }
+  },
+  "blood-on-call-hoax": {
+   "Hindi": {
+    "myth": "सरकार की ब्लड ऑन कॉल सेवा के लिए 104 पर कॉल कीजिए, कुछ घंटों में खून घर पहुँच जाएगा।",
+    "fact": "PIB फ़ैक्ट चेक के मुताबिक भारत सरकार ऐसी कोई ब्लड ऑन कॉल योजना नहीं चला रही; यह संदेश 2022 से घूम रहा है। 104 कई राज्यों में असली हेल्पलाइन है, पर सेहत से जुड़े सवालों और टेलीमेडिसिन के लिए, खून पहुँचाने के लिए नहीं (Lokmat Times, 19 मई 2025)।"
+   },
+   "Bengali": {
+    "myth": "সরকারের ব্লাড অন কল পরিষেবার জন্য 104-এ ফোন করুন, কয়েক ঘণ্টায় রক্ত বাড়িতে পৌঁছে যাবে।",
+    "fact": "PIB ফ্যাক্ট চেক জানিয়েছে, ভারত সরকার এমন কোনো ব্লাড অন কল প্রকল্প চালাচ্ছে না; বার্তাটি 2022 থেকে ঘুরছে। 104 কয়েকটি রাজ্যে আসল হেল্পলাইন, তবে স্বাস্থ্য-সংক্রান্ত প্রশ্ন আর টেলিমেডিসিনের জন্য, রক্ত পৌঁছে দেওয়ার জন্য নয় (Lokmat Times, 19 মে 2025)।"
+   },
+   "Hinglish": {
+    "myth": "Sarkar ki Blood on Call service ke liye 104 par call karo, kuch ghanton mein khoon ghar pahunch jayega.",
+    "fact": "PIB Fact Check ke mutabik Government of India aisi koi Blood on Call scheme nahi chala rahi; yeh message 2022 se ghoom raha hai. 104 kai states mein asli helpline hai, par health sawaalon aur telemedicine ke liye, khoon pahunchane ke liye nahi (Lokmat Times, 19 May 2025)."
+   }
+  },
+  "magnesium-bp-cause": {
+   "Hindi": {
+    "myth": "मैग्नीशियम की कमी हाई बीपी का सबसे बड़ा कारण है।",
+    "fact": "मैग्नीशियम की कमी हाई बीपी में कुछ भूमिका निभा सकती है, पर यह सबसे बड़ा कारण नहीं है। हाई बीपी के कई कारण होते हैं, जैसे ज़्यादा नमक, ज़्यादा वज़न, कम चलना-फिरना, तनाव, परिवार में बीपी, गुर्दे की बीमारी, धूम्रपान और शराब (Medical Dialogues, 1 मार्च 2025)।"
+   },
+   "Bengali": {
+    "myth": "ম্যাগনেসিয়ামের অভাবই উচ্চ রক্তচাপের প্রধান কারণ।",
+    "fact": "ম্যাগনেসিয়ামের অভাব উচ্চ রক্তচাপে কিছুটা ভূমিকা রাখতে পারে, কিন্তু এটি প্রধান কারণ নয়। উচ্চ রক্তচাপের অনেক কারণ আছে, যেমন বেশি নুন, বাড়তি ওজন, কম নড়াচড়া, মানসিক চাপ, পরিবারে রক্তচাপের ইতিহাস, কিডনির রোগ, ধূমপান আর মদ (Medical Dialogues, 1 মার্চ 2025)।"
+   },
+   "Hinglish": {
+    "myth": "Magnesium ki kami high BP ka sabse bada kaaran hai.",
+    "fact": "Magnesium ki kami high BP mein kuch role nibha sakti hai, par yeh sabse bada kaaran nahi hai. High BP ke kai kaaran hote hain, jaise zyada namak, zyada wazan, kam chalna-phirna, stress, family mein BP, kidney ki bimari, smoking aur sharab (Medical Dialogues, 1 March 2025)."
+   }
+  },
+  "soleus-pushup-sugar": {
+   "Hindi": {
+    "myth": "सोलियस पुश-अप (बैठे-बैठे एड़ियाँ उठाना) से एक घंटे में ब्लड शुगर 30 mg/dL घट जाती है।",
+    "fact": "इसका कोई वैज्ञानिक सबूत नहीं है कि सोलियस पुश-अप से एक घंटे में ब्लड शुगर 30 mg/dL घटती है। स्टडी बताती हैं कि यह शरीर को शुगर संभालने में मदद कर सकता है, पर असर धीरे-धीरे होता है, और डॉक्टरों ने एक घंटे में 30 अंक की गिरावट को अवास्तविक बताया (Medical Dialogues, 14 सितंबर 2026)।"
+   },
+   "Bengali": {
+    "myth": "সোলিয়াস পুশ-আপ (বসে বসে গোড়ালি তোলা) করলে এক ঘণ্টায় রক্তে সুগার 30 mg/dL কমে যায়।",
+    "fact": "সোলিয়াস পুশ-আপ এক ঘণ্টায় রক্তে সুগার 30 mg/dL কমায়, এর কোনো বৈজ্ঞানিক প্রমাণ নেই। গবেষণা বলছে এটি শরীরকে সুগার সামলাতে সাহায্য করতে পারে, তবে প্রভাব ধীরে ধীরে আসে, আর ডাক্তাররা এক ঘণ্টায় 30 পয়েন্ট কমাকে অবাস্তব বলেছেন (Medical Dialogues, 14 সেপ্টেম্বর 2026)।"
+   },
+   "Hinglish": {
+    "myth": "Soleus push-up (baithe-baithe ediyan uthana) se ek ghante mein blood sugar 30 mg/dL ghat jaati hai.",
+    "fact": "Iska koi scientific saboot nahi hai ki soleus push-up se ek ghante mein blood sugar 30 mg/dL ghatti hai. Studies batati hain ki yeh shareer ko sugar sambhalne mein madad kar sakta hai, par asar dheere-dheere hota hai, aur doctors ne ek ghante mein 30 point ki giravat ko unrealistic bataya (Medical Dialogues, 14 September 2026)."
+   }
+  },
+  "airway-clearing-foods": {
+   "Hindi": {
+    "myth": "प्याज, लहसुन, अदरक और नींबू सांस की बंद नली खोल देते हैं और फेफड़े साफ कर देते हैं।",
+    "fact": "प्याज, लहसुन, अदरक और नींबू सांस की बंद नली नहीं खोल सकते और न ही संक्रमण, दमा या फेफड़ों की लंबी बीमारी का इलाज कर सकते हैं, फेफड़ों के डॉक्टरों ने Medical Dialogues को बताया (3 नवंबर 2025)। इन्हें सीमित मात्रा में खाना सुरक्षित है, पर लंबी खांसी, सांस फूलने या छाती में जकड़न हो तो डॉक्टर को दिखाएँ।"
+   },
+   "Bengali": {
+    "myth": "পেঁয়াজ, রসুন, আদা আর লেবু বন্ধ শ্বাসনালী খুলে দেয় আর ফুসফুস পরিষ্কার করে।",
+    "fact": "পেঁয়াজ, রসুন, আদা আর লেবু বন্ধ শ্বাসনালী খুলতে পারে না, আর সংক্রমণ, হাঁপানি বা ফুসফুসের দীর্ঘমেয়াদি রোগও সারাতে পারে না, ফুসফুস বিশেষজ্ঞরা Medical Dialogues-কে বলেছেন (3 নভেম্বর 2025)। পরিমিত খাওয়া নিরাপদ, তবে কাশি না সারলে, শ্বাসকষ্ট বা বুকে কফ জমলে ডাক্তার দেখান।"
+   },
+   "Hinglish": {
+    "myth": "Pyaz, lahsun, adrak aur nimbu saans ki band nali khol dete hain aur phephde saaf kar dete hain.",
+    "fact": "Pyaz, lahsun, adrak aur nimbu saans ki band nali nahi khol sakte aur na hi infection, asthma ya phephdon ki lambi bimari ka ilaj kar sakte hain, pulmonologists ne Medical Dialogues ko bataya (3 November 2025). Inhe limit mein khana safe hai, par lambi khansi, saans phoolne ya chhaati mein jakdan ho to doctor ko dikhaiye."
+   }
+  },
+  "jamun-wood-water": {
+   "Hindi": {
+    "myth": "पानी की टंकी या मटके में जामुन की लकड़ी डालने से पानी साफ और पीने लायक हो जाता है।",
+    "fact": "पानी में जामुन की लकड़ी डालने से वह साफ या पीने लायक नहीं होता, और गंदे पानी के लिए सिर्फ़ घरेलू नुस्खे पर भरोसा करना सेहत के लिए खतरनाक हो सकता है। उबालना, सही वॉटर फ़िल्टर, क्लोरीन या UV तकनीक से पानी सुरक्षित होता है (THIP Media, 29 नवंबर 2026)।"
+   },
+   "Bengali": {
+    "myth": "জলের ট্যাঙ্ক বা কলসিতে জাম কাঠ রাখলে জল পরিষ্কার আর পানের যোগ্য হয়ে যায়।",
+    "fact": "জলে জাম কাঠ রাখলে জল পরিষ্কার বা পানের যোগ্য হয় না, আর দূষিত জলের জন্য শুধু ঘরোয়া টোটকার ওপর ভরসা করা স্বাস্থ্যের পক্ষে বিপজ্জনক হতে পারে। ফোটানো, ঠিকঠাক জলের ফিল্টার, ক্লোরিন বা UV প্রযুক্তি জলকে নিরাপদ করে (THIP Media, 29 নভেম্বর 2026)।"
+   },
+   "Hinglish": {
+    "myth": "Paani ki tanki ya matke mein jamun ki lakdi daalne se paani saaf aur peene laayak ho jaata hai.",
+    "fact": "Paani mein jamun ki lakdi daalne se woh saaf ya peene laayak nahi hota, aur gande paani ke liye sirf gharelu nuskhe par bharosa karna sehat ke liye khatarnak ho sakta hai. Ubaalna, sahi water filter, chlorine ya UV technology se paani safe hota hai (THIP Media, 29 November 2026)."
+   }
   }
  }
 }
