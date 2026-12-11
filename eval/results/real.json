@@ -4,13 +4,13 @@
     {
       "set": "Set 1 (used while tuning)",
       "covered": {
-        "right entry": 25,
-        "held back": 7,
+        "right entry": 26,
+        "held back": 8,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 2,
+        "held back": 0,
         "wrong entry": 0
       }
     },
@@ -69,13 +69,13 @@
     {
       "set": "Set 6 (clean test after the everyday words)",
       "covered": {
-        "right entry": 29,
+        "right entry": 30,
         "held back": 5,
         "wrong entry": 0
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 1,
+        "held back": 0,
         "wrong entry": 0
       }
     },
@@ -83,12 +83,12 @@
       "set": "Set 7 (clean test after batch 5)",
       "covered": {
         "right entry": 16,
-        "held back": 3,
+        "held back": 4,
         "wrong entry": 1
       },
       "uncovered": {
         "right entry": 0,
-        "held back": 1,
+        "held back": 0,
         "wrong entry": 0
       }
     },

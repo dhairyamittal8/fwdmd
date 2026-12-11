@@ -19,5 +19,5 @@
   {"lang": "Hindi", "text": "नाक-कान में सरसों का तेल डालकर कोरोना से बच सकते हैं", "ok": ["covid-home-cure"], "source_url": "https://www.thequint.com/hindi/webqoof/covid-19-fact-check-of-home-based-cures-of-virus-goes-viral"},
   {"lang": "Hindi", "text": "चूना करीब 70 बीमारियां ठीक कर सकता है", "ok": ["cure-all-remedy"], "covered_since": "batch 6", "source_url": "https://www.thequint.com/hindi/fit/lime-powder-chuna-health-benefits-fact-check"},
   {"lang": "Hindi", "text": "एक सर्व-उपचार प्राकृतिक तेल आपकी सभी बीमारियों का समाधान कर सकता है", "ok": ["cure-all-remedy"], "covered_since": "batch 6", "source_url": "https://www.thequint.com/hindi/webqoof/healing-oil-scam-medicine-cure-all-natural-doctor-miracle-fake-scam-alert-online-fraud-digital"},
-  {"lang": "Hindi", "text": "महाराष्ट्र के हिंगोली में 14 हजार महिलाएं कैंसर से पीड़ित हैं", "ok": [], "source_url": "https://www.thequint.com/hindi/webqoof/viral-claim-about-cancer-among-14000-women-in-maharashtras-hingoli-is-misleading"}
+  {"lang": "Hindi", "text": "महाराष्ट्र के हिंगोली में 14 हजार महिलाएं कैंसर से पीड़ित हैं", "ok": ["hingoli-cancer-screening"], "covered_since": "batch 13", "source_url": "https://www.thequint.com/hindi/webqoof/viral-claim-about-cancer-among-14000-women-in-maharashtras-hingoli-is-misleading"}
 ]
