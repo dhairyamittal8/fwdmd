@@ -1778,6 +1778,90 @@
     "myth": "Elaichi, shilajit ya koi gharelu nuskha mardana kamzori (napunsakta) ko hamesha ke liye theek kar deta hai.",
     "fact": "Kabhi-kabhar erection ki dikkat aam hai aur zyadatar stress, thakaan ya sharab se hoti hai. Agar baar-baar ho to doctor ko dikhayein: yeh kisi aisi bimari ka sign ho sakta hai jiska ilaaj hota hai, jaise high BP, high cholesterol, diabetes, depression ya hormone ki gadbad. Proven dawaiyan aur doosre ilaaj aam taur par madad karte hain. Online bikne wali kai dawaiyan nakli hoti hain."
    }
+  },
+  "wifi-radiation-harm": {
+   "Hindi": {
+    "myth": "वाई-फाई राउटर का रेडिएशन सेहत को नुकसान पहुँचाता है, इसलिए घर और स्कूल में वाई-फाई बंद रखना चाहिए।",
+    "fact": "ब्रिटेन की हेल्थ सिक्योरिटी एजेंसी (UKHSA) कहती है कि इसका कोई पक्का सबूत नहीं है कि वाई-फाई डिवाइस के रेडियो सिग्नल आम लोगों की सेहत को नुकसान पहुँचाते हैं, और संपर्क घटाने के लिए कोई अलग कदम उठाने की ज़रूरत नहीं है। उसकी जाँच में वाई-फाई डिवाइस से होने वाला संपर्क अंतरराष्ट्रीय सुरक्षा सीमाओं (ICNIRP) के मुकाबले बहुत कम मिला।"
+   },
+   "Bengali": {
+    "myth": "ওয়াই-ফাই রাউটারের রেডিয়েশন স্বাস্থ্যের ক্ষতি করে, তাই বাড়ি আর স্কুলে ওয়াই-ফাই বন্ধ রাখা উচিত।",
+    "fact": "ব্রিটেনের হেলথ সিকিউরিটি এজেন্সি (UKHSA) বলে, ওয়াই-ফাই ডিভাইসের রেডিও সিগন্যাল সাধারণ মানুষের স্বাস্থ্যের ক্ষতি করে এমন কোনো ধারাবাহিক প্রমাণ নেই, আর সংস্পর্শ কমাতে আলাদা কোনো পদক্ষেপের দরকার নেই। তাদের মাপজোকে ওয়াই-ফাই ডিভাইস থেকে সংস্পর্শ আন্তর্জাতিক নিরাপত্তা সীমার (ICNIRP) তুলনায় খুব কম পাওয়া গেছে।"
+   },
+   "Hinglish": {
+    "myth": "WiFi router ka radiation sehat ko nuksaan pahunchata hai, isliye ghar aur school mein WiFi band rakhna chahiye.",
+    "fact": "UK ki Health Security Agency (UKHSA) kehti hai ki iska koi pakka saboot nahi hai ki WiFi devices ke radio signals aam logon ki sehat ko nuksaan pahunchate hain, aur exposure kam karne ke liye koi alag step lene ki zaroorat nahi hai. Uski jaanch mein WiFi devices se exposure international safety limits (ICNIRP) ke mukable bahut kam mila."
+   }
+  },
+  "magnetic-earrings-weight-loss": {
+   "Hindi": {
+    "myth": "चुंबक वाली (मैग्नेटिक) बालियाँ पहनने से कान का एक्यूप्रेशर पॉइंट दबता है और वज़न कम होता है।",
+    "fact": "एक डॉक्टर ने NewsMeter को बताया कि ऐसा कोई मेडिकल शोध नहीं है जो दिखाए कि किसी भी तरह का चुंबक वज़न घटाता है। अमेरिका का फ़ेडरल ट्रेड कमीशन चेतावनी देता है कि ऐसी कोई चीज़ नहीं जिसे पहनकर या त्वचा पर लगाकर वज़न घटे।"
+   },
+   "Bengali": {
+    "myth": "চুম্বক লাগানো (ম্যাগনেটিক) কানের দুল পরলে কানের আকুপ্রেশার পয়েন্টে চাপ পড়ে আর ওজন কমে।",
+    "fact": "একজন ডাক্তার NewsMeter-কে বলেছেন, এমন কোনো চিকিৎসা গবেষণা নেই যা দেখায় যে কোনো ধরনের চুম্বক ওজন কমায়। আমেরিকার ফেডারেল ট্রেড কমিশন সতর্ক করে যে এমন কিছু নেই যা পরলে বা ত্বকে লাগালে ওজন কমে।"
+   },
+   "Hinglish": {
+    "myth": "Magnetic earrings pehenne se kaan ka acupressure point dabta hai aur vajan kam hota hai.",
+    "fact": "Ek doctor ne NewsMeter ko bataya ki aisi koi medical research nahi hai jo dikhaye ki kisi bhi tarah ka magnet vajan ghatata hai. America ka Federal Trade Commission warning deta hai ki aisi koi cheez nahi jise pehenkar ya skin par lagakar vajan ghate."
+   }
+  },
+  "ebola-cold-drink-hoax": {
+   "Hindi": {
+    "myth": "सरकार ने लोगों से कहा है कि कोल्ड ड्रिंक न पिएँ, क्योंकि उनमें इबोला वायरस मिला है।",
+    "fact": "PIB फ़ैक्ट चेक ने इस वायरल मैसेज को फ़र्ज़ी बताया: स्वास्थ्य मंत्रालय ने इबोला की वजह से कोल्ड ड्रिंक से बचने की कोई सलाह जारी नहीं की है (LatestLY, 24 सितंबर 2025)। हैदराबाद सिटी पुलिस ने कहा कि उसने ऐसा कोई मैसेज जारी नहीं किया, और BOOM ने पाया कि साथ में भेजी जा रही तस्वीरों का इससे कोई संबंध नहीं है।"
+   },
+   "Bengali": {
+    "myth": "সরকার মানুষকে কোল্ড ড্রিংক খেতে বারণ করেছে, কারণ তাতে ইবোলা ভাইরাস পাওয়া গেছে।",
+    "fact": "PIB ফ্যাক্ট চেক এই ভাইরাল মেসেজকে ভুয়ো বলেছে: স্বাস্থ্য মন্ত্রক ইবোলার কারণে কোল্ড ড্রিংক এড়াতে কোনো পরামর্শ জারি করেনি (LatestLY, ২৪ সেপ্টেম্বর ২০২৫)। হায়দরাবাদ সিটি পুলিশ বলেছে তারা এমন কোনো মেসেজ দেয়নি, আর BOOM দেখেছে এর সঙ্গে পাঠানো ছবিগুলোর সঙ্গে এর কোনো সম্পর্ক নেই।"
+   },
+   "Hinglish": {
+    "myth": "Sarkar ne logon se kaha hai ki cold drink na piyein, kyunki unmein Ebola virus mila hai.",
+    "fact": "PIB Fact Check ne is viral message ko fake bataya: Health Ministry ne Ebola ki wajah se cold drink se bachne ki koi advisory jaari nahi ki hai (LatestLY, 24 September 2025). Hyderabad City Police ne kaha ki usne aisa koi message jaari nahi kiya, aur BOOM ne paaya ki saath mein bheji ja rahi photos ka isse koi lena-dena nahi hai."
+   }
+  },
+  "colour-blind-black-white": {
+   "Hindi": {
+    "myth": "रंग अंधापन (कलर ब्लाइंडनेस) वाले लोग दुनिया को सिर्फ़ काले और सफ़ेद में देखते हैं।",
+    "fact": "रंग अंधापन वाले ज़्यादातर लोग रंग देखते हैं। सबसे आम प्रकार में लाल और हरे का फ़र्क करना मुश्किल होता है। बिल्कुल भी रंग न दिखना, सिर्फ़ सफ़ेद, काला और स्लेटी, बहुत ही दुर्लभ है (अमेरिका का नेशनल आई इंस्टीट्यूट; NIH News in Health)।"
+   },
+   "Bengali": {
+    "myth": "বর্ণান্ধ (কালার ব্লাইন্ড) মানুষরা পৃথিবীটা শুধু সাদা-কালোয় দেখেন।",
+    "fact": "বর্ণান্ধতা থাকা বেশিরভাগ মানুষ রং দেখতে পান। সবচেয়ে সাধারণ ধরনে লাল আর সবুজের তফাত বুঝতে অসুবিধা হয়। একেবারেই রং না দেখা, শুধু সাদা, কালো আর ধূসর, খুবই বিরল (আমেরিকার ন্যাশনাল আই ইনস্টিটিউট; NIH News in Health)।"
+   },
+   "Hinglish": {
+    "myth": "Colour blind log duniya ko sirf black and white mein dekhte hain.",
+    "fact": "Colour blindness wale zyadatar log rang dekhte hain. Sabse aam type mein laal aur hare ka farak karna mushkil hota hai. Bilkul bhi rang na dikhna, sirf safed, kaala aur grey, bahut hi rare hai (US National Eye Institute; NIH News in Health)."
+   }
+  },
+  "mango-cold-drink-death": {
+   "Hindi": {
+    "myth": "आम खाने के तुरंत बाद कोल्ड ड्रिंक पीने से मौत हो सकती है।",
+    "fact": "इसका कोई सबूत नहीं है कि आम खाने के तुरंत बाद सॉफ्ट ड्रिंक पीने से मौत हो सकती है, और NewsMeter को मैसेज में बताई गई मौत की कोई भरोसेमंद खबर नहीं मिली। एक डाइटीशियन ने NewsMeter को बताया कि दोनों में चीनी ज़्यादा होती है, इसलिए साथ लेने से चीनी और एसिडिटी बढ़ती है।"
+   },
+   "Bengali": {
+    "myth": "আম খাওয়ার ঠিক পরে কোল্ড ড্রিংক খেলে মৃত্যু হতে পারে।",
+    "fact": "আম খাওয়ার ঠিক পরে সফট ড্রিংক খেলে মৃত্যু হতে পারে, এমন কোনো প্রমাণ নেই, আর মেসেজে বলা মৃত্যুর কোনো বিশ্বাসযোগ্য খবর NewsMeter পায়নি। একজন ডায়েটিশিয়ান NewsMeter-কে বলেছেন, দুটোতেই চিনি বেশি, তাই একসঙ্গে খেলে চিনি আর অম্বল বাড়ে।"
+   },
+   "Hinglish": {
+    "myth": "Aam khane ke turant baad cold drink peene se maut ho sakti hai.",
+    "fact": "Iska koi saboot nahi hai ki aam khane ke turant baad soft drink peene se maut ho sakti hai, aur NewsMeter ko message mein batayi gayi maut ki koi bharosemand khabar nahi mili. Ek dietitian ne NewsMeter ko bataya ki dono mein cheeni zyada hoti hai, isliye saath lene se cheeni aur acidity badhti hai."
+   }
+  },
+  "bcg-lifelong-protection": {
+   "Hindi": {
+    "myth": "जन्म के समय लगा बीसीजी का टीका ज़िंदगी भर टीबी से बचाता है।",
+    "fact": "जन्म के समय लगा बीसीजी छोटे बच्चों को टीबी से बचाता है: द लैंसेट ग्लोबल हेल्थ में छपे एक बड़े अध्ययन में यह 5 साल से छोटे बच्चों में 37% असरदार पाया गया। उसी अध्ययन में किशोरों और बड़ों में इससे कोई बचाव नहीं मिला (बोस्टन यूनिवर्सिटी स्कूल ऑफ़ पब्लिक हेल्थ, 9 अगस्त 2022)।"
+   },
+   "Bengali": {
+    "myth": "জন্মের সময় দেওয়া বিসিজি টিকা সারাজীবন টিবি থেকে বাঁচায়।",
+    "fact": "জন্মের সময় দেওয়া বিসিজি ছোট শিশুদের টিবি থেকে রক্ষা করে: দ্য ল্যান্সেট গ্লোবাল হেলথে প্রকাশিত একটি বড় গবেষণায় এটি ৫ বছরের কম বয়সি শিশুদের মধ্যে ৩৭% কার্যকর পাওয়া গেছে। সেই গবেষণাতেই কিশোর ও প্রাপ্তবয়স্কদের মধ্যে এর কোনো সুরক্ষা পাওয়া যায়নি (বস্টন ইউনিভার্সিটি স্কুল অফ পাবলিক হেলথ, ৯ আগস্ট ২০২২)।"
+   },
+   "Hinglish": {
+    "myth": "Janam ke samay laga BCG ka teeka zindagi bhar TB se bachata hai.",
+    "fact": "Janam ke samay laga BCG chhote bachchon ko TB se bachata hai: The Lancet Global Health mein chhapi ek badi study mein yeh 5 saal se chhote bachchon mein 37% asardar paaya gaya. Usi study mein teenagers aur badon mein isse koi bachav nahi mila (Boston University School of Public Health, 9 August 2022)."
+   }
   }
  }
 }

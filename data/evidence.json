@@ -1522,5 +1522,77 @@
     "source_title": "NHS: Erection problems (erectile dysfunction)",
     "source_url": "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/",
     "url_confidence": "high"
+  },
+  {
+    "id": "wifi-radiation-harm",
+    "myth": "Radiation from WiFi routers harms human health, so WiFi should be switched off at home and in schools.",
+    "keywords": ["wifi", "wi-fi", "wi fi", "router", "routers", "radiation", "radio waves", "signal", "signals", "harm", "harmful", "dangerous", "health", "brain", "children", "school", "night", "switch off", "band karo", "khatarnak", "वाईफाई", "वाई-फाई", "राउटर", "रेडिएशन", "विकिरण", "तरंगें", "सिग्नल", "खतरनाक", "ख़तरनाक", "नुकसान", "दिमाग", "बच्चों", "रात", "বন্ধ", "ওয়াইফাই", "ওয়াই-ফাই", "রাউটার", "রেডিয়েশন", "বিকিরণ", "তরঙ্গ", "সিগন্যাল", "বিপজ্জনক", "ক্ষতি", "মস্তিষ্ক", "বাচ্চা", "রাতে"],
+    "anchors": ["wifi", "wi-fi", "wi fi", "wifi router", "router", "वाईफाई", "वाई-फाई", "राउटर", "ওয়াইফাই", "ওয়াই-ফাই", "রাউটার"],
+    "verdict": "MISLEADING",
+    "fact": "The UK Health Security Agency says there is no consistent evidence that radio signals from Wi-Fi devices harm the health of the general population, and that no extra steps are needed to reduce exposure. Its measurements found exposure from Wi-Fi devices is small compared with international safety guidelines (ICNIRP).",
+    "source_org": "UK Health Security Agency",
+    "source_title": "UKHSA: Wi-Fi radio waves and health",
+    "source_url": "https://www.gov.uk/government/publications/wireless-networks-wi-fi-radio-waves-and-health/wi-fi-radio-waves-and-health",
+    "url_confidence": "high"
+  },
+  {
+    "id": "magnetic-earrings-weight-loss",
+    "myth": "Wearing magnetic earrings presses an acupressure point on the ear and makes you lose weight.",
+    "keywords": ["magnetic", "magnet", "magnets", "earring", "earrings", "ear", "acupressure", "weight", "weight loss", "lose weight", "fat", "slim", "motapa", "vajan", "jhumka", "chumbak", "चुंबक", "चुंबकीय", "मैग्नेटिक", "मैग्नेट", "बाली", "बालियां", "झुमका", "कान", "एक्यूप्रेशर", "वजन", "वज़न", "मोटापा", "চুম্বক", "চৌম্বক", "ম্যাগনেটিক", "কানের দুল", "দুল", "কান", "আকুপ্রেশার", "ওজন", "মেদ"],
+    "anchors": ["magnetic", "magnet", "magnets", "chumbak", "magnetic earring", "magnetic earrings", "चुंबक", "चुंबकीय", "मैग्नेटिक", "मैग्नेट", "চুম্বক", "চৌম্বক", "ম্যাগনেটিক"],
+    "verdict": "FALSE",
+    "fact": "There is no medical research showing that magnets of any kind make people lose weight, a doctor told NewsMeter. The US Federal Trade Commission warns that nothing you can wear or apply to your skin will make you lose weight.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter fact check: Can magnetic earrings help in weight loss?",
+    "source_url": "https://newsmeter.in/fact-check/can-magnetic-earrings-help-in-weight-loss-721897",
+    "url_confidence": "high"
+  },
+  {
+    "id": "ebola-cold-drink-hoax",
+    "myth": "The government has told people to stop drinking cold drinks because they are contaminated with the Ebola virus.",
+    "keywords": ["ebola", "virus", "cold drink", "cold drinks", "soft drink", "soft drinks", "maaza", "maza", "7up", "sprite", "coca cola", "coke", "pepsi", "mountain dew", "contaminated", "blood", "police", "government", "advisory", "alert", "इबोला", "इबोला वायरस", "वायरस", "कोल्ड ड्रिंक", "कोल्ड ड्रिंक्स", "सॉफ्ट ड्रिंक", "माज़ा", "खून", "संक्रमित", "पुलिस", "सरकार", "एडवाइजरी", "अलर्ट", "ইবোলা", "ভাইরাস", "কোল্ড ড্রিংক", "কোল্ড ড্রিঙ্ক", "সফট ড্রিংক", "রক্ত", "সংক্রমিত", "পুলিশ", "সরকার", "সতর্কবার্তা"],
+    "anchors": ["ebola", "इबोला", "ईबोला", "ইবোলা"],
+    "verdict": "FALSE",
+    "fact": "PIB Fact Check called the viral message fake: the Health Ministry has issued no advisory asking people to avoid cold drinks because of Ebola (reported by LatestLY, 24 September 2025). Hyderabad City Police said it never released such a message, and BOOM found the pictures shared with it were unrelated.",
+    "source_org": "BOOM",
+    "source_title": "BOOM fact check: No Ebola found in cold drinks; unrelated pictures revive old hoax",
+    "source_url": "https://www.boomlive.in/fact-check/ebola-virus-in-cold-drink-viral-pictures-hyderabad-police-maza-7-up-coca-cola-mountain-dew-fake-news-13653",
+    "url_confidence": "high"
+  },
+  {
+    "id": "colour-blind-black-white",
+    "myth": "Colour-blind people see the world only in black and white.",
+    "keywords": ["colour blind", "color blind", "colour-blind", "color-blind", "colour blindness", "color blindness", "colour", "color", "black", "white", "black and white", "grey", "see", "red", "green", "rang", "andhapan", "रंग", "रंगों", "अंधापन", "कलर ब्लाइंड", "वर्णांध", "वर्णांधता", "काला", "सफेद", "सफ़ेद", "लाल", "हरा", "देख", "রং", "রঙ", "বর্ণান্ধ", "বর্ণান্ধতা", "কালার ব্লাইন্ড", "কালো", "সাদা", "লাল", "সবুজ", "দেখ"],
+    "anchors": ["colour blind", "color blind", "colour-blind", "color-blind", "colour blindness", "color blindness", "colorblind", "colourblind", "rang andhapan", "रंग अंधापन", "रंगांधता", "वर्णांध", "वर्णांधता", "कलर ब्लाइंड", "বর্ণান্ধ", "বর্ণান্ধতা", "কালার ব্লাইন্ড", "রং চিনতে"],
+    "verdict": "FALSE",
+    "fact": "Most people with colour blindness do see colours. The most common type makes it hard to tell red from green. Seeing no colour at all, only white, black and grey, is very rare (US National Eye Institute; NIH News in Health).",
+    "source_org": "National Eye Institute (US National Institutes of Health)",
+    "source_title": "NEI: Color blindness",
+    "source_url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness",
+    "url_confidence": "high"
+  },
+  {
+    "id": "mango-cold-drink-death",
+    "myth": "Drinking a cold drink right after eating mango can kill you.",
+    "keywords": ["mango", "mangoes", "aam", "cold drink", "cold drinks", "soft drink", "coke", "pepsi", "together", "after", "death", "die", "dies", "died", "poison", "zeher", "maut", "आम", "कोल्ड ड्रिंक", "सॉफ्ट ड्रिंक", "साथ", "बाद", "मौत", "मृत्यु", "जान", "ज़हर", "जहर", "আম", "কোল্ড ড্রিংক", "সফট ড্রিংক", "একসঙ্গে", "পরে", "মৃত্যু", "মারা", "বিষ"],
+    "anchors": ["mango", "mangoes", "aam", "आम", "আম"],
+    "verdict": "FALSE",
+    "fact": "There is no evidence that drinking a soft drink right after eating mango can cause death, and NewsMeter found no credible reports of the death the message describes. A dietitian told NewsMeter that both are high in sugar, so having them together adds up sugar and acidity.",
+    "source_org": "NewsMeter",
+    "source_title": "NewsMeter fact check: Gulping down a soft drink after eating mango does not cause death",
+    "source_url": "https://newsmeter.in/fact-check/fc-gulping-down-a-soft-drink-after-eating-mango-does-not-cause-death-695244",
+    "url_confidence": "high"
+  },
+  {
+    "id": "bcg-lifelong-protection",
+    "myth": "The BCG vaccine given at birth protects you from TB for the rest of your life.",
+    "keywords": ["bcg", "vaccine", "vaccination", "teeka", "tika", "tb", "tuberculosis", "birth", "baby", "child", "children", "adult", "adults", "life", "lifelong", "for life", "forever", "protect", "protection", "scar", "बीसीजी", "टीका", "वैक्सीन", "टीबी", "तपेदिक", "जन्म", "बच्चे", "बच्चों", "बड़े", "ज़िंदगी", "जिंदगी", "हमेशा", "सुरक्षा", "बचाव", "বিসিজি", "টিকা", "ভ্যাকসিন", "টিবি", "যক্ষ্মা", "জন্ম", "শিশু", "বাচ্চা", "বড়", "সারাজীবন", "সুরক্ষা"],
+    "anchors": ["bcg", "b.c.g.", "बीसीजी", "বিসিজি"],
+    "verdict": "MISLEADING",
+    "fact": "BCG given at birth protects young children against TB: a large study in The Lancet Global Health found it 37% effective in children under 5. The same study found it gave no protection to teenagers or adults (Boston University School of Public Health, 9 August 2022).",
+    "source_org": "Boston University School of Public Health",
+    "source_title": "BU SPH: BCG vaccine prevents tuberculosis in young children, but not adults",
+    "source_url": "https://www.bu.edu/sph/news/articles/2022/bcg-vaccine-prevents-tuberculosis-in-young-children-but-not-adults",
+    "url_confidence": "high"
   }
 ]
