@@ -5,17 +5,19 @@ Rated = quick mode still gives a FALSE or MISLEADING verdict after certified abs
 
 | Set | Kind | n | Rated | Softened |
 |---|---|---:|---:|---:|
-| heldout | myth | 30 | 24 | 0 |
-| heldout2 | myth | 30 | 22 | 0 |
+| heldout | myth | 30 | 23 | 0 |
+| heldout2 | myth | 30 | 21 | 0 |
 | expansion | myth | 57 | 43 | 2 |
 | expansion_near | not a pack myth | 19 | 1 | 0 |
 | stress (true + near) | not a pack myth | 20 | 2 | 2 |
-| batch1 | myth | 60 | 51 | 3 |
+| batch1 | myth | 60 | 50 | 4 |
 | batch1_near | not a pack myth | 20 | 3 | 0 |
 | batch2 | myth | 39 | 37 | 3 |
-| batch2_near | not a pack myth | 13 | 4 | 2 |
+| batch2_near | not a pack myth | 13 | 3 | 1 |
+| batch3 | myth | 27 | 27 | 0 |
+| batch3_near | not a pack myth | 12 | 1 | 0 |
 | negatives | not a pack myth | 12 | 0 | 0 |
 | fresh myths | myth | 20 | 14 | 0 |
-| fresh correct advice | not a pack myth | 20 | 6 | 1 |
+| fresh correct advice | not a pack myth | 20 | 5 | 0 |
 
 For myths, softened should be low: the reply is still correct but less direct. For the other sets, softened is a wrong "this message is false" that was avoided. The test sets were written by the same AI that wrote the training data and are not native-reviewed, so treat these as rough.

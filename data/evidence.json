@@ -1186,5 +1186,113 @@
     "source_title": "NHS: Paracetamol for adults",
     "source_url": "https://www.nhs.uk/medicines/paracetamol-for-adults/",
     "url_confidence": "high"
+  },
+  {
+    "id": "covid-vaccine-sudden-death",
+    "myth": "COVID vaccines are causing heart attacks and sudden deaths in young people.",
+    "keywords": ["covid", "corona", "vaccine", "covishield", "heart attack", "sudden death", "young", "youth", "gym", "dance", "कोरोना", "कोविड", "वैक्सीन", "टीका", "टीके", "हार्ट अटैक", "दिल का दौरा", "अचानक मौत", "युवा", "जवान", "করোনা", "কোভিড", "ভ্যাকসিন", "টিকা", "হার্ট অ্যাটাক", "আচমকা মৃত্যু", "হঠাৎ মৃত্যু", "তরুণ"],
+    "anchors": ["vaccine", "vaccination", "covishield", "teeka", "tika", "वैक्सीन", "टीका", "टीके", "टीकाकरण", "ভ্যাকসিন", "টিকা", "টিকার"],
+    "verdict": "FALSE",
+    "fact": "India's Health Ministry says studies by ICMR and AIIMS found no link between COVID-19 vaccines and sudden deaths in young adults; an ICMR study of people aged 18 to 45 found the vaccine does not raise the risk of unexplained sudden death. Causes it names include genetics, lifestyle, earlier illness and post-COVID problems.",
+    "source_org": "MoHFW (PIB)",
+    "source_title": "PIB: Studies by ICMR and AIIMS on sudden deaths among adults post COVID",
+    "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2141419",
+    "url_confidence": "high"
+  },
+  {
+    "id": "seizure-spoon-mouth",
+    "myth": "During a fit (seizure), put a spoon, key or finger in the person's mouth so they don't swallow their tongue, and hold them down.",
+    "keywords": ["seizure", "fits", "epilepsy", "mirgi", "spoon", "key", "keys", "chabi", "mouth", "tongue", "hold", "जीभ", "मिर्गी", "चम्मच", "चाबी", "मुंह", "मुँह", "पकड़", "দাঁতে", "মৃগী", "খিঁচুনি", "চামচ", "চাবি", "মুখে", "জিভ", "চেপে"],
+    "anchors": ["seizure", "seizures", "fits", "fit aaye", "fit aane", "fit aata", "epilepsy", "mirgi", "मिर्गी", "दौरा पड़", "दौरे पड़", "मिर्गी का दौरा", "মৃগী", "খিঁচুনি"],
+    "verdict": "FALSE",
+    "fact": "CDC's seizure first aid says not to put anything in the person's mouth and not to hold them down. Stay with them, time the seizure, turn them gently on their side, put something soft under their head and loosen anything around the neck. Give no water or food until they are fully alert, and call emergency services if it lasts more than 5 minutes, another seizure follows, or they are hurt or struggle to breathe.",
+    "source_org": "CDC",
+    "source_title": "CDC: First Aid for Seizures",
+    "source_url": "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+    "url_confidence": "high"
+  },
+  {
+    "id": "chickenpox-no-medicine",
+    "myth": "Chickenpox (choti mata) must not be treated: give no medicine, don't bathe the child, and it passes on its own.",
+    "keywords": ["chickenpox", "chicken pox", "choti mata", "medicine", "dawai", "bath", "nahana", "chhoti mata", "छोटी माता", "चेचक", "चिकनपॉक्स", "दवा", "नहलाना", "नहाना", "জলবসন্ত", "চিকেন পক্স", "মায়ের দয়া", "ওষুধ", "স্নান"],
+    "anchors": ["chickenpox", "chicken pox", "choti mata", "chhoti mata", "छोटी माता", "चिकनपॉक्स", "चिकन पॉक्स", "जल चेचक", "জলবসন্ত", "চিকেন পক্স", "চিকেনপক্স"],
+    "verdict": "MISLEADING",
+    "fact": "The NHS says chickenpox usually gets better on its own in 1 to 2 weeks, but care helps: plenty of fluids, paracetamol for pain, cool baths with the skin patted dry, and loose clothes. Avoid ibuprofen unless a doctor advises it, because it can cause serious skin infections. Get help if the skin around blisters turns red, hot or painful or a child seems dehydrated, and keep the child away from newborns and pregnant women. A vaccine exists.",
+    "source_org": "NHS",
+    "source_title": "NHS: Chickenpox",
+    "source_url": "https://www.nhs.uk/conditions/chickenpox/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "piles-home-cure",
+    "myth": "A home remedy (radish juice, a herbal powder or a special diet) cures piles for good in 3 days, so there is no need to see a doctor even with bleeding.",
+    "keywords": ["piles", "bawasir", "bavasir", "haemorrhoids", "hemorrhoids", "cure", "bleeding", "khooni", "बवासीर", "पाइल्स", "खूनी", "मस्से", "इलाज", "जड़ से", "অর্শ", "পাইলস", "রক্ত", "সেরে"],
+    "anchors": ["piles", "bawasir", "bavasir", "haemorrhoids", "hemorrhoids", "बवासीर", "पाइल्स", "অর্শ", "অর্শরোগ", "পাইলস"],
+    "verdict": "MISLEADING",
+    "fact": "The NHS says piles often get better on their own after a few days. Drinking plenty of fluids, eating plenty of fibre and not straining on the toilet help, and a pharmacist can suggest creams. See a doctor if they get worse, don't improve or keep coming back. Get urgent help for bleeding from the bottom, and go to emergency for bleeding that won't stop or severe pain. Piles that don't settle can be treated in hospital.",
+    "source_org": "NHS",
+    "source_title": "NHS: Piles (haemorrhoids)",
+    "source_url": "https://www.nhs.uk/conditions/piles-haemorrhoids/",
+    "url_confidence": "high"
+  },
+  {
+    "id": "hiv-herbal-cure",
+    "myth": "A herbal or ayurvedic medicine (or a baba's treatment) cures HIV/AIDS completely.",
+    "keywords": ["hiv", "aids", "cure", "cured", "herbal", "ayurvedic", "baba", "jadi buti", "ilaj", "एचआईवी", "एड्स", "इलाज", "जड़ी", "बूटी", "आयुर्वेदिक", "ठीक", "এইচআইভি", "এইডস", "চিকিৎসা", "সেরে", "ভেষজ", "আয়ুর্বেদিক"],
+    "anchors": ["hiv", "aids", "एचआईवी", "एड्स", "এইচআইভি", "এইডস"],
+    "verdict": "FALSE",
+    "fact": "WHO says there is no cure for HIV infection. Antiretroviral treatment (ART) stops symptoms and lets people with HIV live long, healthy lives, and people whose treatment keeps the virus undetectable do not pass HIV to their sexual partners.",
+    "source_org": "WHO",
+    "source_title": "WHO: HIV and AIDS",
+    "source_url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "url_confidence": "high"
+  },
+  {
+    "id": "eyes-tv-dim-light",
+    "myth": "Sitting close to the TV, reading in dim light or using screens ruins children's eyesight.",
+    "keywords": ["tv", "television", "close", "paas", "dim light", "kam roshni", "andhere", "reading", "padhna", "screen", "mobile", "eyes", "aankh", "eyesight", "टीवी", "पास", "कम रोशनी", "अंधेरे", "पढ़ना", "आंखें", "आँखें", "नज़र", "টিভি", "কাছে", "কম আলো", "অন্ধকারে", "পড়া", "চোখ", "দৃষ্টি"],
+    "anchors": ["tv", "television", "dim light", "kam roshni", "andhere", "टीवी", "कम रोशनी", "अंधेरे", "টিভি", "কম আলো", "অন্ধকারে", "আবছা আলো"],
+    "verdict": "FALSE",
+    "fact": "The American Academy of Ophthalmology says sitting very close to the TV may cause eye strain or a headache but does not damage vision in children or adults, and reading in dim light does not harm the eyes. Looking at a screen without breaks can tire the eyes but does not harm them.",
+    "source_org": "American Academy of Ophthalmology",
+    "source_title": "AAO: Eye health myths",
+    "source_url": "https://www.aao.org/eye-health/tips-prevention/five-vision-myths",
+    "url_confidence": "high"
+  },
+  {
+    "id": "knuckle-cracking-arthritis",
+    "myth": "Cracking your knuckles (fingers) causes arthritis.",
+    "keywords": ["knuckle", "knuckles", "cracking", "crack", "fingers", "ungli", "ungliyan", "chatkana", "arthritis", "gathiya", "उंगली", "उंगलियां", "उंगलियाँ", "चटकाना", "चटकाने", "गठिया", "আঙুল", "মটকানো", "ফোটানো", "বাত"],
+    "anchors": ["knuckle", "knuckles", "ungli chatkana", "ungliyan chatkana", "उंगलियां चटकाने", "उंगली चटकाने", "उंगलियाँ चटकाने", "चटकाने", "আঙুল মটকানো", "আঙুল ফোটানো", "মটকানো"],
+    "verdict": "FALSE",
+    "fact": "Harvard Health says cracking your knuckles probably won't raise your risk of arthritis, though doing it a lot may weaken your grip a little.",
+    "source_org": "Harvard Health Publishing",
+    "source_title": "Harvard Health: Does cracking knuckles cause arthritis?",
+    "source_url": "https://www.health.harvard.edu/pain/does-knuckle-cracking-cause-arthritis",
+    "url_confidence": "high"
+  },
+  {
+    "id": "cough-syrup-babies",
+    "myth": "Cough syrup is safe for babies and small children, so give it for every cough and cold.",
+    "keywords": ["cough syrup", "syrup", "cough", "cold", "khansi", "baby", "babies", "child", "children", "bachcha", "bacche", "कफ सिरप", "सिरप", "खांसी", "खाँसी", "जुकाम", "बच्चे", "बच्चा", "शिशु", "কাশির সিরাপ", "সিরাপ", "কাশি", "সর্দি", "শিশু", "বাচ্চা"],
+    "anchors": ["cough syrup", "syrup", "kaf sirap", "कफ सिरप", "सिरप", "सीरप", "কাশির সিরাপ", "সিরাপ", "কফ সিরাপ"],
+    "verdict": "FALSE",
+    "fact": "India's Health Ministry advised in October 2025 that cough and cold medicines should not be prescribed or given to children below 2 years, and are generally not recommended below 5 years; above 5, any use should follow a doctor's careful check. Take a child with a cough or cold to a doctor rather than giving syrup on your own.",
+    "source_org": "MoHFW (All India Radio)",
+    "source_title": "AIR News: Centre issues advisory not to prescribe or dispense cough, cold medications to children below two years",
+    "source_url": "https://www.newsonair.gov.in/health-ministry-advises-cough-syrups-should-not-be-prescribed-or-dispensed-to-children-below-two-years",
+    "url_confidence": "high"
+  },
+  {
+    "id": "glasses-weaken-eyes",
+    "myth": "Wearing glasses makes your eyes weaker and your number keeps going up, so it is better not to wear them.",
+    "keywords": ["glasses", "spectacles", "chashma", "chashmah", "weak", "weaker", "kamzor", "dependent", "चश्मा", "चश्मे", "कमज़ोर", "कमजोर", "आंखें", "आँखें", "চশমা", "দুর্বল", "চোখ"],
+    "anchors": ["weaker", "weaken", "weakens", "kamzor", "kamjor", "worse", "badhta", "badh jata", "badhega", "कमज़ोर", "कमजोर", "बढ़ता", "बढ़ जाता", "बढ़ेगा", "দুর্বল", "বাড়তেই", "বেড়ে যায়", "বাড়বে"],
+    "verdict": "FALSE",
+    "fact": "The American Academy of Ophthalmology says wearing glasses won't make your vision worse. Wear the glasses your eye doctor prescribes.",
+    "source_org": "American Academy of Ophthalmology",
+    "source_title": "AAO: Eye health myths",
+    "source_url": "https://www.aao.org/eye-health/tips-prevention/five-vision-myths",
+    "url_confidence": "high"
   }
 ]

@@ -12,12 +12,12 @@ Matching, certified abstention and the direction checker run exactly as in the a
 | Set 2 (used to pick new entries) | no | 6 | n/a | 6 | 0 |
 | Set 3 (collected after the last change) | yes | 11 | 7 | 2 | 2 |
 | Set 3 (collected after the last change) | no | 12 | n/a | 12 | 0 |
-| Set 4 (Hindi, showed the gap fixed next) | yes | 6 | 1 | 5 | 0 |
+| Set 4 (Hindi, showed the gap fixed next) | yes | 6 | 0 | 6 | 0 |
 | Set 4 (Hindi, showed the gap fixed next) | no | 5 | n/a | 5 | 0 |
-| Set 5 (clean test before batch 2) | yes | 27 | 16 | 11 | 0 |
+| Set 5 (clean test before batch 2) | yes | 27 | 17 | 10 | 0 |
 | Set 5 (clean test before batch 2) | no | 2 | n/a | 2 | 0 |
 
-On real traffic most claims are outside the 99-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 108-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
@@ -100,7 +100,7 @@ On real traffic most claims are outside the 99-fact pack, so the number that mat
 | Set 3 | English | Fish prasadam cures asthma and other respiratory illnesses | none | held back |
 | Set 3 | English | The Vaidban kala gond kit relieves joint pain without surgery | arthritis-home-cure | held back |
 | Set 3 | English | Dandelion root tea kills cancer cells in 48 hours | cancer-home-cure | wrong entry (sugar-feeds-cancer) |
-| Set 4 | Hindi | नींबू पानी पीने से आंखों की हर समस्या ठीक हो जाती है, चश्मा भी उतर जाता है | glasses-removal-remedy | right entry (glasses-removal-remedy) |
+| Set 4 | Hindi | नींबू पानी पीने से आंखों की हर समस्या ठीक हो जाती है, चश्मा भी उतर जाता है | glasses-removal-remedy | held back |
 | Set 4 | Hindi | नींबू के रस में पपीते के बीज मिलाकर खाने से लीवर से जुड़ी सभी समस्याएं खत्म हो जाती हैं | liver-detox-drink | held back |
 | Set 4 | Hindi | पपीते के बीज खाने से पुरुषों की प्रजनन क्षमता बढ़ जाती है | none | held back |
 | Set 4 | Hindi | पेट या गले का दर्द पपीते के बीज खाने से ठीक हो जाता है | none | held back |
@@ -119,7 +119,7 @@ On real traffic most claims are outside the 99-fact pack, so the number that mat
 | Set 5 | English | The BCG vaccine protects you from TB for life | none | held back |
 | Set 5 | English | If you feel fine, you don't need blood pressure medication | bp-stop-medicine | held back |
 | Set 5 | English | Asthma inhalers are addictive and stop working over time | asthma-inhaler-harmful | right entry (asthma-inhaler-harmful) |
-| Set 5 | English | People with asthma should avoid exercise | asthma-inhaler-harmful | held back |
+| Set 5 | English | People with asthma should avoid exercise | asthma-inhaler-harmful | right entry (asthma-inhaler-harmful) |
 | Set 5 | English | A diet of lemon water, raw turmeric, apple cider vinegar, neem and tulsi cured stage-4 breast cancer in 40 days | cancer-home-cure, turmeric-cures | right entry (cancer-home-cure, turmeric-cures) |
 | Set 5 | English | Consuming Aparajita tea cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 5 | English | A guava leaf, turmeric and black pepper mixture removes the sugar from your veins | diabetes-methi-cure, diabetes-stop-insulin | held back |
