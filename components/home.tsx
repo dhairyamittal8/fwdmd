@@ -2,48 +2,26 @@
 
 import { useEffect, useState } from "react";
 import Checker from "@/components/checker";
-import { UI, UI_LANGS, pickUiLang, type UiLang } from "@/lib/ui-strings";
+import { UI, UI_LANGS } from "@/lib/ui-strings";
+import { useUiLang } from "@/components/ui-lang";
 
 import { BIG_TEXT_KEY as SIZE_KEY } from "@/components/text-size";
 
-const LANG_KEY = "fwdmd-ui-lang";
-
 /** The check page, in English, Hindi or Bengali, with a bigger-text switch. Both choices stay on this phone only. */
 export default function Home() {
-  const [ui, setUi] = useState<UiLang>("en");
+  const { ui, setUi } = useUiLang();
   const [big, setBig] = useState(false);
 
   useEffect(() => {
-    let saved: string | null = null;
-    let savedBig: string | null = null;
     try {
-      saved = localStorage.getItem(LANG_KEY);
-      savedBig = localStorage.getItem(SIZE_KEY);
-    } catch {
-      // storage blocked (private mode): fall back to the browser's language
-    }
-    setUi(pickUiLang(saved, navigator.languages ?? [navigator.language]));
-    setBig(savedBig === "1");
+      setBig(localStorage.getItem(SIZE_KEY) === "1");
+    } catch {}
   }, []);
-
-  useEffect(() => {
-    document.documentElement.lang = ui;
-    return () => {
-      document.documentElement.lang = "en"; // the other pages are in English
-    };
-  }, [ui]);
 
   useEffect(() => {
     // Tailwind sizes are in rem, so scaling the root font scales the whole page, buttons included.
     document.documentElement.style.fontSize = big ? "120%" : "";
   }, [big]);
-
-  function chooseLang(l: UiLang) {
-    setUi(l);
-    try {
-      localStorage.setItem(LANG_KEY, l);
-    } catch {}
-  }
 
   function toggleBig() {
     setBig((b) => {
@@ -68,7 +46,7 @@ export default function Home() {
               type="button"
               lang={l.code}
               aria-pressed={ui === l.code}
-              onClick={() => chooseLang(l.code)}
+              onClick={() => setUi(l.code)}
               className={
                 "min-h-9 rounded-md border px-3 py-1 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 " +
                 (ui === l.code ? "border-primary bg-primary text-primary-foreground" : "bg-background hover:bg-accent")

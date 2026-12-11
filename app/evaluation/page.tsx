@@ -2,6 +2,7 @@ import Image from "next/image";
 import results from "@/eval/results.json";
 import real from "@/eval/results/real.json";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { EnglishOnlyNote } from "@/components/site-chrome";
 
 export const metadata = { title: "Evaluation · FwdMD" };
 
@@ -26,7 +27,8 @@ export default function Evaluation() {
   const unprovenN =results.label_counts.unproven;
 
   return (
-    <article className="space-y-8">
+    <article lang="en" className="space-y-8">
+      <EnglishOnlyNote />
       <header className="space-y-2">
         <h1 className="text-2xl font-bold">Evaluation</h1>
         <p className="text-muted-foreground">

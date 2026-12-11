@@ -87,7 +87,7 @@ If every AI call fails (credit, outage, rate limit), text forwards fall back to 
 | Myth radar (`/radar`) and a shared answer cache | `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` (or Vercel's Upstash integration, which sets `KV_REST_API_*`) | Upstash free database |
 | Voice notes on the Telegram and WhatsApp bots | `GEMINI_API_KEY` | Google AI Studio free key |
 | Speak a forward, read the reply aloud (web) | nothing: uses the browser's own speech features | free |
-| Check page in Hindi or Bengali, bigger text (web) | nothing: picks the phone's language, with a switch on the page; both choices are saved on the phone only | free |
+| Check page, menu, footer and privacy page in Hindi or Bengali, bigger text (web) | nothing: picks the phone's language, with a switch on the page; both choices are saved on the phone only | free |
 
 ## Deploy (free)
 
