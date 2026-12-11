@@ -192,6 +192,13 @@ test("the lemon-on-skin entry needs a lemon word: a nutmeg skin claim does not c
   assert.deepEqual(ids("Nimbu ka ras chehre par ragdo, skin gori aur glowing ho jaayegi"), ["lemon-skin-remedy"]);
 });
 
+test("batch 13: the methi skin entry needs methi and skin words, and the IBS entry needs an IBS word", () => {
+  // A lemon glow claim stays with the lemon entry, and a methi sugar claim stays with the diabetes entry.
+  assert.ok(!ids("Nimbu ka ras chehre par ragdo, skin gori aur glowing ho jaayegi").includes("methi-water-glowing-skin"));
+  assert.equal(check("मेथी दाना रात को भिगोकर सुबह खाली पेट पिएं, शुगर जड़ से खत्म").claims[0].sources[0]?.id, "diabetes-methi-cure");
+  assert.ok(!ids("Vijaysar ke glass ka paani peene se sugar control hota hai").includes("vijaysar-glass-ibs"));
+});
+
 test("batch 8 entries need their topic word: Hindi aam in 'aam aadmi' or a TB claim without BCG does not cite them", () => {
   assert.ok(!ids("आम आदमी को ठंडा पानी नहीं पीना चाहिए").includes("mango-cold-drink-death"));
   assert.ok(!ids("TB only affects the lungs").includes("bcg-lifelong-protection"));

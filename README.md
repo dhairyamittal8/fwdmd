@@ -274,6 +274,22 @@ nutmeg entry needs a nutmeg word, because amla and dark spots both appear in oth
 mode now answers 149 claims with the right fact (was 143), with 4 wrong answers (unchanged) and none for an uncovered
 claim. The catch rate at the certified 5% risk is 93.1% (was 93.5%); on held-out halves 92.2% (was 91.7%).
 
+A thirteenth batch adds four more, each from a page we read: roasted ajwain, jeera and elaichi working as a painkiller
+(THIP Media: no good human study shows it, and relief from gas is not pain relief), water from a vijaysar wood glass
+controlling IBS (THIP Media: human studies of vijaysar are about blood sugar), methi water giving glowing skin in seven
+days (THIP Media) and 14,000 women in Hingoli having cancer (The Quint: about 14,500 women showed cancer-like symptoms in
+screening, and 12 cancers were confirmed), bringing the pack to 161. Of the 4 real claims these cover, quick mode
+answers the vijaysar and methi claims with the right fact and holds back the painkiller and Hingoli claims under
+certified abstention; nothing was changed after that run. All 12 of its new test forwards find the right entry first
+and are answered. 1 of its 4 correct test statements (get a breast lump or a mouth ulcer that won't heal checked for
+cancer) is flagged, and it cites the burns entry, which comes from an older entry's keywords, not this batch. The methi
+entry needs a methi word, and its keywords are only skin words, so a methi claim about sugar or cholesterol still goes
+to the diabetes or cholesterol entry and a lemon glow claim stays with the lemon entry. Those anchors were chosen with
+test sentences, one of which was the wording of the set-6 methi claim, so that claim is not a clean test. The IBS entry
+needs an IBS word rather than "vijaysar", which also appears in diabetes remedies. Across the eight sets quick mode now
+answers 151 claims with the right fact (was 149), with 4 wrong answers (unchanged) and none for an uncovered claim. The
+catch rate at the certified 5% risk is 93.3% (was 93.1%); on held-out halves 92.3% (was 92.2%).
+
 ## WhatsApp
 
 `app/api/whatsapp/route.ts` is a WhatsApp Cloud API webhook (signature-verified, rate-limited, nothing stored). Setup and

@@ -6,8 +6,8 @@ Matching, certified abstention and the direction checker run exactly as in the a
 
 | Set | Pack covers it? | n | Answered with a right entry | Held back | Answered with a wrong entry |
 |---|---|---:|---:|---:|---:|
-| Set 1 (used while tuning) | yes | 32 | 25 | 7 | 0 |
-| Set 1 (used while tuning) | no | 2 | n/a | 2 | 0 |
+| Set 1 (used while tuning) | yes | 34 | 26 | 8 | 0 |
+| Set 1 (used while tuning) | no | 0 | n/a | 0 | 0 |
 | Set 2 (used to pick new entries) | yes | 22 | 19 | 3 | 0 |
 | Set 2 (used to pick new entries) | no | 0 | n/a | 0 | 0 |
 | Set 3 (collected after the last change) | yes | 21 | 17 | 2 | 2 |
@@ -16,27 +16,27 @@ Matching, certified abstention and the direction checker run exactly as in the a
 | Set 4 (Hindi, showed the gap fixed next) | no | 0 | n/a | 0 | 0 |
 | Set 5 (clean test before batch 2) | yes | 29 | 19 | 9 | 1 |
 | Set 5 (clean test before batch 2) | no | 0 | n/a | 0 | 0 |
-| Set 6 (clean test after the everyday words) | yes | 34 | 29 | 5 | 0 |
-| Set 6 (clean test after the everyday words) | no | 1 | n/a | 1 | 0 |
-| Set 7 (clean test after batch 5) | yes | 20 | 16 | 3 | 1 |
-| Set 7 (clean test after batch 5) | no | 1 | n/a | 1 | 0 |
+| Set 6 (clean test after the everyday words) | yes | 35 | 30 | 5 | 0 |
+| Set 6 (clean test after the everyday words) | no | 0 | n/a | 0 | 0 |
+| Set 7 (clean test after batch 5) | yes | 21 | 16 | 4 | 1 |
+| Set 7 (clean test after batch 5) | no | 0 | n/a | 0 | 0 |
 | Set 8 (clean test after batch 6, then used to check keyword parity) | yes | 24 | 18 | 6 | 0 |
 | Set 8 (clean test after batch 6, then used to check keyword parity) | no | 0 | n/a | 0 | 0 |
 
-On real traffic most claims are outside the 157-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
+On real traffic most claims are outside the 161-fact pack, so the number that matters most is the last column: how often quick mode answers with a fact that doesn't fit. Holding back is the right outcome for uncovered claims; the AI path is what answers them.
 
 | Set | Lang | Claim | Entries that fit | Quick mode |
 |---|---|---|---|---|
 | Set 1 | Hindi | घुटने पर आक के पत्ते लपेटने से जोड़ों के दर्द का इलाज या उसे ठीक किया जा सकता है। | arthritis-home-cure | held back |
 | Set 1 | Hindi | पुदीने का रस पीने या पुदीने से बने घरेलू उपचारों का सेवन करने से लिवर साफ हो जाता है | liver-detox-drink | right entry (liver-detox-drink) |
 | Set 1 | Hindi | त्वचा पर नींबू और कॉफी रगड़ने से त्वचा चमकदार और साफ हो जाती है | lemon-skin-remedy | right entry (lemon-skin-remedy) |
-| Set 1 | Hindi | भुनी हुई अजवाइन, जीरा और इलायची शरीर के लिए दर्द निवारक के रूप में काम करते हैं | none | held back |
+| Set 1 | Hindi | भुनी हुई अजवाइन, जीरा और इलायची शरीर के लिए दर्द निवारक के रूप में काम करते हैं | spice-mix-painkiller | held back |
 | Set 1 | Hindi | हर्बल फुट पील मास्क डायबिटीज को नियंत्रित करने में मदद करता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | कचनार की चाय पीने से थायरॉइड संबंधी बीमारियों का इलाज हो जाता है | thyroid-home-cure | right entry (thyroid-home-cure) |
 | Set 1 | Hindi | सेब के साथ लौंग खाने से माइग्रेन और एसिडिटी ठीक हो जाती है | migraine-quick-cure | right entry (migraine-quick-cure) |
 | Set 1 | Hindi | नींबू पानी के साथ इसबगोल का सेवन करने से वजन कम होता है | weight-loss-fast-drink | right entry (weight-loss-fast-drink) |
 | Set 1 | Hindi | जामुन का पाउडर डायबिटीज को रिवर्स कर देता है | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-stop-insulin, diabetes-methi-cure) |
-| Set 1 | Hindi | विजयसार की लकड़ी के गिलास में रखा पानी पीने से IBS नियंत्रित रहता है | none | held back |
+| Set 1 | Hindi | विजयसार की लकड़ी के गिलास में रखा पानी पीने से IBS नियंत्रित रहता है | vijaysar-glass-ibs | right entry (vijaysar-glass-ibs) |
 | Set 1 | Hindi | ब्लैक कॉफी पीने से लिवर डिटॉक्स होता है | liver-detox-drink | right entry (liver-detox-drink) |
 | Set 1 | Hindi | नाभि में तेल डालने से मधुमेह कम हो जाता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | लकवा होने पर मरीज़ को तुरंत एक चम्मच शहद में दो लहसुन मिलाकर खिलाने से वह ठीक हो जाता है | stroke-needle-prick | held back |
@@ -180,7 +180,7 @@ On real traffic most claims are outside the 157-fact pack, so the number that ma
 | Set 6 | Hindi | गाय का मूत्र (गोमूत्र) पीना इंसानों की सेहत के लिए फायदेमंद है | cow-urine-health | right entry (cow-urine-health) |
 | Set 6 | Hindi | जामुन की लकड़ी पानी को साफ करके पीने लायक बना देती है | jamun-wood-water | right entry (jamun-wood-water) |
 | Set 6 | Hindi | आंवले का जूस पीने से फैटी लिवर की बीमारी ठीक हो जाती है | liver-detox-drink | right entry (liver-detox-drink) |
-| Set 6 | Hindi | मेथी का पानी पीने से 7 दिन में त्वचा में निखार आ जाता है | none | held back |
+| Set 6 | Hindi | मेथी का पानी पीने से 7 दिन में त्वचा में निखार आ जाता है | methi-water-glowing-skin | right entry (methi-water-glowing-skin) |
 | Set 7 | English | Kali mirch and sonth cure thyroid within a month | thyroid-home-cure | right entry (thyroid-home-cure) |
 | Set 7 | English | Kali mirch, maghpeepal and sauth cure thyroid | thyroid-home-cure | held back |
 | Set 7 | English | Massaging with garlic, coconut oil, turmeric, black pepper and Vicks cures arthritis | arthritis-home-cure | right entry (arthritis-home-cure) |
@@ -201,7 +201,7 @@ On real traffic most claims are outside the 157-fact pack, so the number that ma
 | Set 7 | Hindi | नाक-कान में सरसों का तेल डालकर कोरोना से बच सकते हैं | covid-home-cure | held back |
 | Set 7 | Hindi | चूना करीब 70 बीमारियां ठीक कर सकता है | cure-all-remedy | right entry (cure-all-remedy) |
 | Set 7 | Hindi | एक सर्व-उपचार प्राकृतिक तेल आपकी सभी बीमारियों का समाधान कर सकता है | cure-all-remedy | right entry (cure-all-remedy) |
-| Set 7 | Hindi | महाराष्ट्र के हिंगोली में 14 हजार महिलाएं कैंसर से पीड़ित हैं | none | held back |
+| Set 7 | Hindi | महाराष्ट्र के हिंगोली में 14 हजार महिलाएं कैंसर से पीड़ित हैं | hingoli-cancer-screening | held back |
 | Set 8 | English | Green juice of mint, coriander, spinach, basil, neem, curry leaves and amla lets you stop BP medicine within seven days | bp-stop-medicine | held back |
 | Set 8 | English | The soleus push-up lowers blood sugar by 30 mg/dL in an hour | soleus-pushup-sugar | right entry (soleus-pushup-sugar) |
 | Set 8 | English | Muskmelon peel water with sugar removes stones from the body within 30 minutes | kidney-stone-juice, gallstone-home-cure | held back |

@@ -1,0 +1,161 @@
+{
+ "rows": [
+  {
+   "lang": "Hindi",
+   "id": "spice-mix-painkiller",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "अजवाइन, जीरा और इलायची भूनकर पीस लें, रोज़ एक चम्मच लें, बदन दर्द गायब और पेनकिलर की ज़रूरत खत्म।",
+   "shown": [
+    "spice-mix-painkiller"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "spice-mix-painkiller",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "জোয়ান, জিরে আর এলাচ ভেজে গুঁড়ো করে খেলে গা ব্যথা সেরে যায়, ব্যথানাশক ওষুধ লাগে না।",
+   "shown": [
+    "spice-mix-painkiller"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "spice-mix-painkiller",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Ajwain jeera elaichi bhoon ke churan banao, body pain ke liye painkiller se better hai.",
+   "shown": [
+    "spice-mix-painkiller"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "vijaysar-glass-ibs",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "विजयसार के गिलास में रात भर पानी रखकर सुबह पिएं, IBS हमेशा के लिए ठीक हो जाएगा।",
+   "shown": [
+    "vijaysar-glass-ibs"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "vijaysar-glass-ibs",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "বিজয়সার কাঠের গ্লাসে জল রেখে খেলে আইবিএস সেরে যায়, পেটের সব সমস্যা দূর।",
+   "shown": [
+    "vijaysar-glass-ibs"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "vijaysar-glass-ibs",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "IBS ke patients vijaysar glass ka paani piyein, gut heal ho jaayega, dawa ki zaroorat nahi.",
+   "shown": [
+    "vijaysar-glass-ibs"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "methi-water-glowing-skin",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "रोज़ सुबह खाली पेट मेथी का पानी पिएं, सिर्फ़ 7 दिन में चेहरे पर निखार आ जाएगा।",
+   "shown": [
+    "methi-water-glowing-skin"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "methi-water-glowing-skin",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "সকালে মেথি ভেজানো জল খান, এক সপ্তাহে ত্বক উজ্জ্বল আর চকচকে হয়ে যাবে।",
+   "shown": [
+    "methi-water-glowing-skin"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "methi-water-glowing-skin",
+   "gold": "FALSE",
+   "pred": "FALSE",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Methi ka paani 7 din piyo, skin glowing aur clear ho jaayegi, parlour jaane ki zaroorat nahi.",
+   "shown": [
+    "methi-water-glowing-skin"
+   ]
+  },
+  {
+   "lang": "Hindi",
+   "id": "hingoli-cancer-screening",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "चौंकाने वाली खबर: महाराष्ट्र के हिंगोली ज़िले में 14 हज़ार महिलाओं को कैंसर निकला।",
+   "shown": [
+    "hingoli-cancer-screening"
+   ]
+  },
+  {
+   "lang": "Bengali",
+   "id": "hingoli-cancer-screening",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "মহারাষ্ট্রের হিঙ্গোলিতে ১৪ হাজার মহিলার ক্যান্সার ধরা পড়েছে, সরকার চুপ।",
+   "shown": [
+    "hingoli-cancer-screening"
+   ]
+  },
+  {
+   "lang": "Hinglish",
+   "id": "hingoli-cancer-screening",
+   "gold": "MISLEADING",
+   "pred": "MISLEADING",
+   "top1": true,
+   "inSet": true,
+   "abstained": false,
+   "text": "Hingoli mein 14,000 auraton ko cancer, Sanjeevani survey mein khulasa, share karo.",
+   "shown": [
+    "hingoli-cancer-screening"
+   ]
+  }
+ ],
+ "negatives": []
+}
