@@ -28,7 +28,11 @@ that the Hindi and Bengali promise no more than the English (for example that no
 is a guarantee on any forward). `tests/how-strings.test.ts` checks the shape, the script and the numbers.
 
 The myth radar page is in `lib/radar-strings.ts`; its myths come from the same translations as the replies. Its privacy
-lines matter most, so check that they promise exactly what the English does. Evaluation is still English only; it says
-so in the chosen language at the top.
+lines matter most, so check that they promise exactly what the English does.
+
+Evaluation opens with a plain summary in `lib/eval-strings.ts`, filled with the real-claim totals; check that the Hindi
+and Bengali do not make the 5-in-100 limit or the results sound stronger than the English. The detailed results under it
+are still English only, and a line in the chosen language says so. `tests/eval-strings.test.ts` checks the shape, the
+script and the numbers.
 
 Reviews so far: none.

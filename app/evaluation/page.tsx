@@ -2,7 +2,10 @@ import Image from "next/image";
 import results from "@/eval/results.json";
 import real from "@/eval/results/real.json";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import EVIDENCE from "@/data/evidence.json";
 import { EnglishOnlyNote } from "@/components/site-chrome";
+import EvalSummary from "@/components/eval-summary";
+import { realTotals } from "@/lib/eval-strings";
 
 export const metadata = { title: "Evaluation · FwdMD" };
 
@@ -28,6 +31,7 @@ export default function Evaluation() {
 
   return (
     <article lang="en" className="space-y-8">
+      <EvalSummary nums={realTotals(real.sets, EVIDENCE.length)} />
       <EnglishOnlyNote />
       <header className="space-y-2">
         <h1 className="text-2xl font-bold">Evaluation</h1>
@@ -207,11 +211,11 @@ export default function Evaluation() {
       <section className="space-y-2">
         <h2 className="text-lg font-semibold">Real viral claims (free quick mode)</h2>
         <p className="text-sm text-muted-foreground">
-          {real.total} health claims that really circulated in India, taken from published fact-checks (Hindi and English). Most
-          are outside FwdMD&apos;s evidence pack, so the key number is how often quick mode answers with a fact that doesn&apos;t
-          fit. Holding back is the right outcome there; AI mode answers those. Sets 1 and 2 were used to tune the pack, so they
-          score higher than a new forward would. Set 3 (English) was collected after the last change, so it is the clean test.
-          Set 4 (Hindi) was also collected clean, then used to find and fix a Hindi gap.
+          {real.total} health claims that really circulated in India, taken from published fact-checks (Hindi and English), in{" "}
+          {real.sets.length} sets. Most are outside FwdMD&apos;s evidence pack, so the key number is how often quick mode
+          answers with a fact that doesn&apos;t fit. Holding back is the right outcome there; AI mode answers those. Each
+          set&apos;s name says how it was used. Sets that helped tune the pack or pick new entries score higher than a new
+          forward would.
         </p>
         <div className="overflow-x-auto">
           <table className="w-full text-sm">
@@ -269,7 +273,7 @@ export default function Evaluation() {
                 {pct(sample.coverage, 0)}% of claims at {pct(sample.accuracy, 0)}% accuracy.
               </>
             )}{" "}
-            Calibrating the abstention threshold is future work.
+            Quick mode&apos;s abstention is calibrated separately (certified abstention, see How it works).
           </li>
         </ul>
       </section>
@@ -286,7 +290,10 @@ export default function Evaluation() {
             also give the model the full fact-check article (first {results.max_words} words), which often states the
             verdict and makes the task easier.
           </li>
-          <li>The benchmark is English only, while the app handles Hindi, Bengali and Hinglish. We did not measure those.</li>
+          <li>
+            The benchmark is English only, while the app handles Hindi, Bengali and Hinglish. It does not measure those;
+            quick mode&apos;s tests in those languages are in the eval folder of the code.
+          </li>
           <li>
             PUBHEALTH is a public-health claims benchmark from fact-checking articles, not WhatsApp forwards. The app
             checks claims against a small evidence pack, which is a different task.
