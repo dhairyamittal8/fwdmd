@@ -6,13 +6,13 @@ Matching, certified abstention and the direction checker run exactly as in the a
 
 | Set | Pack covers it? | n | Answered with a right entry | Held back | Answered with a wrong entry |
 |---|---|---:|---:|---:|---:|
-| Set 1 (used while tuning) | yes | 26 | 15 | 11 | 0 |
+| Set 1 (used while tuning) | yes | 26 | 16 | 10 | 0 |
 | Set 1 (used while tuning) | no | 8 | n/a | 8 | 0 |
 | Set 2 (used to pick new entries) | yes | 16 | 12 | 4 | 0 |
 | Set 2 (used to pick new entries) | no | 6 | n/a | 6 | 0 |
 | Set 3 (collected after the last change) | yes | 11 | 7 | 2 | 2 |
 | Set 3 (collected after the last change) | no | 12 | n/a | 12 | 0 |
-| Set 4 (Hindi, showed the gap fixed next) | yes | 6 | 0 | 6 | 0 |
+| Set 4 (Hindi, showed the gap fixed next) | yes | 6 | 2 | 4 | 0 |
 | Set 4 (Hindi, showed the gap fixed next) | no | 5 | n/a | 5 | 0 |
 | Set 5 (clean test before batch 2) | yes | 27 | 17 | 10 | 0 |
 | Set 5 (clean test before batch 2) | no | 2 | n/a | 2 | 0 |
@@ -31,7 +31,7 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 1 | Hindi | नींबू पानी के साथ इसबगोल का सेवन करने से वजन कम होता है | weight-loss-fast-drink | held back |
 | Set 1 | Hindi | जामुन का पाउडर डायबिटीज को रिवर्स कर देता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | विजयसार की लकड़ी के गिलास में रखा पानी पीने से IBS नियंत्रित रहता है | none | held back |
-| Set 1 | Hindi | ब्लैक कॉफी पीने से लिवर डिटॉक्स होता है | liver-detox-drink | held back |
+| Set 1 | Hindi | ब्लैक कॉफी पीने से लिवर डिटॉक्स होता है | liver-detox-drink | right entry (liver-detox-drink) |
 | Set 1 | Hindi | नाभि में तेल डालने से मधुमेह कम हो जाता है | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 1 | Hindi | लकवा होने पर मरीज़ को तुरंत एक चम्मच शहद में दो लहसुन मिलाकर खिलाने से वह ठीक हो जाता है | stroke-needle-prick | held back |
 | Set 1 | English | Papaya leaf extract tablets cure dengue in 48 hours | dengue-papaya-leaf | right entry (dengue-papaya-leaf) |
@@ -100,14 +100,14 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 3 | English | Fish prasadam cures asthma and other respiratory illnesses | none | held back |
 | Set 3 | English | The Vaidban kala gond kit relieves joint pain without surgery | arthritis-home-cure | held back |
 | Set 3 | English | Dandelion root tea kills cancer cells in 48 hours | cancer-home-cure | wrong entry (sugar-feeds-cancer) |
-| Set 4 | Hindi | नींबू पानी पीने से आंखों की हर समस्या ठीक हो जाती है, चश्मा भी उतर जाता है | glasses-removal-remedy | held back |
+| Set 4 | Hindi | नींबू पानी पीने से आंखों की हर समस्या ठीक हो जाती है, चश्मा भी उतर जाता है | glasses-removal-remedy | right entry (glasses-removal-remedy) |
 | Set 4 | Hindi | नींबू के रस में पपीते के बीज मिलाकर खाने से लीवर से जुड़ी सभी समस्याएं खत्म हो जाती हैं | liver-detox-drink | held back |
 | Set 4 | Hindi | पपीते के बीज खाने से पुरुषों की प्रजनन क्षमता बढ़ जाती है | none | held back |
 | Set 4 | Hindi | पेट या गले का दर्द पपीते के बीज खाने से ठीक हो जाता है | none | held back |
 | Set 4 | Hindi | पीपल के पत्तों का काढ़ा पीने से हार्ट ब्लॉकेज 99% तक ठीक हो जाते हैं | heart-blockage-drink | held back |
 | Set 4 | Hindi | लौकी का जूस हार्ट के ब्लॉकेज को अंदर से साफ कर देता है | heart-blockage-drink | held back |
 | Set 4 | Hindi | चीकू खाने से कोविड-19 वायरस खत्म हो जाता है | none | held back |
-| Set 4 | Hindi | गरम नारियल का पानी पीने से कैंसर ठीक हो जाता है | cancer-home-cure | held back |
+| Set 4 | Hindi | गरम नारियल का पानी पीने से कैंसर ठीक हो जाता है | cancer-home-cure | right entry (cancer-home-cure) |
 | Set 4 | Hindi | माजूफल, जैतून का छिलका और फिटकिरी लगाने से किसी भी तरह की गांठ हमेशा के लिए ठीक हो जाती है | none | held back |
 | Set 4 | Hindi | महाकुंभ में बाबा पैर छूकर कैंसर का चमत्कारी इलाज करते हैं | cancer-home-cure | held back |
 | Set 4 | Hindi | आयुष काढ़ा पीने से कोरोना के 6 हजार मरीज ठीक हो गए | none | held back |
@@ -119,9 +119,9 @@ On real traffic most claims are outside the 108-fact pack, so the number that ma
 | Set 5 | English | The BCG vaccine protects you from TB for life | none | held back |
 | Set 5 | English | If you feel fine, you don't need blood pressure medication | bp-stop-medicine | held back |
 | Set 5 | English | Asthma inhalers are addictive and stop working over time | asthma-inhaler-harmful | right entry (asthma-inhaler-harmful) |
-| Set 5 | English | People with asthma should avoid exercise | asthma-inhaler-harmful | right entry (asthma-inhaler-harmful) |
+| Set 5 | English | People with asthma should avoid exercise | asthma-inhaler-harmful | held back |
 | Set 5 | English | A diet of lemon water, raw turmeric, apple cider vinegar, neem and tulsi cured stage-4 breast cancer in 40 days | cancer-home-cure, turmeric-cures | right entry (cancer-home-cure, turmeric-cures) |
-| Set 5 | English | Consuming Aparajita tea cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | held back |
+| Set 5 | English | Consuming Aparajita tea cures diabetes | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure, diabetes-stop-insulin) |
 | Set 5 | English | A guava leaf, turmeric and black pepper mixture removes the sugar from your veins | diabetes-methi-cure, diabetes-stop-insulin | held back |
 | Set 5 | English | Giloy cures type 2 diabetes and has no side effects | diabetes-methi-cure, diabetes-stop-insulin | right entry (diabetes-methi-cure, diabetes-stop-insulin) |
 | Set 5 | English | Oil extracted from egg yolks treats vitiligo | vitiligo-home-cure | right entry (vitiligo-home-cure) |

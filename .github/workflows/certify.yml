@@ -37,3 +37,7 @@ jobs:
         run: |
           node eval/run_real.ts > /dev/null
           git diff --exit-code eval/results/real.json eval/results/RESULTS_REAL.md
+      - name: Fresh test set 2 results must match a fresh run
+        run: |
+          node eval/run_fresh2.ts > /dev/null
+          git diff --exit-code eval/RESULTS_FRESH2.md
