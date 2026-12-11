@@ -104,3 +104,11 @@ test("an entry is only used when the forward names what its myth is about", () =
   const diabetes = check("Cinnamon and methi water cures diabetes, stop your tablets");
   assert.equal(diabetes.claims[0].sources[0]?.id, "diabetes-methi-cure");
 });
+
+test("Hindi and Bengali forwards match the same generic words as English ones (cure, juice, tea)", () => {
+  // Without इलाज/সেরে these forwards only matched the topic word, which is below the safety cutoff.
+  const hi = check("गिलोय के काढ़े से कैंसर का इलाज हो जाता है, अस्पताल जाने की जरूरत नहीं");
+  assert.equal(hi.claims[0].sources[0]?.id, "cancer-home-cure");
+  const bn = check("গিলয় খেলে ক্যান্সার সেরে যায়, হাসপাতালে যাওয়ার দরকার নেই");
+  assert.equal(bn.claims[0].sources[0]?.id, "cancer-home-cure");
+});

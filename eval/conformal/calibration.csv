@@ -9,7 +9,7 @@ offline,heldout,Hindi,myth,8.3793,0,1
 offline,heldout,Hindi,myth,8.3793,0,1
 offline,heldout,Hindi,myth,12.5690,0,1
 offline,heldout,Hindi,myth,-1.0000,0,0
-offline,heldout,Bengali,myth,14.2737,0,1
+offline,heldout,Bengali,myth,13.5806,0,1
 offline,heldout,Bengali,myth,8.8801,0,1
 offline,heldout,Bengali,myth,10.7772,0,1
 offline,heldout,Bengali,myth,-1.0000,0,0
@@ -122,8 +122,8 @@ offline,expansion,Hinglish,myth,8.3793,0,1
 offline,expansion,Hindi,myth,15.3723,0,1
 offline,expansion,Bengali,myth,7.6862,0,1
 offline,expansion,Hinglish,myth,11.8758,0,1
-offline,expansion,Hindi,myth,24.4448,0,1
-offline,expansion,Bengali,myth,16.7586,0,1
+offline,expansion,Hindi,myth,27.2481,0,1
+offline,expansion,Bengali,myth,19.5620,0,1
 offline,expansion,Hinglish,myth,19.5620,0,1
 offline,expansion,Hindi,myth,16.0655,0,1
 offline,expansion,Bengali,myth,11.8758,0,1
@@ -202,7 +202,7 @@ claude,multilingual,Hindi,myth,14.9669,0,1
 claude,multilingual,Hindi,myth,6.5876,0,1
 claude,multilingual,Hindi,myth,16.6716,0,1
 claude,multilingual,Hindi,myth,9.7739,0,1
-claude,multilingual,Hindi,myth,11.4704,0,1
+claude,multilingual,Hindi,myth,14.2737,0,1
 claude,multilingual,Hindi,myth,13.8682,0,1
 claude,multilingual,Hindi,myth,19.5620,0,1
 claude,multilingual,Hindi,myth,11.8758,0,1
@@ -221,7 +221,7 @@ claude,multilingual,Bengali,myth,11.4704,0,1
 claude,multilingual,Bengali,myth,16.2661,0,1
 claude,multilingual,Bengali,myth,10.7772,0,1
 claude,multilingual,Bengali,myth,11.4704,0,1
-claude,multilingual,Bengali,myth,11.4704,0,1
+claude,multilingual,Bengali,myth,14.2737,0,1
 claude,multilingual,Bengali,myth,10.0841,0,1
 claude,multilingual,Bengali,myth,8.3793,0,1
 claude,multilingual,Bengali,myth,10.7772,0,1
@@ -298,7 +298,7 @@ gemini,multilingual,Hindi,myth,14.9669,0,1
 gemini,multilingual,Hindi,myth,6.5876,0,1
 gemini,multilingual,Hindi,myth,16.6716,0,1
 gemini,multilingual,Hindi,myth,9.7739,0,1
-gemini,multilingual,Hindi,myth,11.4704,0,1
+gemini,multilingual,Hindi,myth,14.2737,0,1
 gemini,multilingual,Hindi,myth,13.8682,0,1
 gemini,multilingual,Hindi,myth,19.5620,0,1
 gemini,multilingual,Hindi,myth,11.8758,0,1
@@ -317,7 +317,7 @@ gemini,multilingual,Bengali,myth,11.4704,0,1
 gemini,multilingual,Bengali,myth,16.2661,0,1
 gemini,multilingual,Bengali,myth,10.7772,0,1
 gemini,multilingual,Bengali,myth,11.4704,0,1
-gemini,multilingual,Bengali,myth,11.4704,0,1
+gemini,multilingual,Bengali,myth,14.2737,0,1
 gemini,multilingual,Bengali,myth,10.0841,0,1
 gemini,multilingual,Bengali,myth,8.3793,0,1
 gemini,multilingual,Bengali,myth,10.7772,0,1
