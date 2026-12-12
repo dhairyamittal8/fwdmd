@@ -19,8 +19,8 @@ Not medical advice.
 |---|---|
 | **Languages** | English, Hindi, Bengali, Hinglish, answered in the same language and script |
 | **Channels** | Web app, Android share menu (PWA), Telegram bot, WhatsApp webhook |
-| **Grounding** | 61 health facts from WHO, MoHFW, NCDC, UNICEF, NHS, the American Heart Association and cancer charities; anything else is "unverified" |
-| **Accuracy** | 60/60 verdicts on Hindi, Bengali and Hinglish forwards; 0/36 false alarms on claims outside the pack; 87 to 100% on held-out forwards with no AI at all ([details and caveats](eval/README.md)) |
+| **Grounding** | 173 curated entries from public-health organizations and published fact-checkers. Quick mode can return “unverified” when evidence is insufficient. |
+| **Quick-mode evaluation** | On [199 real claims](eval/results/real.json), FwdMD returned the right fact for 157, held back on 38 and matched the wrong evidence on 4. Some sets informed tuning or evidence selection. See the [evaluation notes](eval/README.md). |
 | **Cost to run** | Free: Vercel Hobby, Gemini free tier, or no AI key at all |
 | **Stack** | Next.js 15, React 19, TypeScript, Tailwind, zod; Python for evaluation |
 
