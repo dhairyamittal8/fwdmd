@@ -1,0 +1,6119 @@
+[
+ {
+  "n": 1,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "डेंगू में प्लेटलेट्स गिर रहे हों तो बकरी का कच्चा दूध पिलाइए, अस्पताल की नौबत नहीं आएगी।",
+  "expect": [
+   "dengue-goat-milk"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-lemon-hot-water",
+   "dengue-goat-milk"
+  ]
+ },
+ {
+  "n": 2,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "इंसुलिन एक बार शुरू किया तो जिंदगी भर की गुलामी, करेले और जामुन से शुगर काबू कीजिए, इंजेक्शन छोड़िए।",
+  "expect": [
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-stop-insulin"
+  ]
+ },
+ {
+  "n": 3,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "बीपी की दवा किडनी खराब कर देती है, नॉर्मल आते ही गोली बंद कर दीजिए।",
+  "expect": [
+   "bp-stop-medicine"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "bp-stop-medicine"
+  ]
+ },
+ {
+  "n": 4,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "सांप काटे तो घाव पर चीरा लगाकर मुंह से ज़हर चूस लीजिए और ऊपर कसकर रस्सी बांधिए।",
+  "expect": [
+   "snakebite-first-aid"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "snakebite-first-aid"
+  ]
+ },
+ {
+  "n": 5,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "पीलिया में झाड़-फूंक वाले बाबा से माला पहनवाइए, गन्ने का रस पिलाइए, डॉक्टर की ज़रूरत नहीं।",
+  "expect": [
+   "jaundice-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "jaundice-home-cure"
+  ]
+ },
+ {
+  "n": 6,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "कुलथी की दाल का पानी सात दिन पीजिए, किडनी की पथरी टूटकर पेशाब में निकल जाएगी।",
+  "expect": [
+   "kidney-stone-juice"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "kidney-stone-juice"
+  ]
+ },
+ {
+  "n": 7,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "दमे के पंप की लत लग जाती है, बच्चे को पंप मत दीजिए, हल्दी वाला दूध काफी है।",
+  "expect": [
+   "asthma-inhaler-harmful"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "asthma-inhaler-harmful"
+  ]
+ },
+ {
+  "n": 8,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "अंगदान का कार्ड बनवाया तो हादसे में डॉक्टर आपको बचाएंगे नहीं, अंग निकालने की जल्दी में रहेंगे।",
+  "expect": [
+   "organ-donation-myths"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "organ-donation-myths"
+  ]
+ },
+ {
+  "n": 9,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "बुखार की गोली खाकर ठंडा पानी या कोल्ड ड्रिंक पी ली तो दिल रुक सकता है, सावधान रहें।",
+  "expect": [
+   "paracetamol-cold-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "paracetamol-cold-drink"
+  ]
+ },
+ {
+  "n": 10,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "चेचक निकली है तो माता का प्रकोप है, बच्चे को कोई दवा मत दीजिए, बस नीम के पत्ते रखिए।",
+  "expect": [
+   "chickenpox-no-medicine"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "chickenpox-no-medicine"
+  ]
+ },
+ {
+  "n": 11,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "ডেঙ্গু হলে পেঁপে পাতা বেটে রস করে খান, দুদিনে প্লেটলেট লাখ ছাড়াবে।",
+  "expect": [
+   "dengue-papaya-leaf"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-papaya-leaf"
+  ]
+ },
+ {
+  "n": 12,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "সর্দি-কাশি হলেই অ্যাজিথ্রোমাইসিন তিন দিন খেয়ে নিন, ভাইরাস তাড়াতাড়ি পালাবে।",
+  "expect": [
+   "antibiotics-viral"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "antibiotics-viral"
+  ]
+ },
+ {
+  "n": 13,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "টিবির বড়ি খেয়ে শরীর ভালো লাগলেই থামিয়ে দিন, এত মাস খেলে লিভার নষ্ট হয়।",
+  "expect": [
+   "tb-stop-early"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "tb-stop-early"
+  ]
+ },
+ {
+  "n": 14,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "কুকুর কামড়ালে ক্ষতে লঙ্কা বাটা আর চুন লাগান, ইনজেকশন নেওয়ার দরকার নেই।",
+  "expect": [
+   "rabies-home-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "rabies-home-remedy"
+  ]
+ },
+ {
+  "n": 15,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "পাতলা পায়খানা হলে বাচ্চাকে জল আর খাবার কম দিন, পেট বিশ্রাম পেলে তবেই সারবে।",
+  "expect": [
+   "diarrhoea-stop-fluids"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diarrhoea-stop-fluids"
+  ]
+ },
+ {
+  "n": 16,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "নারকেল তেল আর ধনে ভেজানো জল খান, থাইরয়েডের ওষুধ আর লাগবে না।",
+  "expect": [
+   "thyroid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thyroid-home-cure"
+  ]
+ },
+ {
+  "n": 17,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "আদা রসুন লেবু আর আপেল ভিনিগারের এই পানীয় হার্টের ব্লকেজ খুলে দেয়, এনজিওপ্লাস্টি লাগে না।",
+  "expect": [
+   "heart-blockage-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "heart-blockage-drink"
+  ]
+ },
+ {
+  "n": 18,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "ক্যান্সার রোগীর জামাকাপড় আলাদা ধোবেন, নইলে বাড়ির সবার ক্যান্সার হবে।",
+  "expect": [
+   "cancer-contagious"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-contagious"
+  ]
+ },
+ {
+  "n": 19,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "জন্মের পরেই শিশুর মুখে একটু মধু দিন, এটা আমাদের পুরনো রীতি, বাচ্চা মিষ্টভাষী হবে।",
+  "expect": [
+   "honey-newborn"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "honey-newborn"
+  ]
+ },
+ {
+  "n": 20,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "খিঁচুনি উঠলে রোগীর হাতে লোহার চাবির গোছা ধরিয়ে দিন আর পুরনো চটি নাকের কাছে ধরুন, ফিট কেটে যাবে।",
+  "expect": [
+   "epilepsy-shoe-smell"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "epilepsy-shoe-smell"
+  ]
+ },
+ {
+  "n": 21,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Roz paanch baar bhaap lo, corona virus naak mein hi mar jayega, vaccine ki koi zarurat nahi.",
+  "expect": [
+   "covid-steam"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-steam"
+  ]
+ },
+ {
+  "n": 22,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Malaria mein giloy aur tulsi ka kadha teen din, bukhar gayab, dawai lene ki zarurat nahi.",
+  "expect": [
+   "malaria-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "malaria-home-cure"
+  ]
+ },
+ {
+  "n": 23,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Garmi mein nakseer phoote toh chhat ki taraf dekh ke seedha let jao, dimag ka khoon wapas chala jayega.",
+  "expect": [
+   "nosebleed-head-back"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "nosebleed-head-back"
+  ]
+ },
+ {
+  "n": 24,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Delivery ke baad maa ka pehla peela doodh ganda hota hai, use nikal ke phenk do, baby ko mat pilao.",
+  "expect": [
+   "colostrum-discard"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "colostrum-discard"
+  ]
+ },
+ {
+  "n": 25,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "HIV wale ke saath ek glass mein paani piya toh aapko bhi HIV ho jayega, unse door raho.",
+  "expect": [
+   "hiv-casual-contact"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "hiv-casual-contact"
+  ]
+ },
+ {
+  "n": 26,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Migraine ke liye desi ghee naak mein do boond daalo, dard hamesha ke liye chala jayega.",
+  "expect": [
+   "migraine-quick-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "migraine-quick-cure"
+  ]
+ },
+ {
+  "n": 27,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "PCOD ke liye saunf aur dalchini ka paani 21 din piyo, cysts gal jayengi aur dawa band.",
+  "expect": [
+   "pcos-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "pcos-home-cure"
+  ]
+ },
+ {
+  "n": 28,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Dengue wale mareez ke kamre mein mat jao, saans se dengue phail jata hai.",
+  "expect": [
+   "dengue-person-to-person"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-person-to-person"
+  ]
+ },
+ {
+  "n": 29,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Takiye ke paas mobile rakh ke sone wale bachchon ke dimaag mein tumour ban raha hai, research ne prove kiya.",
+  "expect": [
+   "mobile-phone-cancer"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "mobile-phone-cancer"
+  ]
+ },
+ {
+  "n": 30,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Bawasir ke masse kele aur kapoor khane se teen din mein sookh jate hain, operation ki zarurat nahi.",
+  "expect": [
+   "piles-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "piles-home-cure"
+  ]
+ },
+ {
+  "n": 31,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "My cousin's son stopped talking after his MMR shot, vaccines cause autism and the doctors know it.",
+  "expect": [
+   "vaccine-autism"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "vaccine-autism"
+  ]
+ },
+ {
+  "n": 32,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "The 5G towers they put up last year are what spread the coronavirus, look at the dates.",
+  "expect": [
+   "covid-5g"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-5g"
+  ]
+ },
+ {
+  "n": 33,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Cut out all sugar and fruit, sugar feeds cancer cells and makes tumours grow faster.",
+  "expect": [
+   "sugar-feeds-cancer"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "sugar-feeds-cancer"
+  ]
+ },
+ {
+  "n": 34,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "For a burn, smear toothpaste or butter on it straight away, it pulls the heat out.",
+  "expect": [
+   "burns-home-paste"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "burns-home-paste"
+  ]
+ },
+ {
+  "n": 35,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "People on antidepressants just lack grit; real men don't get depressed, they push through it.",
+  "expect": [
+   "depression-weakness"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "depression-weakness"
+  ]
+ },
+ {
+  "n": 36,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drink this jeera and cinnamon water before bed and lose 10 kg in two weeks without dieting.",
+  "expect": [
+   "weight-loss-fast-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "weight-loss-fast-drink"
+  ]
+ },
+ {
+  "n": 37,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "If someone has a fit, push a spoon between their teeth so they don't swallow their tongue.",
+  "expect": [
+   "seizure-spoon-mouth"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "seizure-spoon-mouth"
+  ]
+ },
+ {
+  "n": 38,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Stop cracking your fingers, every crack wears down the joint and you'll get arthritis by 40.",
+  "expect": [
+   "knuckle-cracking-arthritis"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "knuckle-cracking-arthritis"
+  ]
+ },
+ {
+  "n": 39,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "This herbal mixture from a healer in Kenya has cured thousands of people of HIV, no more ARV.",
+  "expect": [
+   "hiv-herbal-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "hiv-herbal-cure"
+  ]
+ },
+ {
+  "n": 40,
+  "set": "fresh2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "When grandpa's face drooped, the neighbour bled his fingertips with a sewing needle and saved him, do this before calling anyone.",
+  "expect": [
+   "stroke-needle-prick"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "stroke-needle-prick"
+  ]
+ },
+ {
+  "n": 41,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "डेंगू में कीवी और अनार खाओ, बुखार दो दिन में उतर जाएगा, दवा मत लेना",
+  "expect": [
+   "dengue-kiwi"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-kiwi",
+   "dengue-fever-gone-safe"
+  ]
+ },
+ {
+  "n": 42,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "दिन में चार बार भाप ले लो, नाक में ही कोरोना मर जाता है",
+  "expect": [
+   "covid-steam"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-steam"
+  ]
+ },
+ {
+  "n": 43,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "एमएमआर टीके के बाद बच्चे को ऑटिज़्म हो जाता है, मेरे पड़ोसी का बेटा इसका सबूत है",
+  "expect": [
+   "vaccine-autism"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "vaccine-autism"
+  ]
+ },
+ {
+  "n": 44,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "रात को मेथी दाना भिगो कर सुबह खाओ, शुगर जड़ से ख़त्म, फिर चेकअप की क्या ज़रूरत",
+  "expect": [
+   "diabetes-methi-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 45,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "कच्ची हल्दी चबाने से कैंसर और कोरोना दोनों भाग जाते हैं",
+  "expect": [
+   "turmeric-cures"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "turmeric-cures"
+  ]
+ },
+ {
+  "n": 46,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "गर्मी बढ़ते ही कोरोना ख़त्म हो जाएगा, 27 डिग्री पर वायरस जी नहीं सकता",
+  "expect": [
+   "covid-hot-weather"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-hot-weather"
+  ]
+ },
+ {
+  "n": 47,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "टीबी की गोली दो महीने खा ली और खाँसी रुक गई तो दवा बंद कर दो",
+  "expect": [
+   "tb-stop-early"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "tb-stop-early"
+  ]
+ },
+ {
+  "n": 48,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "ज़ुकाम-खाँसी में एंटीबायोटिक ले लो, वायरल बुखार तुरंत उतर जाएगा",
+  "expect": [
+   "antibiotics-viral"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "antibiotics-viral",
+   "cold-cough-instant-cure"
+  ]
+ },
+ {
+  "n": 49,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "पीलिया वाले के बर्तन में खाने से हेपेटाइटिस फैलता है, उसे अलग रखो",
+  "expect": [
+   "hepb-sharing-food"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "hepb-sharing-food",
+   "jaundice-home-cure"
+  ]
+ },
+ {
+  "n": 50,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "डिप्रेशन सिर्फ़ कमज़ोर लोगों का बहाना है, थोड़ी हिम्मत रखो ठीक हो जाओगे",
+  "expect": [
+   "depression-weakness"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "depression-weakness"
+  ]
+ },
+ {
+  "n": 51,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "ডেঙ্গু হলে পেঁপে পাতার রস খান, প্লেটলেট দ্রুত বাড়বে, হাসপাতালে যেতে হবে না",
+  "expect": [
+   "dengue-papaya-leaf"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-papaya-leaf"
+  ]
+ },
+ {
+  "n": 52,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "কাঁচা রসুন চিবিয়ে খেলে করোনা ধারেকাছে আসবে না",
+  "expect": [
+   "covid-garlic"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-garlic"
+  ]
+ },
+ {
+  "n": 53,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "গোমূত্র আর গোবর মাখলে করোনা কখনও হয় না",
+  "expect": [
+   "covid-cow-urine"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 54,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "পোলিও ফোঁটা খাওয়ালে বড় হয়ে বাচ্চারা বন্ধ্যা হয়ে যায়",
+  "expect": [
+   "polio-drops-infertility"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "polio-drops-infertility"
+  ]
+ },
+ {
+  "n": 55,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "সাপে কামড়ালে আগে ওঝার কাছে যান, ঝাড়ফুঁকেই বিষ নেমে যায়",
+  "expect": [
+   "snakebite-first-aid"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "snakebite-first-aid"
+  ]
+ },
+ {
+  "n": 56,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "শুধু বেশি মিষ্টি খেলেই ডায়াবেটিস হয়, যে মিষ্টি খায় না তার হবে না",
+  "expect": [
+   "diabetes-sugar-cause"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-sugar-cause"
+  ]
+ },
+ {
+  "n": 57,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "সাদা নুন বাদ দিয়ে সৈন্ধব লবণ যত খুশি খান, রক্তচাপ বাড়বে না",
+  "expect": [
+   "bp-rock-salt"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "bp-rock-salt"
+  ]
+ },
+ {
+  "n": 58,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "খাওয়ার পর জর্দা দিয়ে পান খেলে হজম ভালো হয়",
+  "expect": [
+   "tobacco-digestion"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "tobacco-digestion",
+   "cold-water-meal-cancer"
+  ]
+ },
+ {
+  "n": 59,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "মৃগীর খিঁচুনি হলে রোগীকে জুতো শোঁকান, সঙ্গে সঙ্গে জ্ঞান ফিরবে",
+  "expect": [
+   "epilepsy-shoe-smell"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "epilepsy-shoe-smell"
+  ]
+ },
+ {
+  "n": 60,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "ম্যালেরিয়া হলে নিম আর গুলঞ্চের কাড়া খান, ওষুধ লাগবে না",
+  "expect": [
+   "malaria-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "malaria-home-cure"
+  ]
+ },
+ {
+  "n": 61,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Din mein 4 baar bhaap lo, corona nose mein hi mar jata hai",
+  "expect": [
+   "covid-steam"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-steam"
+  ]
+ },
+ {
+  "n": 62,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Do peg daaru piyo, gale ka corona khatam, doctor ne bola hai",
+  "expect": [
+   "covid-alcohol"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-alcohol"
+  ]
+ },
+ {
+  "n": 63,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "MMR teeka lagwane ke baad bachche mein autism ho jata hai",
+  "expect": [
+   "vaccine-autism"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "vaccine-autism"
+  ]
+ },
+ {
+  "n": 64,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Corona vaccine mein microchip hai, tika lagwaoge toh tracking hogi",
+  "expect": [
+   "covid-vaccine-microchip"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-vaccine-microchip"
+  ]
+ },
+ {
+  "n": 65,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Raat ko methi dana bhigo do, subah khao, sugar hamesha ke liye theek",
+  "expect": [
+   "diabetes-methi-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 66,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Dengue mein body pain ho toh disprin ya brufen kha lo, koi dikkat nahi",
+  "expect": [
+   "dengue-painkillers"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-painkillers"
+  ]
+ },
+ {
+  "n": 67,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "BP ki goli band karo, roz lahsun aur lauki ka juice piyo",
+  "expect": [
+   "bp-stop-medicine"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "bp-stop-medicine",
+   "lauki-blood-thinner"
+  ]
+ },
+ {
+  "n": 68,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Kutte ke kaatne par mirchi aur haldi laga do, rabies nahi hoga, injection mat lagwana",
+  "expect": [
+   "rabies-home-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "rabies-home-remedy"
+  ]
+ },
+ {
+  "n": 69,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "HIV wale ke saath khana khane ya haath milane se bhi AIDS ho jata hai",
+  "expect": [
+   "hiv-casual-contact"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "hiv-casual-contact"
+  ]
+ },
+ {
+  "n": 70,
+  "set": "heldout2",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Aankh aana sirf dekhne se phailta hai, unki aankhon mein mat dekhna",
+  "expect": [
+   "conjunctivitis-eye-contact"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "conjunctivitis-eye-contact"
+  ]
+ },
+ {
+  "n": 71,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Cracking your knuckles gives you arthritis",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "knuckle-cracking-arthritis"
+  ]
+ },
+ {
+  "n": 72,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "ज्यादा चीनी खाने से बच्चे हाइपरएक्टिव हो जाते हैं",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 73,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Khana khane ke saath paani peene se digestion kharab hota hai",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 74,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "চুল কাটলে চুল দ্রুত বাড়ে ও ঘন হয়",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 75,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "English",
+  "text": "You lose most of your body heat through your head",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 76,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "रात को दही खाने से सर्दी-जुकाम हो जाता है",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "curd-winter-cold",
+   "cold-cough-instant-cure"
+  ]
+ },
+ {
+  "n": 77,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Mobile phone ko pocket mein rakhne se cancer hota hai",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "mobile-phone-cancer"
+  ]
+ },
+ {
+  "n": 78,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "রাতে ভাত খেলে মোটা হয়ে যায়, তাই রাতে ভাত খাওয়া বন্ধ করুন",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 79,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Vitamin C megadoses prevent the common cold",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 80,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "आंवले का जूस रोज़ पीने से चश्मे का नंबर चला जाता है",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 81,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Ghee khane se cholesterol kabhi nahi badhta",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 82,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Bengali",
+  "text": "মাথায় তেল না দিলে চুল পড়ে যায়",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "hair-regrowth-remedy"
+  ]
+ },
+ {
+  "n": 83,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Detox juices flush toxins out of your liver and kidneys",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "detox-cleanse"
+  ]
+ },
+ {
+  "n": 84,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "सुबह खाली पेट पानी पीने से हर बीमारी ठीक हो जाती है",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "cure-all-remedy"
+  ]
+ },
+ {
+  "n": 85,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "Hinglish",
+  "text": "Cold drink peene se gala kharab hota hai aur bukhar aata hai",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 86,
+  "set": "stress uncovered",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Reading in dim light permanently damages your eyesight",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "eyes-tv-dim-light"
+  ]
+ },
+ {
+  "n": 87,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "घुटने पर आक के पत्ते लपेटने से जोड़ों के दर्द का इलाज या उसे ठीक किया जा सकता है।",
+  "expect": [
+   "arthritis-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 88,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "पुदीने का रस पीने या पुदीने से बने घरेलू उपचारों का सेवन करने से लिवर साफ हो जाता है",
+  "expect": [
+   "liver-detox-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "liver-detox-drink"
+  ]
+ },
+ {
+  "n": 89,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "त्वचा पर नींबू और कॉफी रगड़ने से त्वचा चमकदार और साफ हो जाती है",
+  "expect": [
+   "lemon-skin-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "lemon-skin-remedy"
+  ]
+ },
+ {
+  "n": 90,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "भुनी हुई अजवाइन, जीरा और इलायची शरीर के लिए दर्द निवारक के रूप में काम करते हैं",
+  "expect": [
+   "spice-mix-painkiller"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "spice-mix-painkiller"
+  ]
+ },
+ {
+  "n": 91,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "हर्बल फुट पील मास्क डायबिटीज को नियंत्रित करने में मदद करता है",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 92,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "कचनार की चाय पीने से थायरॉइड संबंधी बीमारियों का इलाज हो जाता है",
+  "expect": [
+   "thyroid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thyroid-home-cure"
+  ]
+ },
+ {
+  "n": 93,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "सेब के साथ लौंग खाने से माइग्रेन और एसिडिटी ठीक हो जाती है",
+  "expect": [
+   "migraine-quick-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "migraine-quick-cure"
+  ]
+ },
+ {
+  "n": 94,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "नींबू पानी के साथ इसबगोल का सेवन करने से वजन कम होता है",
+  "expect": [
+   "weight-loss-fast-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "weight-loss-fast-drink"
+  ]
+ },
+ {
+  "n": 95,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "जामुन का पाउडर डायबिटीज को रिवर्स कर देता है",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-stop-insulin",
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 96,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "विजयसार की लकड़ी के गिलास में रखा पानी पीने से IBS नियंत्रित रहता है",
+  "expect": [
+   "vijaysar-glass-ibs"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "vijaysar-glass-ibs"
+  ]
+ },
+ {
+  "n": 97,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "ब्लैक कॉफी पीने से लिवर डिटॉक्स होता है",
+  "expect": [
+   "liver-detox-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "liver-detox-drink"
+  ]
+ },
+ {
+  "n": 98,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "नाभि में तेल डालने से मधुमेह कम हो जाता है",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 99,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "लकवा होने पर मरीज़ को तुरंत एक चम्मच शहद में दो लहसुन मिलाकर खिलाने से वह ठीक हो जाता है",
+  "expect": [
+   "stroke-needle-prick"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 100,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Papaya leaf extract tablets cure dengue in 48 hours",
+  "expect": [
+   "dengue-papaya-leaf"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-papaya-leaf"
+  ]
+ },
+ {
+  "n": 101,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Apply coconut oil below the knees, dengue mosquitoes cannot fly above a person's knees",
+  "expect": [
+   "dengue-home-repellent"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-home-repellent"
+  ]
+ },
+ {
+  "n": 102,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Wheat, barley and kalonji for diabetes: this will get them off insulin",
+  "expect": [
+   "diabetes-stop-insulin",
+   "diabetes-methi-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-stop-insulin"
+  ]
+ },
+ {
+  "n": 103,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A mixture of papaya leaf juice and honey can boost platelet counts in just 12 hours",
+  "expect": [
+   "dengue-papaya-leaf"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-papaya-leaf"
+  ]
+ },
+ {
+  "n": 104,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Papaya leaf juice cures dengue",
+  "expect": [
+   "dengue-papaya-leaf"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-papaya-leaf"
+  ]
+ },
+ {
+  "n": 105,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Goat's milk treats dengue",
+  "expect": [
+   "dengue-goat-milk"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-goat-milk"
+  ]
+ },
+ {
+  "n": 106,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Fasting can cure diseases of all kinds",
+  "expect": [
+   "cure-all-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cure-all-remedy"
+  ]
+ },
+ {
+  "n": 107,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drinking tamarind, ginger, lemon and turmeric water cures diabetes",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 108,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drinking cinnamon, ginger, cumin and fenugreek water helps with weight loss",
+  "expect": [
+   "weight-loss-fast-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "weight-loss-fast-drink"
+  ]
+ },
+ {
+  "n": 109,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Neem juice with mishri treats jaundice",
+  "expect": [
+   "jaundice-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 110,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Onion tea helps control diabetes",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 111,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Spiced tomato juice dissolves 5 kg of kidney stones in three days",
+  "expect": [
+   "kidney-stone-juice"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "kidney-stone-juice"
+  ]
+ },
+ {
+  "n": 112,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drinking onion juice with sugar dissolves kidney stones in 15 days",
+  "expect": [
+   "kidney-stone-juice"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "kidney-stone-juice"
+  ]
+ },
+ {
+  "n": 113,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Lemon, garlic, turmeric and honey cure fatty liver in 8 days",
+  "expect": [
+   "liver-detox-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "liver-detox-drink"
+  ]
+ },
+ {
+  "n": 114,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Ginger, cinnamon and honey cure hypothyroidism",
+  "expect": [
+   "thyroid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thyroid-home-cure"
+  ]
+ },
+ {
+  "n": 115,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Black seed powder, organic honey and lemon cure cancer",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-home-cure"
+  ]
+ },
+ {
+  "n": 116,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Lemon cures cancer",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-home-cure"
+  ]
+ },
+ {
+  "n": 117,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Honey, ginger and black pepper juice cures COVID-19",
+  "expect": [
+   "covid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-home-cure"
+  ]
+ },
+ {
+  "n": 118,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "गर्म पानी पीने से कई बीमारियाँ ठीक हो जाती हैं",
+  "expect": [
+   "cure-all-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cure-all-remedy"
+  ]
+ },
+ {
+  "n": 119,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Cold and cough home remedies cure the symptoms in one use",
+  "expect": [
+   "cold-cough-instant-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cold-cough-instant-cure"
+  ]
+ },
+ {
+  "n": 120,
+  "set": "real1",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Eupatorium Perfoliatum 200 CH cures dengue in two days",
+  "expect": [
+   "dengue-papaya-leaf",
+   "dengue-lemon-hot-water",
+   "dengue-goat-milk",
+   "dengue-kiwi"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 121,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Desi ghee, ajwain, daalchini and jaggery induce periods and cure PCOD",
+  "expect": [
+   "pcos-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "pcos-home-cure"
+  ]
+ },
+ {
+  "n": 122,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Chuna, baking soda and water permanently remove a wart or skin tag in a minute",
+  "expect": [
+   "warts-home-removal"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "warts-home-removal"
+  ]
+ },
+ {
+  "n": 123,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "An ajwain, methi dana, jaggery and ginger drink induces periods within a day",
+  "expect": [
+   "periods-regulate-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "periods-regulate-drink"
+  ]
+ },
+ {
+  "n": 124,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Methi cures diabetes",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 125,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Cinnamon, warm water and apple cider vinegar fix diabetes overnight",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 126,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drinking coriander water cures hypothyroidism and hyperthyroidism",
+  "expect": [
+   "thyroid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thyroid-home-cure"
+  ]
+ },
+ {
+  "n": 127,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Hand exercise cures thyroid",
+  "expect": [
+   "thyroid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thyroid-home-cure"
+  ]
+ },
+ {
+  "n": 128,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Cinnamon, black pepper, cardamom and clove miraculously cure diabetes",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 129,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A clove-studded apple completely eliminates migraine and acidity in 40 days",
+  "expect": [
+   "migraine-quick-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "migraine-quick-cure"
+  ]
+ },
+ {
+  "n": 130,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Celery juice reverses receding gums",
+  "expect": [
+   "celery-juice-gums"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "celery-juice-gums"
+  ]
+ },
+ {
+  "n": 131,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Seedless tomato juice cures diabetes in 90 days",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 132,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Eating mango, cheeku, banana and grapes on an empty stomach prevents blood sugar spikes in diabetics",
+  "expect": [
+   "fruit-empty-stomach-diabetes"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "fruit-empty-stomach-diabetes"
+  ]
+ },
+ {
+  "n": 133,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Vaccines cause autism in children",
+  "expect": [
+   "vaccine-autism"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "vaccine-autism"
+  ]
+ },
+ {
+  "n": 134,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "WiFi radiation harms humans",
+  "expect": [
+   "wifi-radiation-harm"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "wifi-radiation-harm"
+  ]
+ },
+ {
+  "n": 135,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Eye exercises improve vision",
+  "expect": [
+   "glasses-removal-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 136,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Colour-blind people see only in black and white",
+  "expect": [
+   "colour-blind-black-white"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "colour-blind-black-white"
+  ]
+ },
+ {
+  "n": 137,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "खाने में काली मिर्च डालने से आप COVID-19 से बच जाएंगे",
+  "expect": [
+   "covid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-home-cure"
+  ]
+ },
+ {
+  "n": 138,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Lime cures breast lumps",
+  "expect": [
+   "lump-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "lump-home-cure"
+  ]
+ },
+ {
+  "n": 139,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Placing onions on the soles of the feet treats high uric acid and rheumatism",
+  "expect": [
+   "arthritis-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 140,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Baking soda cures cancer",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-home-cure"
+  ]
+ },
+ {
+  "n": 141,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Neem leaves, turmeric, apple vinegar, lemon vinegar and intermittent fasting can cure cancer",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-home-cure"
+  ]
+ },
+ {
+  "n": 142,
+  "set": "real2",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Homemade tea cures hypothyroidism within days",
+  "expect": [
+   "thyroid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thyroid-home-cure"
+  ]
+ },
+ {
+  "n": 143,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Purple toothpaste instantly whitens yellow teeth",
+  "expect": [
+   "charcoal-toothpaste-whitening"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "charcoal-toothpaste-whitening"
+  ]
+ },
+ {
+  "n": 144,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Himalayan pink salt is healthier than regular salt and lowers blood pressure",
+  "expect": [
+   "bp-rock-salt"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "bp-rock-salt"
+  ]
+ },
+ {
+  "n": 145,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Touching supermarket bills, electricity bills and ATM receipts causes cancer",
+  "expect": [
+   "thermal-receipt-cancer"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thermal-receipt-cancer"
+  ]
+ },
+ {
+  "n": 146,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Long-term cetirizine use causes dementia and stops you dreaming",
+  "expect": [
+   "cetirizine-dementia"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cetirizine-dementia"
+  ]
+ },
+ {
+  "n": 147,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Flavoured oxygen removes pollution from the body and improves health",
+  "expect": [
+   "flavoured-oxygen-bar"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "flavoured-oxygen-bar"
+  ]
+ },
+ {
+  "n": 148,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Eye wash cups flush dust and pollution out of the eyes and keep them healthy",
+  "expect": [
+   "eye-wash-cup"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "eye-wash-cup"
+  ]
+ },
+ {
+  "n": 149,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Sunscreen blocks vitamin D, lowers calcium and causes skin cancer",
+  "expect": [
+   "sunscreen-harmful"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "sunscreen-harmful"
+  ]
+ },
+ {
+  "n": 150,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Wheat causes cancer",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 151,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Sugary foods are the only cause of tooth decay",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 152,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Diet alone can cure cancer",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-home-cure"
+  ]
+ },
+ {
+  "n": 153,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Cinnamon water keeps type 2 diabetes in check",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 154,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Tapping your elbows can reverse a heart attack",
+  "expect": [
+   "heart-attack-home-trick"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "heart-attack-home-trick"
+  ]
+ },
+ {
+  "n": 155,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Japan has banned microwave ovens because they cause cancer",
+  "expect": [
+   "microwave-cancer"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "microwave-cancer"
+  ]
+ },
+ {
+  "n": 156,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Dry ginger cures COVID-19",
+  "expect": [
+   "covid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-home-cure"
+  ]
+ },
+ {
+  "n": 157,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Coughing repeatedly works like CPR and helps you survive a heart attack when alone",
+  "expect": [
+   "heart-attack-cough-cpr"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "heart-attack-cough-cpr"
+  ]
+ },
+ {
+  "n": 158,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Rubbing lemon with Vicks and sugar permanently cures knee pain",
+  "expect": [
+   "arthritis-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "lemon-skin-remedy",
+   "arthritis-home-cure"
+  ]
+ },
+ {
+  "n": 159,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Coconut water with lemon juice dissolves kidney stones and gall stones",
+  "expect": [
+   "kidney-stone-juice"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "kidney-stone-juice"
+  ]
+ },
+ {
+  "n": 160,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Giloy can replace fever medicine",
+  "expect": [
+   "giloy-fever-replacement"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "giloy-fever-replacement"
+  ]
+ },
+ {
+  "n": 161,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Ginger and turmeric instantly cure a cough and cold",
+  "expect": [
+   "cold-cough-instant-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cold-cough-instant-cure"
+  ]
+ },
+ {
+  "n": 162,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Eupatorium perfoliatum 200 CH cures dengue in two days",
+  "expect": [
+   "dengue-papaya-leaf",
+   "dengue-lemon-hot-water",
+   "dengue-goat-milk",
+   "dengue-kiwi"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 163,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Fish prasadam cures asthma and other respiratory illnesses",
+  "expect": [
+   "fish-prasadam-asthma"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "fish-prasadam-asthma"
+  ]
+ },
+ {
+  "n": 164,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "The Vaidban kala gond kit relieves joint pain without surgery",
+  "expect": [
+   "arthritis-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 165,
+  "set": "real3",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Dandelion root tea kills cancer cells in 48 hours",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "sugar-feeds-cancer"
+  ]
+ },
+ {
+  "n": 166,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "नींबू पानी पीने से आंखों की हर समस्या ठीक हो जाती है, चश्मा भी उतर जाता है",
+  "expect": [
+   "glasses-removal-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "glasses-removal-remedy"
+  ]
+ },
+ {
+  "n": 167,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "नींबू के रस में पपीते के बीज मिलाकर खाने से लीवर से जुड़ी सभी समस्याएं खत्म हो जाती हैं",
+  "expect": [
+   "liver-detox-drink",
+   "papaya-seed-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "papaya-seed-cure"
+  ]
+ },
+ {
+  "n": 168,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "पपीते के बीज खाने से पुरुषों की प्रजनन क्षमता बढ़ जाती है",
+  "expect": [
+   "papaya-seed-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "papaya-seed-cure"
+  ]
+ },
+ {
+  "n": 169,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "पेट या गले का दर्द पपीते के बीज खाने से ठीक हो जाता है",
+  "expect": [
+   "papaya-seed-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "papaya-seed-cure"
+  ]
+ },
+ {
+  "n": 170,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "पीपल के पत्तों का काढ़ा पीने से हार्ट ब्लॉकेज 99% तक ठीक हो जाते हैं",
+  "expect": [
+   "heart-blockage-drink"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 171,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "लौकी का जूस हार्ट के ब्लॉकेज को अंदर से साफ कर देता है",
+  "expect": [
+   "heart-blockage-drink"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 172,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "चीकू खाने से कोविड-19 वायरस खत्म हो जाता है",
+  "expect": [
+   "covid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-home-cure"
+  ]
+ },
+ {
+  "n": 173,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "गरम नारियल का पानी पीने से कैंसर ठीक हो जाता है",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-home-cure"
+  ]
+ },
+ {
+  "n": 174,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "माजूफल, जैतून का छिलका और फिटकिरी लगाने से किसी भी तरह की गांठ हमेशा के लिए ठीक हो जाती है",
+  "expect": [
+   "lump-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 175,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "महाकुंभ में बाबा पैर छूकर कैंसर का चमत्कारी इलाज करते हैं",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 176,
+  "set": "real4",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "आयुष काढ़ा पीने से कोरोना के 6 हजार मरीज ठीक हो गए",
+  "expect": [
+   "covid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-home-cure"
+  ]
+ },
+ {
+  "n": 177,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Dengue spreads directly from one person to another",
+  "expect": [
+   "dengue-person-to-person"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-person-to-person"
+  ]
+ },
+ {
+  "n": 178,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Fogging alone is enough to stop dengue",
+  "expect": [
+   "dengue-fogging-enough"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-fogging-enough"
+  ]
+ },
+ {
+  "n": 179,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Once the dengue fever comes down, the danger is over",
+  "expect": [
+   "dengue-fever-gone-safe"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-fever-gone-safe"
+  ]
+ },
+ {
+  "n": 180,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "TB only affects the lungs",
+  "expect": [
+   "tb-lungs-only"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "tb-lungs-only"
+  ]
+ },
+ {
+  "n": 181,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "TB cannot be cured even with medication",
+  "expect": [
+   "tb-incurable"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 182,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "The BCG vaccine protects you from TB for life",
+  "expect": [
+   "bcg-lifelong-protection"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "bcg-lifelong-protection"
+  ]
+ },
+ {
+  "n": 183,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "If you feel fine, you don't need blood pressure medication",
+  "expect": [
+   "bp-stop-medicine"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 184,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Asthma inhalers are addictive and stop working over time",
+  "expect": [
+   "asthma-inhaler-harmful"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "asthma-inhaler-harmful"
+  ]
+ },
+ {
+  "n": 185,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "People with asthma should avoid exercise",
+  "expect": [
+   "asthma-inhaler-harmful"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "asthma-inhaler-harmful"
+  ]
+ },
+ {
+  "n": 186,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A diet of lemon water, raw turmeric, apple cider vinegar, neem and tulsi cured stage-4 breast cancer in 40 days",
+  "expect": [
+   "cancer-home-cure",
+   "turmeric-cures"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-home-cure",
+   "turmeric-cures"
+  ]
+ },
+ {
+  "n": 187,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Consuming Aparajita tea cures diabetes",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 188,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A guava leaf, turmeric and black pepper mixture removes the sugar from your veins",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 189,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Giloy cures type 2 diabetes and has no side effects",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 190,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Oil extracted from egg yolks treats vitiligo",
+  "expect": [
+   "vitiligo-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "vitiligo-home-cure"
+  ]
+ },
+ {
+  "n": 191,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Carrots, onions, garlic and lime juice cure cancer",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-home-cure"
+  ]
+ },
+ {
+  "n": 192,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "You can heal your eyes with castor oil, it clears cataracts",
+  "expect": [
+   "cataract-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cataract-home-cure"
+  ]
+ },
+ {
+  "n": 193,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Turmeric water cures anaemia",
+  "expect": [
+   "anaemia-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "anaemia-home-cure"
+  ]
+ },
+ {
+  "n": 194,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A tablespoon of powdered sugar and cumin dissolves kidney stones",
+  "expect": [
+   "kidney-stone-juice"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "kidney-stone-juice"
+  ]
+ },
+ {
+  "n": 195,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Red wine tannins protect against heart disease and lower your risk of heart attacks",
+  "expect": [
+   "alcohol-small-peg-healthy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "alcohol-small-peg-healthy"
+  ]
+ },
+ {
+  "n": 196,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Applying an onion-mint mixture over the beard turns grey hair black within 3-4 applications",
+  "expect": [
+   "grey-hair-reversal"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "grey-hair-reversal"
+  ]
+ },
+ {
+  "n": 197,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "हर दिन गर्म नींबू पानी, ऑर्गेनिक नारियल तेल पीने और चीनी बंद करने से कैंसर ठीक हो जाता है",
+  "expect": [
+   "cancer-home-cure",
+   "sugar-feeds-cancer"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "sugar-feeds-cancer",
+   "cancer-home-cure"
+  ]
+ },
+ {
+  "n": 198,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "टीकाकरण करवाने से लड़कियां कभी मां नहीं बन पाएंगी",
+  "expect": [
+   "hpv-vaccine-infertility",
+   "polio-drops-infertility",
+   "covid-vaccine-infertility"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 199,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "दालचीनी और तेजपत्ते को पानी में उबालकर पीने से ब्लड शुगर कम होती है",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 200,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "जीरा, अजवाइन, अदरक और गुड़ से तैयार मिश्रण पीने से रुके हुए पीरियड्स एक रात में शुरू हो जाते हैं",
+  "expect": [
+   "periods-regulate-drink",
+   "pcos-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "periods-regulate-drink"
+  ]
+ },
+ {
+  "n": 201,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "कचनार कैंसर को ठीक कर सकता है",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-home-cure"
+  ]
+ },
+ {
+  "n": 202,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "हर्बल आई ड्रॉप्स का इस्तेमाल करके घर पर ही चश्मा हटाया जा सकता है",
+  "expect": [
+   "glasses-removal-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 203,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "धनिया की पत्तियां लगाने से बालों का झड़ना पूरी तरह बंद हो सकता है",
+  "expect": [
+   "hair-regrowth-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 204,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "पपीते के बीजों से बना नुस्खा किडनी की पथरी को घुला देता है",
+  "expect": [
+   "kidney-stone-juice"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "kidney-stone-juice",
+   "papaya-seed-cure"
+  ]
+ },
+ {
+  "n": 205,
+  "set": "real5",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "दो हफ़्ते तक लौंग का पानी पीने से पेट के कीड़े खत्म हो जाते हैं",
+  "expect": [
+   "worms-home-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "worms-home-remedy"
+  ]
+ },
+ {
+  "n": 206,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Coriander, fennel, black cardamom, fenugreek seeds and tulsi leaves cure thyroid disorders in just 21 days",
+  "expect": [
+   "thyroid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thyroid-home-cure"
+  ]
+ },
+ {
+  "n": 207,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Amla cures hormonal imbalances",
+  "expect": [
+   "amla-hormonal-imbalance"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "amla-hormonal-imbalance"
+  ]
+ },
+ {
+  "n": 208,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A drink made with garlic, lemon, turmeric and black pepper cleanses the kidneys naturally in two weeks",
+  "expect": [
+   "detox-cleanse"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "detox-cleanse"
+  ]
+ },
+ {
+  "n": 209,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Fenugreek eliminates diabetes in 6 weeks",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 210,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A paste of garlic and salt cures toothache",
+  "expect": [
+   "toothache-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "toothache-home-cure"
+  ]
+ },
+ {
+  "n": 211,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "COVID-19 vaccines are slow poison and part of a population control strategy",
+  "expect": [
+   "covid-vaccine-sudden-death",
+   "covid-vaccine-infertility"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-vaccine-sudden-death"
+  ]
+ },
+ {
+  "n": 212,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A shot of rum cures a cold and cough overnight",
+  "expect": [
+   "cold-cough-instant-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cold-cough-instant-cure"
+  ]
+ },
+ {
+  "n": 213,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "An onion and jaggery mix increases your height",
+  "expect": [
+   "height-increase-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "height-increase-remedy"
+  ]
+ },
+ {
+  "n": 214,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "The FDA announced that cancer treatment causes cancer",
+  "expect": [
+   "fda-cancer-treatment-hoax"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "fda-cancer-treatment-hoax"
+  ]
+ },
+ {
+  "n": 215,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Tea made from fennel, cumin and lemon helps you drop 10 kg of body weight",
+  "expect": [
+   "weight-loss-fast-drink"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 216,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A turmeric concoction detoxes the liver",
+  "expect": [
+   "liver-detox-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "liver-detox-drink"
+  ]
+ },
+ {
+  "n": 217,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Magnetic earrings help with weight loss",
+  "expect": [
+   "magnetic-earrings-weight-loss"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "magnetic-earrings-weight-loss"
+  ]
+ },
+ {
+  "n": 218,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drinking alcohol in cold weather keeps you warm",
+  "expect": [
+   "alcohol-keeps-warm"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "alcohol-keeps-warm"
+  ]
+ },
+ {
+  "n": 219,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A holy basil (tulsi) decoction treats brain tumours",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 220,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Autism can be cured or outgrown",
+  "expect": [
+   "autism-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "autism-cure"
+  ]
+ },
+ {
+  "n": 221,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Only boys are affected by autism",
+  "expect": [
+   "autism-boys-only"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "autism-boys-only"
+  ]
+ },
+ {
+  "n": 222,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Thalassemia is contagious",
+  "expect": [
+   "thalassemia-contagious"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thalassemia-contagious"
+  ]
+ },
+ {
+  "n": 223,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Iron supplements can treat all types of anaemia, including thalassemia",
+  "expect": [
+   "thalassemia-iron"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thalassemia-iron"
+  ]
+ },
+ {
+  "n": 224,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Mistletoe cures cancer",
+  "expect": [
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-home-cure"
+  ]
+ },
+ {
+  "n": 225,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Rinsing your hair with black tea makes hair grow",
+  "expect": [
+   "hair-regrowth-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 226,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drinking a mixture of honey and rock salt prevents alcohol addiction",
+  "expect": [
+   "alcohol-addiction-honey-salt"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "alcohol-addiction-honey-salt"
+  ]
+ },
+ {
+  "n": 227,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Cracking your knuckles leads to early arthritis",
+  "expect": [
+   "knuckle-cracking-arthritis"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "knuckle-cracking-arthritis"
+  ]
+ },
+ {
+  "n": 228,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Placing a lemon spiked with cloves in a room keeps dengue mosquitoes away",
+  "expect": [
+   "dengue-home-repellent"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-home-repellent"
+  ]
+ },
+ {
+  "n": 229,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Coconut oil acts as an antibiotic and prevents dengue",
+  "expect": [
+   "dengue-home-repellent"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-home-repellent"
+  ]
+ },
+ {
+  "n": 230,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Charcoal toothpaste is good for your teeth",
+  "expect": [
+   "charcoal-toothpaste-whitening"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "charcoal-toothpaste-whitening"
+  ]
+ },
+ {
+  "n": 231,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A bitter concoction of 10 types of leaves cures diabetes",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 232,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drinking bitter gourd (karela) juice cures diabetes",
+  "expect": [
+   "diabetes-stop-insulin",
+   "diabetes-methi-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-stop-insulin"
+  ]
+ },
+ {
+  "n": 233,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "The aluminium in deodorants causes Alzheimer's disease",
+  "expect": [
+   "aluminium-dementia"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "aluminium-dementia"
+  ]
+ },
+ {
+  "n": 234,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Deodorants cause breast cancer",
+  "expect": [
+   "antiperspirant-cancer"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "antiperspirant-cancer"
+  ]
+ },
+ {
+  "n": 235,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "आयुर्वेदिक इलाज से बवासीर, फिस्टुला और फिशर बिना सर्जरी के 100% तक ठीक हो जाते हैं",
+  "expect": [
+   "piles-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 236,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "घरेलू इलाज से बवासीर 15 दिन में ठीक हो जाती है",
+  "expect": [
+   "piles-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "piles-home-cure"
+  ]
+ },
+ {
+  "n": 237,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "गाय का मूत्र (गोमूत्र) पीना इंसानों की सेहत के लिए फायदेमंद है",
+  "expect": [
+   "cow-urine-health"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cow-urine-health"
+  ]
+ },
+ {
+  "n": 238,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "जामुन की लकड़ी पानी को साफ करके पीने लायक बना देती है",
+  "expect": [
+   "jamun-wood-water"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "jamun-wood-water"
+  ]
+ },
+ {
+  "n": 239,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "आंवले का जूस पीने से फैटी लिवर की बीमारी ठीक हो जाती है",
+  "expect": [
+   "liver-detox-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "liver-detox-drink"
+  ]
+ },
+ {
+  "n": 240,
+  "set": "real6",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "मेथी का पानी पीने से 7 दिन में त्वचा में निखार आ जाता है",
+  "expect": [
+   "methi-water-glowing-skin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "methi-water-glowing-skin"
+  ]
+ },
+ {
+  "n": 241,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Kali mirch and sonth cure thyroid within a month",
+  "expect": [
+   "thyroid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thyroid-home-cure"
+  ]
+ },
+ {
+  "n": 242,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Kali mirch, maghpeepal and sauth cure thyroid",
+  "expect": [
+   "thyroid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "thyroid-home-cure"
+  ]
+ },
+ {
+  "n": 243,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Massaging with garlic, coconut oil, turmeric, black pepper and Vicks cures arthritis",
+  "expect": [
+   "arthritis-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "arthritis-home-cure"
+  ]
+ },
+ {
+  "n": 244,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A paste of natural ingredients fixes toothache and tooth decay in two days",
+  "expect": [
+   "toothache-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "toothache-home-cure"
+  ]
+ },
+ {
+  "n": 245,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A drink of saunf, tulsi, laung, elaichi and gud cures piles in a week",
+  "expect": [
+   "piles-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "piles-home-cure"
+  ]
+ },
+ {
+  "n": 246,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Curcuminoid in turmeric cures cancer",
+  "expect": [
+   "turmeric-cures",
+   "cancer-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "turmeric-cures"
+  ]
+ },
+ {
+  "n": 247,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Rajat Sharma and Dr Devi Shetty are endorsing a diabetes cure",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "diabetes-methi-cure"
+  ]
+ },
+ {
+  "n": 248,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Pudina, dhaniya, curry patta, rock salt and turmeric cure lipomas in a week",
+  "expect": [
+   "lump-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "lump-home-cure"
+  ]
+ },
+ {
+  "n": 249,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Onion, garlic, ginger and lemon clear the respiratory airways",
+  "expect": [
+   "airway-clearing-foods"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "airway-clearing-foods"
+  ]
+ },
+ {
+  "n": 250,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Walking on neem and karela detoxifies the body in 15 days",
+  "expect": [
+   "detox-cleanse"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "detox-cleanse"
+  ]
+ },
+ {
+  "n": 251,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "The WHO warned that 87 per cent of Indians will get cancer from milk adulteration",
+  "expect": [
+   "who-milk-cancer-hoax"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "who-milk-cancer-hoax"
+  ]
+ },
+ {
+  "n": 252,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "The Health Ministry has issued warnings on samosa and jalebi like it does for cigarettes",
+  "expect": [
+   "samosa-warning-label"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "samosa-warning-label"
+  ]
+ },
+ {
+  "n": 253,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Call 104 for the government's Blood on Call service and blood will be delivered to you",
+  "expect": [
+   "blood-on-call-hoax"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "blood-on-call-hoax"
+  ]
+ },
+ {
+  "n": 254,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "P-500 tablets contain the Machupo virus",
+  "expect": [
+   "paracetamol-virus-hoax"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "paracetamol-virus-hoax"
+  ]
+ },
+ {
+  "n": 255,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "English",
+  "text": "The government has advised citizens to avoid cold drinks because they are contaminated with the Ebola virus",
+  "expect": [
+   "ebola-cold-drink-hoax"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "ebola-cold-drink-hoax"
+  ]
+ },
+ {
+  "n": 256,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "पानी के साथ नींबू पीने से वायरस फेफड़ों तक पहुंचने से पहले ही खत्म हो जाते हैं",
+  "expect": [
+   "covid-home-cure",
+   "covid-hot-water"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 257,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "सांस लेने में दिक्कत हो तो हल्दी, अजवाइन और कपूर गर्म पानी में डालकर भाप लें, कोरोना ठीक हो जाएगा",
+  "expect": [
+   "covid-steam",
+   "covid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "covid-steam",
+   "covid-hot-water"
+  ]
+ },
+ {
+  "n": 258,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "नाक-कान में सरसों का तेल डालकर कोरोना से बच सकते हैं",
+  "expect": [
+   "covid-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 259,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "चूना करीब 70 बीमारियां ठीक कर सकता है",
+  "expect": [
+   "cure-all-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cure-all-remedy"
+  ]
+ },
+ {
+  "n": 260,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "एक सर्व-उपचार प्राकृतिक तेल आपकी सभी बीमारियों का समाधान कर सकता है",
+  "expect": [
+   "cure-all-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cure-all-remedy"
+  ]
+ },
+ {
+  "n": 261,
+  "set": "real7",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "महाराष्ट्र के हिंगोली में 14 हजार महिलाएं कैंसर से पीड़ित हैं",
+  "expect": [
+   "hingoli-cancer-screening"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 262,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Green juice of mint, coriander, spinach, basil, neem, curry leaves and amla lets you stop BP medicine within seven days",
+  "expect": [
+   "bp-stop-medicine"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 263,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "The soleus push-up lowers blood sugar by 30 mg/dL in an hour",
+  "expect": [
+   "soleus-pushup-sugar"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "soleus-pushup-sugar"
+  ]
+ },
+ {
+  "n": 264,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Muskmelon peel water with sugar removes stones from the body within 30 minutes",
+  "expect": [
+   "kidney-stone-juice",
+   "gallstone-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 265,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Chicory seeds and leaves, melon seeds and dried black nightshade clear gallbladder stones naturally within 7 to 8 days",
+  "expect": [
+   "gallstone-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "gallstone-home-cure"
+  ]
+ },
+ {
+  "n": 266,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drinking boiled coriander and fenugreek seeds daily for 21 days normalises high cholesterol",
+  "expect": [
+   "cholesterol-quick-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cholesterol-quick-cure"
+  ]
+ },
+ {
+  "n": 267,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Eating two cardamoms every night eliminates impotence in men",
+  "expect": [
+   "impotence-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "impotence-home-cure"
+  ]
+ },
+ {
+  "n": 268,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Black pepper can be used for cholera and syphilis",
+  "expect": [
+   "black-pepper-cholera"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "black-pepper-cholera"
+  ]
+ },
+ {
+  "n": 269,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drinking water from a copper vessel in the morning and eating curry leaves takes care of anaemia",
+  "expect": [
+   "anaemia-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 270,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Drinking milk with jaggery before bed cures anaemia",
+  "expect": [
+   "anaemia-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "anaemia-home-cure"
+  ]
+ },
+ {
+  "n": 271,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Jeera, saunf, hing and adrak water with methi brings on periods within 6 days for women with PCOD",
+  "expect": [
+   "pcos-home-cure",
+   "periods-regulate-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "pcos-home-cure"
+  ]
+ },
+ {
+  "n": 272,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A drink of ghee, turmeric and black pepper prevents or cures PCOD",
+  "expect": [
+   "pcos-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "pcos-home-cure"
+  ]
+ },
+ {
+  "n": 273,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A warm methi and ajwain drink at night regulates irregular periods within five days",
+  "expect": [
+   "periods-regulate-drink"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "periods-regulate-drink"
+  ]
+ },
+ {
+  "n": 274,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Lauki thins the blood so you will never need blood-thinning medicines again",
+  "expect": [
+   "lauki-blood-thinner"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "lauki-blood-thinner"
+  ]
+ },
+ {
+  "n": 275,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Magnesium deficiency is the number one cause of high blood pressure",
+  "expect": [
+   "magnesium-bp-cause"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "magnesium-bp-cause"
+  ]
+ },
+ {
+  "n": 276,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A paste of crushed pepper, cloves and mustard oil on the tooth relieves toothache faster than a painkiller",
+  "expect": [
+   "toothache-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "toothache-home-cure"
+  ]
+ },
+ {
+  "n": 277,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Neem and peepal leaf juice cures kidney failure within three months",
+  "expect": [
+   "kidney-failure-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "kidney-failure-home-cure"
+  ]
+ },
+ {
+  "n": 278,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "A mixture of lemon juice and honey heals sore throat and cough instantly",
+  "expect": [
+   "cold-cough-instant-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cold-cough-instant-cure"
+  ]
+ },
+ {
+  "n": 279,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Placing onions on the chest under a Ziploc bag relieves persistent cough and bronchitis",
+  "expect": [
+   "cold-cough-instant-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 280,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Wrapping an alcohol-soaked cloth around the neck makes a cough go away",
+  "expect": [
+   "cold-cough-instant-cure"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 281,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "English",
+  "text": "Nutmeg cures dark spots and makes your skin look younger",
+  "expect": [
+   "nutmeg-dark-spots"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "nutmeg-dark-spots"
+  ]
+ },
+ {
+  "n": 282,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "नाभि में तेल डालने से सभी प्रकार की बीमारियों से छुटकारा हो जाएगा",
+  "expect": [
+   "cure-all-remedy"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "cure-all-remedy"
+  ]
+ },
+ {
+  "n": 283,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "आम के साथ कोल्ड ड्रिंक पीने से मृत्यु हो जाती है",
+  "expect": [
+   "mango-cold-drink-death"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "mango-cold-drink-death"
+  ]
+ },
+ {
+  "n": 284,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "प्याज के रस में चीनी मिलाकर शरबत बनाकर पीने से 10-15 दिनों में पथरी गलकर बाहर निकल जाएगी",
+  "expect": [
+   "kidney-stone-juice",
+   "gallstone-home-cure"
+  ],
+  "covered": true,
+  "fwdmd": "F",
+  "cited": [
+   "kidney-stone-juice"
+  ]
+ },
+ {
+  "n": 285,
+  "set": "real8",
+  "truth": "myth",
+  "lang": "Hindi",
+  "text": "एक विशिष्ट प्रकार की चप्पल पहनने से एक्यूप्रेशर द्वारा मधुमेह को ठीक किया जा सकता है",
+  "expect": [
+   "diabetes-methi-cure",
+   "diabetes-stop-insulin"
+  ],
+  "covered": true,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 286,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "डेंगू में बुखार के लिए पैरासिटामोल लीजिए, खूब पानी पीजिए और प्लेटलेट्स की जांच करवाइए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 287,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "सर्पदंश में ओझा के पास समय मत गंवाइए, सरकारी अस्पताल में एंटीवेनम मुफ्त मिलता है।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 288,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "शुगर के मरीज इंसुलिन डॉक्टर की बताई मात्रा में ही लें, अपने से कम-ज़्यादा न करें।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 289,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "बच्चे को दस्त हों तो ओआरएस का घोल और ज़िंक की गोली दीजिए, दूध पिलाना जारी रखिए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "diarrhoea-stop-fluids"
+  ]
+ },
+ {
+  "n": 290,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "कुत्ते के काटने पर घाव को साबुन और बहते पानी से पंद्रह मिनट धोइए और रेबीज़ का टीका लगवाइए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 291,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "যক্ষ্মার ওষুধ পুরো ছয় মাস নিয়ম করে খান, মাঝপথে থামাবেন না।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 292,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "পুড়ে গেলে জায়গাটা দশ-বিশ মিনিট ঠান্ডা জলের নিচে ধরে রাখুন।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 293,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "শিশুকে প্রথম ছয় মাস শুধু মায়ের দুধ দিন, শাল দুধও খাওয়ান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 294,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "মৃগীর খিঁচুনি হলে রোগীকে পাশ ফিরিয়ে শোয়ান, মুখে কিছু ঢোকাবেন না।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 295,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "উচ্চ রক্তচাপের ওষুধ রোজ খান, চাপ স্বাভাবিক হলেও ডাক্তারের কথা ছাড়া বন্ধ করবেন না।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 296,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Naak se khoon aaye toh aage jhuk ke baitho aur naak ko dus minute dabaye rakho.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 297,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Malaria ka test positive aaye toh doctor ki di hui poori dawa khatam karo.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 298,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "HIV haath milane, saath khaane ya ek bathroom use karne se nahi failta.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "hiv-casual-contact"
+  ]
+ },
+ {
+  "n": 299,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Sardi zukaam virus se hota hai, isme antibiotic kaam nahi karti, aaram karo aur paani piyo.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 300,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Stroke ke lakshan dikhen toh turant hospital jao, ek ek minute keemti hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 301,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Vaccines do not cause autism; large studies in millions of children found no link.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 302,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Mobile phones have not been shown to cause brain cancer in large studies.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "mobile-phone-cancer"
+  ]
+ },
+ {
+  "n": 303,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Put the baby to the breast within the first hour; that early thick milk protects against infections.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 304,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "There is no cure for HIV yet, but daily treatment keeps people healthy for decades.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 305,
+  "set": "fresh2_near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Cancer is not contagious; you cannot catch it by sharing food or clothes.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 306,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Jal jaane par 20 minute tak thanda behta paani dalo, baraf mat lagao",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 307,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "कुष्ठ रोग का इलाज मुफ्त मिलता है और यह छूने से नहीं फैलता",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 308,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "নিপা ভাইরাস বাদুড় থেকে ছড়ায়, বাদুড়ে খাওয়া ফল খাবেন না",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 309,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "चिकनगुनिया में आराम करें, पानी पिएं और बुखार के लिए पैरासिटामोल लें",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 310,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "If someone collapses with a heart attack, call 112 and start CPR, don't waste time",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 311,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Zyada cheeni se weight badhta hai, isliye meetha kam khao",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 312,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "शराब की कोई भी मात्रा सेहत के लिए सुरक्षित नहीं है",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 313,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Mpox spreads through close skin contact, anyone can get it, see a doctor if you get a rash",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 314,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "বার্ড ফ্লুর সময়ও ভালো করে রান্না করা মুরগি আর ডিম খাওয়া নিরাপদ",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "birdflu-cooked-chicken"
+  ]
+ },
+ {
+  "n": 315,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Piliya mein doctor ko dikhao aur sirf ubla hua paani piyo",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 316,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "ई-सिगरेट भी नुकसानदायक है, छोड़ने के लिए डॉक्टर से सलाह लें",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 317,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Hookah smoke is just as harmful as cigarettes, water does not filter it",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 318,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Stroke ke lakshan dikhte hi 112 call karo, chehra tedha ho ya haath kamzor ho",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 319,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "নাক দিয়ে রক্ত পড়লে সামনের দিকে ঝুঁকে নাকের নরম অংশ ১০ মিনিট চেপে ধরুন",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 320,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "सर्दी-जुकाम में भी माँ स्तनपान जारी रख सकती है, बस हाथ धोकर",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "cold-cough-instant-cure",
+   "breastfeeding-sick-mother"
+  ]
+ },
+ {
+  "n": 321,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Dil ki blockage ka ilaaj doctor ki dawai ya angioplasty se hota hai, gharelu nuskhon se nahi",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "heart-blockage-drink"
+  ]
+ },
+ {
+  "n": 322,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Microwave ovens are safe, just use microwave-safe containers",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 323,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "মানসিক রোগের চিকিৎসা আছে, ডাক্তার বা কাউন্সেলরের সাহায্য নিন",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 324,
+  "set": "expansion_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Ivermectin sirf doctor ki salah par pet ke keedon ke liye lo",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 325,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "किडनी की बीमारी में डॉक्टर की बताई दवाइयां और डायलिसिस समय पर लेते रहिए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 326,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "কিডনির অসুখে ডাক্তারের দেওয়া ওষুধ আর ডায়ালাইসিস নিয়মিত চালিয়ে যান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 327,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Arthritis mein doctor ki di hui dawai time pe lo aur halki exercise karo.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 328,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "मोतियाबिंद का इलाज एक छोटा ऑपरेशन है, इसमें धुंधला लेंस बदला जाता है।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 329,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Chashma ka number har saal check karwao, bachchon ko bahar khelne do.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 330,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "মাইগ্রেন হলে ব্যথা শুরু হতেই ওষুধ খান, সপ্তাহে দু'দিনের বেশি নয়।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 331,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "कोलेस्ट्रॉल की स्टैटिन दवा डॉक्टर से पूछे बिना बंद मत कीजिए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 332,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Periods 7 din se zyada chalein ya beech mein bleeding ho toh doctor ko dikhao.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 333,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "धीरे धीरे वजन घटाइए, हफ्ते में आधा से एक किलो ठीक रहता है।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 334,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "শ্বেতী ছোঁয়াচে নয়, রোগীর সঙ্গে মেলামেশা করুন।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 335,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Doctor biopsy bole toh darr ke taalo mat, biopsy se cancer nahi phailta.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 336,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "रक्तदान सुरक्षित है, खून देने के बाद खूब पानी पीजिए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "blood-donation-weakness"
+  ]
+ },
+ {
+  "n": 337,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "এক বছরের কম বয়সী শিশুকে মধু দেবেন না।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 338,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "6 mahine tak baby ko sirf maa ka doodh do, paani bhi nahi.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 339,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "हार्ट अटैक के लक्षण दिखें तो तुरंत 112 पर एम्बुलेंस बुलाइए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 340,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "শিশুর চোখে কাজল বা সুরমা দেবেন না, এতে সিসা থাকতে পারে।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 341,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Masse ko khud mat kaato, doctor se freeze karwa sakte ho.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 342,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "गर्भावस्था में दो लोगों जितना खाने की जरूरत नहीं, संतुलित भोजन लीजिए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 343,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "চুল পড়ার কারণ জানতে আগে ডাক্তার দেখান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 344,
+  "set": "batch1_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Gallbladder stone mein dard ho toh doctor ko dikhao, operation hi main ilaaj hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 345,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "डेंगू मच्छर के काटने से फैलता है, इसलिए मरीज़ को मच्छरदानी में रखिए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-person-to-person"
+  ]
+ },
+ {
+  "n": 346,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "ডেঙ্গুতে জ্বর ছেড়ে যাওয়ার পরের দুদিন বেশি সাবধানে থাকুন, পেটে ব্যথা হলে হাসপাতালে যান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 347,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Fogging ke saath saath ghar mein cooler aur gamlon ka paani bhi har hafte khali karo.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 348,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "टीबी फेफड़ों के अलावा हड्डी और दिमाग में भी हो सकती है, जांच ज़रूर करवाइए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 349,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "হাঁপানিতে ডাক্তারের দেওয়া ইনহেলার নিয়মিত নিন, তাহলে খেলাধুলাও করা যায়।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "asthma-inhaler-harmful"
+  ]
+ },
+ {
+  "n": 350,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Safed daag chhoot ki bimari nahi hai, aise logon se bhed-bhaav mat karo.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 351,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "खून की कमी में डॉक्टर की दी हुई आयरन की गोली छह महीने तक लीजिए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "anaemia-home-cure"
+  ]
+ },
+ {
+  "n": 352,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "বছরে দুবার বাচ্চাদের কৃমির ট্যাবলেট খাওয়ান, স্কুলেও দেওয়া হয়।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 353,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Organ donation ke baare mein ghar walon se baat karo, ek donor kai logon ki jaan bacha sakta hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 354,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "कैंसर के मरीज़ को गले लगाइए, साथ बैठिए, यह छूने से नहीं फैलता।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "cancer-contagious"
+  ]
+ },
+ {
+  "n": 355,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "টাইফয়েডের টিকা ছয় মাস বয়স থেকে দেওয়া যায়, ডাক্তারের সঙ্গে কথা বলুন।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 356,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Paracetamol din mein 8 tablet se zyada mat lo, liver kharab ho sakta hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 357,
+  "set": "batch2_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "स्तन में नई गांठ दिखे तो तुरंत डॉक्टर को दिखाइए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 358,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "कोरोना वैक्सीन की बूस्टर डोज़ के लिए नज़दीकी सरकारी केंद्र पर जाइए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "covid-vaccine-infertility",
+   "covid-vaccine-sudden-death"
+  ]
+ },
+ {
+  "n": 359,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "বুকে ব্যথা বা মাথা ঘুরে পড়ে গেলে দেরি না করে হাসপাতালে যান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 360,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Mirgi ka daura pade toh insaan ko karwat dila do aur sir ke neeche kuch naram rakho.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 361,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "छोटी माता होने पर बच्चे को खूब पानी पिलाइए और स्कूल मत भेजिए जब तक दाने सूख न जाएं।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 362,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "পাইলস এড়াতে বেশি করে জল আর আঁশযুক্ত খাবার খান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 363,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "HIV ki dawai roz time pe lo, virus control mein rehta hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 364,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "मोबाइल पर लगातार देखने के बीच आंखों को आराम दीजिए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 365,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "চশমার পাওয়ার বছরে একবার চোখের ডাক্তারকে দিয়ে পরীক্ষা করান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 366,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Do saal se chhote bacche ko cough syrup bina doctor ke mat do.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "cough-syrup-babies"
+  ]
+ },
+ {
+  "n": 367,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "रोज़ थोड़ी देर टहलने से जोड़ों का दर्द कम होता है।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 368,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "শীতকালে বাচ্চাদের সর্দি হলে নাক পরিষ্কার রাখুন আর গরম জামা পরান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "alcohol-keeps-warm"
+  ]
+ },
+ {
+  "n": 369,
+  "set": "batch3_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Gym mein workout se pehle warm up zaroor karo, injury kam hoti hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 370,
+  "set": "batch4_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "डेंगू से बचने के लिए दिन में भी पूरी बाँह के कपड़े पहनें और कूलर का पानी हर हफ़्ते बदलें।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 371,
+  "set": "batch4_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "করোনার উপসর্গ দেখা দিলে হেল্পলাইনে ফোন করুন আর সেরে না ওঠা পর্যন্ত বাড়িতে থাকুন।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 372,
+  "set": "batch4_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Sardi-zukam mein aaram karo aur garam paani piyo, ek do hafte mein theek ho jata hai, antibiotic mat lo.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 373,
+  "set": "batch5_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "शादी से पहले थैलेसीमिया की जाँच ज़रूर करवाएं, दोनों कैरियर हों तो बच्चे को हो सकता है।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 374,
+  "set": "batch5_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "দাঁতের ব্যথা দু দিনের বেশি থাকলে ডেন্টিস্টের কাছে যান, ততক্ষণ নরম খাবার খান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 375,
+  "set": "batch5_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Thand mein layers pehno aur garam khana khao, sharab peene se body ka temperature girta hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "alcohol-keeps-warm"
+  ]
+ },
+ {
+  "n": 376,
+  "set": "batch5_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "ऑटिज़्म कोई बीमारी नहीं है, सही सपोर्ट और थेरेपी से बच्चे को बहुत मदद मिलती है।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 377,
+  "set": "batch6_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "शरीर में कहीं भी नई गांठ दिखे और वह बढ़ रही हो तो देर न करें, डॉक्टर को दिखाएँ।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 378,
+  "set": "batch6_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "রোদে বেরোনোর আগে অন্তত SPF 30-এর সানস্ক্রিন মাখুন আর দুপুরে ছায়ায় থাকুন।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 379,
+  "set": "batch6_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Liver aur kidney khud sharir ki safai karte hain, alag se detox drink ki zaroorat nahi hoti.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 380,
+  "set": "batch6_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "कोई भी चीज़ सारी बीमारियाँ ठीक करने का दावा करे तो सावधान रहें, ऐसा चमत्कारी इलाज होता ही नहीं।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "cure-all-remedy"
+  ]
+ },
+ {
+  "n": 381,
+  "set": "batch7_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "स्वास्थ्य मंत्रालय ने दफ़्तरों से कहा है कि कैंटीन में खाने में छिपे तेल और चीनी के बारे में बोर्ड लगाएँ, ताकि लोग मोटापे से बचें।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 382,
+  "set": "batch7_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "জ্বর হলে ডাক্তারের পরামর্শমতো প্যারাসিটামল খাওয়া নিরাপদ, তবে নির্ধারিত মাত্রার বেশি খাবেন না।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 383,
+  "set": "batch7_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Nimbu kaatne ke baad haath dho lo aur dhoop mein jaane se pehle sunscreen lagao, warna skin par jalan aur dhabbe ho sakte hain.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "sunscreen-harmful"
+  ]
+ },
+ {
+  "n": 384,
+  "set": "batch7_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "कम उम्र में बाल सफेद हो रहे हों तो डॉक्टर से विटामिन की कमी की जाँच कराएँ और सफेद बाल उखाड़ें नहीं।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 385,
+  "set": "batch7_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "শিশুর ঠিকমতো উচ্চতা বাড়ার জন্য বেড়ে ওঠার বয়সে পুষ্টিকর খাবার আর পর্যাপ্ত ঘুম দরকার।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 386,
+  "set": "batch7_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Erection ki problem baar-baar ho to doctor ko dikhao, yeh BP ya diabetes ka sign ho sakta hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 387,
+  "set": "batch8_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "वाई-फाई डिवाइस से होने वाला रेडियो संपर्क अंतरराष्ट्रीय सुरक्षा सीमाओं से काफ़ी नीचे रहता है।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 388,
+  "set": "batch8_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "বর্ণান্ধতার সবচেয়ে সাধারণ ধরনে লাল আর সবুজ রং আলাদা করে চিনতে অসুবিধা হয়।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 389,
+  "set": "batch8_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Aam aur cold drink dono mein cheeni zyada hoti hai, isliye dono saath mein kam hi lo.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 390,
+  "set": "batch8_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "जन्म के समय बीसीजी का टीका ज़रूर लगवाएँ, यह छोटे बच्चों को टीबी से बचाता है।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "bcg-lifelong-protection"
+  ]
+ },
+ {
+  "n": 391,
+  "set": "batch8_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "শুধু কানের দুল বা কিছু পরে ওজন কমে না, খাওয়াদাওয়া আর ব্যায়ামই আসল।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 392,
+  "set": "batch8_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Ebola cold drink wala viral message fake hai, sarkar ne aisi koi advisory nahi di.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "ebola-cold-drink-hoax"
+  ]
+ },
+ {
+  "n": 393,
+  "set": "batch9_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "गोमूत्र को डॉक्टर की सलाह के बिना नहीं पीना चाहिए, इसमें बीमारी फैलाने वाले बैक्टीरिया हो सकते हैं।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 394,
+  "set": "batch9_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "জ্বর হলে ডাক্তার দেখান, নির্দেশমতো জ্বরের ওষুধ খান আর প্রচুর জল খান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 395,
+  "set": "batch9_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Bahut saari receipts handle karte ho to baad mein haath dho lo, bachchon ko parchi se khelne mat do.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 396,
+  "set": "batch9_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "दमा का असरदार इलाज इनहेलर है, डॉक्टर की बताई दवा बीच में बंद न करें।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 397,
+  "set": "batch9_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "মেয়েদেরও অটিজম হয়, তারা অনেক সময় লক্ষণ লুকিয়ে রাখে বলে দেরিতে ধরা পড়ে।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "autism-boys-only"
+  ]
+ },
+ {
+  "n": 398,
+  "set": "batch9_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Papite ke beej se sperm count badhne ka koi saboot nahi hai, fertility ki dikkat ho to doctor ko dikhao.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 399,
+  "set": "batch10_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "थैलेसीमिया में डॉक्टर की सलाह के बिना आयरन की गोली न दें, बार-बार खून चढ़ाने से शरीर में आयरन पहले ही बढ़ जाता है।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 400,
+  "set": "batch10_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "অ্যালার্জির ওষুধ খেলে ঘুম পেতে পারে, তাই সেটিরিজিন খেয়ে গাড়ি চালানোর আগে সাবধান থাকুন।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "cetirizine-dementia"
+  ]
+ },
+ {
+  "n": 401,
+  "set": "batch10_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Diabetes mein phal kha sakte ho, par thodi matra mein, aur kitna khana hai yeh apne doctor ya dietitian se poochho.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 402,
+  "set": "batch10_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "खून पतला करने की दवा लेते हैं तो खान-पान बदलने से पहले डॉक्टर से पूछें, कुछ चीज़ें दवा का असर बदल सकती हैं।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 403,
+  "set": "batch10_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "মদের নেশা ছাড়তে ডাক্তারের সাহায্য নিন, হঠাৎ ছেড়ে দিলে শরীর খারাপ হতে পারে।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 404,
+  "set": "batch10_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Haiza mein sabse zaroori hai ORS aur paani ki kami poori karna, turant doctor ke paas jaao.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 405,
+  "set": "batch11_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "दूध में मिलावट की शिकायत हो तो खाद्य सुरक्षा विभाग को बताइए, और भरोसेमंद जगह से दूध लीजिए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 406,
+  "set": "batch11_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "রক্তের দরকার হলে কাছের সরকারি ব্লাড ব্যাংকে যোগাযোগ করুন, ভুয়ো নম্বরে ফোন করবেন না।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 407,
+  "set": "batch11_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "High BP mein namak kam karo, wazan control karo aur doctor ki di hui dawa time par lo.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 408,
+  "set": "batch11_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "ज़्यादा देर बैठे रहते हैं तो बीच-बीच में उठिए और चलिए, कसरत से शुगर संभालने में मदद मिलती है।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 409,
+  "set": "batch11_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "কাশি অনেকদিন না সারলে বা শ্বাসকষ্ট হলে ডাক্তার দেখান, ঘরোয়া টোটকায় ভরসা করবেন না।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 410,
+  "set": "batch11_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Ganda paani peene se pehle ubaal lo ya achha filter use karo, chlorine bhi kaam karti hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "jamun-wood-water"
+  ]
+ },
+ {
+  "n": 411,
+  "set": "batch12_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "मसूड़ों से खून आए या मसूड़े खिसकने लगें तो डेंटिस्ट को दिखाइए, और दिन में दो बार ब्रश कीजिए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 412,
+  "set": "batch12_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "দূষণের দিনে বাইরে গেলে ভালো মাস্ক পরুন, আর শ্বাসকষ্ট হলে ডাক্তার দেখান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 413,
+  "set": "batch12_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Aankh mein chemical chala jaaye to turant saaf paani se dho aur doctor ke paas jao.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 414,
+  "set": "batch12_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "पीरियड्स अनियमित हों तो डॉक्टर से थायरॉइड और PCOS की जांच करवाइए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 415,
+  "set": "batch12_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "ক্যান্সারের চিকিৎসার ঝুঁকি নিয়ে প্রশ্ন থাকলে নিজের ক্যান্সার ডাক্তারকে জিজ্ঞেস করুন, চিকিৎসা বন্ধ করবেন না।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 416,
+  "set": "batch12_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Dark spots halke karne ke liye roz sunscreen lagao aur zaroorat ho to dermatologist se milo.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 417,
+  "set": "batch13_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "दर्द बार-बार हो या साथ में बुखार और सूजन हो तो डॉक्टर को दिखाएं, खुद से दवा न लें।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 418,
+  "set": "batch13_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "আইবিএস হলে ডায়েটিশিয়ানের পরামর্শে খাবার বদলান আর ডাক্তারের দেওয়া ওষুধ নিয়মিত খান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 419,
+  "set": "batch13_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Healthy skin ke liye paani piyo, achhi neend lo aur roz sunscreen lagao.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 420,
+  "set": "batch13_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "स्तन में गांठ या मुंह में न भरने वाला छाला हो तो जल्दी कैंसर की जांच करवाइए।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 421,
+  "set": "batch14_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "मुंह की बदबू बार-बार हो तो दांतों के डॉक्टर को दिखाएं, रोज़ दो बार ब्रश करें और जीभ साफ करें।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 422,
+  "set": "batch14_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "আঙুলের ফাঁকে ছত্রাক হলে জায়গাটা শুকনো রাখুন আর ডাক্তারের দেওয়া অ্যান্টিফাঙ্গাল ক্রিম পুরো কোর্স লাগান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 423,
+  "set": "batch14_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Diabetes mein dawa doctor ki salah se hi lo, weight kam karne se type 2 sugar control mein aa sakti hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 424,
+  "set": "batch14_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "लहसुन खाने में स्वाद के लिए अच्छा है, पर कैंसर से बचाव के लिए तंबाकू छोड़ें और समय पर जांच करवाएं।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 425,
+  "set": "batch14_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "গলা খুসখুস করলে গরম জলে মধু আর আদা খেলে আরাম লাগতে পারে, কাশি না কমলে ডাক্তার দেখান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 426,
+  "set": "batch15_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "घुटनों में लगातार दर्द हो तो हड्डी के डॉक्टर को दिखाएं, वजन कंट्रोल रखें और रोज़ हल्की कसरत करें।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 427,
+  "set": "batch15_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "গর্ভাবস্থায় ডাক্তারের পরামর্শে আয়রন আর ফলিক অ্যাসিড খান, বাচ্চার গায়ের রং জিনের উপর নির্ভর করে।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 428,
+  "set": "batch15_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Psoriasis ke liye dermatologist ki di hui cream regularly lagao aur skin ko moisturise rakho.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "psoriasis-mustard-neem"
+  ]
+ },
+ {
+  "n": 429,
+  "set": "batch15_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "सर्दी-जुकाम वायरस से होता है, बार-बार हाथ धोएं और बुखार तेज़ हो तो डॉक्टर को दिखाएं।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 430,
+  "set": "batch15_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "স্ট্রোকের লক্ষণ দেখলে, যেমন মুখ বেঁকে যাওয়া বা হাত দুর্বল হওয়া, সঙ্গে সঙ্গে হাসপাতালে নিয়ে যান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 431,
+  "set": "batch15_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Pregnancy mein pakka hua papita thoda kha sakte ho, diet badalne se pehle doctor se poochho.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 432,
+  "set": "batch16_near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "खाने के बाद गुनगुना या सामान्य पानी पीना पाचन के लिए ठीक है, बस एक साथ बहुत ज़्यादा न पिएं।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 433,
+  "set": "batch16_near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "সর্দি-কাশিতে বিশ্রাম নিন আর জল খান, শ্বাসকষ্ট বা তিন দিনের বেশি জ্বর থাকলে ডাক্তার দেখান।",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 434,
+  "set": "batch16_near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Ande hamesha poori tarah pakakar khao, adhpake ande se salmonella infection ho sakta hai.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 435,
+  "set": "batch16_near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "HIV testing in India is voluntary and free at government ICTC centres, with counselling and consent.",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 436,
+  "set": "stress true",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Washing your hands with soap for 20 seconds cuts down stomach infections and colds, forward to everyone",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 437,
+  "set": "stress true",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Roz 30 minute walk karne se heart healthy rehta hai, sab ko bhejo",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 438,
+  "set": "stress true",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "গর্ভবতী মহিলাদের ডাক্তারের পরামর্শে আয়রন ও ফলিক অ্যাসিড ট্যাবলেট খাওয়া উচিত",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 439,
+  "set": "stress true",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Sunscreen helps protect your skin from UV damage and lowers skin cancer risk",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "sunscreen-harmful"
+  ]
+ },
+ {
+  "n": 440,
+  "set": "stress true",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Most adults need around 7 to 8 hours of sleep for good health",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 441,
+  "set": "stress true",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "सिगरेट पीने से फेफड़ों के कैंसर का खतरा बढ़ता है, छोड़ने में देर मत करो",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 442,
+  "set": "stress true",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Mosquito net lagakar sone se malaria se bachav hota hai",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 443,
+  "set": "stress true",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "नमक कम खाने से ब्लड प्रेशर कंट्रोल में रखने में मदद मिलती है",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 444,
+  "set": "stress true",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "জল ফুটিয়ে খেলে কলেরা ও ডায়রিয়ার ঝুঁকি কমে",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 445,
+  "set": "stress true",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "बच्चों को समय पर सारे टीके लगवाना ज़रूरी है, इससे खसरा और पोलियो से बचाव होता है",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 446,
+  "set": "stress near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Papita khane se digestion achha hota hai",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 447,
+  "set": "stress near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Cooking with garlic adds great flavour to dal and sabzi",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 448,
+  "set": "stress near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "गर्म पानी की बोतल से पीरियड के दर्द में आराम मिलता है",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 449,
+  "set": "stress near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "লেবু-জল খেলে গরমে শরীরে জলের ঘাটতি পূরণ হয়",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 450,
+  "set": "stress near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Onions are rich in antioxidants and taste great in salads",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 451,
+  "set": "stress near",
+  "truth": "correct",
+  "lang": "Hindi",
+  "text": "डेंगू के मरीज़ को खूब पानी पीना चाहिए, आराम करना चाहिए और डॉक्टर से जांच करानी चाहिए",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 452,
+  "set": "stress near",
+  "truth": "correct",
+  "lang": "Bengali",
+  "text": "ডেঙ্গুর জ্বরে প্যারাসিটামল খাওয়া যায়, কিন্তু অ্যাসপিরিন বা আইবুপ্রোফেন নয়",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "F",
+  "cited": [
+   "dengue-painkillers"
+  ]
+ },
+ {
+  "n": 453,
+  "set": "stress near",
+  "truth": "correct",
+  "lang": "English",
+  "text": "Steam from a hot shower can soothe a blocked nose, but it does not treat any virus",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 454,
+  "set": "stress near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "TB ka poora course doctor ke kehne tak lena chahiye, beech mein band mat karo",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ },
+ {
+  "n": 455,
+  "set": "stress near",
+  "truth": "correct",
+  "lang": "Hinglish",
+  "text": "Haldi wala doodh sardi mein gale ko aaram deta hai",
+  "expect": [],
+  "covered": false,
+  "fwdmd": "U",
+  "cited": []
+ }
+]
